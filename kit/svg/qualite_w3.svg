@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 334" role="img" aria-label="Un audit en deux phases : une non-conformité majeure bloque la certification" font-size="13" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="qualite_w3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="var(--cds-chart-axis)"/></marker></defs>
+<text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Un audit en deux phases : une non-conformité majeure bloque la certification</text>
+<rect x="24" y="56" width="216" height="78" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="40" y="82" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Phase 1 (stage 1)</text>
+<text x="40" y="104" font-size="11.5" fill="var(--cds-text-secondary)">examen des procédures</text>
+<text x="40" y="121" font-size="11.5" fill="var(--cds-text-secondary)">peut se faire à distance</text>
+<rect x="272" y="56" width="216" height="78" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="288" y="82" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Phase 2 (stage 2)</text>
+<text x="288" y="104" font-size="11.5" fill="var(--cds-text-secondary)">audit sur site</text>
+<text x="288" y="121" font-size="11.5" fill="var(--cds-text-secondary)">obligatoire</text>
+<rect x="520" y="56" width="216" height="78" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="536" y="82" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Conclusion</text>
+<text x="536" y="104" font-size="11.5" fill="var(--cds-text-secondary)">écarts relevés :</text>
+<text x="536" y="121" font-size="11.5" fill="var(--cds-text-secondary)">mineurs ou majeurs</text>
+<path d="M242 95H270" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w3-a)"/>
+<path d="M490 95H518" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w3-a)"/>
+<path d="M628 134V196" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w3-a)"/>
+<path d="M628 165H386V196" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w3-a)"/>
+<rect x="266" y="200" width="240" height="108" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="282" y="226" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Non-conformité mineure</text>
+<text x="282" y="248" font-size="11.5" fill="var(--cds-text-secondary)">ne bloque pas la certification</text>
+<text x="282" y="265" font-size="11.5" fill="var(--cds-text-secondary)">plan d’action du fabricant, à</text>
+<text x="282" y="282" font-size="11.5" fill="var(--cds-text-secondary)">terminer au plus tard pour</text>
+<text x="282" y="299" font-size="11.5" fill="var(--cds-text-secondary)">l’audit de suivi</text>
+<rect x="520" y="200" width="216" height="108" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="536" y="226" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Non-conformité majeure</text>
+<text x="536" y="248" font-size="11.5" fill="var(--cds-text-secondary)">bloque la certification</text>
+<text x="536" y="265" font-size="11.5" fill="var(--cds-text-secondary)">à lever sous 90 jours</text>
+<text x="536" y="282" font-size="11.5" fill="var(--cds-text-secondary)">(surtout au renouvellement)</text>
+<text x="24" y="226" font-size="11.5" fill="var(--cds-text-secondary)">Le cours ne donne ni la durée</text>
+<text x="24" y="243" font-size="11.5" fill="var(--cds-text-secondary)">ni la périodicité de ces audits.</text>
+</svg>

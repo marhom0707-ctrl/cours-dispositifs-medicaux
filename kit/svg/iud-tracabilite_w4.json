@@ -1,0 +1,63 @@
+{
+ "type": "timeline",
+ "title": "Le décret de 2026 a remplacé le régime de 2006",
+ "columns": [
+  "France",
+  "Europe"
+ ],
+ "rows": [
+  {
+   "label": "2006-2007",
+   "cells": [
+    [
+     "Décret 2006-1497",
+     "Arrêté du 26 janvier 2007"
+    ],
+    []
+   ]
+  },
+  {
+   "label": "2014-2015",
+   "cells": [
+    [
+     "Enquête DGOS, résultats publiés"
+    ],
+    []
+   ]
+  },
+  {
+   "label": "2017",
+   "cells": [
+    [],
+    [
+     "Règlement 2017/745 : IUD, carte d’implant"
+    ]
+   ]
+  },
+  {
+   "label": "2021",
+   "cells": [
+    [
+     "Arrêté du 8 septembre : qualité du circuit des DMI"
+    ],
+    [
+     "26 mai : application du règlement"
+    ]
+   ]
+  },
+  {
+   "label": "2026",
+   "cells": [
+    [
+     {
+      "t": "Décret 2026-299 : nouveau régime",
+      "accent": true
+     }
+    ],
+    [
+     "28 mai : quatre modules EUDAMED obligatoires"
+    ]
+   ]
+  }
+ ]
+}

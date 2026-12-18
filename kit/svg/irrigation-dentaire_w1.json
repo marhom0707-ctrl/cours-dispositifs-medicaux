@@ -1,0 +1,13 @@
+{
+ "type": "cards",
+ "title": "Le sérum refroidit la fraise avant que l’os ne dépasse 50 °C",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {"title": "Sérum stérile", "text": "Poche ou flacon."},
+  {"title": "Pompe péristaltique", "text": "Dans le moteur."},
+  {"title": "Tubulure", "text": "Usage unique, jusqu’à la pièce à main."},
+  {"title": "Fraise", "text": "Irrigation externe ou interne.", "accent": true}
+ ],
+ "note": "Sources : NSK, Cureus (PMC6759003), revue 2026 (extraits)."
+}

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 420" role="img" aria-label="Le dossier technique filtre le DHF et le DMR et reçoit les données post-marché" font-size="13" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="dossier-technique_w2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="var(--cds-chart-axis)"/></marker></defs>
+<text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le dossier technique filtre le DHF et le DMR et reçoit les données post-marché</text>
+<rect x="520" y="52" width="216" height="36" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="628" y="75" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">Données post-marché</text>
+<path d="M628 88V146" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<path d="M520 70H124V96" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<text x="140" y="64" font-size="11.5" fill="var(--cds-text-secondary)">retour vers la conception</text>
+<rect x="24" y="100" width="200" height="34" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="124" y="122" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">Processus de conception</text>
+<rect x="268" y="100" width="200" height="34" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="368" y="122" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">Processus de production</text>
+<rect x="24" y="186" width="200" height="70" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="124" y="214" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">DHF</text>
+<text x="124" y="233" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">Design History File</text>
+<text x="124" y="248" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">traçabilité de la conception</text>
+<rect x="268" y="186" width="200" height="70" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="368" y="214" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">DMR</text>
+<text x="368" y="233" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">Device Master Record</text>
+<text x="368" y="248" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">référence pour la production</text>
+<path d="M124 134V184" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<path d="M224 221H266" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<path d="M368 186V136" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<path d="M124 256V310H516" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+<path d="M368 256V310" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<path d="M494 96V350" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="484" y="334" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="end">Filtre</text>
+<text x="484" y="352" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="end">quantitatif : un résumé</text>
+<text x="484" y="368" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="end">qualitatif : la structure</text>
+<rect x="520" y="150" width="216" height="200" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="628" y="232" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">Dossier technique</text>
+<text x="628" y="254" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">annexes II et III</text>
+<text x="628" y="272" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">remis à l’ON ou à l’autorité</text>
+<rect x="520" y="372" width="216" height="36" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="628" y="395" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">ON ou autorité compétente</text>
+<path d="M628 372V354" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#dossier-technique_w2-a)"/>
+</svg>

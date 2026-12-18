@@ -1,0 +1,63 @@
+{
+ "type": "tree",
+ "title": "Presque tout ce qui reste en place est tracé ; les exceptions : le court terme et les vis, plaques, broches",
+ "subtitle": "Les onze cas du guide (p. 16 à 19)",
+ "widths": [
+  130,
+  170
+ ],
+ "root": {
+  "label": "11 cas du guide",
+  "children": [
+   {
+    "label": "À tracer",
+    "children": [
+     {
+      "label": "Hémostatiques sous statut DM",
+      "text": "Floseal, Surgiflo, Arista, Hemopatch… s’ils restent en place"
+     },
+     {
+      "label": "Implants injectés",
+      "text": "Ciments, substituts osseux, fillers, gels ophtalmiques viscoélastiques"
+     },
+     {
+      "label": "Remplacement de surface ou de paroi",
+      "text": "Substituts cutanés, implants de hernie ou d’éventration"
+     },
+     {
+      "label": "Autres implants",
+      "text": "Anti-adhérences, élution de principe actif, sur mesure, clips Cor-Knot, clous d’ostéosynthèse"
+     }
+    ]
+   },
+   {
+    "label": "À ne pas tracer",
+    "accent": true,
+    "children": [
+     {
+      "label": "Court terme",
+      "text": "Sonde vésicale, canule de trachéotomie de moyen terme (moins de 30 jours)"
+     },
+     {
+      "label": "Exemptés",
+      "text": "Vis, plaques et broches d’ostéosynthèse"
+     }
+    ]
+   },
+   {
+    "label": "Selon le produit",
+    "children": [
+     {
+      "label": "Colle biologique d’origine humaine",
+      "text": "Tracée au titre des médicaments dérivés du sang"
+     },
+     {
+      "label": "Canules, sondes, boutons",
+      "text": "Long terme (gastrostomie, trachéotomie) : à tracer au-delà de 30 jours"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "Réponses du guide ; ancres, vis d’interférence et planchers orbitaires sont cités dans la question 6 mais pas dans la réponse."
+}

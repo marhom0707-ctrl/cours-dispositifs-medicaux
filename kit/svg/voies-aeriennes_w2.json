@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Trois questions suffisent à choisir la canule",
+ "columns": [
+  "Question",
+  "Si oui",
+  "Point de vigilance"
+ ],
+ "first_w": 200,
+ "rows": [
+  [
+   "Ventiler ou protéger ?",
+   "Ballonnet gonflé",
+   "Pression 20 à 30 cmH2O"
+  ],
+  [
+   "Parler ?",
+   "Canule fenêtrée ou valve phonatoire",
+   "Ballonnet dégonflé obligatoire avec la valve"
+  ],
+  [
+   "Nettoyer souvent ?",
+   "Canule à chemise interne",
+   "Chemise de rechange à disposition"
+  ]
+ ],
+ "accent": [
+  1,
+  2
+ ],
+ "note": "Synthèse du cours ; la prescription et la notice priment."
+}

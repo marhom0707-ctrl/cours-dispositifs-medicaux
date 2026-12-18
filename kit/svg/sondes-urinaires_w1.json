@@ -1,0 +1,14 @@
+{
+ "type": "table",
+ "title": "Plus l’enfant est petit, plus la sonde et le ballonnet sont petits",
+ "columns": ["", "Taille de sonde", "Volume du ballonnet"],
+ "rows": [
+  ["Nouveau-né à 6 mois", "5 à 6 Fr", "n.d."],
+  ["Nourrisson, jeune enfant", "6 à 8 Fr", "n.d."],
+  ["Enfant (sondes pédiatriques)", "8 à 12 F", "2,5 à 5 mL"],
+  ["Adulte", "12 à 24 F", "10 à 30 mL"]
+ ],
+ "first_w": 220,
+ "accent": [2, 1],
+ "note": "Sources : MSD Manual (février 2026) et Merck Manual pédiatrique, lus par extraits. Les plages se chevauchent selon la source."
+}

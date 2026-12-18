@@ -1,0 +1,31 @@
+{
+ "type": "ladder",
+ "title": "La durée et le produit décident de l’abord",
+ "steps": [
+  {
+   "q": "Produit agressif pour la veine ?",
+   "out": "Voie centrale",
+   "out_sub": "PICC, central ou chambre"
+  },
+  {
+   "q": "Quelques jours seulement ?",
+   "out": "Cathéter court",
+   "out_sub": "le plus petit calibre utile"
+  },
+  {
+   "q": "Quelques semaines, produit compatible ?",
+   "out": "Midline",
+   "out_sub": "voie périphérique"
+  },
+  {
+   "q": "Semaines à quelques mois ?",
+   "out": "PICC",
+   "out_sub": "voie centrale par le bras"
+  }
+ ],
+ "final": {
+  "title": "Plusieurs mois, usage répété",
+  "text": "Chambre à cathéter implantable"
+ },
+ "note": "Repères du support (2020) ; le choix tient aussi compte du capital veineux et de l’urgence."
+}

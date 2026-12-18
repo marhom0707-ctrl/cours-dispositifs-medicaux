@@ -1,0 +1,11 @@
+{
+ "type": "cards",
+ "title": "Chaque lame fait sa propre incision",
+ "cols": 3,
+ "cards": [
+  {"title": "Crescent", "text": "Lame incurvée : tunnel dans la sclère ou la cornée."},
+  {"title": "Couteau de ponction", "text": "Incision principale : environ 1,8 à 2,2 mm en phaco.", "accent": true},
+  {"title": "Lancette triangulaire", "text": "Incision de service, de moins de 1 mm."}
+ ],
+ "note": "Rôles : connaissance générale ; mesures d’incision du cours de phacoémulsification."
+}

@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Quatre repères pour aspirer sans léser",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Calibre",
+   "text": "Moins de 50 % de la lumière (adulte, enfant)"
+  },
+  {
+   "title": "Dépression",
+   "text": "La plus faible efficace, sous 200 mmHg chez l’adulte"
+  },
+  {
+   "title": "Durée",
+   "text": "15 secondes au maximum",
+   "accent": true
+  },
+  {
+   "title": "Sérum salé",
+   "text": "Pas d’instillation en routine"
+  }
+ ],
+ "note": "AARC 2022 (recommandations américaines)."
+}

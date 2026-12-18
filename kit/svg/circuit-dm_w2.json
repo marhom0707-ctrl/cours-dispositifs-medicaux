@@ -1,0 +1,41 @@
+{
+ "type": "tree",
+ "title": "Le fournisseur reste propriétaire en dépôt et en prêt",
+ "widths": [
+  150,
+  170
+ ],
+ "root": {
+  "label": "DM référencé",
+  "children": [
+   {
+    "label": "Acheté par l’établissement",
+    "children": [
+     {
+      "label": "Stock",
+      "text": "Usage régulier, plusieurs unités ; stocké à la PUI"
+     },
+     {
+      "label": "Hors stock",
+      "text": "Usage rare ou spécialisé ; envoyé dès réception"
+     }
+    ]
+   },
+   {
+    "label": "Mis à disposition",
+    "accent": true,
+    "children": [
+     {
+      "label": "Dépôt permanent",
+      "text": "Consommables, longue durée"
+     },
+     {
+      "label": "Prêt ou dépôt temporaire",
+      "text": "Besoin ponctuel, ancillaire"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "En plus, chaque unité de soins peut avoir une dotation, gérée de préférence en plein/vide."
+}

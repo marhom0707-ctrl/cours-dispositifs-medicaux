@@ -1,0 +1,13 @@
+{
+ "type": "cards",
+ "title": "Quatre petits DM, quatre temps de l’opération",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {"title": "Blépharostat", "text": "Écarte les paupières."},
+  {"title": "Bâtonnet", "text": "Absorbe et comprime."},
+  {"title": "Cautère", "text": "Arrête le saignement.", "accent": true},
+  {"title": "Coque", "text": "Protège l’œil après."}
+ ],
+ "note": "Ordre de principe ; l’usage varie selon le geste."
+}

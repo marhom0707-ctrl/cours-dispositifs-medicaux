@@ -1,0 +1,43 @@
+{
+ "type": "ladder",
+ "title": "Quatre questions décident si un implantable est à tracer",
+ "subtitle": "Organigramme du guide, page 13 (la liste de l’article R. 5212-45 s’y ajoute)",
+ "left_w": 340,
+ "between_label": "oui",
+ "steps": [
+  {
+   "q": "Le dispositif est-il invasif ?",
+   "sub": "Il pénètre en totalité ou en partie dans le corps, par un orifice naturel ou artificiel (stomie) ou à travers la surface du corps",
+   "out": "Pas d’obligation de traçabilité",
+   "side_label": "non"
+  },
+  {
+   "q": "Est-il introduit par une intervention clinique ?",
+   "sub": "Chirurgicale, interventionnelle, endoscopique ou par injection",
+   "out": "Pas d’obligation de traçabilité",
+   "side_label": "non"
+  },
+  {
+   "q": "Reste-t-il en place après l’intervention ?",
+   "sub": "Introduit en totalité (même absorbé), ou en remplacement d’une surface épithéliale ou de l’œil : il reste en place. Introduit en partie : au moins 30 jours",
+   "out": "Pas un dispositif implantable",
+   "out_sub": "Branche non dessinée dans l’organigramme du guide",
+   "side_label": "non"
+  },
+  {
+   "q": "Échappe-t-il à la liste d’exemptions de l’article 18, § 3 ?",
+   "sub": "Sutures, agrafes, vis, cales, plaques, guides, broches, clips, dispositifs de connexion, produits dentaires : exemptés, sauf s’ils sont de classe III",
+   "out": "Pas de traçabilité obligatoire",
+   "out_sub": "Implant exempté et pas de classe III",
+   "side_label": "non"
+  }
+ ],
+ "final": {
+  "title": "Traçabilité obligatoire de l’implantation, de l’explantation et de la reprise",
+  "text": "Classe IIb comme classe III : clous d’ostéosynthèse, lentilles intraoculaires, mailles, prothèses articulaires, valves cardiaques…"
+ },
+ "note": [
+  "Source : guide SPFDM/Euro-Pharmat 2026, p. 13 ; décret n° 2026-299, article R. 5212-33.",
+  "Les dispositifs de la liste de l’article R. 5212-45 sont tracés sans passer par ces questions ; aucun arrêté fixant cette liste n’a été trouvé."
+ ]
+}

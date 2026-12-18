@@ -1,0 +1,14 @@
+{
+ "type": "table",
+ "title": "Aucune taille de gaine n’est idéale pour tout",
+ "columns": ["Taille (Fr)", "Ce que cite la revue"],
+ "rows": [
+  ["10/12", "Lésion de paroi moins grave que 12/14"],
+  ["11/13", "n.d."],
+  ["12/14", "Référence de comparaison"],
+  ["14/16", "Meilleure efficacité opératoire"]
+ ],
+ "first_w": 160,
+ "accent": [0, 1],
+ "note": "Source : IBJU 2024 (PMC11152322), études isolées citées par une revue narrative."
+}

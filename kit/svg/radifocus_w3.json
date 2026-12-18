@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "Mouiller, surveiller, et jamais de retrait à travers du métal",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Hydrater",
+   "text": "Remplir la spirale de sérum hépariné ; vérifier que le guide glisse"
+  },
+  {
+   "title": "2. Accéder",
+   "text": "Aiguille plastique de préférence pour la mise en place initiale"
+  },
+  {
+   "title": "3. Tenir",
+   "text": "Au moins 5 cm de guide hors de l’embase du cathéter à l’introduction"
+  },
+  {
+   "title": "4. Naviguer",
+   "text": "Lentement, sous scopie ; arrêt si résistance ; torqueur non métallique"
+  },
+  {
+   "title": "5. Entretenir",
+   "text": "Rincer au sérum hépariné ; ni alcool, ni antiseptique, ni solvant"
+  },
+  {
+   "title": "Interdit",
+   "text": "Manipuler ou retirer le guide dans une aiguille ou un dilatateur métallique",
+   "accent": true
+  }
+ ],
+ "note": "Source : notices américaines Terumo (Glidewire Gold, Glidewire Advantage Track)."
+}

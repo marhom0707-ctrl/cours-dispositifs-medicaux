@@ -1,0 +1,11 @@
+{
+ "type": "cards",
+ "title": "Rincer d’abord, protéger ensuite",
+ "cols": 2,
+ "arrows": "h",
+ "cards": [
+  {"title": "Lavage à la diphotérine", "text": "Dès les 10 secondes (50 mL) ou la première minute (500 mL) après la projection.", "accent": true},
+  {"title": "Lentille thérapeutique", "text": "Silicone-hydrogel : protège la cornée et réduit la douleur pendant la cicatrisation."}
+ ],
+ "note": "Ordre de principe. Sources : fabricant Prevor, rapport CLEAR (extraits)."
+}
