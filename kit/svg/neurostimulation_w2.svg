@@ -9,5 +9,5 @@
 <rect x="388" y="184" width="166" height="84" rx="8" stroke="var(--cds-chart-categorical-1)" stroke-width="2" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12"/><text x="404" y="210" font-size="13" font-weight="600" fill="var(--cds-text-primary)">2e temps</text><text x="404" y="232" font-size="12" fill="var(--cds-text-primary)">implantation du</text><text x="404" y="252" font-size="12" fill="var(--cds-text-primary)">neuropacemaker</text>
 <line x1="372" y1="226" x2="386" y2="226" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5" marker-end="url(#neurostimulation_w2-a)"/>
 <text x="24" y="306" font-size="13" font-weight="600" fill="var(--cds-chart-categorical-1)">Passage au 2e temps seulement si l’EVA diminue d’au moins 50 %.</text>
-<text x="24" y="330" font-size="11.5" fill="var(--cds-text-secondary)">Source : cours de N. Buisset, 25 juin 2019 (« en pratique : 2 temps »). Les avis HAS exigent un test d’au moins 7 jours</text>
+<text x="24" y="330" font-size="11.5" fill="var(--cds-text-secondary)">Source : cours d’origine, 25 juin 2019 (« en pratique : 2 temps »). Les avis HAS exigent un test d’au moins 7 jours</text>
 <text x="24" y="348" font-size="11.5" fill="var(--cds-text-secondary)">et une baisse d’au moins 50 % sur une échelle validée.</text></svg>

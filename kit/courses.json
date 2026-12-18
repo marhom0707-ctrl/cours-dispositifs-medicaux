@@ -160,7 +160,7 @@
    "track": "droit",
    "summary": "Comment les règles s’emboîtent (Constitution, traités et droit de l’UE, loi, décrets) et qui répond d’un manquement : responsabilité civile, pénale et administrative, avec les infractions et sanctions liées aux DM.",
    "statut": "Cours du DU DMI, droit général",
-   "fabricant": "Mme Perroy (Université de Lille)",
+   "fabricant": "Université de Lille (DU DMI)",
    "repere": "Hiérarchie des normes ; Code de la santé publique, partie V, livre II",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -171,7 +171,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -200,7 +200,7 @@
    "track": "droit",
    "summary": "De la définition du DM au marquage CE : classes de risque (annexe VIII), acteurs, procédures d’évaluation de la conformité et calendrier de transition du règlement 2017/745, avec l’état au 26 novembre 2026.",
    "statut": "Cours du DU DMI, réglementation",
-   "fabricant": "Bertrand Décaudin (Université de Lille) ; C. Bernard et V. Kamami",
+   "fabricant": "Université de Lille (DU DMI) ; Medtronic",
    "repere": "Règlement (UE) 2017/745, articles 2, 20 et 52, annexes VIII à XI ; règlement (UE) 2023/607",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -212,7 +212,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -261,7 +261,7 @@
    "track": "fabricant",
    "summary": "Vue d’ensemble du parcours d’un dispositif médical : degré de nouveauté, guichet innovation de l’ANSM, phases de développement 0 à 4, accès dérogatoire sans marquage CE, coûts et délais de certification, révision du MDR et règles de promotion (visa ANSM).",
    "statut": "Cours du DU DMI, mise sur le marché",
-   "fabricant": "Camille Bernard (affaires réglementaires) et Victoria Kamami (économie, politique, remboursement en santé), Medtronic",
+   "fabricant": "Medtronic (affaires réglementaires ; économie, politique, remboursement en santé)",
    "repere": "Règlement (UE) 2017/745, articles 7 et 59 ; code de la santé publique, L5213-1 à L5213-7",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -273,7 +273,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -307,7 +307,7 @@
    "track": "fabricant",
    "summary": "Le SMQ du fabricant : plan de l’ISO 13485 (chapitres 4 à 8), ce que l’article 10 du MDR ajoute, audit de certification et MDSAP, et pourquoi c’est la base de la conformité.",
    "statut": "Cours du DU DMI, réglementation",
-   "fabricant": "Franck Pelletier (directeur affaires réglementaires)",
+   "fabricant": "Industrie du DM (direction des affaires réglementaires)",
    "repere": "ISO 13485:2016 + A11:2021 ; règlement (UE) 2017/745, article 10",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -318,7 +318,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -357,7 +357,7 @@
    "track": "fabricant",
    "summary": "Comment un fabricant démontre qu’un DM est sûr : exigences générales de l’annexe I du MDR, processus ISO 14971:2019, matrice d’acceptabilité, mesures de maîtrise (CPI), rapport et post-production.",
    "statut": "Cours du DU DMI, gestion des risques du fabricant",
-   "fabricant": "Franck Pelletier (directeur des affaires réglementaires)",
+   "fabricant": "Industrie du DM (direction des affaires réglementaires)",
    "repere": "Règlement (UE) 2017/745, annexe I ; NF EN ISO 14971:2019",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -368,7 +368,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -407,7 +407,7 @@
    "track": "fabricant",
    "summary": "Le classeur de preuves de conformité aux GSPR : structure des annexes II et III, relation avec le DHF et le DMR, change control, et revue par l’organisme notifié selon la classe, avec coût et délais.",
    "statut": "Cours du DU DMI, réglementation",
-   "fabricant": "Franck Pelletier (directeur affaires réglementaires)",
+   "fabricant": "Industrie du DM (direction des affaires réglementaires)",
    "repere": "Règlement (UE) 2017/745, annexes II et III",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -418,7 +418,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -452,7 +452,7 @@
    "track": "fabricant",
    "summary": "Évaluation clinique (article 61 du MDR), équivalence, investigation obligatoire pour les implants et la classe III sauf quatre exceptions, règles de l’investigation, puis PMS, PMCF, PSUR et SSCP après la mise sur le marché.",
    "statut": "Cours du DU DMI, réglementation",
-   "fabricant": "Arnaud Augris (Snitem) ; Camille Bernard et Victoria Kamami (Medtronic)",
+   "fabricant": "Snitem ; Medtronic",
    "repere": "Règlement (UE) 2017/745, articles 61 à 82 et annexe XIV",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -463,7 +463,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -497,7 +497,7 @@
    "track": "fabricant",
    "summary": "Le système d’identifiant unique (IUD-ID, IUD-IP, entités d’attribution, échéances), la chaîne de traçabilité et la conservation, la carte d’implant et ses dispenses, EUDAMED (modules, calendrier réel) et le lien avec la pharmacie hospitalière.",
    "statut": "Cours du DU DMI, réglementation",
-   "fabricant": "Arnaud Augris (Snitem) ; Camille Bernard et Victoria Kamami (Medtronic)",
+   "fabricant": "Snitem ; Medtronic",
    "repere": "Règlement (UE) 2017/745, articles 18, 25 à 29 et 33 à 34",
    "maj": "11 décembre 2026",
    "doc": null,
@@ -509,7 +509,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -568,7 +568,7 @@
    "track": "fabricant",
    "summary": "Les étapes d’un enregistrement hors Europe, puis deux cas : États-Unis (enregistrement annuel, 510(k), De Novo, PMA, QMSR) et Brésil (classes, notificação et registro, détenteur local, BPF, INMETRO).",
    "statut": "Cours du DU DMI, enregistrement export",
-   "fabricant": "Franck Pelletier (professeur associé, directeur des affaires réglementaires)",
+   "fabricant": "Industrie du DM (direction des affaires réglementaires)",
    "repere": "21 CFR 807 et 820 (FDA) ; RDC 751/2022 et RDC 665/2022 (ANVISA)",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -579,7 +579,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -613,7 +613,7 @@
    "track": "acces",
    "summary": "Le marquage CE ne vaut pas remboursement : comment la HAS et sa commission CNEDiMTS évaluent un DM (service attendu, amélioration, population cible), l’activité chiffrée, le forfait innovation, la PECT, les DM numériques (LATM, PECAN) et l’évaluation européenne.",
    "statut": "Cours du DU DMI, accès au marché en France",
-   "fabricant": "Vanessa Hernando (HAS, service évaluation des dispositifs)",
+   "fabricant": "HAS (service évaluation des dispositifs)",
    "repere": "Code de la sécurité sociale (art. L. 165-1, R. 165-18) ; règlement (UE) 2021/2282 (HTA)",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -624,7 +624,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -668,7 +668,7 @@
    "track": "acces",
    "summary": "Du dépôt au Journal officiel : où un DM est financé (GHS, liste en sus, LPP, acte, LATM), les cinq titres de la LPPR, le rôle du CEPS et de l’ASA dans le tarif, la durée de remboursement, la télésurveillance et les voies d’accès précoce.",
    "statut": "Cours du DU DMI, accès au marché en France",
-   "fabricant": "C. Bernard et V. Kamami (Medtronic, département Économie, politique, remboursement en santé)",
+   "fabricant": "Medtronic (département Économie, politique, remboursement en santé)",
    "repere": "Code de la sécurité sociale (art. L. 165-1, L. 165-11, L. 162-52, L. 162-22-7)",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -679,7 +679,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -773,7 +773,7 @@
    "track": "hopital",
    "summary": "Du besoin du bloc à la facturation : le circuit des DMI et ses verrous, l’arrêté de 2021 et le décret de 2026 sur la traçabilité, les achats sous le code de la commande publique (seuils 2026), les prêts et dépôts, la COMEDIMS, avec checklist d’audit, clauses types et questions pour le bloc.",
    "statut": "Cours du DU DMI, pharmacie hospitalière",
-   "fabricant": "Sandra Wisniewski (pharmacien praticien hospitalier, Hôpitaux universitaires de Strasbourg)",
+   "fabricant": "Pharmacie hospitalière, Hôpitaux universitaires de Strasbourg",
    "repere": "Arrêté du 8 septembre 2021 ; décret n° 2026-299 (CSP, art. R. 5212-33 à R. 5212-45) ; code de la commande publique",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -785,7 +785,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -889,7 +889,7 @@
    "track": "hopital",
    "summary": "Comment lire les données d’évaluation d’un DM (marquage CE, FDA, avis HAS, CEESP), en faire l’analyse critique avec une grille, puis référencer un DM nouveau ou innovant et en suivre le bon usage (CAQES, EPP), avec fiche de référencement et questions au fabricant.",
    "statut": "Cours du DU DMI, pharmacie hospitalière",
-   "fabricant": "A. Grumblat (pharmacien hospitalier, responsable du pôle pharmaceutique du CHU de Besançon, ancienne experte CNEDiMTS 2007-2013)",
+   "fabricant": "Pôle pharmaceutique, CHU de Besançon",
    "repere": "Code de la sécurité sociale (art. L. 165-1, L. 165-11, R. 161-71) ; règlement (UE) 2017/745 et (UE) 2021/2282",
    "maj": "11 décembre 2026",
    "doc": null,
@@ -903,7 +903,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -942,7 +942,7 @@
    "track": "vigilance",
    "summary": "Le rôle de l’autorité française sur les DM : missions (article L5311-1), cadre du marquage CE, direction DMDIV, leviers de surveillance du marché et cinq exemples réels, avec l’état au 26 novembre 2026.",
    "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
-   "fabricant": "Hélène Duvignac (cheffe de pôle DAPTEC, DMDIV, ANSM)",
+   "fabricant": "ANSM (DAPTEC, DMDIV)",
    "repere": "Code de la santé publique, articles L5311-1 et L5312-1 ; règlement (UE) 2017/745",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -953,7 +953,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -1002,7 +1002,7 @@
    "track": "vigilance",
    "summary": "Comment un incident lié à un DM remonte du soignant au correspondant local, à l’ANSM et au fabricant, et ce que le fabricant doit notifier (MIR, tendances, FSCA, FSN), avec l’état d’EUDAMED au 26 novembre 2026.",
    "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
-   "fabricant": "Frédérique Codeville (correspondante de matériovigilance, CHU de Lille) ; Franck Pelletier (point de vue du fabricant)",
+   "fabricant": "CHU de Lille (matériovigilance) ; industrie du DM (point de vue du fabricant)",
    "repere": "Code de la santé publique, L5212-2 et R5212-14 ; règlement (UE) 2017/745, articles 86 à 92",
    "maj": "26 novembre 2026",
    "doc": null,
@@ -1013,7 +1013,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -1086,7 +1086,7 @@
    "title": "Matériaux, biomatériaux et biocompatibilité : trois générations de DM",
    "summary": "Du matériau au dispositif médical : définitions, trois générations de biomatériaux (naturels, métaux-céramiques-polymères, matériaux qui interagissent avec le tissu), biocompatibilité, bio-incompatibilité et essais ISO 10993.",
    "statut": "Cours du DU DMI, matériaux",
-   "fabricant": "Nicolas Blanchemain (DU DMI et Polytech Lille, Sciences Matériaux)",
+   "fabricant": "DU DMI et Polytech Lille (Sciences Matériaux)",
    "repere": "Règlement (UE) 2017/745, article 2 et annexe VIII ; série ISO 10993",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1099,7 +1099,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -1142,7 +1142,7 @@
    "title": "Fonctionnaliser un dispositif médical : modifier la surface pour lui donner une action",
    "summary": "Pourquoi et comment donner une action à un implant : stents actifs (cible, porteur, libération), prothèses vasculaires héparinées ou antibactériennes (argent, rifampicine, cyclodextrines), et cadre MDR des DM contenant une substance médicamenteuse.",
    "statut": "Cours du DU DMI, matériaux et surfaces",
-   "fabricant": "Nicolas Blanchemain (DU DMI, Université de Lille)",
+   "fabricant": "DU DMI, Université de Lille",
    "repere": "MDR, annexe VIII règle 14 (classe III) et article 1, paragraphe 8",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1155,7 +1155,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -1302,7 +1302,7 @@
    "track": "bases",
    "summary": "Colles de fibrine, TachoSil, collagène, gélatine, cellulose oxydée, scellants synthétiques : classification, mode d’emploi, précautions et place de dernière intention selon la HAS, avec ce qui a changé depuis 2020 (état au 27 novembre 2026).",
    "statut": "Cours du DU DMI, produits d’hémostase (médicaments dérivés du sang et DM)",
-   "fabricant": "Hélène Bachelet (pharmacienne), DUEC Dispositifs médicaux implantables, 13 janvier 2020",
+   "fabricant": "DUEC Dispositifs médicaux implantables, 13 janvier 2020",
    "repere": "HAS, hémostatiques chirurgicaux (juin 2011) ; règlement (UE) 2017/745, annexe VIII (règles 8, 14, 18, 21)",
    "maj": "11 décembre 2026",
    "doc": null,
@@ -1314,7 +1314,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1408,7 +1408,7 @@
    "track": "ortho",
    "summary": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux : définitions, pathologies concernées et stratégies, matériaux, mécanique et histoire des prothèses. La porte d’entrée du parcours Orthopédie.",
    "statut": "Cours du DU DMI, implants orthopédiques",
-   "fabricant": "Sophie Putman et Henri Migaud (service d’orthopédie, CHRU de Lille)",
+   "fabricant": "Service d’orthopédie, CHRU de Lille",
    "repere": "Prothèses de hanche, genou, épaule : classe III (directive 2005/50/CE, puis MDR, règle 8)",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1420,7 +1420,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1454,7 +1454,7 @@
    "track": "ortho",
    "summary": "Comment on pose et on choisit une prothèse (surtout de hanche : couples de frottement, fixation, règles d’assemblage, robots), ce qui peut mal tourner (rupture de céramique) et comment on juge un implant : fonction, qualité de vie, survie, coût.",
    "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, orthopédie",
-   "fabricant": "Sophie Putman (consultante Corin) et Henri Migaud (éditeur Orthopaedics Traumatology Surgery Research ; consultant Zimmer, Corin MSD, SERF), service d’orthopédie, hôpital Salengro, CHRU de Lille",
+   "fabricant": "Service d’orthopédie, hôpital Salengro, CHRU de Lille",
    "repere": "MDR : prothèses articulaires en classe III (directive 2005/50/CE) ; recommandations HAS sur les prothèses de hanche, novembre 2014",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1466,7 +1466,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1559,7 +1559,7 @@
    "track": "ortho",
    "summary": "Vis, plaques, prothèses de la base du pouce et du poignet, pyrocarbone, ancres, sutures et conduits nerveux : chaque structure de la main a son implant, avec classes MDR et état FDA au 27 novembre 2026.",
    "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, chirurgie de la main",
-   "fabricant": "Dr Marc Saab (praticien hospitalier universitaire, service d’orthopédie 1 et traumatologie, SOS Mains, CHU de Lille)",
+   "fabricant": "Service d’orthopédie 1 et traumatologie, SOS Mains, CHU de Lille",
    "repere": "MDR 2017/745, annexe VIII règle 8 : prothèses articulaires classe III, vis et plaques classe IIb",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1570,7 +1570,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1692,7 +1692,7 @@
    "track": "cardiovasc",
    "summary": "Restaurer le flux ou remplacer l’artère : prothèses, stents et endoprothèses aortiques, techniques ouvertes et endovasculaires, complications par famille d’implant et repères de classe MDR.",
    "statut": "Cours du DU DMI, chirurgie vasculaire",
-   "fabricant": "Thomas Mesnard, Richard Azzaoui, Mohammad Koussa, Jonathan Sobocinski (département de chirurgie vasculaire, Centre de l’Aorte, CHU de Lille)",
+   "fabricant": "Département de chirurgie vasculaire, Centre de l’Aorte, CHU de Lille",
    "repere": "MDR, règle 8 : classe IIb, ou III au contact du système circulatoire central",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1703,7 +1703,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1762,7 +1762,7 @@
    "track": "cardiovasc",
    "summary": "Du circuit de CEC à la valve : canules et oxygénateurs, prothèses mécaniques et biologiques, annuloplasties, TAVI et clips, tubes aortiques, sondes épicardiques, avec les repères de classe MDR, les avis HAS et les alertes.",
    "statut": "Cours du DU DMI, chirurgie cardiaque",
-   "fabricant": "Marie Jungling (chef de clinique assistante en chirurgie cardiaque, CHU de Lille)",
+   "fabricant": "Service de chirurgie cardiaque, CHU de Lille",
    "repere": "MDR, règle 8 : prothèses valvulaires en classe III ; oxygénateurs IIa (règle 3)",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1774,7 +1774,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1813,7 +1813,7 @@
    "track": "cardiovasc",
    "summary": "Pourquoi le flux d’un VAD ou d’une ECMO fait saigner : cisaillement, facteur de Willebrand acquis, angiodysplasies, anticoagulation, pistes thérapeutiques, avec l’état du marché au 27 novembre 2026.",
    "statut": "Cours du Master 2 DM et biomatériaux, UE6 Chirurgie vasculaire et cardiaque",
-   "fabricant": "Pr A. Rauch (Institut d’Hématologie-Transfusion, CHU de Lille, INSERM U1011)",
+   "fabricant": "Institut d’Hématologie-Transfusion, CHU de Lille (INSERM U1011)",
    "repere": "MDR, règle 8 : classe III (assistances ventriculaires) ; n.d. dans le support",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1824,7 +1824,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": false,
@@ -1873,7 +1873,7 @@
    "track": "plastique",
    "summary": "Choix d’un procédé de reconstruction, implant mammaire (nature, paroi, forme), expandeur, complications, retrait des macrotexturés de 2019, traçabilité, registre obligatoire de 2024 et état au 27 novembre 2026.",
    "statut": "Cours du DU Implantologie, chirurgie plastique",
-   "fabricant": "Véronique Duquennoy-Martinot (DU Implantologie, Université de Lille)",
+   "fabricant": "DU Implantologie, Université de Lille",
    "repere": "MDR 2017/745, annexe VIII règle 8 : classe III ; décision ANSM du 2 avril 2019",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1928,7 +1928,7 @@
    "track": "gyneco",
    "summary": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026.",
    "statut": "Cours du DU DMI, gynécologie pelvienne",
-   "fabricant": "M. Lallemant et A. Ruffolo, avec A. Deseure, C. Rubod et M. Cosson (service de chirurgie gynécologique, hôpital Jeanne de Flandre, CHU de Lille)",
+   "fabricant": "Service de chirurgie gynécologique, hôpital Jeanne de Flandre, CHU de Lille",
    "repere": "MDR 2017/745, annexe VIII règle 8 : mailles chirurgicales en classe III ; arrêtés du 25 avril 2025",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1940,7 +1940,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -1979,7 +1979,7 @@
    "track": "digestif",
    "summary": "Prothèses œsophagiennes, coliques, duodénales, biliaires et pancréatiques, drainage interne des collections, clip OTSC : indications, pose, choix couverte ou non, recommandations ESGE, avis HAS et alertes ANSM au 27 novembre 2026.",
    "statut": "Cours du DU DMI, endoscopie digestive",
-   "fabricant": "Aurélie Blondeaux (PH, Unité d’endoscopie digestive, Hôpital Huriez, CHU de Lille)",
+   "fabricant": "Unité d’endoscopie digestive, Hôpital Huriez, CHU de Lille",
    "repere": "Recommandations ESGE (2018, 2020, 2021) ; classe MDR selon le produit (n.d. dans le support)",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -1990,7 +1990,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2039,7 +2039,7 @@
    "track": "digestif",
    "summary": "Indications, preuves (SOS, mortalité, diabète), parcours et RCP, anneau, sleeve, bypass, dérivation, nouvelles techniques et dispositifs endoscopiques ; HAS 2024, remboursement de Wegovy et Mounjaro et ballon Allurion au 27 novembre 2026.",
    "statut": "Cours du DU DMI, chirurgie digestive et bariatrique",
-   "fabricant": "Mikael Chetboun (MCU-PH), DU DMI, mars 2026",
+   "fabricant": "DU DMI, mars 2026",
    "repere": "Recommandation HAS de février 2024 (obésité de l’adulte, 2e et 3e niveaux, partie II)",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2050,7 +2050,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2094,7 +2094,7 @@
    "track": "urologie",
    "summary": "Incontinence (bandelettes, sphincter artificiel, ballons, neuromodulation sacrée), rétention (endoprothèses urétrales) et drainage urétéral (sondes JJ), avec les repères HAS, ANSM et FDA sur les mailles.",
    "statut": "Cours du DU DMI, urologie",
-   "fabricant": "Dr Xavier Biardeau (maître de conférences des universités, praticien hospitalier, service d’urologie, CHU de Lille)",
+   "fabricant": "Service d’urologie, CHU de Lille",
    "repere": "MDR : classes IIb et III selon l’avis HAS ; n.d. dans le support",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2105,7 +2105,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2276,7 +2276,7 @@
    "track": "douleur",
    "summary": "De la douleur neuropathique à la neurostimulation : théorie du portillon, TENS, stimulation médullaire en deux temps (test de 7 à 15 jours, implantation si la douleur baisse d’au moins 50 %), remboursement, classe MDR et alertes.",
    "statut": "Cours du DU DMI, douleur et neurostimulation",
-   "fabricant": "Drs Malick Sagenly et Nadia Buisset (service de neurochirurgie, CHU de Lille)",
+   "fabricant": "Service de neurochirurgie, CHU de Lille",
    "repere": "MDR : classe III (neurostimulateur implantable actif) ; LPP, avis CNEDiMTS",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2287,7 +2287,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2336,7 +2336,7 @@
    "track": "orl",
    "summary": "Du bilan audiométrique au DMI : implants à ancrage osseux, implant d’oreille moyenne, implants cochléaires et du tronc cérébral, prothèses ossiculaires, avec indications, classes MDR et avis HAS à jour.",
    "statut": "Cours du DU DMI, otologie",
-   "fabricant": "Dr Pierre-Emmanuel Delahaye (fonction n.d. sur les diapositives)",
+   "fabricant": "DU DMI, Université de Lille",
    "repere": "MDR : implants actifs de classe III (avis HAS) ; n.d. dans le support",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2347,7 +2347,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2424,7 +2424,7 @@
    "title": "Les DMI en chirurgie maxillo-faciale et stomatologie : plaques, grilles, prothèses et implants sur mesure",
    "summary": "Ostéosynthèse en titane, chirurgie orthognathique, plancher d’orbite, reconstruction mandibulaire et implants dentaires, DM sur mesure et impression 3D (MDR), prothèses d’ATM évaluées par la HAS, remboursement et alertes jusqu’en 2026.",
    "statut": "Cours du DU DMI, chirurgie maxillo-faciale et stomatologie",
-   "fabricant": "Pr Gwénaël Raoul (département universitaire de chirurgie maxillofaciale et stomatologie, hôpital Roger Salengro, CHU de Lille)",
+   "fabricant": "Département universitaire de chirurgie maxillofaciale et stomatologie, hôpital Roger Salengro, CHU de Lille",
    "repere": "MDR : article 21, article 52 § 8 et annexe XIII (dispositifs sur mesure) ; règle 8, classe IIb par défaut",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2435,7 +2435,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2507,7 +2507,7 @@
    "title": "Les DM en anesthésie-réanimation : monitorage, voies d’abord, perfusion et ventilation",
    "summary": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026.",
    "statut": "Cours du DU DMI, anesthésie-réanimation",
-   "fabricant": "Dr Vincent Bonnet (médecin anesthésiste-réanimateur, praticien hospitalier, hôpital Jeanne de Flandre, CHU de Lille)",
+   "fabricant": "Service d’anesthésie-réanimation pédiatrique, hôpital Jeanne de Flandre, CHU de Lille",
    "repere": "MDR, annexe VIII, règles 6 à 8 (selon la durée et le contact avec le système circulatoire central) ; n.d. dans le support",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2518,7 +2518,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2800,7 +2800,7 @@
    "track": "rythmo",
    "summary": "Le tour des DMI actifs du cœur : stimulateurs et code des modes, resynchronisation, stimulateurs sans sonde, défibrillateurs (endocavitaire, sous-cutané, extravasculaire), Holter implantable et occlusion d’auricule, avec avis HAS et alertes vérifiés au 27 novembre 2026.",
    "statut": "Cours du DU DMI, rythmologie interventionnelle",
-   "fabricant": "C. Marquié (Lille ; fonction n.d.)",
+   "fabricant": "Lille (rattachement n.d.)",
    "repere": "MDR, règle 8 : classe III (implants actifs, contact avec le cœur) ; ESC 2021 stimulation et resynchronisation",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -2812,7 +2812,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
@@ -2994,7 +2994,7 @@
    "track": "ophta",
    "summary": "Vue d’ensemble des implants de l’œil : implants intraoculaires, drainage du glaucome, anneaux et kératoprothèses, implants rétiniens, avec les avis HAS, le retrait du CyPass, l’arrêt d’Argus II et PRIMA marqué CE en 2026.",
    "statut": "Cours du DU DMI, ophtalmologie",
-   "fabricant": "Vincent Loiseau (chef de clinique des universités - assistant hospitalier d’ophtalmologie, CHU de Lille)",
+   "fabricant": "Service d’ophtalmologie, hôpital Claude Huriez, CHU de Lille",
    "repere": "Code de la santé publique art. L. 5211 (définition du DMI) ; avis CNEDiMTS par dispositif",
    "maj": "27 novembre 2026",
    "doc": null,
@@ -3006,7 +3006,7 @@
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Intervenant",
+    "fabricant": "Origine du cours",
     "repere": "Texte de référence"
    },
    "grille": true,
