@@ -14,10 +14,12 @@ python3 check_site.py            # contrôle : liens, erreurs JS, mobile, recher
 
 Ouvrir `dist/index.html` dans un navigateur suffit pour le consulter en local.
 
-## Usage personnel (non publié)
+## Mettre en ligne (GitHub Pages)
 
-Ce site est **privé** : il n'est pas publié sur Internet. Après `python3 build_site.py`, ouvrir `dist/index.html` (double-clic) suffit ; le dossier `dist/` peut aussi être copié sur une clé, un disque ou un autre ordinateur.
-Volontairement, il n'y a pas de workflow GitHub Pages : une page Pages est publique même quand le dépôt est privé. Pour partager un jour le site avec quelques personnes seulement, il faudrait un hébergeur avec accès protégé (mot de passe ou liste d'adresses).
+Le workflow `.github/workflows/pages.yml` reconstruit et publie le site à chaque mise à jour de `main`.
+Une seule fois, dans le dépôt : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
+L'adresse est `https://<compte>.github.io/cours-dispositifs-medicaux/`.
+En local, `python3 build_site.py` puis `dist/index.html` suffisent.
 
 ## Organisation du dépôt
 
@@ -32,6 +34,8 @@ Volontairement, il n'y a pas de workflow GitHub Pages : une page Pages est publi
 
 1. Écrire `kit/src/<id>.html` et ses schémas `kit/svg/<id>_w<k>.json` (ou `.svg`).
 2. Déclarer la fiche dans `kit/courses.json` (voir `kit/LISEZMOI.md` pour la trame et les champs).
-3. `python3 build_site.py && python3 check_site.py`, puis commit et push.
+3. `python3 build_site.py && python3 check_site.py`, puis commit et push sur `main` : le site se met à jour.
 
 > Les liens « document d'origine, modifiable » présents dans quatre cours pointent vers des documents privés : ils sont retirés du site construit.
+
+Site pédagogique personnel et non officiel : il ne remplace ni les textes en vigueur ni les notices des fabricants.

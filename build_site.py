@@ -44,6 +44,10 @@ shutil.rmtree(tmp)
 css = soup.find("style").get_text()
 top = soup.find("header", class_="top")
 foot = soup.find("footer", class_="foot")
+_p = soup.new_tag("p")
+_p.string = ("Site pédagogique personnel, non officiel : il ne remplace ni les textes réglementaires en vigueur ni les notices "
+             "des fabricants. Vérifier la source avant toute décision.")
+foot.append(_p)
 views = [v for v in soup.find("main").find_all(recursive=False) if v.get("id", "").startswith("view-")]
 
 # ---------- 2. quelle page porte quel identifiant ----------
@@ -138,7 +142,7 @@ def render_page(v):
     for a in hd.find_all("a", attrs={"data-nav": True}):
         if a["data-nav"] == active_nav(pg, v):
             a["aria-current"] = "page"
-    url = f"{BASE}{pg}.html" if BASE else ""
+    url = (BASE if pg == "index" else f"{BASE}{pg}.html") if BASE else ""
     og = (f'<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n' if url else "")
     page = f'''<!DOCTYPE html>
 <html lang="fr">
