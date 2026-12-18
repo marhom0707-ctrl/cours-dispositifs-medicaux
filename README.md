@@ -14,11 +14,10 @@ python3 check_site.py            # contrôle : liens, erreurs JS, mobile, recher
 
 Ouvrir `dist/index.html` dans un navigateur suffit pour le consulter en local.
 
-## Mettre en ligne (GitHub Pages)
+## Usage personnel (non publié)
 
-Le workflow `.github/workflows/pages.yml` reconstruit et publie le site à chaque mise à jour de `main`.
-Une seule fois, dans le dépôt : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
-L'adresse sera `https://<compte>.github.io/cours-dispositifs-medicaux/`.
+Ce site est **privé** : il n'est pas publié sur Internet. Après `python3 build_site.py`, ouvrir `dist/index.html` (double-clic) suffit ; le dossier `dist/` peut aussi être copié sur une clé, un disque ou un autre ordinateur.
+Volontairement, il n'y a pas de workflow GitHub Pages : une page Pages est publique même quand le dépôt est privé. Pour partager un jour le site avec quelques personnes seulement, il faudrait un hébergeur avec accès protégé (mot de passe ou liste d'adresses).
 
 ## Organisation du dépôt
 
@@ -33,6 +32,6 @@ L'adresse sera `https://<compte>.github.io/cours-dispositifs-medicaux/`.
 
 1. Écrire `kit/src/<id>.html` et ses schémas `kit/svg/<id>_w<k>.json` (ou `.svg`).
 2. Déclarer la fiche dans `kit/courses.json` (voir `kit/LISEZMOI.md` pour la trame et les champs).
-3. `python3 build_site.py && python3 check_site.py`, puis commit et push sur `main` : le site se met à jour.
+3. `python3 build_site.py && python3 check_site.py`, puis commit et push.
 
-> Les liens « document d'origine, modifiable » présents dans quatre cours pointent vers des documents privés : ils sont retirés du site en ligne.
+> Les liens « document d'origine, modifiable » présents dans quatre cours pointent vers des documents privés : ils sont retirés du site construit.
