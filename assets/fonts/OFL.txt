@@ -1,0 +1,3 @@
+IBM Plex Sans et IBM Plex Mono — Copyright © 2017 IBM Corp., avec le nom réservé « Plex ».
+Licence : SIL Open Font License, Version 1.1 — https://openfontlicense.org
+Les fichiers .woff2 de ce dossier sont un sous-ensemble latin des polices distribuées par Google Fonts.

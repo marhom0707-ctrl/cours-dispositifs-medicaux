@@ -1,35 +1,78 @@
 #!/usr/bin/env python3
-"""Construit le site web multi-pages « Cours Dispositifs Médicaux ».
+"""Construit le site web « Cours Dispositifs Médicaux » (HTML statique, une page par cours).
 
 Usage : python3 build_site.py [--out dist] [--base-url https://exemple.github.io/depot/]
 
-Principe : le kit (dossier kit/) sait fabriquer une page unique (kit/build.py). Ce script
-l'appelle, puis découpe le résultat en vraies pages HTML :
-  index.html        accueil (domaines et parcours)
-  comparer.html     tableaux « même rubrique dans chaque cours »
-  planches.html     galerie de tous les schémas
-  <id-du-cours>.html  une page par cours
-  assets/           feuille de style, script, index de recherche
-  sitemap.xml, robots.txt  (seulement si --base-url est donné)
-Les liens internes « #cours-section » sont réécrits en « cours.html#cours-section ».
-Le site produit est statique : il s'ouvre aussi bien depuis un dossier (double-clic) que sur un hébergeur.
+Principe : le kit (dossier kit/) fabrique le contenu des cours (kit/build.py -> une page unique).
+Ce script lit ce résultat, en extrait les cours, tableaux et schémas, puis les remet en page :
+  index.html            accueil (domaines, mises à jour récentes, outils)
+  domaine-<id>.html     un domaine : ses parcours et ses cours
+  <id-du-cours>.html    un cours (arbre de navigation, sommaire, cours liés, précédent / suivant)
+  comparer.html         « même rubrique dans chaque cours »
+  planches.html         galerie de tous les schémas
+  assets/               feuille de style, script, polices (hébergées ici), index de recherche
+  sitemap.xml, robots.txt   (si --base-url est donné)
+Le site produit est statique : il s'ouvre depuis un dossier (double-clic) comme sur un hébergeur.
 """
-import argparse, html, json, os, re, shutil, subprocess, sys, tempfile
+import argparse, html, json, math, os, re, shutil, subprocess, sys, tempfile
 from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 KIT = os.path.join(ROOT, "kit")
+ASSETS = os.path.join(ROOT, "assets")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", default=os.path.join(ROOT, "dist"))
-ap.add_argument("--base-url", default=os.environ.get("SITE_URL", ""), help="adresse publique du site (pour sitemap.xml)")
+ap.add_argument("--base-url", default=os.environ.get("SITE_URL", ""), help="adresse publique du site (sitemap, URL canoniques)")
 args = ap.parse_args()
 OUT = os.path.abspath(args.out)
 BASE = args.base_url.rstrip("/") + "/" if args.base_url else ""
 
 CFG = json.load(open(os.path.join(KIT, "courses.json"), encoding="utf-8"))
 SITE_TITLE = CFG["site"]["title"]
-COURSE = {c["id"]: c for c in CFG["courses"]}
+SITE_EYEBROW = CFG["site"].get("eyebrow", "")
+
+# ---------- ordre des domaines, parcours et cours (identique au kit) ----------
+GROUPS = {g["id"]: g for g in CFG["groups"]}
+for _t in CFG["tracks"]:
+    if _t.get("group") not in GROUPS:
+        _t["group"] = "autres"
+        GROUPS["autres"] = dict(id="autres", name="Autres cours", short="Autres", desc="")
+_gorder = list(GROUPS)
+TRACKS = {t["id"]: t for t in sorted(CFG["tracks"], key=lambda t: _gorder.index(t["group"]))}
+_torder = list(TRACKS)
+COURSES = sorted(CFG["courses"], key=lambda c: _torder.index(c["track"]))
+for _tid in _torder:
+    for _n, _c in enumerate([c for c in COURSES if c["track"] == _tid], 1):
+        _c["n"] = _n
+BY_ID = {c["id"]: c for c in COURSES}
+for c in COURSES:
+    c["group"] = TRACKS[c["track"]]["group"]
+
+# couleurs par domaine : (clair, sombre). Les domaines inconnus reprennent la couleur de la marque.
+GROUP_COLORS = {
+    "reg": ("#4452c6", "#9ba7ff"),
+    "hop": ("#0b7a6b", "#4fcfba"),
+    "coeur": ("#b42a44", "#ff8fa4"),
+    "loco": ("#2562b8", "#75b3ff"),
+    "visc": ("#b45f0e", "#ffae5e"),
+    "tete": ("#6d3fb0", "#bd9fff"),
+}
+DEFAULT_COLORS = ("#0a6c8f", "#55c0e2")
+ICON_OF = {"reg": "g-reg", "hop": "g-hop", "coeur": "g-coeur", "loco": "g-loco", "visc": "g-visc", "tete": "g-tete"}
+
+
+def icon_of(gid):
+    return ICON_OF.get(gid, "g-autres")
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def plural(n, mot):
+    return f"{n} {mot}{'s' if n > 1 else ''}"
+
 
 # ---------- 1. page unique fabriquée par le kit ----------
 tmp = tempfile.mkdtemp()
@@ -41,166 +84,470 @@ print(r.stdout.splitlines()[0])
 soup = BeautifulSoup(open(single, encoding="utf-8").read(), "html.parser")
 shutil.rmtree(tmp)
 
-css = soup.find("style").get_text()
-top = soup.find("header", class_="top")
-foot = soup.find("footer", class_="foot")
-_p = soup.new_tag("p")
-_p.string = ("Site pédagogique personnel, non officiel : il ne remplace ni les textes réglementaires en vigueur ni les notices "
-             "des fabricants. Vérifier la source avant toute décision.")
-foot.append(_p)
-views = [v for v in soup.find("main").find_all(recursive=False) if v.get("id", "").startswith("view-")]
+VIEWS = {v["id"][len("view-"):]: v for v in soup.find("main").find_all(recursive=False) if v.get("id", "").startswith("view-")}
+KIT_FOOT = soup.find("footer", class_="foot").get_text(" ", strip=True)
 
-# ---------- 2. quelle page porte quel identifiant ----------
-def page_of_view(v):
-    name = v["id"][len("view-"):]
-    return "index" if name == "accueil" else name
-
+# ---------- 2. quelle page porte quel identifiant (pour réécrire les liens du kit) ----------
+GPAGE = {gid: f"domaine-{gid}" for gid in GROUPS}
 idpage = {}
-for v in views:
-    pg = page_of_view(v)
+for name, v in VIEWS.items():
+    pg = {"accueil": "index"}.get(name, name)
     for el in v.find_all(id=True):
         idpage.setdefault(el["id"], pg)
-    idpage.setdefault(v["id"][len("view-"):], pg)  # « #droit » = page du cours
-PAGES = {page_of_view(v) for v in views}
-idpage["accueil"] = "index"
+for gid, pg in GPAGE.items():
+    idpage[f"g-{gid}"] = pg
+PAGES_KIT = set(VIEWS) | {"accueil"}
+
+
+def map_href(h, here):
+    """« #x » -> « #x » (même page) ou « page.html#x » ; « #cours » -> « cours.html ». None si la cible n'existe pas."""
+    if not h.startswith("#") or len(h) == 1:
+        return h
+    t = h[1:]
+    if t == "accueil":
+        return "index.html"
+    if t in PAGES_KIT:
+        return f"{t}.html"
+    if t in idpage:
+        return h if idpage[t] == here else f"{idpage[t]}.html{h}"
+    return None
 
 
 def fix_links(root, here):
-    """Réécrit les liens « #x » : même page -> inchangé ; autre page -> « page.html#x »."""
     unknown = set()
     for a in root.find_all("a", href=True):
-        h = a["href"]
-        if not h.startswith("#") or len(h) == 1:
-            continue
-        t = h[1:]
-        if t == "accueil":
-            a["href"] = "#main" if here == "index" else "index.html"
-            continue
-        if t in PAGES:  # « #droit », « #comparer »
-            a["href"] = "#main" if t == here else f"{t}.html"
-            continue
-        pg = idpage.get(t)
-        if pg is None:
-            unknown.add(t)
-            continue
-        a["href"] = h if pg == here else f"{pg}.html{h}"
+        new = map_href(a["href"], here)
+        if new is None:
+            unknown.add(a["href"][1:])
+        else:
+            a["href"] = new
     return unknown
 
 
-# ---------- 3. index de recherche (chargé à la demande) ----------
-index = []
-for v in views:
-    pg = page_of_view(v)
-    if "course" not in v.get("class", []):
-        continue
-    for sec in v.find_all("section", class_="sec"):
-        text = re.sub(r"\s+", " ", sec.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
-        text = re.sub(r"^#\s*", "", text)
-        index.append({"p": pg, "id": sec["id"], "c": v["data-course"], "t": sec["data-title"], "x": text})
-
-# ---------- 4. gabarit de page ----------
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&'
-         'family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">')
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' "
-           "fill='%23584e8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' "
-           "fill='white'%3EDM%3C/text%3E%3C/svg%3E")
-DESC_HOME = ("Cours sur les dispositifs médicaux : un cours par famille de dispositifs, de la réglementation à la pharmacie "
-             "hospitalière, avec schémas, tableaux comparatifs et questions de révision.")
+# ---------- 3. données de chaque cours, extraites des pages du kit ----------
+for c in COURSES:
+    v = VIEWS[c["id"]]
+    c["secs"] = v.find_all("section", class_="sec")
+    c["figs"] = len(v.select("figure.schema"))
+    c["srcs"] = len(set(re.findall(r'href="(https?://[^"]+)"', str(v))))
+    c["words"] = len(re.sub(r"\s+", " ", v.get_text(" ")).split())
+    c["minutes"] = max(1, math.ceil(c["words"] / 230))
+    c["rel"] = [(a["href"], a.find("b").get_text(), a.find("span").get_text()) for a in v.select("aside.related li a")]
+GROUP_COURSES = {gid: [c for c in COURSES if c["group"] == gid] for gid in GROUPS}
+USED_GROUPS = [GROUPS[g] for g in GROUPS if GROUP_COURSES[g]]
+MONTHS = {m: i for i, m in enumerate("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(), 1)}
 
 
-def meta_for(pg, v):
-    if pg == "index":
-        return SITE_TITLE, DESC_HOME
-    if pg == "comparer":
-        return f"Comparer les cours · {SITE_TITLE}", "Une ligne par cours, une colonne par rubrique : lecture transversale des cours."
-    if pg == "planches":
-        return f"Planches · {SITE_TITLE}", "Galerie de tous les schémas des cours, classés par domaine."
-    c = COURSE[pg]
-    return f"{c['short']} · {SITE_TITLE}", c["summary"]
+def maj_key(c):
+    m = re.match(r"(\d+)\s+(\w+)\s+(\d{4})", c.get("maj", ""))
+    return (int(m.group(3)), MONTHS.get(m.group(2), 0), int(m.group(1))) if m else (0, 0, 0)
 
 
-def active_nav(pg, v):
-    if pg == "index":
-        return "accueil"
-    if pg in ("comparer", "planches"):
-        return pg
-    return "g-" + v["data-in"]
+# ---------- 4. éléments communs ----------
+SPRITE = """<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></symbol>
+<symbol id="i-compare" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 10h17M10 10v10"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="g-reg" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+<symbol id="g-hop" viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-5h6v5"/><path d="M12 9.5v3M10.5 11h3"/></symbol>
+<symbol id="g-coeur" viewBox="0 0 24 24"><path d="M12 20.5S4 15.8 4 9.8A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 8 2.2c0 6-8 10.7-8 10.7z"/></symbol>
+<symbol id="g-loco" viewBox="0 0 24 24"><path d="M8.5 15.5l7-7"/><circle cx="6.5" cy="15" r="2"/><circle cx="9" cy="17.5" r="2"/><circle cx="17.5" cy="9" r="2"/><circle cx="15" cy="6.5" r="2"/></symbol>
+<symbol id="g-visc" viewBox="0 0 24 24"><path d="M5 5h9a4.5 4.5 0 0 1 0 9H9.5a3 3 0 0 0 0 6H19"/></symbol>
+<symbol id="g-tete" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="g-autres" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></symbol>
+</defs></svg>"""
+LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0f4c75"/>'
+        '<rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#22b8d8" stroke-opacity=".55"/>'
+        '<path d="M5 17h5.2l2.6-7 4.6 14 2.8-7H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f4c75'/%3E"
+           "%3Cpath d='M5 17h5.2l2.6-7 4.6 14 2.8-7H27' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
 
 
-def render_page(v):
-    pg = page_of_view(v)
-    title, desc = meta_for(pg, v)
-    v = BeautifulSoup(str(v), "html.parser").find(True)
-    v.attrs.pop("hidden", None)
-    for p in v.find_all("p", class_="doc-link"):  # liens vers les documents d'origine : privés, inutiles en ligne
-        p.decompose()
-    unknown = fix_links(v, pg)
-    hd = BeautifulSoup(str(top), "html.parser").find(True)
-    fix_links(hd, pg)
-    for a in hd.find_all("a", attrs={"data-nav": True}):
-        if a["data-nav"] == active_nav(pg, v):
-            a["aria-current"] = "page"
-    url = (BASE if pg == "index" else f"{BASE}{pg}.html") if BASE else ""
-    og = (f'<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n' if url else "")
-    page = f'''<!DOCTYPE html>
-<html lang="fr">
+def ico(name, cls="i"):
+    return f'<svg class="{cls}" aria-hidden="true"><use href="#{name}"/></svg>'
+
+
+def gicon(gid):
+    return f'<span class="gi">{ico(icon_of(gid))}</span>'
+
+
+def header(current):
+    def cur(k):
+        return ' aria-current="page"' if current == k else ""
+    mega = "".join(
+        f'<a class="g-{g["id"]}" href="{GPAGE[g["id"]]}.html">{gicon(g["id"])}<span><b>{esc(g["name"])}</b>'
+        f'<small>{plural(len(GROUP_COURSES[g["id"]]), "cours")} · {esc(g.get("desc", ""))}</small></span></a>'
+        for g in USED_GROUPS)
+    return f'''<header class="hdr">
+  <div class="hdr-in">
+    <button class="hbtn only-narrow" type="button" data-open-tree aria-label="Ouvrir la liste des cours">{ico("i-menu")}</button>
+    <a class="brand" href="index.html">{LOGO}<span><b>Cours DM</b><small>Dispositifs médicaux</small></span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <button type="button" data-mega aria-expanded="false" aria-controls="mega"{' aria-current="true"' if current == "domaine" else ""}>Domaines {ico("i-chev")}</button>
+      <a href="comparer.html"{cur("comparer")}>Comparer</a>
+      <a href="planches.html"{cur("planches")}>Schémas</a>
+    </nav>
+    <div class="hdr-right">
+      <button class="search-btn" type="button" data-search aria-label="Rechercher">{ico("i-search")}<span>Rechercher un cours, un terme…</span><kbd>/</kbd></button>
+      <button class="hbtn" type="button" data-theme-toggle aria-label="Changer de thème (clair / sombre)">{ico("i-sun", "i theme-ico-sun")}{ico("i-moon", "i theme-ico-moon")}</button>
+    </div>
+  </div>
+  <div class="mega" id="mega" hidden><div class="mega-in">{mega}</div></div>
+  <div class="progress" aria-hidden="true"></div>
+</header>'''
+
+
+def tree(cur_course=None, cur_group=None, cur_page=None):
+    def cur(p):
+        return ' aria-current="page"' if cur_page == p else ""
+    groups = []
+    for g in USED_GROUPS:
+        gid = g["id"]
+        tracks = ""
+        for tid, t in TRACKS.items():
+            cs = [c for c in COURSES if c["track"] == tid]
+            if t["group"] != gid or not cs:
+                continue
+            items = "".join(
+                f'<li><a href="{c["id"]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if c["id"] == cur_course else ""}>{esc(c["short"])}</a></li>'
+                for c in cs)
+            tracks += f'<p class="tt">{esc(t["name"])}</p><ol>{items}</ol>'
+        opened = " open" if gid == cur_group else ""
+        groups.append(
+            f'<details class="tg g-{gid}"{opened}><summary>{gicon(gid)}<span>{esc(g["short"])}</span><em>{len(GROUP_COURSES[gid])}</em></summary>'
+            f'<div class="tg-body"><a class="tg-all" href="{GPAGE[gid]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if cur_page == GPAGE[gid] else ""}>Vue d’ensemble du domaine →</a>{tracks}</div></details>')
+    return f'''<nav class="tree" id="tree" aria-label="Parcourir les cours">
+  <div class="tree-top"><span>Parcourir les cours</span><button class="hbtn" type="button" data-close-tree aria-label="Fermer">{ico("i-close")}</button></div>
+  <div class="tree-body">
+    <div class="tree-tools"><a href="index.html"{cur("index")}>Accueil</a><a href="comparer.html"{cur("comparer")}>Comparer les cours</a><a href="planches.html"{cur("planches")}>Schémas</a></div>
+    {"".join(groups)}
+  </div>
+</nav>'''
+
+
+def footer():
+    gl = "".join(f'<li><a href="{GPAGE[g["id"]]}.html">{esc(g["name"])}</a></li>' for g in USED_GROUPS)
+    return f'''<footer class="foot">
+  <div class="foot-in">
+    <div><a class="brand" href="index.html">{LOGO}<span><b>Cours DM</b></span></a>
+      <p>Cours sur les dispositifs médicaux : de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.</p></div>
+    <div><h2>Domaines</h2><ul>{gl}</ul></div>
+    <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
+  </div>
+  <div class="foot-legal"><p>{esc(KIT_FOOT)} Site pédagogique personnel, non officiel : il ne remplace ni les textes réglementaires en vigueur ni les notices des fabricants. Vérifier la source avant toute décision.</p></div>
+</footer>'''
+
+
+SEARCH_DLG = f'''<div class="dlg" id="search" role="dialog" aria-modal="true" aria-label="Rechercher dans les cours" hidden>
+  <div class="dlg-box">
+    <div class="dlg-field">{ico("i-search")}<input id="q" type="search" placeholder="Rechercher un cours ou un terme : LPP, IUD, PEEK…" autocomplete="off" spellcheck="false" aria-controls="sr"><kbd>Échap</kbd></div>
+    <div class="dlg-res" id="sr" role="listbox" aria-live="polite"></div>
+    <div class="dlg-foot"><span><kbd>↑</kbd><kbd>↓</kbd>naviguer</span><span><kbd>↵</kbd>ouvrir</span><span><kbd>/</kbd>rechercher n’importe où</span></div>
+  </div>
+</div>'''
+THEME_BOOT = ("<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('dm-theme')}catch(e){}"
+              "if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.setAttribute('data-theme',t)})()</script>")
+
+
+def page(name, title, desc, body, current="", cls="", gid=None):
+    """Assemble une page complète. `body` = contenu entre l'en-tête et le pied de page."""
+    url = (BASE if name == "index" else f"{BASE}{name}.html") if BASE else ""
+    og = f'<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n' if url else ""
+    classes = " ".join(x for x in (cls, f"g-{gid}" if gid else "") if x)
+    return f'''<!DOCTYPE html>
+<html lang="fr" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(desc, quote=True)}">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="theme-color" content="#0a2540">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="{html.escape(title, quote=True)}">
-<meta property="og:description" content="{html.escape(desc, quote=True)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
 {og}<link rel="icon" href="{FAVICON}">
-{FONTS}
 <link rel="stylesheet" href="assets/site.css">
+{THEME_BOOT}
 </head>
-<body data-page="{pg}">
+<body class="{classes}" data-page="{name}">
+{SPRITE}
 <a class="skip" href="#main">Aller au contenu</a>
-{hd}
-<main id="main">
-{v}
-</main>
-{foot}
+{body["header"]}
+{body["layout"]}
+{footer()}
+{SEARCH_DLG}
+<button class="totop" type="button" aria-label="Haut de page" hidden onclick="window.scrollTo({{top:0}})">{ico("i-up")}</button>
 <script src="assets/site.js"></script>
 </body>
 </html>'''
-    return pg, page, unknown
 
 
-# ---------- 5. écriture ----------
+def crumbs(items):
+    lis = "".join(
+        f'<li><a href="{h}">{esc(t)}</a></li>' if h else f'<li><span aria-current="page">{esc(t)}</span></li>' for t, h in items)
+    return f'<nav aria-label="Fil d’Ariane"><ol class="crumbs">{lis}</ol></nav>'
+
+
+def course_card(c, tag=None, when=False):
+    meta = " · ".join([plural(c["figs"], "schéma"), plural(c["srcs"], "source"), f"{c['minutes']} min"])
+    if when:
+        meta = f'<span class="when">Mis à jour le {esc(c["maj"])}</span>'
+    return (f'<li><a class="card g-{c["group"]}" href="{c["id"]}.html"><span class="no">{esc(tag if tag else f"{c["n"]:02d}")}</span>'
+            f'<b>{esc(c["short"])}</b><p>{esc(c["summary"])}</p><span class="meta-line">{meta}</span></a></li>')
+
+
+# ---------- 5. pages ----------
+PAGES = {}  # nom -> html
+unknown_links = {}
+
+
+def add_page(name, **kw):
+    PAGES[name] = page(name, **kw)
+
+
+def build_home():
+    n_fig = sum(c["figs"] for c in COURSES)
+    n_src = sum(c["srcs"] for c in COURSES)
+    dcards = ""
+    for g in USED_GROUPS:
+        gid = g["id"]
+        tl = "".join(f"<li>{esc(t['name'])}</li>" for t in TRACKS.values() if t["group"] == gid and any(c["track"] == t["id"] for c in COURSES))
+        dcards += (f'<li><a class="dcard g-{gid}" href="{GPAGE[gid]}.html">{gicon(gid)}<span class="count">{len(GROUP_COURSES[gid])} cours</span>'
+                   f'<h3>{esc(g["name"])}</h3><p>{esc(g.get("desc", ""))}</p><ul>{tl}</ul></a></li>')
+    recent = sorted(COURSES, key=lambda c: maj_key(c), reverse=True)[:6]
+    rcards = "".join(course_card(c, tag=GROUPS[c["group"]]["short"], when=True) for c in recent)
+    hero = f'''<section class="hero">
+  <svg class="hero-pulse" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 78H430l28-44 40 82 34-70 24 32H820l28-34 36 70 30-54H1440"/></svg>
+  <div class="hero-in">
+    <p class="eyebrow">{esc(SITE_EYEBROW)}</p>
+    <h1>Les dispositifs médicaux, <span>du texte réglementaire au bloc opératoire</span></h1>
+    <p class="lead">Un cours par famille de dispositifs : indications, geste, littérature, circuit hospitalier, réglementation et vigilance. Avec schémas, tableaux comparatifs et questions de révision.</p>
+    <button class="hero-search" type="button" data-search>{ico("i-search")}<span>Rechercher un cours, un terme (LPP, IUD, PEEK…)</span><kbd>/</kbd></button>
+    <ul class="stats"><li><b>{len(COURSES)}</b><span>cours</span></li><li><b>{len(USED_GROUPS)}</b><span>domaines</span></li><li><b>{n_fig}</b><span>schémas</span></li><li><b>{n_src}</b><span>sources</span></li></ul>
+  </div>
+</section>'''
+    tools = f'''<ul class="tools">
+  <li><a class="tool" href="comparer.html"><span class="gi">{ico("i-compare")}</span><span><b>Comparer les cours</b><span>Une ligne par cours, une colonne par rubrique : indications, littérature, réglementation, vigilance…</span></span></a></li>
+  <li><a class="tool" href="planches.html"><span class="gi">{ico("i-grid")}</span><span><b>Galerie de schémas</b><span>Les {n_fig} schémas, classés par domaine. Un clic ramène au cours.</span></span></a></li>
+  <li><button class="tool" type="button" data-search><span class="gi">{ico("i-search")}</span><span><b>Recherche plein texte</b><span>Dans tous les cours, sans accent. Raccourci : touche <kbd class="k">/</kbd> n’importe où.</span></span></button></li>
+</ul>'''
+    layout = f'''<main id="main">
+{hero}
+<div class="shell">
+  <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Choisir un domaine</h2><p>Six grands domaines, du cadre réglementaire à la chirurgie.</p></div><ul class="dgrid">{dcards}</ul></section>
+  <section class="section" aria-labelledby="h-rec"><div class="section-head"><h2 id="h-rec">Mis à jour récemment</h2><p>Les derniers cours vérifiés sur le web.</p></div><ul class="cards">{rcards}</ul></section>
+  <section class="section" aria-labelledby="h-out"><div class="section-head"><h2 id="h-out">Outils</h2></div>{tools}</section>
+</div>
+</main>'''
+    add_page("index", title=SITE_TITLE + " · Dispositifs médicaux", desc="Cours sur les dispositifs médicaux : un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.",
+             body={"header": header("home"), "layout": tree(cur_page="index") + layout}, current="home")
+
+
+def build_domain(g):
+    gid = g["id"]
+    cs = GROUP_COURSES[gid]
+    tracks = [(tid, t) for tid, t in TRACKS.items() if t["group"] == gid and any(c["track"] == tid for c in COURSES)]
+    pills = "".join(f'<a class="pill" href="#t-{tid}">{esc(t["name"])}</a>' for tid, t in tracks)
+    blocks = ""
+    for tid, t in tracks:
+        tc = [c for c in COURSES if c["track"] == tid]
+        why = f'<p class="track-why">{esc(t["why"])}</p>' if t.get("why") else ""
+        blocks += (f'<section class="track" id="t-{tid}"><div class="track-head"><h2>{esc(t["name"])}</h2><span>{esc(t.get("sub", ""))}</span></div>{why}'
+                   f'<ul class="cards">{"".join(course_card(c) for c in tc)}</ul></section>')
+    n_fig = sum(c["figs"] for c in cs)
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_group=gid, cur_page=GPAGE[gid])}
+<main id="main">
+{crumbs([("Accueil", "index.html"), (g["name"], None)])}
+<section class="dhead"><span class="gi">{ico(icon_of(gid))}</span><p class="eyebrow">Domaine</p><h1>{esc(g["name"])}</h1><p>{esc(g.get("desc", ""))}</p>
+<div class="pills"><span class="pill">{plural(len(cs), "cours")}</span><span class="pill">{plural(n_fig, "schéma")}</span>{pills}</div></section>
+{blocks}
+</main>
+</div></div>'''
+    add_page(GPAGE[gid], title=f"{g['name']} · {SITE_TITLE}", desc=f"{g['name']} : {g.get('desc', '')}",
+             body={"header": header("domaine"), "layout": layout}, current="domaine", cls="has-tree", gid=gid)
+
+
+def build_course(i, c):
+    gid = c["group"]
+    g = GROUPS[gid]
+    t = TRACKS[c["track"]]
+    sibs = [x for x in COURSES if x["track"] == c["track"]]
+    labels = c.get("labels", {})
+    spec = "".join(f'<div><dt>{esc(lab)}</dt><dd>{esc(val)}</dd></div>' for lab, val in (
+        (labels.get("statut", "Statut"), c["statut"]), (labels.get("fabricant", "Fabricant"), c["fabricant"]),
+        (labels.get("repere", "Repère réglementaire"), c["repere"]), ("Mis à jour", c["maj"])))
+    facts = (f'<li>{ico("i-clock")}{c["minutes"]} min de lecture</li><li>{ico("i-doc")}{plural(len(c["secs"]), "section")}</li>'
+             f'<li>{ico("i-layers")}{plural(c["figs"], "schéma")}</li><li>{ico("i-link")}{plural(c["srcs"], "source")}</li>')
+    sib = ""
+    if len(sibs) > 1:
+        sib = ('<nav class="siblings" aria-label="Cours du même parcours"><span class="lab">Dans ce parcours</span>' +
+               "".join(f'<a href="{x["id"]}.html"' + (' aria-current="page"' if x is c else "") + f'>{esc(x["short"])}</a>' for x in sibs) + "</nav>")
+    toc_items = "".join(f'<li><a href="#{s["id"]}">{esc(s["data-title"])}</a></li>' for s in c["secs"])
+    body = "".join(str(s) for s in c["secs"])
+    rel = ""
+    if c["rel"]:
+        rel = ('<section class="related" aria-labelledby="h-rel"><h2 id="h-rel">Pour aller plus loin</h2><ul>' +
+               "".join(f'<li><a href="{h}"><b>{esc(b)} {ico("i-arrow")}</b><span>{esc(txt)}</span></a></li>' for h, b, txt in c["rel"]) + "</ul></section>")
+    prev = COURSES[i - 1] if i > 0 else None
+    nxt = COURSES[i + 1] if i + 1 < len(COURSES) else None
+    pn = '<nav class="prevnext" aria-label="Cours précédent et suivant">'
+    pn += (f'<a class="pn prev g-{prev["group"]}" href="{prev["id"]}.html"><small>← Cours précédent</small><b>{esc(prev["short"])}</b></a>' if prev
+           else '<a class="pn prev" href="index.html"><small>Retour</small><b>Tous les cours</b></a>')
+    pn += (f'<a class="pn next g-{nxt["group"]}" href="{nxt["id"]}.html"><small>Cours suivant →</small><b>{esc(nxt["short"])}</b></a>' if nxt
+           else '<a class="pn next" href="index.html"><small>Fin du parcours</small><b>Tous les cours</b></a>')
+    pn += "</nav>"
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_course=c["id"], cur_group=gid)}
+<main id="main">
+{crumbs([("Accueil", "index.html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], f"{GPAGE[gid]}.html#t-{c['track']}"), (c["short"], None)])}
+<article>
+<header class="chead">
+  <p class="kicker"><a class="dom" href="{GPAGE[gid]}.html">{ico(icon_of(gid))}{esc(g["name"])}</a><span>{esc(t["name"])} · cours {c["n"]} sur {len(sibs)}</span></p>
+  <h1>{esc(c["title"])}</h1>
+  <p class="lead">{esc(c["summary"])}</p>
+  <dl class="spec">{spec}</dl>
+  <ul class="facts">{facts}</ul>
+  {sib}
+</header>
+<details class="toc-inline"><summary>Sommaire du cours</summary><ol>{toc_items}</ol></details>
+<div class="prose">{body}</div>
+{rel}
+{pn}
+</article>
+</main>
+<aside class="toc" aria-label="Sommaire du cours"><p class="toc-title">Sur cette page</p><ol>{toc_items}</ol></aside>
+</div></div>'''
+    add_page(c["id"], title=f"{c['short']} · {SITE_TITLE}", desc=c["summary"],
+             body={"header": header("course"), "layout": layout}, current="course", cls="has-tree has-toc", gid=gid)
+
+
+def chips(sel):
+    items = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["short"])}</button>' for g in USED_GROUPS)
+    return f'<div class="chips" data-filter="{sel}"><button class="chip" type="button" data-g="all" aria-pressed="true">Tous</button>{items}</div>'
+
+
+def build_compare():
+    v = BeautifulSoup(str(VIEWS["comparer"]), "html.parser").find(True)
+    cmps, block = [], v.find("section", class_="block")
+    for d in v.find_all("div", class_="cmp"):
+        d["class"] = d.get("class", []) + [f"g-{d['data-group']}"]
+        cmps.append(d)
+    unknown_links["comparer"] = fix_links(v, "comparer")
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_page="comparer")}
+<main id="main">
+{crumbs([("Accueil", "index.html"), ("Comparer les cours", None)])}
+<header class="phead"><p class="eyebrow">Lecture transversale</p><h1>Comparer les cours</h1><p>Une ligne par cours, une colonne par rubrique. Le lien « voir » ouvre la section correspondante : indications, littérature, DM du circuit, réglementation, complications, questions de révision.</p></header>
+{chips(".cmp")}
+{"".join(str(d) for d in cmps)}
+{str(block) if block else ""}
+</main>
+</div></div>'''
+    add_page("comparer", title=f"Comparer les cours · {SITE_TITLE}", desc="Une ligne par cours, une colonne par rubrique : lecture transversale des cours sur les dispositifs médicaux.",
+             body={"header": header("comparer"), "layout": layout}, current="comparer")
+
+
+def build_planches():
+    v = BeautifulSoup(str(VIEWS["planches"]), "html.parser").find(True)
+    pls = []
+    for d in v.find_all("details", class_="pl"):
+        d["class"] = d.get("class", []) + [f"g-{d['data-group']}"]
+        for li in d.find_all("li", attrs={"data-track": True}):
+            li["class"] = li.get("class", []) + [f"g-{TRACKS[li['data-track']]['group']}"]
+        pls.append(d)
+    unknown_links["planches"] = fix_links(v, "planches")
+    n = sum(c["figs"] for c in COURSES)
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_page="planches")}
+<main id="main">
+{crumbs([("Accueil", "index.html"), ("Schémas", None)])}
+<header class="phead"><p class="eyebrow">{n} schémas</p><h1>Galerie de schémas</h1><p>Tous les schémas des cours, classés par domaine. Ouvre un domaine, puis clique sur un schéma pour le retrouver dans son cours.</p></header>
+{chips("details.pl")}
+{"".join(str(d) for d in pls)}
+</main>
+</div></div>'''
+    add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours sur les dispositifs médicaux, classés par domaine.",
+             body={"header": header("planches"), "layout": layout}, current="planches")
+
+
+build_home()
+for g in USED_GROUPS:
+    build_domain(g)
+for i, c in enumerate(COURSES):
+    wrap = BeautifulSoup("<div></div>", "html.parser").div
+    for sec in c["secs"]:
+        wrap.append(sec)
+    unknown_links[c["id"]] = fix_links(wrap, c["id"])
+    c["secs"] = wrap.find_all("section", class_="sec", recursive=False)
+    rel = []
+    for h, b, txt in c["rel"]:
+        new = map_href(h, c["id"])
+        if new is None:
+            unknown_links[c["id"]].add(h[1:])
+        rel.append((new or h, b, txt))
+    c["rel"] = rel
+    build_course(i, c)
+build_compare()
+build_planches()
+
+# ---------- 6. index de recherche ----------
+sections = []
+for c in COURSES:
+    for s in c["secs"]:
+        text = re.sub(r"\s+", " ", s.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
+        text = re.sub(r"^#\s*", "", text)
+        sections.append({"p": c["id"], "id": s["id"], "c": c["short"], "t": s["data-title"], "x": text, "g": c["group"]})
+courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"]} for c in COURSES]
+groups_idx = [{"id": g["id"], "name": g["name"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html"} for g in USED_GROUPS]
+search_js = "window.__SEARCH__=" + json.dumps({"courses": courses_idx, "sections": sections, "groups": groups_idx}, ensure_ascii=False, separators=(",", ":")) + ";"
+
+# ---------- 7. feuille de style (source + couleurs de domaine) ----------
+css = open(os.path.join(ASSETS, "fonts", "fonts.css"), encoding="utf-8").read()
+css += open(os.path.join(ASSETS, "site.css"), encoding="utf-8").read()
+light = "".join(f"--c-{gid}:{GROUP_COLORS.get(gid, DEFAULT_COLORS)[0]};" for gid in GROUPS)
+dark = "".join(f"--c-{gid}:{GROUP_COLORS.get(gid, DEFAULT_COLORS)[1]};" for gid in GROUPS)
+css += "\n/* couleurs de domaine (générées) */\n:root{" + light + "}\n:root[data-theme=\"dark\"]{" + dark + "}\n"
+for gid in GROUPS:
+    css += (f".g-{gid}{{--track:var(--c-{gid});--track-bright:var(--c-{gid});--cds-chart-categorical-1:var(--c-{gid});"
+            f"--cds-chart-reference-tint:color-mix(in srgb,var(--c-{gid}) 11%,var(--surface));}}\n")
+
+# ---------- 8. écriture ----------
 if os.path.exists(OUT):
     shutil.rmtree(OUT)
 os.makedirs(os.path.join(OUT, "assets"))
 open(os.path.join(OUT, "assets", "site.css"), "w", encoding="utf-8").write(css)
-shutil.copy(os.path.join(ROOT, "assets", "site.js"), os.path.join(OUT, "assets", "site.js"))
-open(os.path.join(OUT, "assets", "search-index.js"), "w", encoding="utf-8").write(
-    "window.__SEARCH_INDEX__=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")) + ";")
-
-broken = {}
+shutil.copy(os.path.join(ASSETS, "site.js"), os.path.join(OUT, "assets", "site.js"))
+shutil.copytree(os.path.join(ASSETS, "fonts"), os.path.join(OUT, "assets", "fonts"), ignore=shutil.ignore_patterns("fonts.css"))
+open(os.path.join(OUT, "assets", "search-index.js"), "w", encoding="utf-8").write(search_js)
 sizes = {}
-for v in views:
-    pg, page, unknown = render_page(v)
-    open(os.path.join(OUT, pg + ".html"), "w", encoding="utf-8").write(page)
-    sizes[pg] = len(page.encode("utf-8"))
-    if unknown:
-        broken[pg] = sorted(unknown)
-
+for name, h in PAGES.items():
+    open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8").write(h)
+    sizes[name] = len(h.encode("utf-8"))
 if BASE:
-    urls = "".join(f"  <url><loc>{BASE}{'' if p == 'index' else p + '.html'}</loc></url>\n" for p in sorted(PAGES, key=lambda p: (p != "index", p)))
+    names = sorted(PAGES, key=lambda p: (p != "index", p))
+    urls = "".join(f"  <url><loc>{BASE}{'' if p == 'index' else p + '.html'}</loc></url>\n" for p in names)
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 
-total = sum(sizes.values())
-print(f"{len(PAGES)} pages écrites dans {OUT} ({total // 1024} Ko de HTML ; la plus lourde : "
+print(f"{len(PAGES)} pages écrites dans {OUT} ({sum(sizes.values()) // 1024} Ko de HTML ; la plus lourde : "
       f"{max(sizes, key=sizes.get)} {max(sizes.values()) // 1024} Ko)")
-print(f"index de recherche : {len(index)} sections, {os.path.getsize(os.path.join(OUT, 'assets', 'search-index.js')) // 1024} Ko")
+print(f"index de recherche : {len(courses_idx)} cours, {len(sections)} sections, {os.path.getsize(os.path.join(OUT, 'assets', 'search-index.js')) // 1024} Ko")
+broken = {k: sorted(v) for k, v in unknown_links.items() if v}
 if broken:
     print("LIENS INTERNES SANS CIBLE :")
     for pg, ts in broken.items():

@@ -1,8 +1,8 @@
 # Cours Dispositifs Médicaux
 
-Site de cours sur les dispositifs médicaux (DM) : 64 cours, 184 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Recherche plein texte, tableaux comparatifs, galerie de schémas, thème clair et sombre.
+Site de cours sur les dispositifs médicaux (DM) : 64 cours, 184 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
 
-Le site est **statique** : une vraie page HTML par cours (`sutures.html`, `mdr.html`…), sans serveur ni base de données.
+Le site est **statique** : une vraie page HTML par cours (`sutures.html`, `mdr.html`…) et par domaine (`domaine-<id>.html`), sans serveur ni base de données.
 
 ## Construire le site
 
@@ -27,7 +27,8 @@ En local, `python3 build_site.py` puis `dist/index.html` suffisent.
 |---|---|
 | `kit/` | Le contenu des cours : `src/<id>.html` (texte), `svg/` (schémas), `courses.json` (fiches, parcours, renvois), `site.css`, scripts de fabrication. C'est le kit de l'artefact « Cours Dispositifs Médicaux », à l'identique. |
 | `build_site.py` | Fabrique le site multi-pages : appelle `kit/build.py` puis découpe en une page par cours. |
-| `assets/site.js` | Script du site (sommaire, recherche). |
+| `assets/site.css`, `assets/site.js` | Charte graphique (thème clair/sombre, couleurs par domaine) et script (navigation, menu des domaines, recherche ⌘K, sommaire de page). |
+| `assets/fonts/` | Polices IBM Plex Sans et Mono, hébergées localement (licence SIL OFL, voir `OFL.txt`) : aucune requête vers un service tiers. |
 | `check_site.py` | Contrôles automatiques du site construit. |
 
 ## Ajouter ou modifier un cours
