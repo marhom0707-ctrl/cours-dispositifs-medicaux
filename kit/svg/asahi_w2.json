@@ -1,0 +1,41 @@
+{
+ "type": "cards",
+ "title": "Plus la surface glisse, moins la main sent",
+ "subtitle": "Quatre types de surface, exemples coronaires",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Silicone (avec ou sans hydrophile en amont)",
+   "lines": [
+    "Soft, Miracle",
+    "SION blue : silicone au bout, hydrophile ensuite",
+    "Retour tactile"
+   ]
+  },
+  {
+   "title": "Hydrophile sur la spire",
+   "lines": [
+    "SION, SUOH 03",
+    "Glisse accrue"
+   ]
+  },
+  {
+   "title": "Hydrophile à pointe nue",
+   "lines": [
+    "Gaia, Conquest Pro, ULTIMATEbros 3",
+    "Corps glissant, bout qui accroche la lésion"
+   ]
+  },
+  {
+   "title": "Gaine polymère + hydrophile",
+   "lines": [
+    "Fielder, SION black, Gladius",
+    "Glisse maximale : surveiller le bout distal"
+   ],
+   "accent": true
+  }
+ ],
+ "note": [
+  "Exemples d’après les catalogues Asahi et la FDA ; l’effet sur la sensation tactile relève de la connaissance générale."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "type": "tree",
+ "title": "Un DM douteux passe par la quarantaine avant toute décision",
+ "widths": [
+  150,
+  170
+ ],
+ "root": {
+  "label": "Quarantaine",
+  "sub": "zone sécurisée",
+  "accent": true,
+  "children": [
+   {
+    "label": "Entrées",
+    "children": [
+     {
+      "label": "Litige"
+     },
+     {
+      "label": "Retrait de lot",
+      "text": "Matériovigilance"
+     },
+     {
+      "label": "Périmé"
+     },
+     {
+      "label": "Non attendu"
+     }
+    ]
+   },
+   {
+    "label": "Sorties tracées",
+    "children": [
+     {
+      "label": "Retour fournisseur"
+     },
+     {
+      "label": "Destruction ou échange"
+     },
+     {
+      "label": "Remise en circuit",
+      "text": "Si le doute est levé (proposition)"
+     }
+    ]
+   }
+  ]
+ }
+}

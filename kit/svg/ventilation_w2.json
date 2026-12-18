@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "La place du filtre décide de ce qu’il fait",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Près du patient (après la pièce en Y)",
+   "text": "ECH-filtre : filtre et conserve chaleur et eau.",
+   "accent": true
+  },
+  {
+   "title": "Sur la branche expiratoire",
+   "text": "Protège la machine et l’air de la pièce."
+  },
+  {
+   "title": "Avec humidificateur chauffant",
+   "text": "Pas d’ECH au contact du circuit humidifié."
+  }
+ ],
+ "note": "Volume mort : 10 à 30 mL en pédiatrie, 30 à 100 mL au-delà."
+}

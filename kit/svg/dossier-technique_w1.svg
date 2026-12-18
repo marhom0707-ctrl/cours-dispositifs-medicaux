@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 452" role="img" aria-label="Sept parties, un seul but : prouver la conformité aux exigences de l’annexe I (GSPR)" font-size="13" xmlns="http://www.w3.org/2000/svg">
+<text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Sept parties, un seul but : prouver la conformité aux exigences de l’annexe I (GSPR)</text>
+<rect x="24" y="52" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="82" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">1</text>
+<text x="64" y="73" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Description et spécification</text>
+<text x="64" y="90" font-size="11.5" fill="var(--cds-text-secondary)">destination, variantes, classification, matériaux, générations précédentes</text>
+<rect x="24" y="106" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="136" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">2</text>
+<text x="64" y="127" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Informations fournies par le fabricant</text>
+<text x="64" y="144" font-size="11.5" fill="var(--cds-text-secondary)">étiquettes, notice, carte d’implant, SSCP</text>
+<rect x="24" y="160" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="190" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">3</text>
+<text x="64" y="181" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Conception et fabrication</text>
+<text x="64" y="198" font-size="11.5" fill="var(--cds-text-secondary)">phases de conception, procédés, sites, sous-traitants, contrôles</text>
+<rect x="24" y="214" width="540" height="48" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="42" y="244" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">4</text>
+<text x="64" y="235" font-size="13" font-weight="600" fill="var(--cds-text-primary)">GSPR (exigences de l’annexe I)</text>
+<text x="64" y="252" font-size="11.5" fill="var(--cds-text-secondary)">liste de contrôle : chaque exigence renvoie à ses preuves</text>
+<rect x="24" y="268" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="298" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">5</text>
+<text x="64" y="289" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Bénéfice/risque et gestion des risques</text>
+<text x="64" y="306" font-size="11.5" fill="var(--cds-text-secondary)">plan, analyse, rapport de gestion des risques (ISO 14971)</text>
+<rect x="24" y="322" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="352" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">6</text>
+<text x="64" y="343" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Vérification et validation</text>
+<text x="64" y="360" font-size="11.5" fill="var(--cds-text-secondary)">essais, évaluation clinique, stérilité, biocompatibilité, cas particuliers</text>
+<rect x="24" y="376" width="540" height="48" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="42" y="406" font-size="15" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">7</text>
+<text x="64" y="397" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Surveillance après commercialisation</text>
+<text x="64" y="414" font-size="11.5" fill="var(--cds-text-secondary)">plan PMS, plan et rapport PMCF, PSUR ou rapport de surveillance</text>
+<path d="M574 52H582V370H574" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="594" y="207" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Annexe II</text>
+<text x="594" y="225" font-size="11.5" fill="var(--cds-text-secondary)">parties 1 à 6</text>
+<path d="M574 376H582V424H574" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="594" y="397" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Annexe III</text>
+<text x="594" y="414" font-size="11.5" fill="var(--cds-text-secondary)">partie 7</text>
+</svg>

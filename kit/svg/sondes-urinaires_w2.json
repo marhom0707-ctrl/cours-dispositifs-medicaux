@@ -1,0 +1,10 @@
+{
+ "type": "cards",
+ "title": "Deux drainages urinaires, deux trajets",
+ "cols": 2,
+ "cards": [
+  {"title": "Sonde de Foley", "text": "Par le méat et l’urètre jusqu’à la vessie. Le ballonnet gonflé à l’eau la maintient en place."},
+  {"title": "Sonde d’urétérostomie", "text": "Par la stomie cutanée jusque dans l’uretère. Changée régulièrement, parfois à vie.", "accent": true}
+ ],
+ "note": "Schéma de principe, sans échelle. Le détail de fixation de la sonde d’urétérostomie est n.d."
+}

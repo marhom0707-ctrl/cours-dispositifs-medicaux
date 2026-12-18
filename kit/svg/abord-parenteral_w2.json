@@ -1,0 +1,40 @@
+{
+ "type": "table",
+ "title": "Le pousse-seringue est le système le plus précis",
+ "columns": [
+  "",
+  "Gravité",
+  "Régulateur",
+  "Pompe",
+  "Pousse-seringue"
+ ],
+ "first_w": 150,
+ "rows": [
+  [
+   "Précision de débit",
+   "Non exigée",
+   "< 15 %",
+   "< 5 %",
+   "< 3 %"
+  ],
+  [
+   "Volume type",
+   "Variable",
+   "Variable",
+   "Grand volume",
+   "Petit volume"
+  ],
+  [
+   "Énergie",
+   "Pesanteur",
+   "Pesanteur",
+   "Électrique",
+   "Électrique"
+  ]
+ ],
+ "accent": [
+  0,
+  4
+ ],
+ "note": "Valeurs du support ; le diffuseur portable n’est pas représenté."
+}

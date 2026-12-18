@@ -1,0 +1,42 @@
+{
+ "type": "table",
+ "title": "Linéaire coupante et circulaire sectionnent, la linéaire simple non",
+ "columns": [
+  "",
+  "Linéaire",
+  "Linéaire coupante",
+  "Circulaire"
+ ],
+ "first_w": 130,
+ "rows": [
+  [
+   "Ligne d’agrafes",
+   "2 ou 3 rangées",
+   "2 × 2 ou 2 × 3 rangées",
+   "Double cercle"
+  ],
+  [
+   "Lame",
+   "Non",
+   "Oui",
+   "Oui"
+  ],
+  [
+   "Gestes",
+   "Fermer un organe creux, un gros vaisseau",
+   "Fermer et couper, anastomose latéro-latérale",
+   "Anastomoses du tube digestif"
+  ],
+  [
+   "Cœlioscopie",
+   "Non citée",
+   "Oui, par trocart",
+   "Non citée"
+  ]
+ ],
+ "accent": [
+  1,
+  2
+ ],
+ "note": "D’après le support « Sutures mécaniques » (2020)."
+}

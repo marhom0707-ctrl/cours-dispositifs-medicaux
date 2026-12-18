@@ -1,0 +1,43 @@
+{
+ "type": "cards",
+ "title": "Une marque, quatre territoires qui ne se remplacent pas",
+ "subtitle": "Guides Asahi Intecc",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Coronaire (et PTA)",
+   "lines": [
+    "SION, Fielder, Gaia, Miracle, Conquest Pro",
+    "0,014 pouce",
+    "Exclu : neurovasculaire"
+   ]
+  },
+  {
+   "title": "Périphérique",
+   "lines": [
+    "Gladius, Halberd, Astato, Treasure, Gaia PV",
+    "0,014 et 0,018 pouce",
+    "Réservé au périphérique"
+   ]
+  },
+  {
+   "title": "Diagnostic et radiologie interventionnelle",
+   "lines": [
+    "Silverway, CrossLead",
+    "Dont le 0,035 pouce",
+    "Silverway : ni coronaire ni intracrânien"
+   ]
+  },
+  {
+   "title": "Neurovasculaire",
+   "lines": [
+    "Famille CHIKAI",
+    "0,008 à 0,018 pouce",
+    "Réservé au neurovasculaire"
+   ]
+  }
+ ],
+ "note": [
+  "Territoires d’après les dossiers FDA et la notice japonaise du Silverway ; vérifier la notice européenne."
+ ]
+}

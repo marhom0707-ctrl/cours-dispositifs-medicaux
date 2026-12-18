@@ -1,0 +1,10 @@
+{
+ "type": "cards",
+ "title": "Un liquide pour voir, un liquide pour protéger",
+ "cols": 2,
+ "cards": [
+  {"title": "Bleu trypan", "text": "Colore la capsule antérieure (VisionBlue 0,06 %) ou une membrane de la rétine (MembraneBlue)."},
+  {"title": "BSS et BSS Plus", "text": "Irrigant de la chirurgie. BSS Plus pour les perfusions plus longues.", "accent": true}
+ ],
+ "note": "Sources : notice FDA du VisionBlue, pages Alcon (extraits)."
+}

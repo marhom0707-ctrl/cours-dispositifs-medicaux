@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 440" role="img" aria-label="Un mode se lit lettre par lettre : DDD stimule et écoute les deux cavités" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Un mode se lit lettre par lettre : DDD stimule et écoute les deux cavités</text>
+<g stroke="var(--cds-chart-axis)" stroke-width="1.25">
+<rect x="24" y="54" width="178" height="52" rx="6" fill="var(--cds-chart-reference-tint)"/>
+<rect x="202" y="54" width="178" height="52" rx="6" fill="var(--cds-chart-reference-tint)"/>
+<rect x="380" y="54" width="178" height="52" rx="6" fill="var(--cds-chart-reference-tint)"/>
+<rect x="558" y="54" width="178" height="52" rx="6" fill="var(--cds-chart-reference-tint)"/>
+<rect x="24" y="106" width="178" height="150" rx="6" fill="none"/>
+<rect x="202" y="106" width="178" height="150" rx="6" fill="none"/>
+<rect x="380" y="106" width="178" height="150" rx="6" fill="none"/>
+<rect x="558" y="106" width="178" height="150" rx="6" fill="none"/>
+</g>
+<text x="36" y="76" font-size="13" font-weight="600" fill="var(--cds-text-primary)">1re lettre</text><text x="36" y="94" font-size="12" font-weight="400" fill="var(--cds-text-secondary)">Chambre stimulée</text>
+<text x="214" y="76" font-size="13" font-weight="600" fill="var(--cds-text-primary)">2e lettre</text><text x="214" y="94" font-size="12" font-weight="400" fill="var(--cds-text-secondary)">Chambre écoutée</text>
+<text x="392" y="76" font-size="13" font-weight="600" fill="var(--cds-text-primary)">3e lettre</text><text x="392" y="94" font-size="12" font-weight="400" fill="var(--cds-text-secondary)">Réponse à la détection</text>
+<text x="570" y="76" font-size="13" font-weight="600" fill="var(--cds-text-primary)">4e lettre</text><text x="570" y="94" font-size="12" font-weight="400" fill="var(--cds-text-secondary)">Asservissement</text>
+<text x="36" y="136" font-size="13" font-weight="400" fill="var(--cds-text-primary)">A = oreillette</text>
+<text x="36" y="166" font-size="13" font-weight="400" fill="var(--cds-text-primary)">V = ventricule</text>
+<text x="36" y="196" font-size="13" font-weight="400" fill="var(--cds-text-primary)">O = aucune</text>
+<text x="36" y="226" font-size="13" font-weight="400" fill="var(--cds-text-primary)">D = les deux</text>
+<text x="214" y="136" font-size="13" font-weight="400" fill="var(--cds-text-primary)">A = oreillette</text>
+<text x="214" y="166" font-size="13" font-weight="400" fill="var(--cds-text-primary)">V = ventricule</text>
+<text x="214" y="196" font-size="13" font-weight="400" fill="var(--cds-text-primary)">O = aucune</text>
+<text x="214" y="226" font-size="13" font-weight="400" fill="var(--cds-text-primary)">D = les deux</text>
+<text x="392" y="136" font-size="13" font-weight="400" fill="var(--cds-text-primary)">I = inhibe la stimulation</text>
+<text x="392" y="166" font-size="13" font-weight="400" fill="var(--cds-text-primary)">T = stimule sur détection</text>
+<text x="392" y="196" font-size="13" font-weight="400" fill="var(--cds-text-primary)">D = double</text>
+<text x="392" y="226" font-size="13" font-weight="400" fill="var(--cds-text-primary)">O = aucune</text>
+<text x="570" y="136" font-size="13" font-weight="400" fill="var(--cds-text-primary)">R = asservi</text>
+<text x="24" y="284" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Exemples montrés au cours</text>
+<rect x="24" y="296" width="226" height="92" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="38" y="320" font-size="13" font-weight="600" fill="var(--cds-text-primary)">VVI : simple chambre</text>
+<text x="38" y="342" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Une sonde, dans le ventricule.</text>
+<text x="38" y="360" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Stimule et écoute le ventricule ;</text>
+<text x="38" y="376" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">la détection inhibe.</text>
+<rect x="267" y="296" width="226" height="92" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="281" y="320" font-size="13" font-weight="600" fill="var(--cds-text-primary)">DDD : double chambre</text>
+<text x="281" y="342" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Deux sondes : oreillette et</text>
+<text x="281" y="360" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">ventricule droits, stimulées et</text>
+<text x="281" y="376" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">écoutées.</text>
+<rect x="510" y="296" width="226" height="92" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="524" y="320" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Aimant : AOO, VOO, DOO</text>
+<text x="524" y="342" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Mode asynchrone : stimule,</text>
+<text x="524" y="360" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">ne détecte pas, à 90-100 bpm</text>
+<text x="524" y="376" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">(variable selon la marque).</text>
+<text x="24" y="418" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Le tableau reprend la diapositive « Modes de stimulation » ; les exemples reprennent les diapositives VVI, DDD et aimant.</text>
+</svg>

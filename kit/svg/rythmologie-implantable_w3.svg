@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 450" role="img" aria-label="Le problème clinique oriente vers la famille de dispositif, et les indications se cumulent" font-size="13" xmlns="http://www.w3.org/2000/svg"><defs><marker id="rythmologie-implantable_w3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--cds-chart-axis)"/></marker></defs>
+<text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le problème clinique oriente vers la famille de dispositif, et les indications se cumulent</text>
+<text x="24" y="60" font-size="11.5" font-weight="600" fill="var(--cds-text-secondary)">PROBLÈME À TRAITER</text><text x="408" y="60" font-size="11.5" font-weight="600" fill="var(--cds-text-secondary)">FAMILLE DE DISPOSITIF</text>
+<g stroke="var(--cds-chart-axis)" stroke-width="1.25" fill="var(--cds-chart-reference-tint)">
+<rect x="24" y="70" width="330" height="52" rx="8"/><rect x="24" y="132" width="330" height="52" rx="8"/><rect x="24" y="194" width="330" height="52" rx="8"/><rect x="24" y="256" width="330" height="52" rx="8"/><rect x="24" y="318" width="330" height="52" rx="8"/>
+</g>
+<g stroke="var(--cds-chart-axis)" stroke-width="1.25" fill="none">
+<rect x="404" y="70" width="332" height="52" rx="8"/><rect x="404" y="132" width="332" height="52" rx="8"/><rect x="404" y="194" width="332" height="52" rx="8"/><rect x="404" y="256" width="332" height="52" rx="8"/><rect x="404" y="318" width="332" height="52" rx="8"/>
+</g>
+<g stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#rythmologie-implantable_w3-a)">
+<line x1="356" y1="96" x2="402" y2="96"/><line x1="356" y1="158" x2="402" y2="158"/><line x1="356" y1="220" x2="402" y2="220"/><line x1="356" y1="282" x2="402" y2="282"/><line x1="356" y1="344" x2="402" y2="344"/>
+</g>
+<text x="36" y="92" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Cœur trop lent</text><text x="36" y="110" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">BAV, bloc bifasciculaire, syncope, dysfonction sinusale</text>
+<text x="36" y="154" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Insuffisance cardiaque et QRS large</text><text x="36" y="172" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">FE ≤ 35 %, NYHA II-III, traitement optimal</text>
+<text x="36" y="216" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Risque de TV ou de FV</text><text x="36" y="234" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Prévention primaire ou secondaire</text>
+<text x="36" y="278" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Malaise ou AVC sans cause</text><text x="36" y="296" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Rythme à documenter</text>
+<text x="36" y="340" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Fibrillation atriale, anticoagulants impossibles</text><text x="36" y="358" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Risque d’AVC par thrombus de l’auricule gauche</text>
+<text x="416" y="92" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Stimulateur (simple ou double chambre)</text><text x="416" y="110" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Sans sonde si accès veineux/infection problématique</text>
+<text x="416" y="154" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Triple chambre (CRT)</text><text x="416" y="172" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Resynchronise les deux ventricules</text>
+<text x="416" y="216" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Défibrillateur (DAI)</text><text x="416" y="234" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Endocavitaire, sous-cutané ou extravasculaire</text>
+<text x="416" y="278" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Holter implantable</text><text x="416" y="296" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Enregistreur ECG sous la peau, outil diagnostique</text>
+<text x="416" y="340" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Occlusion de l’auricule gauche</text><text x="416" y="358" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Prothèse percutanée qui ferme l’auricule</text>
+<rect x="24" y="386" width="712" height="46" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="38" y="407" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Les indications se cumulent : DAI + resynchronisation = CRT-D</text>
+<text x="38" y="424" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Le DAI a aussi une fonction stimulateur (cours) ; l’arbre sert de repère, la décision relève de l’équipe.</text>
+</svg>

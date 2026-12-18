@@ -1,0 +1,40 @@
+{
+ "type": "table",
+ "title": "Plus la stomie est haute, plus la peau est menacée",
+ "columns": [
+  "",
+  "Iléostomie",
+  "Colostomie droite",
+  "Colostomie gauche",
+  "Urostomie"
+ ],
+ "first_w": 120,
+ "rows": [
+  [
+   "Effluent",
+   "Liquide, très agressif",
+   "Liquide à pâteux",
+   "Plutôt moulé",
+   "Urine continue"
+  ],
+  [
+   "Poche",
+   "Vidable",
+   "Vidable",
+   "Fermée",
+   "À robinet"
+  ],
+  [
+   "Irrigation",
+   "Non",
+   "Non",
+   "Possible",
+   "Non"
+  ]
+ ],
+ "accent": [
+  0,
+  1
+ ],
+ "note": "À adapter au patient avec le stomathérapeute (consistances indicatives)."
+}

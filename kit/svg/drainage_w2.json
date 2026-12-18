@@ -1,0 +1,41 @@
+{
+ "type": "tree",
+ "title": "Le moteur du drainage décide du dispositif",
+ "widths": [
+  110,
+  190
+ ],
+ "root": {
+  "label": "Drainage",
+  "children": [
+   {
+    "label": "Passif",
+    "children": [
+     {
+      "label": "Gravité",
+      "text": "Drain tubulaire, lame ou plaque, multitubulaire, Kehr, transcystiques"
+     },
+     {
+      "label": "Capillarité",
+      "text": "Mèches, drain plat contenant une mèche"
+     }
+    ]
+   },
+   {
+    "label": "Actif",
+    "accent": true,
+    "children": [
+     {
+      "label": "Vide élevé ou modulé",
+      "text": "Redon sur flacon rigide"
+     },
+     {
+      "label": "Vide faible ou moyen",
+      "text": "Drains plats ou cannelés sur soufflet ou poire (Jackson-Pratt, Blake)"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "D’après le support DES. Le drainage thoracique n’est pas représenté."
+}
