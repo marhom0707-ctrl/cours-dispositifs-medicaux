@@ -34,14 +34,20 @@ with sync_playwright() as p:
         m.goto("file://" + os.path.join(D, f)); m.wait_for_timeout(40)
         w = m.evaluate("document.documentElement.scrollWidth")
         if w > 392: over[f] = w
-    # recherche
+    # recherche (palette #search : ouverture par « / », saisie dans #q, résultats dans #sr)
     pg.goto("file://" + os.path.join(D, "index.html")); pg.wait_for_timeout(200)
-    pg.fill("#q", "tubulure"); pg.wait_for_selector("#results li", timeout=5000)
-    n = pg.locator("#results li a").count()
+    pg.keyboard.press("/"); pg.wait_for_selector("#q", state="visible", timeout=3000)
+    pg.fill("#q", "tubulure"); pg.wait_for_selector("#sr a", timeout=5000)
+    n = pg.locator("#sr a").count()
     if n == 0: problems.append("recherche : aucun résultat pour « tubulure »")
-    first = pg.locator("#results li a").first.get_attribute("href")
-    pg.locator("#results li a").first.click(); pg.wait_for_timeout(300)
-    if not pg.url.endswith(first): problems.append(f"recherche : le clic mène à {pg.url}, attendu {first}")
+    first = pg.locator("#sr a").first.get_attribute("href")
+    pg.locator("#sr a").first.click(); pg.wait_for_timeout(300)
+    if not pg.url.split("/")[-1].startswith(first.split("#")[0]): problems.append(f"recherche : le clic mène à {pg.url}, attendu {first}")
+    # thème sombre : bascule sans erreur
+    pg.goto("file://" + os.path.join(D, "index.html")); pg.wait_for_timeout(100)
+    t0 = pg.evaluate("document.documentElement.dataset.theme")
+    pg.locator("[data-theme-toggle]").first.click()
+    if pg.evaluate("document.documentElement.dataset.theme") == t0: problems.append("thème : la bascule n'a aucun effet")
     b.close()
 for name, v in (("erreurs JS", errs), ("débordement mobile", [f"{k}: {w}px" for k, w in over.items()])):
     problems += [f"{name} : {x}" for x in v]
