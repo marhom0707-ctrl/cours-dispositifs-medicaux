@@ -1,0 +1,683 @@
+{
+ "categories": {
+  "reg": "Réglementation",
+  "eval": "Évaluation et remboursement",
+  "hop": "Hôpital et institutions",
+  "clin": "Clinique",
+  "mat": "Matériaux et techniques",
+  "stat": "Lecture d’un essai"
+ },
+ "entries": [
+  {
+   "a": [
+    "DM"
+   ],
+   "l": "dispositif médical",
+   "c": "reg",
+   "d": "Produit destiné par son fabricant à un usage médical chez l’humain (diagnostic, prévention, surveillance, traitement, compensation d’un handicap) dont l’effet principal n’est pas obtenu par un moyen pharmacologique, immunologique ou métabolique. Défini à l’article 2 du MDR."
+  },
+  {
+   "a": [
+    "DMI"
+   ],
+   "l": "dispositif médical implantable",
+   "c": "reg",
+   "d": "DM destiné à être introduit en totalité dans le corps, ou à remplacer une surface épithéliale ou oculaire, et à y rester après l’intervention. Il relève d’une traçabilité renforcée : carte d’implant remise au patient, identification dans le dossier."
+  },
+  {
+   "a": [
+    "DMDIV"
+   ],
+   "l": "dispositif médical de diagnostic in vitro",
+   "c": "reg",
+   "d": "Réactif, instrument ou logiciel destiné à examiner des échantillons issus du corps humain. Il relève du règlement (UE) 2017/746 et non du MDR."
+  },
+  {
+   "a": [
+    "MDR"
+   ],
+   "l": "Medical Device Regulation",
+   "c": "reg",
+   "d": "Règlement (UE) 2017/745 relatif aux dispositifs médicaux, applicable depuis le 26 mai 2021. Il a remplacé les directives 93/42/CEE (DM) et 90/385/CEE (DM implantables actifs).",
+   "s": [
+    "reglement 2017/745",
+    "rdm"
+   ]
+  },
+  {
+   "a": [
+    "CEE"
+   ],
+   "l": "Communauté économique européenne",
+   "c": "reg",
+   "d": "Sigle des anciennes directives 93/42/CEE et 90/385/CEE, remplacées par le MDR.",
+   "tip": false
+  },
+  {
+   "a": [
+    "CE"
+   ],
+   "l": "marquage CE",
+   "c": "reg",
+   "d": "Marquage de conformité apposé par le fabricant sur un DM, après évaluation de la conformité. Au-delà de la classe I, cette évaluation fait intervenir un organisme notifié dont le numéro à quatre chiffres suit le marquage. Il autorise la mise sur le marché dans l’Union européenne.",
+   "tip": false,
+   "re": "(?<![\\w-])CE(?![\\w-])"
+  },
+  {
+   "a": [
+    "Organisme notifié"
+   ],
+   "l": "organisme notifié",
+   "c": "reg",
+   "d": "Organisme désigné par un État membre pour évaluer la conformité des DM avant le marquage CE (audit du système qualité, examen de la documentation technique).",
+   "tip": false,
+   "s": [
+    "nb"
+   ]
+  },
+  {
+   "a": [
+    "Classe I",
+    "IIa",
+    "IIb",
+    "III"
+   ],
+   "l": "classes de risque des DM",
+   "c": "reg",
+   "d": "Quatre classes de risque croissant (I, IIa, IIb, III) définies par les 22 règles de l’annexe VIII du MDR. La classe détermine la procédure d’évaluation de la conformité et le niveau d’exigence clinique.",
+   "tip": false,
+   "s": [
+    "classe de risque",
+    "regle de classification"
+   ],
+   "re": "[Cc]lasses? (?:I|IIa|IIb|III)\\b"
+  },
+  {
+   "a": [
+    "GSPR"
+   ],
+   "l": "General Safety and Performance Requirements",
+   "c": "reg",
+   "d": "Exigences générales en matière de sécurité et de performances, listées à l’annexe I du MDR. Le fabricant démontre pour chacune comment il y répond."
+  },
+  {
+   "a": [
+    "IUD",
+    "UDI"
+   ],
+   "l": "identifiant unique des dispositifs (Unique Device Identification)",
+   "c": "reg",
+   "d": "Code qui identifie un dispositif : une partie fixe pour le modèle (UDI-DI) et une partie variable pour le lot ou le numéro de série (UDI-PI). Il sert à la traçabilité et au rappel de lots ; le MDR le rend obligatoire."
+  },
+  {
+   "a": [
+    "SSCP"
+   ],
+   "l": "résumé des caractéristiques de sécurité et des performances cliniques",
+   "c": "reg",
+   "d": "Document public exigé pour les DM implantables et de classe III (article 32 du MDR), validé par l’organisme notifié et destiné à être mis à disposition via EUDAMED."
+  },
+  {
+   "a": [
+    "PMS"
+   ],
+   "l": "surveillance après commercialisation (Post-Market Surveillance)",
+   "c": "reg",
+   "d": "Collecte et analyse systématiques des données sur un DM une fois commercialisé, selon un plan que le fabricant tient à jour (articles 83 à 86 du MDR)."
+  },
+  {
+   "a": [
+    "PMCF"
+   ],
+   "l": "suivi clinique après commercialisation (Post-Market Clinical Follow-up)",
+   "c": "reg",
+   "d": "Collecte proactive de données cliniques sur un DM déjà marqué CE, pour confirmer sa sécurité et ses performances sur la durée (annexe XIV, partie B du MDR)."
+  },
+  {
+   "a": [
+    "PSUR"
+   ],
+   "l": "rapport périodique actualisé de sécurité (Periodic Safety Update Report)",
+   "c": "reg",
+   "d": "Synthèse de la surveillance après commercialisation (article 86 du MDR) : mise à jour au moins chaque année pour les classes IIb et III, tous les deux ans pour la classe IIa."
+  },
+  {
+   "a": [
+    "SMQ"
+   ],
+   "l": "système de management de la qualité",
+   "c": "reg",
+   "d": "Organisation que le fabricant doit mettre en place et maintenir pour maîtriser la conception, la fabrication et la surveillance de ses DM. La norme de référence est l’ISO 13485."
+  },
+  {
+   "a": [
+    "EUDAMED"
+   ],
+   "l": "base de données européenne des dispositifs médicaux",
+   "c": "reg",
+   "d": "Base de données de l’Union européenne prévue par le MDR : enregistrement des opérateurs et des dispositifs, certificats, investigations cliniques, vigilance. Elle est mise en service progressivement, module par module."
+  },
+  {
+   "a": [
+    "MDCG"
+   ],
+   "l": "Medical Device Coordination Group",
+   "c": "reg",
+   "d": "Groupe de coordination des États membres, qui publie des documents d’orientation (non contraignants) sur l’application du MDR."
+  },
+  {
+   "a": [
+    "Matériovigilance"
+   ],
+   "l": "matériovigilance",
+   "c": "reg",
+   "d": "Surveillance des incidents et des risques d’incident liés à l’utilisation des DM après leur mise sur le marché. Les incidents graves sont signalés à l’ANSM ; les professionnels de santé ont une obligation de signalement.",
+   "tip": false,
+   "s": [
+    "vigilance"
+   ]
+  },
+  {
+   "a": [
+    "CSP"
+   ],
+   "l": "code de la santé publique",
+   "c": "reg",
+   "d": "Code français qui regroupe les textes sur la santé, dont les dispositions sur les DM (articles L. 5211-1 et suivants)."
+  },
+  {
+   "a": [
+    "CSS"
+   ],
+   "l": "code de la sécurité sociale",
+   "c": "eval",
+   "d": "Code français dont l’article L. 165-1 fonde l’inscription des produits et prestations remboursables."
+  },
+  {
+   "a": [
+    "ANSM"
+   ],
+   "l": "Agence nationale de sécurité du médicament et des produits de santé",
+   "c": "hop",
+   "d": "Autorité française qui surveille la sécurité des produits de santé, DM compris : réception des signalements de vigilance, alertes, décisions de police sanitaire."
+  },
+  {
+   "a": [
+    "FDA"
+   ],
+   "l": "Food and Drug Administration",
+   "c": "reg",
+   "d": "Agence américaine qui autorise la mise sur le marché des DM aux États-Unis, selon des voies différentes de l’Union européenne."
+  },
+  {
+   "a": [
+    "PMA"
+   ],
+   "l": "Premarket Approval",
+   "c": "reg",
+   "d": "Voie d’autorisation américaine la plus exigeante, réservée aux DM de classe III de la FDA, sur la base de données cliniques."
+  },
+  {
+   "a": [
+    "MAUDE"
+   ],
+   "l": "Manufacturer and User Facility Device Experience",
+   "c": "reg",
+   "d": "Base de la FDA qui rassemble les signalements d’événements indésirables liés aux DM aux États-Unis. Un signalement n’établit pas à lui seul un lien de cause à effet."
+  },
+  {
+   "a": [
+    "CFR"
+   ],
+   "l": "Code of Federal Regulations",
+   "c": "reg",
+   "d": "Recueil des règlements fédéraux américains. Les règles sur les DM sont au titre 21 (21 CFR)."
+  },
+  {
+   "a": [
+    "QMSR"
+   ],
+   "l": "Quality Management System Regulation",
+   "c": "reg",
+   "d": "Règlement de la FDA sur le système qualité des fabricants (21 CFR partie 820), aligné sur l’ISO 13485."
+  },
+  {
+   "a": [
+    "EMA"
+   ],
+   "l": "European Medicines Agency",
+   "c": "reg",
+   "d": "Agence européenne des médicaments, qui intervient aussi pour certains DM associés à un médicament."
+  },
+  {
+   "a": [
+    "AMM"
+   ],
+   "l": "autorisation de mise sur le marché",
+   "c": "reg",
+   "d": "Autorisation d’un médicament. Les DM n’ont pas d’AMM : ils sont marqués CE."
+  },
+  {
+   "a": [
+    "HAS"
+   ],
+   "l": "Haute Autorité de santé",
+   "c": "eval",
+   "d": "Autorité indépendante qui évalue les produits de santé en vue de leur remboursement et publie des recommandations de bonne pratique."
+  },
+  {
+   "a": [
+    "CNEDiMTS"
+   ],
+   "l": "Commission nationale d’évaluation des dispositifs médicaux et des technologies de santé",
+   "c": "eval",
+   "d": "Commission de la HAS qui évalue le service attendu et l’amélioration du service attendu des DM en vue de leur inscription au remboursement."
+  },
+  {
+   "a": [
+    "CEPS"
+   ],
+   "l": "Comité économique des produits de santé",
+   "c": "eval",
+   "d": "Comité qui fixe, avec les fabricants, les tarifs et les prix des produits de santé remboursables, dont les DM de la LPPR."
+  },
+  {
+   "a": [
+    "LPPR",
+    "LPP"
+   ],
+   "l": "liste des produits et prestations remboursables",
+   "c": "eval",
+   "d": "Liste établie en application de l’article L. 165-1 du code de la sécurité sociale. Un DM qui y est inscrit est remboursé par l’assurance maladie ; l’inscription peut se faire sous nom de marque, sous ligne générique ou par description générique."
+  },
+  {
+   "a": [
+    "SA"
+   ],
+   "l": "service attendu",
+   "c": "eval",
+   "d": "Critère de la CNEDiMTS pour inscrire un DM sur la LPPR : suffisant ou insuffisant. Un SA insuffisant ferme la porte au remboursement.",
+   "tip": false
+  },
+  {
+   "a": [
+    "ASA"
+   ],
+   "l": "amélioration du service attendu",
+   "c": "eval",
+   "d": "Niveau de progrès d’un DM par rapport aux comparateurs, noté de I (majeure) à V (absence d’amélioration). Il pèse sur le prix négocié."
+  },
+  {
+   "a": [
+    "ASR"
+   ],
+   "l": "amélioration du service rendu",
+   "c": "eval",
+   "d": "Équivalent de l’ASA lors du renouvellement d’inscription d’un produit déjà sur la LPPR, noté de I à V."
+  },
+  {
+   "a": [
+    "GHS"
+   ],
+   "l": "groupe homogène de séjours",
+   "c": "eval",
+   "d": "Classe de séjours hospitaliers de même profil médico-économique, à laquelle correspond un tarif. Un DM financé dans le GHS n’est pas facturé à part."
+  },
+  {
+   "a": [
+    "CCAM"
+   ],
+   "l": "classification commune des actes médicaux",
+   "c": "eval",
+   "d": "Nomenclature des actes techniques médicaux, qui sert à leur codage et à leur tarification."
+  },
+  {
+   "a": [
+    "LATM"
+   ],
+   "l": "liste des activités de télésurveillance médicale",
+   "c": "eval",
+   "d": "Liste qui permet le remboursement des activités de télésurveillance médicale, avec les DM numériques correspondants."
+  },
+  {
+   "a": [
+    "PECAN"
+   ],
+   "l": "prise en charge anticipée numérique",
+   "c": "eval",
+   "d": "Dispositif d’accès précoce au remboursement pour certains DM numériques thérapeutiques ou de télésurveillance, avant l’inscription définitive."
+  },
+  {
+   "a": [
+    "PECT"
+   ],
+   "l": "prise en charge transitoire",
+   "c": "eval",
+   "d": "Remboursement temporaire d’un produit éligible à la LPPR pendant l’instruction de son dossier d’inscription."
+  },
+  {
+   "a": [
+    "PUI"
+   ],
+   "l": "pharmacie à usage intérieur",
+   "c": "hop",
+   "d": "Service pharmaceutique d’un établissement de santé. Il approvisionne, détient et dispense les médicaments et les DM stériles, et organise la traçabilité des DMI."
+  },
+  {
+   "a": [
+    "COMEDIMS"
+   ],
+   "l": "commission du médicament et des dispositifs médicaux stériles",
+   "c": "hop",
+   "d": "Commission de l’établissement qui propose la politique de référencement des médicaments et des DM stériles."
+  },
+  {
+   "a": [
+    "OMEDIT"
+   ],
+   "l": "observatoire du médicament, des dispositifs médicaux et de l’innovation thérapeutique",
+   "c": "hop",
+   "d": "Structure régionale, placée auprès de l’ARS, qui accompagne le bon usage des produits de santé dans les établissements."
+  },
+  {
+   "a": [
+    "ARS"
+   ],
+   "l": "agence régionale de santé",
+   "c": "hop",
+   "d": "Autorité régionale chargée de la politique de santé et de l’organisation des soins."
+  },
+  {
+   "a": [
+    "CAQES"
+   ],
+   "l": "contrat d’amélioration de la qualité et de l’efficience des soins",
+   "c": "hop",
+   "d": "Contrat conclu entre l’établissement, l’ARS et l’assurance maladie, qui encadre notamment le bon usage des produits de santé."
+  },
+  {
+   "a": [
+    "CHU"
+   ],
+   "l": "centre hospitalier universitaire",
+   "c": "hop",
+   "d": "Établissement de santé qui associe soins, enseignement et recherche."
+  },
+  {
+   "a": [
+    "RCP"
+   ],
+   "l": "réunion de concertation pluridisciplinaire",
+   "c": "hop",
+   "d": "Réunion où plusieurs spécialistes décident ensemble de la prise en charge d’un patient."
+  },
+  {
+   "a": [
+    "SF2H"
+   ],
+   "l": "Société française d’hygiène hospitalière",
+   "c": "hop",
+   "d": "Société savante qui publie des recommandations sur l’hygiène et le traitement des DM réutilisables."
+  },
+  {
+   "a": [
+    "SFAR"
+   ],
+   "l": "Société française d’anesthésie et de réanimation",
+   "c": "hop",
+   "d": "Société savante qui publie des recommandations d’anesthésie-réanimation."
+  },
+  {
+   "a": [
+    "SFO"
+   ],
+   "l": "Société française d’ophtalmologie",
+   "c": "hop",
+   "d": "Société savante d’ophtalmologie."
+  },
+  {
+   "a": [
+    "ESC"
+   ],
+   "l": "European Society of Cardiology",
+   "c": "hop",
+   "d": "Société savante européenne de cardiologie, dont les recommandations guident les indications des DM cardiaques."
+  },
+  {
+   "a": [
+    "ACC"
+   ],
+   "l": "American College of Cardiology",
+   "c": "hop",
+   "d": "Société savante américaine de cardiologie."
+  },
+  {
+   "a": [
+    "ESGE"
+   ],
+   "l": "European Society of Gastrointestinal Endoscopy",
+   "c": "hop",
+   "d": "Société savante européenne d’endoscopie digestive."
+  },
+  {
+   "a": [
+    "AAO"
+   ],
+   "l": "American Academy of Ophthalmology",
+   "c": "hop",
+   "d": "Société savante américaine d’ophtalmologie."
+  },
+  {
+   "a": [
+    "AVC"
+   ],
+   "l": "accident vasculaire cérébral",
+   "c": "clin",
+   "d": "Obstruction ou rupture d’un vaisseau du cerveau, avec déficit neurologique."
+  },
+  {
+   "a": [
+    "ECG"
+   ],
+   "l": "électrocardiogramme",
+   "c": "clin",
+   "d": "Enregistrement de l’activité électrique du cœur."
+  },
+  {
+   "a": [
+    "IRM"
+   ],
+   "l": "imagerie par résonance magnétique",
+   "c": "clin",
+   "d": "Imagerie qui utilise un champ magnétique intense. Un implant doit être compatible avec l’IRM (conditionnelle ou non) selon ses matériaux et sa notice."
+  },
+  {
+   "a": [
+    "DAI"
+   ],
+   "l": "défibrillateur automatique implantable",
+   "c": "clin",
+   "d": "Boîtier implanté qui détecte les arythmies ventriculaires graves et les traite par stimulation ou choc électrique (ICD en anglais)."
+  },
+  {
+   "a": [
+    "CRT"
+   ],
+   "l": "thérapie de resynchronisation cardiaque",
+   "c": "clin",
+   "d": "Stimulation des deux ventricules (stimulateur « triple chambre ») pour resynchroniser leur contraction dans l’insuffisance cardiaque."
+  },
+  {
+   "a": [
+    "TAVI"
+   ],
+   "l": "pose de valve aortique par cathéter (Transcatheter Aortic Valve Implantation)",
+   "c": "clin",
+   "d": "Remplacement de la valve aortique par une bioprothèse montée sur cathéter, sans chirurgie à cœur ouvert."
+  },
+  {
+   "a": [
+    "TV"
+   ],
+   "l": "tachycardie ventriculaire",
+   "c": "clin",
+   "d": "Rythme ventriculaire trop rapide, qui peut dégénérer en fibrillation ventriculaire."
+  },
+  {
+   "a": [
+    "FV"
+   ],
+   "l": "fibrillation ventriculaire",
+   "c": "clin",
+   "d": "Activité électrique ventriculaire désorganisée, qui ne produit plus d’éjection : arrêt cardiaque s’il n’est pas choqué."
+  },
+  {
+   "a": [
+    "FA"
+   ],
+   "l": "fibrillation atriale",
+   "c": "clin",
+   "d": "Arythmie atriale la plus fréquente, traitée notamment par ablation."
+  },
+  {
+   "a": [
+    "ECMO"
+   ],
+   "l": "oxygénation par membrane extracorporelle (ExtraCorporeal Membrane Oxygenation)",
+   "c": "clin",
+   "d": "Assistance qui oxygène le sang hors du corps et peut soutenir le cœur ou les poumons."
+  },
+  {
+   "a": [
+    "VNI"
+   ],
+   "l": "ventilation non invasive",
+   "c": "clin",
+   "d": "Assistance ventilatoire délivrée par un masque ou une interface, sans intubation."
+  },
+  {
+   "a": [
+    "JJ"
+   ],
+   "l": "sonde double J",
+   "c": "clin",
+   "d": "Endoprothèse urétérale dont les deux extrémités s’enroulent en J, l’une dans le rein et l’autre dans la vessie.",
+   "s": [
+    "double j",
+    "endoprothese ureterale"
+   ]
+  },
+  {
+   "a": [
+    "RF"
+   ],
+   "l": "radiofréquence",
+   "c": "mat",
+   "d": "Courant alternatif à haute fréquence, utilisé pour chauffer ou ablater un tissu."
+  },
+  {
+   "a": [
+    "PEEK"
+   ],
+   "l": "polyétheréthercétone",
+   "c": "mat",
+   "d": "Polymère thermoplastique rigide et radiotransparent, utilisé pour des implants orthopédiques et rachidiens."
+  },
+  {
+   "a": [
+    "PTFE"
+   ],
+   "l": "polytétrafluoroéthylène",
+   "c": "mat",
+   "d": "Polymère fluoré très peu adhérent, utilisé pour des prothèses vasculaires et des revêtements."
+  },
+  {
+   "a": [
+    "PET"
+   ],
+   "l": "polyéthylène téréphtalate",
+   "c": "mat",
+   "d": "Polyester utilisé pour des prothèses vasculaires tissées ou tricotées (Dacron) et pour des sutures."
+  },
+  {
+   "a": [
+    "PVC"
+   ],
+   "l": "polychlorure de vinyle",
+   "c": "mat",
+   "d": "Polymère souple une fois plastifié, très employé pour les tubulures et les poches."
+  },
+  {
+   "a": [
+    "PMMA"
+   ],
+   "l": "polyméthacrylate de méthyle",
+   "c": "mat",
+   "d": "Polymère rigide et transparent : ciment osseux acrylique, lentilles intraoculaires."
+  },
+  {
+   "a": [
+    "PEG"
+   ],
+   "l": "polyéthylène glycol",
+   "c": "mat",
+   "d": "Polymère hydrophile utilisé comme revêtement, hydrogel ou colle."
+  },
+  {
+   "a": [
+    "DEHP"
+   ],
+   "l": "phtalate de di(2-éthylhexyle)",
+   "c": "mat",
+   "d": "Plastifiant du PVC, classé reprotoxique : il justifie l’étiquetage et les alternatives sans phtalates pour certaines populations."
+  },
+  {
+   "a": [
+    "BSS"
+   ],
+   "l": "solution saline équilibrée (Balanced Salt Solution)",
+   "c": "mat",
+   "d": "Solution d’irrigation de la chirurgie oculaire, de composition proche de l’humeur aqueuse."
+  },
+  {
+   "a": [
+    "CH",
+    "Fr"
+   ],
+   "l": "charrière (French)",
+   "c": "mat",
+   "d": "Unité de diamètre externe des sondes et cathéters : 1 Ch = 1 Fr = 1/3 mm.",
+   "tip": false,
+   "s": [
+    "charriere",
+    "french"
+   ],
+   "re": "(?<![\\w-])(?:CH|Fr)\\s?\\d"
+  },
+  {
+   "a": [
+    "PE"
+   ],
+   "l": "polyéthylène",
+   "c": "mat",
+   "d": "Polymère utilisé notamment pour les surfaces de frottement des prothèses articulaires.",
+   "tip": false
+  },
+  {
+   "a": [
+    "IC"
+   ],
+   "l": "intervalle de confiance",
+   "c": "stat",
+   "d": "Plage de valeurs qui contient la vraie valeur avec une probabilité donnée (IC 95 % : 95 %). Plus il est large, moins l’estimation est précise."
+  },
+  {
+   "a": [
+    "RR"
+   ],
+   "l": "risque relatif",
+   "c": "stat",
+   "d": "Rapport entre le risque d’un événement dans un groupe et dans l’autre. Un RR de 1 signifie l’absence de différence."
+  }
+ ]
+}

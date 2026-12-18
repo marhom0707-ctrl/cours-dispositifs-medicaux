@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Contrôle du site construit (dist/). N'affiche que les problèmes.
 1) liens internes : le fichier cible existe et l'ancre est bien dans la page cible ;
-2) navigateur (playwright) : erreurs JS, débordement horizontal sur téléphone, recherche.
+2) poids : budgets par page et par fichier de l'index de recherche ;
+3) glossaire : chaque infobulle renvoie à une entrée existante ;
+4) navigateur (playwright) : erreurs JS, débordement horizontal sur téléphone, recherche (synonymes, fautes de frappe, filtre
+   par domaine), infobulles, badge « à revérifier » (date simulée), thème sombre.
 Usage : python3 check_site.py [dist]"""
 import os, re, sys
 from bs4 import BeautifulSoup
@@ -22,12 +25,40 @@ for f, h in pages.items():
             problems.append(f"{f} -> {href} : ancre absente")
 print(f"{len(pages)} pages, {sum(len(v) for v in ids.values())} ancres")
 
+# poids (octets non compressés ; GitHub Pages sert le tout compressé en gzip, environ 5 à 8 fois plus léger)
+BUDGET_PAGE, BUDGET_BIG, BIG = 300_000, 1_100_000, {"planches.html"}
+for f in pages:
+    n = os.path.getsize(os.path.join(D, f))
+    if n > (BUDGET_BIG if f in BIG else BUDGET_PAGE):
+        problems.append(f"poids : {f} fait {n // 1024} Ko (budget {(BUDGET_BIG if f in BIG else BUDGET_PAGE) // 1024} Ko)")
+A = os.path.join(D, "assets")
+for f in sorted(os.listdir(A)):
+    n = os.path.getsize(os.path.join(A, f))
+    lim = 200_000 if f == "search-core.js" else 700_000 if f.startswith("search-") else 120_000 if f.endswith((".css", ".js")) else None
+    if lim and n > lim:
+        problems.append(f"poids : assets/{f} fait {n // 1024} Ko (budget {lim // 1024} Ko)")
+
+# glossaire : les sigles annotés dans les cours existent dans le glossaire
+gl_ids = set(re.findall(r'<li class="gl-item" id="(g-[^"]+)"', pages.get("glossaire.html", "")))
+used = set()
+for h in pages.values():
+    used |= set(re.findall(r'<abbr class="gl"[^>]*data-g="([^"]+)"', h))
+for g in sorted(used):
+    if "g-" + g not in gl_ids:
+        problems.append(f"glossaire : l'infobulle « {g} » n'a pas d'entrée dans glossaire.html")
+gl_js = open(os.path.join(A, "glossaire.js"), encoding="utf-8").read()
+for g in sorted(used):
+    if f'"{g}":' not in gl_js:
+        problems.append(f"glossaire : « {g} » absent de assets/glossaire.js")
+print(f"{len(gl_ids)} entrées de glossaire, {len(used)} sigles annotés dans les cours")
+
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path=next((c for c in ("/opt/pw-browsers/chromium", "/usr/bin/chromium", "/usr/bin/google-chrome") if os.path.exists(c)), None), args=["--no-sandbox"])
+    b = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or next((c for c in ("/opt/pw-browsers/chromium",) if os.path.exists(c)), None), args=["--no-sandbox"])
     errs, over = [], {}
     pg = b.new_page(viewport={"width": 1200, "height": 900})
     pg.on("pageerror", lambda e: errs.append(str(e)))
+    pg.on("requestfailed", lambda r: errs.append(f"fichier introuvable : {r.url.rsplit('/', 1)[-1]}"))
     m = b.new_page(viewport={"width": 390, "height": 800})
     for f in sorted(pages):
         pg.goto("file://" + os.path.join(D, f)); pg.wait_for_timeout(60)
@@ -35,14 +66,52 @@ with sync_playwright() as p:
         w = m.evaluate("document.documentElement.scrollWidth")
         if w > 392: over[f] = w
     # recherche (palette #search : ouverture par « / », saisie dans #q, résultats dans #sr)
+    def ask(page, text, wait="#sr a"):
+        page.fill("#q", text)
+        page.wait_for_function("document.querySelector('#search').getAttribute('aria-busy') !== 'true'", timeout=8000)
+        page.wait_for_timeout(150)
+        return page.inner_text("#sr")
     pg.goto("file://" + os.path.join(D, "index.html")); pg.wait_for_timeout(200)
     pg.keyboard.press("/"); pg.wait_for_selector("#q", state="visible", timeout=3000)
-    pg.fill("#q", "tubulure"); pg.wait_for_selector("#sr a", timeout=5000)
-    n = pg.locator("#sr a").count()
-    if n == 0: problems.append("recherche : aucun résultat pour « tubulure »")
-    first = pg.locator("#sr a").first.get_attribute("href")
-    pg.locator("#sr a").first.click(); pg.wait_for_timeout(300)
+    t = ask(pg, "tubulure")
+    if pg.locator("#sr a").count() == 0: problems.append("recherche : aucun résultat pour « tubulure »")
+    t = ask(pg, "stérilisaton")
+    if "corrigée" not in t or pg.locator("#sr a").count() == 0: problems.append("recherche : faute de frappe « stérilisaton » non corrigée")
+    t = ask(pg, "reglement 2017/745")
+    if "Medical Device Regulation" not in t: problems.append("recherche : le synonyme « règlement 2017/745 » ne mène pas à l'entrée MDR du glossaire")
+    t = ask(pg, "dispositif medical implantable")
+    if "DMI" not in t: problems.append("recherche : la forme longue de « DMI » ne retrouve pas le glossaire")
+    t = ask(pg, "xqzvbn")
+    if "Aucun résultat" not in t: problems.append("recherche : requête absurde sans message « Aucun résultat »")
+    pg.fill("#q", "matériovigilance")
+    pg.click("#sf .chip[data-g=reg]")
+    t = ask(pg, "matériovigilance")
+    if pg.locator("#sr a.g-hop, #sr a.g-coeur").count(): problems.append("recherche : le filtre de domaine laisse passer d'autres domaines")
+    pg.click("#sf .chip[data-g=all]")
+    t = ask(pg, "tubulure")
+    first = pg.locator("#sr a[href$='.html'], #sr a[href*='.html#']").first.get_attribute("href")
+    pg.locator("#sr a[href*='.html']").first.click(); pg.wait_for_timeout(300)
     if not pg.url.split("/")[-1].startswith(first.split("#")[0]): problems.append(f"recherche : le clic mène à {pg.url}, attendu {first}")
+    # glossaire : filtre texte et ancre
+    pg.goto("file://" + os.path.join(D, "glossaire.html")); pg.wait_for_timeout(150)
+    total = pg.locator(".gl-item").count()
+    pg.fill("#glq", "charriere"); pg.wait_for_timeout(100)
+    vis = pg.locator(".gl-item:visible").count()
+    if not (0 < vis < total): problems.append(f"glossaire : le filtre « charriere » affiche {vis} entrées sur {total}")
+    # infobulle d'un sigle dans un cours
+    pg.goto("file://" + os.path.join(D, "sutures.html")); pg.wait_for_timeout(150)
+    ab = pg.locator("abbr.gl").first
+    ab.scroll_into_view_if_needed(); ab.hover(); pg.wait_for_selector(".gltip:visible", timeout=3000)
+    if "glossaire.html#g-" not in pg.locator(".gltip a").get_attribute("href"): problems.append("infobulle : lien vers le glossaire absent")
+    # fraîcheur : date simulée à +300 jours -> badge, bandeau, section de l'accueil
+    old = b.new_page(viewport={"width": 1200, "height": 900}); old.on("pageerror", lambda e: errs.append(str(e)))
+    old.add_init_script("(function(){var R=Date,off=300*864e5;Date=class extends R{constructor(...a){if(a.length)super(...a);else super(R.now()+off)}static now(){return R.now()+off}}})()")
+    old.goto("file://" + os.path.join(D, "sutures.html")); old.wait_for_timeout(200)
+    if not old.locator("#fresh").is_visible() or old.locator(".badge-stale").count() == 0: problems.append("fraîcheur : pas de bandeau « à revérifier » pour un cours ancien")
+    old.goto("file://" + os.path.join(D, "index.html")); old.wait_for_timeout(200)
+    if not old.locator("#stale").is_visible() or old.locator("#stale-list li").count() == 0: problems.append("fraîcheur : la section « À revérifier » de l'accueil reste vide")
+    pg.goto("file://" + os.path.join(D, "sutures.html")); pg.wait_for_timeout(150)
+    if pg.locator("#fresh").is_visible(): problems.append("fraîcheur : bandeau affiché sur un cours à jour")
     # thème sombre : bascule sans erreur
     pg.goto("file://" + os.path.join(D, "index.html")); pg.wait_for_timeout(100)
     t0 = pg.evaluate("document.documentElement.dataset.theme")
