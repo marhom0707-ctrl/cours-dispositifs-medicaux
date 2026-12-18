@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "L’unité du résultat désigne la méthode",
+ "columns": [
+  "Méthode",
+  "Résultat mesuré",
+  "Quand l’utiliser"
+ ],
+ "first_w": 190,
+ "rows": [
+  [
+   "Minimisation des coûts (CMA)",
+   "Supposé identique",
+   "Seuls les coûts diffèrent"
+  ],
+  [
+   "Coût-efficacité (CEA)",
+   "Unité physique : années de vie, succès",
+   "Efficacités différentes, même unité"
+  ],
+  [
+   "Coût-utilité (CUA)",
+   "QALY : durée et qualité de vie",
+   "La qualité de vie compte"
+  ],
+  [
+   "Coût-bénéfice (CBA)",
+   "Unités monétaires",
+   "Très peu utilisée en santé"
+  ]
+ ],
+ "accent": [
+  2,
+  1
+ ],
+ "note": "D’après le support « Méthodes d’évaluation » et le guide HAS 2020."
+}

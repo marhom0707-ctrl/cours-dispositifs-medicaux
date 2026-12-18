@@ -1,0 +1,37 @@
+{
+ "type": "cards",
+ "title": "La lettre après G ou P donne la forme du bout",
+ "subtitle": "Exemple : RF*GA18263M",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "RF",
+   "text": "Radifocus"
+  },
+  {
+   "title": "G",
+   "text": "Standard (P = raide, Stiff)"
+  },
+  {
+   "title": "A",
+   "text": "Angulé (S = droit, R = J 1,5 mm)",
+   "accent": true
+  },
+  {
+   "title": "18",
+   "text": "Diamètre 0,018 pouce (35 = 0,035)"
+  },
+  {
+   "title": "26",
+   "text": "Longueur 260 cm (15 = 150 cm)"
+  },
+  {
+   "title": "3",
+   "text": "Bout flexible de 3 cm"
+  }
+ ],
+ "note": [
+  "Décodage déduit des tableaux de références Terumo, pas d’une légende officielle.",
+  "Toujours confirmer sur l’étiquette de la boîte."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "type": "table",
+ "title": "Le silicone est mieux toléré, le polyuréthane plus rigide",
+ "columns": ["", "Silicone", "Polyuréthane"],
+ "rows": [
+  ["Symptômes", "Moins de douleur corporelle", "Plus de douleur corporelle"],
+  ["Rigidité", "Souple", "Plus rigide"],
+  ["Risque cité", "n.d.", "Fracture le long des trous"],
+  ["Niveau de preuve", "Faible", "Faible"]
+ ],
+ "first_w": 180,
+ "accent": [0, 1],
+ "note": "Sources : Eur Urol Open Sci 2022, BMC Urology 2020, J Clin Med 2022 (lues par extraits)."
+}

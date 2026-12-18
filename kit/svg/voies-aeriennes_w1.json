@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Seul un ballonnet dans la trachée protège vraiment",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Canule oropharyngée",
+   "text": "Libère le passage. Aucune protection."
+  },
+  {
+   "title": "Masque laryngé",
+   "text": "Au-dessus du larynx. Protection partielle."
+  },
+  {
+   "title": "Sonde d’intubation",
+   "text": "Dans la trachée, ballonnet gonflé. Protection.",
+   "accent": true
+  },
+  {
+   "title": "Canule de trachéotomie",
+   "text": "Voie cervicale, pour la durée. Protège si ballonnet."
+  }
+ ],
+ "note": "Du moins invasif au plus invasif."
+}

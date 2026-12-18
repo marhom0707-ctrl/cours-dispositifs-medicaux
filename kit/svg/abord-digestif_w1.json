@@ -1,0 +1,22 @@
+{
+ "type": "ladder",
+ "title": "La durée et le risque d’inhalation choisissent la voie",
+ "steps": [
+  {
+   "q": "Tube digestif utilisable ?",
+   "out": "Voie parentérale",
+   "out_sub": "voir abord parentéral",
+   "side_label": "non"
+  },
+  {
+   "q": "Moins de 4 à 6 semaines ?",
+   "out": "Sonde nasale",
+   "out_sub": "jéjunale si risque d’inhalation",
+   "side_label": "oui"
+  }
+ ],
+ "final": {
+  "title": "Plus longtemps",
+  "text": "Gastrostomie, ou jéjunostomie si l’estomac est inutilisable"
+ }
+}

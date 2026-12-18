@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 500" role="img" aria-label="Le stimulateur sans sonde supprime loge et sonde, mais reste réservé à des indications précises" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le stimulateur sans sonde supprime loge et sonde, mais reste réservé à des indications précises</text>
+<rect x="24" y="54" width="132" height="36" fill="none" stroke="var(--cds-chart-grid)" stroke-width="1"/>
+<rect x="156" y="54" width="268" height="36" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<rect x="424" y="54" width="312" height="36" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="168" y="77" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Stimulateur classique</text>
+<text x="436" y="77" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Stimulateur sans sonde</text>
+<g stroke="var(--cds-chart-grid)" stroke-width="1" fill="none">
+<rect x="24" y="90" width="712" height="52"/><rect x="24" y="142" width="712" height="52"/><rect x="24" y="194" width="712" height="52"/><rect x="24" y="246" width="712" height="52"/><rect x="24" y="298" width="712" height="52"/><rect x="24" y="350" width="712" height="52"/><rect x="24" y="402" width="712" height="52"/>
+<line x1="156" y1="90" x2="156" y2="454"/><line x1="424" y1="90" x2="424" y2="454"/>
+</g>
+
+<text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="120">Implantation</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="172">Cavités</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="224">Indication</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="276">Atout</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="328">Limite</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="380">Coût (cours)</text><text font-size="13" font-weight="600" fill="var(--cds-text-primary)" x="34" y="432">Après le décès</text>
+
+
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="112">Boîtier sous la peau ou le muscle,</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="130">1 à 3 sondes dans le cœur</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="164">Simple, double ou triple chambre</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="182">(VVI, DDD, biventriculaire)</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="216">Large : bloc AV, dysfonction</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="234">sinusale, syncope…</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="268">Recul, nombreux modèles</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="286">(5 marques)</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="320">Infection de loge, problèmes</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="338">de sonde (fracture)</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="380">≈ 2 000 euros</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="424">Boîtier à retirer avant</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="168" y="442">inhumation ou crémation</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="112">Capsule posée dans le ventricule droit,</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="130">par voie transcathéter</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="164">Simple (VVIR) ; double par capteur</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="182">auriculaire (Micra AV) ou 2 capsules</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="216">Sonde contre-indiquée ou à haut risque</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="234">(pas d’accès veineux, infection, dialyse)</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="268">Ni loge ni sonde, donc ni infection</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="286">de loge ni fracture de sonde</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="320">Retrait difficile, peu de données au</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="338">long cours, pas d’essai randomisé</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="380">≈ 7 000 euros</text>
+<text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="424">Crémation possible sans retrait</text><text font-size="12" font-weight="400" fill="var(--cds-text-primary)" x="436" y="442">(cours)</text>
+
+<text x="24" y="478" font-size="11.5" font-weight="400" fill="var(--cds-text-secondary)">Sources : diapositives du cours ; HAS (avis Micra AV, Aveir, 2024-2025) ; ESC 2021. Coûts : année non précisée dans le cours.</text>
+</svg>

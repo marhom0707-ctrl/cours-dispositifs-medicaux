@@ -1,0 +1,11 @@
+{
+ "type": "cards",
+ "title": "Un calibre fin ménage l’œil, une bonne préparation protège de l’infection",
+ "cols": 3,
+ "cards": [
+  {"title": "Aiguille", "text": "30 G ou plus fin : moins d’inconfort. 27 G pour les suspensions."},
+  {"title": "Seringue", "text": "Petit volume, 0,05 mL injectés. Gouttelettes de silicone à surveiller."},
+  {"title": "Antisepsie", "text": "Povidone iodée : risque d’endophtalmie d’environ 0,05 %.", "accent": true}
+ ],
+ "note": "Sources : AAO 2013, Ophthalmol Ther 2023, SFO 2023 (extraits)."
+}

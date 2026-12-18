@@ -1,0 +1,42 @@
+{
+ "type": "table",
+ "title": "Le Venturi donne la FiO2 la plus précise à bas niveau",
+ "columns": [
+  "Interface",
+  "FiO2",
+  "Quand"
+ ],
+ "first_w": 220,
+ "rows": [
+  [
+   "Lunettes",
+   "Faible et variable",
+   "Besoin inférieur à 6 L/min"
+  ],
+  [
+   "Masque simple",
+   "30 à 50 %",
+   "Besoin standard, réveil"
+  ],
+  [
+   "Masque Venturi",
+   "24 à 60 %, selon la buse",
+   "Risque d’hypercapnie"
+  ],
+  [
+   "Masque à réservoir",
+   "50 à 80 % et plus",
+   "Urgence"
+  ],
+  [
+   "Haut débit nasal",
+   "21 à 100 %",
+   "Hypoxémie persistante"
+  ]
+ ],
+ "accent": [
+  2,
+  1
+ ],
+ "note": "FiO2 des masques : support de cours ; haut débit : connaissance générale."
+}

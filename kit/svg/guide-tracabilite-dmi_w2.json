@@ -1,0 +1,35 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "Six relais, de la réception à la PUI à l’information du patient",
+ "subtitle": "Circuit hospitalier d’un DMI, d’après le guide (p. 14 et 15)",
+ "cards": [
+  {
+   "title": "1. Réception",
+   "text": "PUI : IUD, référence, fabricant, date, quantité (saisie automatique si IUD)"
+  },
+  {
+   "title": "2. Délivrance",
+   "text": "PUI : date, quantité, service utilisateur"
+  },
+  {
+   "title": "3. Réception en service",
+   "text": "Validation informatique du DMI reçu ; non conforme : retour à la PUI"
+  },
+  {
+   "title": "4. Utilisation",
+   "text": "Poseur (RPPS), patient, date, indication ; en cas de non-pose, la cause"
+  },
+  {
+   "title": "5. Contrôle",
+   "text": "Le dossier médical et la carte d’implant doivent concorder",
+   "accent": true
+  },
+  {
+   "title": "6. Transmission",
+   "text": "Carte d’implant, document de traçabilité et lettre de liaison remis au patient"
+  }
+ ],
+ "note": "Le DMI peut être en stock à la PUI ou hors stock (achat, dépôt) ; l’explantation est enregistrée de la même façon."
+}

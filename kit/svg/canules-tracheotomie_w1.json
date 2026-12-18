@@ -1,0 +1,12 @@
+{
+ "type": "cards",
+ "title": "La valve de phonation ne se pose jamais ballonnet gonflé",
+ "cols": 2,
+ "cards": [
+  {"title": "Canule", "text": "PVC, armée, silicone. Choisie selon l’anatomie et la durée."},
+  {"title": "Chemise interne", "text": "Retirable pour le nettoyage, sans changer la canule."},
+  {"title": "Valve de phonation", "text": "Clapet : l’air sort par le larynx. Ballonnet dégonflé obligatoire.", "accent": true},
+  {"title": "Pince de Laborde", "text": "Dilatateur à trois branches pour réinsérer une canule."}
+ ],
+ "note": "Sources : SPLF, ANZCA, HAS 2024, catalogue MSF (extraits)."
+}

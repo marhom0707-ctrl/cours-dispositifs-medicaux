@@ -1,0 +1,12 @@
+{
+ "type": "cards",
+ "title": "Trois DM construisent le rail d’accès urétéral",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {"title": "Guide en nitinol", "text": "Franchit l’uretère. Fil souple à pointe atraumatique."},
+  {"title": "Gaine d’accès", "text": "Garde l’uretère ouvert pour plusieurs passages d’urétéroscope.", "accent": true},
+  {"title": "Adaptateur Tuohy-Borst", "text": "Valve à vis : limite les fuites autour du guide ou de la sonde."}
+ ],
+ "note": "Schéma de principe. Diamètres et références n.d. hors tailles citées dans le texte."
+}

@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "En aigu, commencer par le masque naso-buccal",
+ "columns": [
+  "Interface",
+  "Couvre",
+  "Fuites et espace mort"
+ ],
+ "first_w": 180,
+ "rows": [
+  [
+   "Nasale",
+   "Le nez",
+   "Fuites si bouche ouverte"
+  ],
+  [
+   "Naso-buccale",
+   "Nez et bouche",
+   "Compromis habituel"
+  ],
+  [
+   "Faciale totale",
+   "Tout le visage",
+   "Espace mort plus grand"
+  ],
+  [
+   "Casque",
+   "Toute la tête",
+   "Espace mort le plus grand"
+  ]
+ ],
+ "accent": [
+  1,
+  0
+ ],
+ "note": "Plus l’interface couvre, plus l’espace mort augmente."
+}

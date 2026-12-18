@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Trois façons de retirer une sonde JJ : extracteur, fil ou aimant",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Extracteur",
+   "text": "Instrument qui saisit la sonde, en général sous cystoscope. Détails du produit : n.d."
+  },
+  {
+   "title": "Sonde à fil",
+   "text": "Un fil sort par l’urètre. Mobilisation 3,0 %, oubli 1,8 %."
+  },
+  {
+   "title": "Sonde magnétique",
+   "text": "Retrait rapide et moins douloureux (méta-analyse).",
+   "accent": true
+  }
+ ],
+ "note": "Sources : PMC10693504 et PMC10172693, lues par extraits."
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Plus on monte, moins le résultat est exposé aux biais" font-family="inherit">
+<text x="24" y="28" font-size="15" font-weight="700" fill="var(--cds-text-primary)">Plus on monte, moins le résultat est exposé aux biais</text>
+<path d="M205.0 48 H395.0 L426.0 94 H174.0 Z" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="300" y="76" font-size="13" text-anchor="middle" fill="var(--cds-text-primary)">Méta-analyses, revues</text>
+<text x="560" y="76" font-size="11.5" fill="var(--cds-text-secondary)">synthèse</text>
+<path d="M174.0 98 H426.0 L457.0 144 H143.0 Z" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="300" y="126" font-size="13" text-anchor="middle" fill="var(--cds-text-primary)">Essais randomisés</text>
+<text x="560" y="126" font-size="11.5" fill="var(--cds-text-secondary)">grade A ou B selon la puissance</text>
+<path d="M143.0 148 H457.0 L488.0 194 H112.0 Z" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="300" y="176" font-size="13" text-anchor="middle" fill="var(--cds-text-primary)">Cohortes, non randomisés</text>
+<text x="560" y="176" font-size="11.5" fill="var(--cds-text-secondary)">grade B</text>
+<path d="M112.0 198 H488.0 L519.0 244 H81.0 Z" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="300" y="226" font-size="13" text-anchor="middle" fill="var(--cds-text-primary)">Cas-témoins</text>
+<text x="560" y="226" font-size="11.5" fill="var(--cds-text-secondary)">grade C</text>
+<path d="M81.0 248 H519.0 L550.0 294 H50.0 Z" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="300" y="276" font-size="13" text-anchor="middle" fill="var(--cds-text-primary)">Séries de cas, avis d’experts</text>
+<text x="560" y="276" font-size="11.5" fill="var(--cds-text-secondary)">grade C ou accord d’experts</text>
+<text x="24" y="318" font-size="11.5" fill="var(--cds-text-secondary)">Schéma de synthèse ; grades d’après la grille HAS.</text>
+</svg>

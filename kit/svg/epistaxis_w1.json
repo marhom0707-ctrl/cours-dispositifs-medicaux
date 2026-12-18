@@ -1,0 +1,10 @@
+{
+ "type": "cards",
+ "title": "Le double ballonnet bouche en avant et en arrière",
+ "cols": 2,
+ "cards": [
+  {"title": "Sonde à un ballonnet (PVC)", "text": "Un seul ballonnet. Volume de gonflage : n.d. selon le produit."},
+  {"title": "Sonde à double ballonnet (silicone)", "text": "Ballonnet antérieur et postérieur. Plus facile et moins douloureux que la mèche.", "accent": true}
+ ],
+ "note": "Sources : SFORL 2015 (résumé), Manuel MSD (extraits). Schéma de principe."
+}

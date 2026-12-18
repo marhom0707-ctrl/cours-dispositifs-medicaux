@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Un Redon, c’est quatre pièces compatibles",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Alène",
+   "text": "Traverse la peau à distance de la plaie"
+  },
+  {
+   "title": "2. Drain",
+   "text": "Multiperforé, dans la cavité"
+  },
+  {
+   "title": "3. Tubulure",
+   "text": "Clamp et raccord multicharrière"
+  },
+  {
+   "title": "4. Flacon sous vide",
+   "text": "Aspire, recueille et mesure",
+   "accent": true
+  }
+ ],
+ "note": "Support DES : drainage de type Redon."
+}

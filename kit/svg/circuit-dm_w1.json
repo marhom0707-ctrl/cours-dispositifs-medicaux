@@ -1,0 +1,54 @@
+{
+ "type": "cards",
+ "title": "Onze étapes mènent de la demande au suivi",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Demande",
+   "text": "Service"
+  },
+  {
+   "title": "2. Analyse",
+   "text": "PUI"
+  },
+  {
+   "title": "3. Commande",
+   "text": "Validée par le pharmacien"
+  },
+  {
+   "title": "4. Réception",
+   "text": "Zone dédiée PUI"
+  },
+  {
+   "title": "5. Mise en stock",
+   "text": "Sautée en hors stock"
+  },
+  {
+   "title": "6. Délivrance",
+   "text": "PUI"
+  },
+  {
+   "title": "7. Livraison",
+   "text": "Transport sécurisé"
+  },
+  {
+   "title": "8. Réception",
+   "text": "Unité, décartonnage"
+  },
+  {
+   "title": "9. Stockage",
+   "text": "Local sécurisé"
+  },
+  {
+   "title": "10. Utilisation",
+   "text": "Le lot rencontre le patient",
+   "accent": true
+  },
+  {
+   "title": "11. Suivi",
+   "text": "Vigilance, retours"
+  }
+ ],
+ "note": "D’après le support « Circuit logistique des DM » (2020)."
+}

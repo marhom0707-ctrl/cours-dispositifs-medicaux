@@ -1,0 +1,54 @@
+<svg viewBox="0 0 760 414" role="img" aria-label="ISO 13485 : le chapitre 8 boucle sur la direction pour améliorer le SMQ" font-size="13" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="qualite_w1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="var(--cds-chart-axis)"/></marker></defs>
+<text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">ISO 13485 : le chapitre 8 boucle sur la direction pour améliorer le SMQ</text>
+<rect x="24" y="50" width="712" height="32" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="380" y="71" font-size="13" font-weight="600" fill="var(--cds-text-primary)" text-anchor="middle">Exigences des clients et exigences réglementaires applicables</text>
+<path d="M380 82V108" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w1-a)"/>
+<rect x="24" y="112" width="166" height="180" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="38" y="136" font-size="15" font-weight="600" fill="var(--cds-text-primary)">5</text>
+<text x="58" y="134" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Responsabilité</text>
+<text x="58" y="150" font-size="13" font-weight="600" fill="var(--cds-text-primary)">de la direction</text>
+<text x="38" y="178" font-size="11.5" fill="var(--cds-text-secondary)">politique et objectifs</text>
+<text x="38" y="194" font-size="11.5" fill="var(--cds-text-secondary)">représentant de la</text>
+<text x="38" y="210" font-size="11.5" fill="var(--cds-text-secondary)">direction</text>
+<text x="38" y="226" font-size="11.5" fill="var(--cds-text-secondary)">revue de direction</text>
+<rect x="206" y="112" width="166" height="180" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="220" y="136" font-size="15" font-weight="600" fill="var(--cds-text-primary)">6</text>
+<text x="240" y="134" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Management</text>
+<text x="240" y="150" font-size="13" font-weight="600" fill="var(--cds-text-primary)">des ressources</text>
+<text x="220" y="178" font-size="11.5" fill="var(--cds-text-secondary)">personnel et</text>
+<text x="220" y="194" font-size="11.5" fill="var(--cds-text-secondary)">compétences</text>
+<text x="220" y="210" font-size="11.5" fill="var(--cds-text-secondary)">infrastructures</text>
+<text x="220" y="226" font-size="11.5" fill="var(--cds-text-secondary)">environnement de</text>
+<text x="220" y="242" font-size="11.5" fill="var(--cds-text-secondary)">travail</text>
+<text x="220" y="258" font-size="11.5" fill="var(--cds-text-secondary)">maîtrise de la</text>
+<text x="220" y="274" font-size="11.5" fill="var(--cds-text-secondary)">contamination</text>
+<rect x="388" y="112" width="166" height="180" rx="8" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="402" y="136" font-size="15" font-weight="600" fill="var(--cds-text-primary)">7</text>
+<text x="422" y="134" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Réalisation</text>
+<text x="422" y="150" font-size="13" font-weight="600" fill="var(--cds-text-primary)">du produit</text>
+<text x="402" y="178" font-size="11.5" fill="var(--cds-text-secondary)">planification</text>
+<text x="402" y="194" font-size="11.5" fill="var(--cds-text-secondary)">conception et</text>
+<text x="402" y="210" font-size="11.5" fill="var(--cds-text-secondary)">développement (7.3)</text>
+<text x="402" y="226" font-size="11.5" fill="var(--cds-text-secondary)">achats (7.4)</text>
+<text x="402" y="242" font-size="11.5" fill="var(--cds-text-secondary)">production et service</text>
+<text x="402" y="258" font-size="11.5" fill="var(--cds-text-secondary)">stérilité, traçabilité</text>
+<rect x="570" y="112" width="166" height="180" rx="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.12" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/>
+<text x="584" y="136" font-size="15" font-weight="600" fill="var(--cds-text-primary)">8</text>
+<text x="604" y="134" font-size="13" font-weight="600" fill="var(--cds-text-primary)">Mesure, analyse</text>
+<text x="604" y="150" font-size="13" font-weight="600" fill="var(--cds-text-primary)">et amélioration</text>
+<text x="584" y="178" font-size="11.5" fill="var(--cds-text-secondary)">réclamations</text>
+<text x="584" y="194" font-size="11.5" fill="var(--cds-text-secondary)">audit interne</text>
+<text x="584" y="210" font-size="11.5" fill="var(--cds-text-secondary)">produit non conforme</text>
+<text x="584" y="226" font-size="11.5" fill="var(--cds-text-secondary)">CAPA : actions</text>
+<text x="584" y="242" font-size="11.5" fill="var(--cds-text-secondary)">correctives et</text>
+<text x="584" y="258" font-size="11.5" fill="var(--cds-text-secondary)">préventives</text>
+<path d="M192 202H206" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w1-a)"/>
+<path d="M374 202H388" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w1-a)"/>
+<path d="M556 202H570" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" marker-end="url(#qualite_w1-a)"/>
+<path d="M653 292V318H107V296" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#qualite_w1-a)"/>
+<text x="380" y="336" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">retour d’information : réclamations, audits, CAPA nourrissent la revue de direction (cycle PDCA)</text>
+<rect x="24" y="358" width="712" height="46" rx="8" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"/>
+<text x="40" y="378" font-size="13" font-weight="600" fill="var(--cds-text-primary)">4  Système de management de la qualité</text>
+<text x="40" y="395" font-size="11.5" fill="var(--cds-text-secondary)">manuel qualité, procédures, dossier du dispositif, maîtrise des documents et des enregistrements</text>
+</svg>
