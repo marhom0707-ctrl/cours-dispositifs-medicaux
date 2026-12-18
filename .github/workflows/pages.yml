@@ -28,6 +28,14 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Construire le site
         run: python3 build_site.py --out dist --base-url "${{ steps.pages.outputs.base_url }}"
+      # Contrôle automatique : si un lien est cassé, une erreur JavaScript survient, une page dépasse son budget de poids
+      # ou la recherche ne répond plus, le site n'est pas publié.
+      - name: Installer le navigateur de test
+        run: |
+          pip install -r requirements-dev.txt
+          python3 -m playwright install --with-deps chromium
+      - name: Contrôler le site
+        run: python3 check_site.py dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

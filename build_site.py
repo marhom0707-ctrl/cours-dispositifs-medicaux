@@ -31,6 +31,30 @@ BASE = args.base_url.rstrip("/") + "/" if args.base_url else ""
 CFG = json.load(open(os.path.join(KIT, "courses.json"), encoding="utf-8"))
 SITE_TITLE = CFG["site"]["title"]
 SITE_EYEBROW = CFG["site"].get("eyebrow", "")
+TODAY = __import__("datetime").date.today()
+STALE_DAYS = 183   # au-delà (≈ 6 mois) : badge « à revérifier » (calculé dans le navigateur, à la date du jour)
+
+# glossaire (data/glossaire.json) : sert au glossaire, aux infobulles des cours et aux synonymes de la recherche
+GL = json.load(open(os.path.join(ROOT, "data", "glossaire.json"), encoding="utf-8"))
+GL_CATS = GL["categories"]
+GL_ENTRIES = GL["entries"]
+
+
+def slug(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", t.lower())
+    return re.sub(r"[^a-z0-9]+", "-", "".join(ch for ch in t if unicodedata.category(ch) != "Mn")).strip("-")
+
+
+for e in GL_ENTRIES:
+    e["id"] = slug(e["a"][0])
+    e.setdefault("tip", True)
+    # expression de recherche de l'abréviation dans le texte (pour compter où elle est utilisée)
+    if "re" not in e:
+        alts = "|".join(re.escape(a) for a in e["a"])
+        e["re"] = r"(?<![\w-])(?:" + alts + r")(?![\w-])"
+    e["rx"] = re.compile(e["re"], re.I if (e["a"][0][0].isupper() and not any(ch.isupper() for ch in e["a"][0][1:])) else 0)
+assert len({e["id"] for e in GL_ENTRIES}) == len(GL_ENTRIES), "identifiants de glossaire en double"
 
 # ---------- ordre des domaines, parcours et cours (identique au kit) ----------
 GROUPS = {g["id"]: g for g in CFG["groups"]}
@@ -133,9 +157,21 @@ for c in COURSES:
     c["words"] = len(re.sub(r"\s+", " ", v.get_text(" ")).split())
     c["minutes"] = max(1, math.ceil(c["words"] / 230))
     c["rel"] = [(a["href"], a.find("b").get_text(), a.find("span").get_text()) for a in v.select("aside.related li a")]
+    c["text"] = " ".join(s.get_text(" ") for s in c["secs"])
 GROUP_COURSES = {gid: [c for c in COURSES if c["group"] == gid] for gid in GROUPS}
 USED_GROUPS = [GROUPS[g] for g in GROUPS if GROUP_COURSES[g]]
 MONTHS = {m: i for i, m in enumerate("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(), 1)}
+
+
+def maj_iso(c):
+    m = re.match(r"(\d+)\s+(\S+)\s+(\d{4})", c.get("maj", ""))
+    if not m or m.group(2) not in MONTHS:
+        return ""
+    return f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+
+
+for c in COURSES:
+    c["iso"] = maj_iso(c)
 
 
 def maj_key(c):
@@ -158,6 +194,7 @@ SPRITE = """<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="
 <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
 <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></symbol>
 <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 10h17M10 10v10"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
 <symbol id="g-reg" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
 <symbol id="g-hop" viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-5h6v5"/><path d="M12 9.5v3M10.5 11h3"/></symbol>
@@ -197,6 +234,7 @@ def header(current):
       <button type="button" data-mega aria-expanded="false" aria-controls="mega"{' aria-current="true"' if current == "domaine" else ""}>Domaines {ico("i-chev")}</button>
       <a href="comparer.html"{cur("comparer")}>Comparer</a>
       <a href="planches.html"{cur("planches")}>Schémas</a>
+      <a href="glossaire.html"{cur("glossaire")}>Glossaire</a>
     </nav>
     <div class="hdr-right">
       <button class="search-btn" type="button" data-search aria-label="Rechercher">{ico("i-search")}<span>Rechercher un cours, un terme…</span><kbd>/</kbd></button>
@@ -230,7 +268,7 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
     return f'''<nav class="tree" id="tree" aria-label="Parcourir les cours">
   <div class="tree-top"><span>Parcourir les cours</span><button class="hbtn" type="button" data-close-tree aria-label="Fermer">{ico("i-close")}</button></div>
   <div class="tree-body">
-    <div class="tree-tools"><a href="index.html"{cur("index")}>Accueil</a><a href="comparer.html"{cur("comparer")}>Comparer les cours</a><a href="planches.html"{cur("planches")}>Schémas</a></div>
+    <div class="tree-tools"><a href="index.html"{cur("index")}>Accueil</a><a href="comparer.html"{cur("comparer")}>Comparer les cours</a><a href="planches.html"{cur("planches")}>Schémas</a><a href="glossaire.html"{cur("glossaire")}>Glossaire</a></div>
     {"".join(groups)}
   </div>
 </nav>'''
@@ -243,15 +281,17 @@ def footer():
     <div><a class="brand" href="index.html">{LOGO}<span><b>Cours DM</b></span></a>
       <p>Cours sur les dispositifs médicaux : de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.</p></div>
     <div><h2>Domaines</h2><ul>{gl}</ul></div>
-    <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
+    <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><a href="glossaire.html">Glossaire</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
   </div>
   <div class="foot-legal"><p>{esc(KIT_FOOT)} Site pédagogique personnel, non officiel : il ne remplace ni les textes réglementaires en vigueur ni les notices des fabricants. Vérifier la source avant toute décision.</p></div>
 </footer>'''
 
 
+SEARCH_CHIPS = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["short"])}</button>' for g in USED_GROUPS)
 SEARCH_DLG = f'''<div class="dlg" id="search" role="dialog" aria-modal="true" aria-label="Rechercher dans les cours" hidden>
   <div class="dlg-box">
-    <div class="dlg-field">{ico("i-search")}<input id="q" type="search" placeholder="Rechercher un cours ou un terme : LPP, IUD, PEEK…" autocomplete="off" spellcheck="false" aria-controls="sr"><kbd>Échap</kbd></div>
+    <div class="dlg-field">{ico("i-search")}<input id="q" type="search" placeholder="Rechercher un cours ou un terme : LPP, IUD, PEEK…" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-controls="sr"><kbd>Échap</kbd></div>
+    <div class="dlg-filter" id="sf" role="group" aria-label="Limiter la recherche à un domaine"><button class="chip" type="button" data-g="all" aria-pressed="true">Tout</button>{SEARCH_CHIPS}</div>
     <div class="dlg-res" id="sr" role="listbox" aria-live="polite"></div>
     <div class="dlg-foot"><span><kbd>↑</kbd><kbd>↓</kbd>naviguer</span><span><kbd>↵</kbd>ouvrir</span><span><kbd>/</kbd>rechercher n’importe où</span></div>
   </div>
@@ -303,9 +343,43 @@ def crumbs(items):
 def course_card(c, tag=None, when=False):
     meta = " · ".join([plural(c["figs"], "schéma"), plural(c["srcs"], "source"), f"{c['minutes']} min"])
     if when:
-        meta = f'<span class="when">Mis à jour le {esc(c["maj"])}</span>'
+        meta = f'<span class="when">Mis à jour le <time datetime="{c["iso"]}" data-fresh>{esc(c["maj"])}</time></span>'
     return (f'<li><a class="card g-{c["group"]}" href="{c["id"]}.html"><span class="no">{esc(tag if tag else f"{c["n"]:02d}")}</span>'
             f'<b>{esc(c["short"])}</b><p>{esc(c["summary"])}</p><span class="meta-line">{meta}</span></a></li>')
+
+
+# ---------- 4 bis. infobulles du glossaire ----------
+from bs4 import NavigableString
+
+TIP_BY_ABBR = {a: e for e in GL_ENTRIES if e["tip"] for a in e["a"]}
+TIP_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(a) for a in sorted(TIP_BY_ABBR, key=len, reverse=True)) + r")(?![\w-])")
+TIP_SKIP = {"a", "abbr", "h1", "h2", "h3", "h4", "h5", "h6", "svg", "code", "summary", "th", "button", "kbd", "script", "style", "figcaption", "strong", "b"}
+
+
+def annotate(secs):
+    """Entoure d'une infobulle (<abbr>) la 1re occurrence de chaque sigle du glossaire, hors titres, liens et schémas."""
+    seen = set()
+    for sec in secs:
+        for node in list(sec.find_all(string=True)):
+            if not isinstance(node, NavigableString) or node.parent is None:
+                continue
+            if any(p.name in TIP_SKIP for p in node.parents if p.name):
+                continue
+            txt = str(node)
+            parts, pos = [], 0
+            for m in TIP_RE.finditer(txt):
+                e = TIP_BY_ABBR[m.group(1)]
+                if e["id"] in seen:
+                    continue
+                seen.add(e["id"])
+                ab = BeautifulSoup("", "html.parser").new_tag("abbr", attrs={"class": "gl", "tabindex": "0", "data-g": e["id"]})
+                ab.string = m.group(1)
+                parts += [txt[pos:m.start()], ab]
+                pos = m.end()
+            if parts:
+                parts.append(txt[pos:])
+                node.replace_with(*[NavigableString(x) if isinstance(x, str) else x for x in parts])
+    return len(seen)
 
 
 # ---------- 5. pages ----------
@@ -317,7 +391,14 @@ def add_page(name, **kw):
     PAGES[name] = page(name, **kw)
 
 
+FRESH_DATA = ""
+
+
 def build_home():
+    global FRESH_DATA
+    FRESH_DATA = ('<script type="application/json" id="fresh-data">' + json.dumps(
+        [[c["id"], c["short"], c["iso"], c["maj"], c["group"], GROUPS[c["group"]]["short"]] for c in COURSES if c["iso"]],
+        ensure_ascii=False, separators=(",", ":")) + "</script>")
     n_fig = sum(c["figs"] for c in COURSES)
     n_src = sum(c["srcs"] for c in COURSES)
     dcards = ""
@@ -341,6 +422,7 @@ def build_home():
     tools = f'''<ul class="tools">
   <li><a class="tool" href="comparer.html"><span class="gi">{ico("i-compare")}</span><span><b>Comparer les cours</b><span>Une ligne par cours, une colonne par rubrique : indications, littérature, réglementation, vigilance…</span></span></a></li>
   <li><a class="tool" href="planches.html"><span class="gi">{ico("i-grid")}</span><span><b>Galerie de schémas</b><span>Les {n_fig} schémas, classés par domaine. Un clic ramène au cours.</span></span></a></li>
+  <li><a class="tool" href="glossaire.html"><span class="gi">{ico("i-book")}</span><span><b>Glossaire</b><span>{len(GL_ENTRIES)} sigles et termes (LPP, UDI, PMCF…), aussi en infobulle dans les cours.</span></span></a></li>
   <li><button class="tool" type="button" data-search><span class="gi">{ico("i-search")}</span><span><b>Recherche plein texte</b><span>Dans tous les cours, sans accent. Raccourci : touche <kbd class="k">/</kbd> n’importe où.</span></span></button></li>
 </ul>'''
     layout = f'''<main id="main">
@@ -348,11 +430,12 @@ def build_home():
 <div class="shell">
   <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Choisir un domaine</h2><p>Six grands domaines, du cadre réglementaire à la chirurgie.</p></div><ul class="dgrid">{dcards}</ul></section>
   <section class="section" aria-labelledby="h-rec"><div class="section-head"><h2 id="h-rec">Mis à jour récemment</h2><p>Les derniers cours vérifiés sur le web.</p></div><ul class="cards">{rcards}</ul></section>
+  <section class="section" id="stale" aria-labelledby="h-stale" hidden><div class="section-head"><h2 id="h-stale">À revérifier</h2><p>Cours mis à jour il y a plus de six mois : la réglementation et les gammes évoluent.</p></div><ul class="cards" id="stale-list"></ul></section>
   <section class="section" aria-labelledby="h-out"><div class="section-head"><h2 id="h-out">Outils</h2></div>{tools}</section>
 </div>
 </main>'''
     add_page("index", title=SITE_TITLE + " · Dispositifs médicaux", desc="Cours sur les dispositifs médicaux : un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.",
-             body={"header": header("home"), "layout": tree(cur_page="index") + layout}, current="home")
+             body={"header": header("home"), "layout": tree(cur_page="index") + layout + FRESH_DATA}, current="home")
 
 
 def build_domain(g):
@@ -388,7 +471,8 @@ def build_course(i, c):
     labels = c.get("labels", {})
     spec = "".join(f'<div><dt>{esc(lab)}</dt><dd>{esc(val)}</dd></div>' for lab, val in (
         (labels.get("statut", "Statut"), c["statut"]), (labels.get("fabricant", "Fabricant"), c["fabricant"]),
-        (labels.get("repere", "Repère réglementaire"), c["repere"]), ("Mis à jour", c["maj"])))
+        (labels.get("repere", "Repère réglementaire"), c["repere"])))
+    spec += f'<div class="maj"><dt>Mis à jour</dt><dd><time datetime="{c["iso"]}" data-fresh="long">{esc(c["maj"])}</time></dd></div>'
     facts = (f'<li>{ico("i-clock")}{c["minutes"]} min de lecture</li><li>{ico("i-doc")}{plural(len(c["secs"]), "section")}</li>'
              f'<li>{ico("i-layers")}{plural(c["figs"], "schéma")}</li><li>{ico("i-link")}{plural(c["srcs"], "source")}</li>')
     sib = ""
@@ -422,6 +506,7 @@ def build_course(i, c):
   <ul class="facts">{facts}</ul>
   {sib}
 </header>
+<aside class="fresh" id="fresh" hidden role="note"></aside>
 <details class="toc-inline"><summary>Sommaire du cours</summary><ol>{toc_items}</ol></details>
 <div class="prose">{body}</div>
 {rel}
@@ -483,6 +568,38 @@ def build_planches():
              body={"header": header("planches"), "layout": layout}, current="planches")
 
 
+def build_glossary():
+    # où chaque sigle est utilisé (cours triés par nombre d'occurrences)
+    for e in GL_ENTRIES:
+        use = sorted(((len(e["rx"].findall(c["text"])), c) for c in COURSES), key=lambda x: -x[0])
+        e["use"] = [(n, c) for n, c in use if n]
+    items = ""
+    for e in sorted(GL_ENTRIES, key=lambda e: slug(e["a"][0])):
+        ab = " · ".join(e["a"])
+        use = ""
+        if e["use"]:
+            top = "".join(f'<a href="{c["id"]}.html">{esc(c["short"])}</a>' for _, c in e["use"][:5])
+            more = f" et {len(e['use']) - 5} autres" if len(e["use"]) > 5 else ""
+            use = f'<p class="gl-use"><span>Dans {plural(len(e["use"]), "cours")} :</span> {top}{more}</p>'
+        items += (f'<li class="gl-item" id="g-{e["id"]}" data-group="{e["c"]}"><h3><span class="gl-ab">{esc(ab)}</span><span class="gl-long">{esc(e["l"])}</span></h3>'
+                  f'<p>{esc(e["d"])}</p>{use}<span class="gl-cat">{esc(GL_CATS[e["c"]])}</span></li>')
+    cats = "".join(f'<button class="chip" type="button" data-g="{k}" aria-pressed="false">{esc(v)}</button>' for k, v in GL_CATS.items())
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_page="glossaire")}
+<main id="main">
+{crumbs([("Accueil", "index.html"), ("Glossaire", None)])}
+<header class="phead"><p class="eyebrow">{len(GL_ENTRIES)} entrées</p><h1>Glossaire</h1><p>Sigles et termes des cours, classés par thème. Dans chaque cours, la première occurrence d’un sigle porte une infobulle (survol, focus ou toucher).</p></header>
+<div class="gl-tools"><label class="gl-find">{ico("i-search")}<input id="glq" type="search" placeholder="Filtrer : LPP, charrière, marquage…" autocomplete="off" spellcheck="false" aria-label="Filtrer le glossaire"></label>
+<div class="chips" data-filter=".gl-item"><button class="chip" type="button" data-g="all" aria-pressed="true">Tous</button>{cats}</div></div>
+<ul class="gl-list" id="gl-list">{items}</ul>
+<p class="gl-empty" id="gl-empty" hidden>Aucune entrée ne correspond.</p>
+<p class="gl-note">Définitions courtes, rédigées pour situer un terme ; le détail et les sources sont dans les cours. En cas de doute, la référence reste le texte en vigueur.</p>
+</main>
+</div></div>'''
+    add_page("glossaire", title=f"Glossaire · {SITE_TITLE}", desc="Glossaire des sigles et termes des cours sur les dispositifs médicaux : MDR, UDI, LPP, PMCF, ASA…",
+             body={"header": header("glossaire"), "layout": layout}, current="glossaire", cls="has-tree")
+
+
 build_home()
 for g in USED_GROUPS:
     build_domain(g)
@@ -492,6 +609,7 @@ for i, c in enumerate(COURSES):
         wrap.append(sec)
     unknown_links[c["id"]] = fix_links(wrap, c["id"])
     c["secs"] = wrap.find_all("section", class_="sec", recursive=False)
+    c["tips"] = annotate(c["secs"])
     rel = []
     for h, b, txt in c["rel"]:
         new = map_href(h, c["id"])
@@ -502,17 +620,40 @@ for i, c in enumerate(COURSES):
     build_course(i, c)
 build_compare()
 build_planches()
+build_glossary()
 
 # ---------- 6. index de recherche ----------
-sections = []
+# Deux niveaux : un petit fichier « cœur » (cours, titres de sections, glossaire, synonymes) chargé à l'ouverture de la recherche,
+# puis le texte intégral, un fichier par domaine, chargé seulement pour les domaines cherchés.
+cidx = {c["id"]: i for i, c in enumerate(COURSES)}
+core_secs, texts = [], {g["id"]: [] for g in USED_GROUPS}
 for c in COURSES:
-    for s in c["secs"]:
-        text = re.sub(r"\s+", " ", s.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
+    for sec in c["secs"]:
+        text = re.sub(r"\s+", " ", sec.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
         text = re.sub(r"^#\s*", "", text)
-        sections.append({"p": c["id"], "id": s["id"], "c": c["short"], "t": s["data-title"], "x": text, "g": c["group"]})
+        core_secs.append([cidx[c["id"]], sec["id"], sec["data-title"]])
+        texts[c["group"]].append(text)
 courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"]} for c in COURSES]
-groups_idx = [{"id": g["id"], "name": g["name"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html"} for g in USED_GROUPS]
-search_js = "window.__SEARCH__=" + json.dumps({"courses": courses_idx, "sections": sections, "groups": groups_idx}, ensure_ascii=False, separators=(",", ":")) + ";"
+groups_idx = [{"id": g["id"], "name": g["name"], "short": g["short"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html", "len": sum(len(t) for t in texts[g["id"]])} for g in USED_GROUPS]
+
+
+def syn_terms(e):
+    """Termes équivalents d'une entrée du glossaire : sigles, forme longue, contenu des parenthèses, synonymes ajoutés."""
+    terms = list(e["a"]) + [re.sub(r"\s*\([^)]*\)", "", e["l"]).strip()] + re.findall(r"\(([^)]+)\)", e["l"]) + e.get("s", [])
+    out = []
+    for t in terms:
+        if t and t not in out:
+            out.append(t)
+    return out
+
+
+gl_idx = [{"id": e["id"], "a": " · ".join(e["a"]), "l": e["l"], "d": e["d"]} for e in GL_ENTRIES]
+syn_idx = [syn_terms(e) for e in GL_ENTRIES]
+core_js = "window.__SEARCH__=" + json.dumps({"courses": courses_idx, "sections": core_secs, "groups": groups_idx, "gl": gl_idx, "syn": syn_idx},
+                                           ensure_ascii=False, separators=(",", ":")) + ";"
+text_js = {gid: f'(window.__ST=window.__ST||{{}})[{json.dumps(gid)}]=' + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ";"
+           for gid, t in texts.items() if t}
+n_sections = len(core_secs)
 
 # ---------- 7. feuille de style (source + couleurs de domaine) ----------
 css = open(os.path.join(ASSETS, "fonts", "fonts.css"), encoding="utf-8").read()
@@ -531,7 +672,11 @@ os.makedirs(os.path.join(OUT, "assets"))
 open(os.path.join(OUT, "assets", "site.css"), "w", encoding="utf-8").write(css)
 shutil.copy(os.path.join(ASSETS, "site.js"), os.path.join(OUT, "assets", "site.js"))
 shutil.copytree(os.path.join(ASSETS, "fonts"), os.path.join(OUT, "assets", "fonts"), ignore=shutil.ignore_patterns("fonts.css"))
-open(os.path.join(OUT, "assets", "search-index.js"), "w", encoding="utf-8").write(search_js)
+open(os.path.join(OUT, "assets", "search-core.js"), "w", encoding="utf-8").write(core_js)
+open(os.path.join(OUT, "assets", "glossaire.js"), "w", encoding="utf-8").write(
+    "window.__GL=" + json.dumps({e["id"]: [" · ".join(e["a"]), e["l"], e["d"]] for e in GL_ENTRIES}, ensure_ascii=False, separators=(",", ":")) + ";")
+for gid, js in text_js.items():
+    open(os.path.join(OUT, "assets", f"search-{gid}.js"), "w", encoding="utf-8").write(js)
 sizes = {}
 for name, h in PAGES.items():
     open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8").write(h)
@@ -546,7 +691,12 @@ open(os.path.join(OUT, ".nojekyll"), "w").write("")
 
 print(f"{len(PAGES)} pages écrites dans {OUT} ({sum(sizes.values()) // 1024} Ko de HTML ; la plus lourde : "
       f"{max(sizes, key=sizes.get)} {max(sizes.values()) // 1024} Ko)")
-print(f"index de recherche : {len(courses_idx)} cours, {len(sections)} sections, {os.path.getsize(os.path.join(OUT, 'assets', 'search-index.js')) // 1024} Ko")
+print(f"index de recherche : {len(courses_idx)} cours, {n_sections} sections, cœur {os.path.getsize(os.path.join(OUT, 'assets', 'search-core.js')) // 1024} Ko "
+      f"+ texte {sum(os.path.getsize(os.path.join(OUT, 'assets', f'search-{g}.js')) for g in text_js) // 1024} Ko en {len(text_js)} fichiers (chargés par domaine)")
+stale = [c for c in COURSES if c["iso"] and (TODAY - __import__("datetime").date.fromisoformat(c["iso"])).days > STALE_DAYS]
+print(f"fraîcheur : {len(stale)} cours de plus de 6 mois" + (" : " + ", ".join(c["id"] for c in stale) if stale else "") + f" ; {sum(c['tips'] for c in COURSES)} infobulles de glossaire")
+if stale and os.environ.get("GITHUB_ACTIONS"):
+    print(f"::warning title=Cours à revérifier::{len(stale)} cours ont plus de six mois : " + ", ".join(c["id"] for c in stale[:12]) + (" …" if len(stale) > 12 else ""))
 broken = {k: sorted(v) for k, v in unknown_links.items() if v}
 if broken:
     print("LIENS INTERNES SANS CIBLE :")
