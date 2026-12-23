@@ -1,0 +1,70 @@
+{
+ "type": "timeline",
+ "title": "Renouveler oui, réévaluer d’abord",
+ "columns": [
+  "Durée prescrite",
+  "Prescripteur"
+ ],
+ "rows": [
+  {
+   "label": "Sortie",
+   "cells": [
+    [
+     "14 jours",
+     "Première installation"
+    ],
+    [
+     "Médecin hospitalier"
+    ]
+   ]
+  },
+  {
+   "label": "À 14 jours",
+   "cells": [
+    [
+     "3 mois au plus"
+    ],
+    [
+     "Médecin hospitalier du service d’origine"
+    ]
+   ]
+  },
+  {
+   "label": "À 3 mois",
+   "cells": [
+    [
+     "3 mois au plus"
+    ],
+    [
+     "Après réévaluation, même médecin hospitalier"
+    ]
+   ]
+  },
+  {
+   "label": "À 6 et 9 mois",
+   "cells": [
+    [
+     "3 mois au plus"
+    ],
+    [
+     "Tout médecin"
+    ]
+   ]
+  },
+  {
+   "label": "À 12 mois",
+   "cells": [
+    [
+     {
+      "t": "12 mois au plus",
+      "accent": true
+     }
+    ],
+    [
+     "Médecin hospitalier, après réévaluation"
+    ]
+   ]
+  }
+ ],
+ "note": "D’après le cahier CIP-ACLsanté n° 36. L’enfant de moins de 16 ans relève d’un pédiatre ou d’un anesthésiste exerçant en pédiatrie (OMéDIT Hauts-de-France, 2019)."
+}

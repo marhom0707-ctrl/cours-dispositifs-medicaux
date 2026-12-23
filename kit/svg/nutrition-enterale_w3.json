@@ -1,0 +1,29 @@
+{
+ "type": "ladder",
+ "title": "Au moindre doute : ne pas nourrir, radiographier",
+ "steps": [
+  {
+   "q": "Toux, gêne respiratoire ou résistance à la pose ?",
+   "out": "Retirer la sonde",
+   "out_sub": "réévaluer le patient",
+   "side_label": "oui"
+  },
+  {
+   "q": "Réanimation, conscience altérée, pas de réflexe nauséeux ?",
+   "out": "Radiographie obligatoire",
+   "out_sub": "lue par une personne formée",
+   "side_label": "oui"
+  },
+  {
+   "q": "Le protocole local admet le pH, et l’aspirat est à 5,5 ou moins ?",
+   "out": "Radiographie",
+   "out_sub": "pas d’aspirat, pH plus haut ou pas de protocole",
+   "side_label": "non"
+  }
+ ],
+ "final": {
+  "title": "Position confirmée",
+  "text": "Marquer le repère au nez, noter la longueur externe, puis nourrir"
+ },
+ "note": "Synthèse des recommandations ESGE et de la pratique britannique (HSSIB, BAPEN). En France, le protocole de l’établissement s’applique. L’auscultation seule ne valide jamais la position."
+}

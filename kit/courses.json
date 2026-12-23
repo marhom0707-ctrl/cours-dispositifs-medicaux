@@ -2029,6 +2029,11 @@
      "to": "drainage",
      "section": null,
      "text": "Le drainage chirurgical, face au drainage endoscopique."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": "gastrostomies",
+     "text": "Sondes de gastrostomie, boutons et suivi."
     }
    ]
   },
@@ -2588,6 +2593,11 @@
      "text": "L’autre voie : nutrition entérale et ENFit."
     },
     {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Nourrir par l’intestin quand il fonctionne."
+    },
+    {
      "to": "anesthesie-reanimation",
      "section": null,
      "text": "Chambre en coupe et perfusion au bloc."
@@ -2622,6 +2632,11 @@
    "grille": true,
    "related": [
     {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Le cours complet sur la nutrition par sonde."
+    },
+    {
      "to": "abord-parenteral",
      "section": null,
      "text": "Quand le tube digestif ne suffit pas."
@@ -2635,6 +2650,53 @@
      "to": "endoscopie-digestive",
      "section": null,
      "text": "Gestes et DM par voie endoscopique."
+    }
+   ]
+  },
+  {
+   "id": "nutrition-enterale",
+   "short": "Nutrition entérale",
+   "track": "abords",
+   "title": "La nutrition entérale : sondes, gastrostomies, pompes et connectique ENFit",
+   "summary": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile.",
+   "statut": "Cours issu d’une recherche documentaire",
+   "fabricant": "Avanos, Nutricia, Fresenius Kabi, Vygon, Compat, AMT",
+   "repere": "ISO 80369-3 (ENFit), ISO 20695 ; classes I à III",
+   "maj": "23 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ne1",
+    "ne2",
+    "ne3",
+    "ne4",
+    "ne5",
+    "ne6"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "abord-digestif",
+     "section": null,
+     "text": "La vue d’ensemble : aspiration, tamponnement et stomies."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "L’alternative quand l’intestin ne fonctionne pas."
+    },
+    {
+     "to": "endoscopie-digestive",
+     "section": "^autres dm",
+     "text": "La pose endoscopique de la gastrostomie."
+    },
+    {
+     "to": "financement",
+     "section": null,
+     "text": "Comprendre la LPPR et ses forfaits à domicile."
     }
    ]
   },
@@ -4417,6 +4479,11 @@
    "pince de Laborde",
    "canules-tracheotomie",
    null
+  ],
+  [
+   "ENFit",
+   "nutrition-enterale",
+   "^la connectique"
   ]
  ],
  "groups": [
