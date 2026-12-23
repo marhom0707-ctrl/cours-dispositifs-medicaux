@@ -678,6 +678,39 @@
    "l": "risque relatif",
    "c": "stat",
    "d": "Rapport entre le risque d’un événement dans un groupe et dans l’autre. Un RR de 1 signifie l’absence de différence."
+  },
+  {
+   "a": [
+    "NE"
+   ],
+   "l": "nutrition entérale",
+   "c": "clin",
+   "d": "Apport d’un mélange nutritif dans l’estomac ou l’intestin par une sonde.",
+   "tip": false
+  },
+  {
+   "a": [
+    "ENFit"
+   ],
+   "l": "raccord sécurisé de la voie entérale",
+   "c": "mat",
+   "d": "Raccord de la norme ISO 80369-3, incompatible avec les raccords Luer des voies veineuses."
+  },
+  {
+   "a": [
+    "GPE"
+   ],
+   "l": "gastrostomie percutanée endoscopique",
+   "c": "clin",
+   "d": "Sonde posée à travers la paroi abdominale jusque dans l’estomac sous contrôle endoscopique (PEG en anglais)."
+  },
+  {
+   "a": [
+    "DADFMS"
+   ],
+   "l": "denrée alimentaire destinée à des fins médicales spéciales",
+   "c": "reg",
+   "d": "Statut des mélanges de nutrition entérale : un aliment utilisé sous contrôle médical, et non un DM."
   }
  ]
 }

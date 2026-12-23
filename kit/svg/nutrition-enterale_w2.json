@@ -1,0 +1,29 @@
+{
+ "type": "ladder",
+ "title": "L’intestin, la durée, puis la tolérance de l’estomac",
+ "steps": [
+  {
+   "q": "L’intestin fonctionne-t-il ?",
+   "out": "Voie parentérale",
+   "out_sub": "voir abord parentéral",
+   "side_label": "non"
+  },
+  {
+   "q": "Nutrition prévue pour moins de 4 semaines ?",
+   "out": "Sonde par le nez",
+   "out_sub": "4 à 6 semaines selon l’ESPEN",
+   "side_label": "oui"
+  },
+  {
+   "q": "Estomac inutilisable ou risque élevé d’inhalation ?",
+   "out": "Site jéjunal",
+   "out_sub": "rallonge jéjunale ou jéjunostomie, avec pompe",
+   "side_label": "oui"
+  }
+ ],
+ "final": {
+  "title": "Gastrostomie",
+  "text": "Endoscopique d’abord ; radiologique ou chirurgicale si elle est impossible"
+ },
+ "note": "D’après ESGE 2021 et ESPEN (nutrition entérale à domicile). La troisième question vaut aussi pour une sonde par le nez : elle devient alors nasojéjunale."
+}

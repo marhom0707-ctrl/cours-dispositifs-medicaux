@@ -1,0 +1,30 @@
+{
+ "type": "cards",
+ "cols": 5,
+ "arrows": "h",
+ "title": "Un raccord différent à chaque bout de la tubulure",
+ "cards": [
+  {
+   "title": "Poche",
+   "text": "Mélange prêt à l’emploi"
+  },
+  {
+   "title": "ENPlus",
+   "text": "Raccord côté poche"
+  },
+  {
+   "title": "Tubulure et pompe",
+   "text": "Dédiées l’une à l’autre ; 24 h au plus"
+  },
+  {
+   "title": "ENFit",
+   "text": "Femelle sur la tubulure, mâle sur la sonde",
+   "accent": true
+  },
+  {
+   "title": "Sonde",
+   "text": "Nez, gastrostomie ou jéjunostomie"
+  }
+ ],
+ "note": "La seringue ENFit (rinçage, médicaments) se branche au même endroit que la tubulure. Source : cahier CIP-ACLsanté n° 36."
+}
