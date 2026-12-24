@@ -1,0 +1,7 @@
+{"type":"ladder","title":"La neurostimulation vient après les médicaments et la chirurgie",
+"steps":[
+{"q":"Crises contrôlées par les médicaments ?","out":"Poursuivre le traitement","out_sub":"suivi neurologique","side_label":"oui"},
+{"q":"Le diagnostic et la prise du traitement sont-ils confirmés ?","out":"Corriger d’abord","out_sub":"crises non épileptiques, oublis, mauvais choix","side_label":"non"},
+{"q":"Le foyer est-il localisé et accessible ?","out":"Chirurgie ou laser","out_sub":"but : supprimer les crises","side_label":"oui"}],
+"final":{"title":"Neurostimulation, VNS en premier","text":"But : réduire les crises. Le régime cétogène se discute aussi, surtout chez l’enfant."},
+"note":"Synthèse simplifiée d’après la HAS (2020, 2023). La décision est individuelle et collégiale, en centre de niveau 3."}

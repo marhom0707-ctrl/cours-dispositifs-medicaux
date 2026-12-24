@@ -1,6 +1,6 @@
 # Cours Dispositifs Médicaux
 
-Site de cours sur les dispositifs médicaux (DM) : 66 cours, 194 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
+Site de cours sur les dispositifs médicaux (DM) : 67 cours, 198 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
 
 Le site est **statique** : une vraie page HTML par cours (`sutures.html`, `mdr.html`…) et par domaine (`domaine-<id>.html`), sans serveur ni base de données.
 

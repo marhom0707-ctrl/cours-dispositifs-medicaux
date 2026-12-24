@@ -727,6 +727,46 @@
    "l": "électroencéphalographie",
    "c": "clin",
    "d": "Enregistrement de l’activité électrique du cerveau, le plus souvent par des électrodes posées sur le cuir chevelu."
+  },
+  {
+   "a": [
+    "VNS"
+   ],
+   "l": "stimulation du nerf vague",
+   "c": "clin",
+   "d": "Stimulation du nerf vague gauche dans le cou par un boîtier implanté, pour réduire les crises d’épilepsie (vagus nerve stimulation)."
+  },
+  {
+   "a": [
+    "SCP"
+   ],
+   "l": "stimulation cérébrale profonde",
+   "c": "clin",
+   "d": "Électrodes implantées à demeure dans une zone profonde du cerveau et reliées à un boîtier sous la peau."
+  },
+  {
+   "a": [
+    "LITT"
+   ],
+   "l": "thermothérapie interstitielle par laser",
+   "c": "clin",
+   "d": "Destruction d’une petite zone par la chaleur d’une fibre laser, sous contrôle de l’IRM."
+  },
+  {
+   "a": [
+    "RNS"
+   ],
+   "l": "neurostimulation à la demande",
+   "c": "clin",
+   "d": "Système implanté dans le crâne qui détecte un début de crise et stimule en réponse (responsive neurostimulation)."
+  },
+  {
+   "a": [
+    "SUDEP"
+   ],
+   "l": "mort subite inattendue dans l’épilepsie",
+   "c": "clin",
+   "d": "Décès soudain d’une personne épileptique, sans autre cause retrouvée ; le risque augmente avec les crises tonico-cloniques."
   }
  ]
 }
