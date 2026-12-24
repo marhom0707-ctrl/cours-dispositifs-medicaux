@@ -1,0 +1,14 @@
+{
+ "type": "cards",
+ "cols": 5,
+ "arrows": "h",
+ "title": "Un maillon qui lâche, et le signal se perd",
+ "cards": [
+  {"title": "Électrode", "text": "5 à 18 contacts, usage unique"},
+  {"title": "Vis et capuchon", "text": "Fixation. Rappel de 2025"},
+  {"title": "Connecteur", "text": "Au bout du fil. Rappel de 2026", "accent": true},
+  {"title": "Câble dédié", "text": "Un modèle par nombre de contacts"},
+  {"title": "Amplificateur", "text": "Enregistrement vidéo-EEG"}
+ ],
+ "note": "Le rappel de 2021 aux États-Unis portait, lui, sur l’emballage stérile. Sources : catalogue et courriers DIXI Medical, FDA."
+}

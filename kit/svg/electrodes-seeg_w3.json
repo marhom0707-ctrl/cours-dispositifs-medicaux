@@ -1,0 +1,11 @@
+{
+ "type": "ladder",
+ "title": "La SEEG n’arrive qu’après les examens non invasifs",
+ "steps": [
+  {"q": "Épilepsie focale qui résiste aux médicaments ?", "out": "Poursuivre le traitement", "out_sub": "suivi neurologique habituel", "side_label": "non"},
+  {"q": "Vidéo-EEG de scalp et IRM suffisent à localiser le foyer ?", "out": "Chirurgie possible sans SEEG", "out_sub": "décision d’équipe", "side_label": "oui"},
+  {"q": "Existe-t-il une hypothèse précise à tester ?", "out": "Pas de SEEG", "out_sub": "elle n’explore qu’une petite partie du cerveau", "side_label": "non"}
+ ],
+ "final": {"title": "SEEG en centre de niveau 3b", "text": "Enregistrer, stimuler, puis décider : opérer, thermocoaguler ou renoncer"},
+ "note": "Synthèse simplifiée d’après Khoo et al. 2020 et le guide de parcours de la HAS (2023). La décision est toujours individuelle et collégiale."
+}
