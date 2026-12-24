@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="La vis tient l’électrode, les contacts écoutent le cerveau" font-family="inherit">
+<text x="24" y="28" font-size="15" text-anchor="start" fill="var(--cds-text-primary)" font-weight="700">La vis tient l’électrode, les contacts écoutent le cerveau</text>
+<rect x="24" y="60" width="386" height="210" rx="6" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<rect x="410" y="60" width="8" height="210" rx="0" fill="var(--cds-chart-reference-tint)"/>
+<rect x="418" y="60" width="64" height="210" rx="0" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<rect x="482" y="60" width="40" height="210" rx="0" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<text x="40" y="82" font-size="11.5" text-anchor="start" fill="var(--cds-text-secondary)">cerveau</text>
+<text x="450" y="82" font-size="11.5" text-anchor="middle" fill="var(--cds-text-secondary)">os</text>
+<text x="502" y="82" font-size="10.5" text-anchor="middle" fill="var(--cds-text-secondary)">peau</text>
+<rect x="100" y="161" width="450" height="8" rx="4" fill="var(--cds-text-secondary)"/>
+<rect x="100" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="124" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="148" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="172" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="196" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="220" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="244" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="268" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="292" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="316" y="160" width="14" height="10" rx="2" fill="var(--cds-text-primary)"/>
+<rect x="420" y="154" width="128" height="22" rx="3" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"/>
+<path d="M436 154 L436 176" stroke="var(--cds-chart-categorical-1)" stroke-width="1" fill="none"/>
+<path d="M452 154 L452 176" stroke="var(--cds-chart-categorical-1)" stroke-width="1" fill="none"/>
+<path d="M468 154 L468 176" stroke="var(--cds-chart-categorical-1)" stroke-width="1" fill="none"/>
+<rect x="548" y="148" width="28" height="34" rx="4" fill="var(--cds-chart-categorical-1)"/>
+<path d="M576 165 C620 165 610 210 650 210" fill="none" stroke="var(--cds-text-primary)" stroke-width="3"/>
+<rect x="650" y="200" width="76" height="20" rx="3" fill="var(--cds-text-primary)"/>
+<path d="M107 172 L107 210" stroke="var(--cds-chart-axis)" stroke-width="1" fill="none"/>
+<text x="107" y="226" font-size="11.5" text-anchor="middle" fill="var(--cds-text-primary)" font-weight="700">contact 1</text>
+<text x="107" y="242" font-size="11.5" text-anchor="middle" fill="var(--cds-text-secondary)">au bout, sur la cible</text>
+<path d="M250 158 L250 124" stroke="var(--cds-chart-axis)" stroke-width="1" fill="none"/>
+<text x="250" y="116" font-size="11.5" text-anchor="middle" fill="var(--cds-text-primary)">contacts : 2 mm, espacés de 1,5 mm</text>
+<path d="M414 270 L414 292" stroke="var(--cds-chart-axis)" stroke-width="1" fill="none"/>
+<text x="414" y="308" font-size="11.5" text-anchor="middle" fill="var(--cds-text-secondary)">dure-mère</text>
+<path d="M530 154 L556 112" stroke="var(--cds-chart-axis)" stroke-width="1" fill="none"/>
+<text x="560" y="104" font-size="11.5" text-anchor="start" fill="var(--cds-text-primary)" font-weight="700">vis de guidage</text>
+<text x="560" y="120" font-size="11.5" text-anchor="start" fill="var(--cds-text-secondary)">vissée dans l’os</text>
+<path d="M562 184 L562 262" stroke="var(--cds-chart-axis)" stroke-width="1" fill="none"/>
+<text x="562" y="280" font-size="11.5" text-anchor="middle" fill="var(--cds-text-primary)" font-weight="700">capuchon</text>
+<text x="562" y="296" font-size="11.5" text-anchor="middle" fill="var(--cds-text-secondary)">bloque l’électrode</text>
+<text x="688" y="240" font-size="11.5" text-anchor="middle" fill="var(--cds-text-primary)" font-weight="700">connecteur</text>
+<text x="688" y="256" font-size="11.5" text-anchor="middle" fill="var(--cds-text-secondary)">vers le câble</text>
+<text x="24" y="338" font-size="10.5" text-anchor="start" fill="var(--cds-text-secondary)">Coupe simplifiée, sans échelle. En couleur : ce qui tient l’électrode en place et ferme le passage.</text>
+</svg>

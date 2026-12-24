@@ -711,6 +711,22 @@
    "l": "denrée alimentaire destinée à des fins médicales spéciales",
    "c": "reg",
    "d": "Statut des mélanges de nutrition entérale : un aliment utilisé sous contrôle médical, et non un DM."
+  },
+  {
+   "a": [
+    "SEEG"
+   ],
+   "l": "stéréo-électroencéphalographie",
+   "c": "clin",
+   "d": "Enregistrement de l’activité électrique du cerveau par des électrodes placées en profondeur, pour localiser le foyer d’une épilepsie."
+  },
+  {
+   "a": [
+    "EEG"
+   ],
+   "l": "électroencéphalographie",
+   "c": "clin",
+   "d": "Enregistrement de l’activité électrique du cerveau, le plus souvent par des électrodes posées sur le cuir chevelu."
   }
  ]
 }

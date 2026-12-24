@@ -150,6 +150,13 @@
    "sub": "TENS et stimulation médullaire",
    "why": "Du TENS à l’implant actif : la neurostimulation face à la douleur neuropathique.",
    "group": "tete"
+  },
+  {
+   "id": "neurochir",
+   "name": "Neurochirurgie et épilepsie",
+   "sub": "Électrodes intracérébrales",
+   "why": "Explorer le cerveau avant d’opérer : l’électrode de SEEG, sa pose et sa surveillance.",
+   "group": "tete"
   }
  ],
  "courses": [
@@ -1077,6 +1084,11 @@
      "to": "circuit-dm",
      "section": "circuits particuliers",
      "text": "La quarantaine et les retours dans le circuit."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": "^complications",
+     "text": "Un rappel réel de décembre 2026, étape par étape."
     }
    ]
   },
@@ -2331,6 +2343,11 @@
      "to": "urologie",
      "section": null,
      "text": "Neuromodulation sacrée."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "Les électrodes profondes qui enregistrent, dans le bilan d’épilepsie."
     }
    ]
   },
@@ -3382,6 +3399,41 @@
    "maj": "16 décembre 2026",
    "doc": null,
    "grille": true
+  },
+  {
+   "id": "electrodes-seeg",
+   "short": "Électrodes SEEG",
+   "title": "Les électrodes intracérébrales de SEEG : MICRODEEP et équivalents",
+   "track": "neurochir",
+   "summary": "Localiser le foyer d’une épilepsie résistante aux médicaments : principe de la SEEG, pose pas à pas, références MICRODEEP, gammes équivalentes, IRM, classe III et rappel de décembre 2026.",
+   "statut": "Cours issu d’une recherche documentaire",
+   "fabricant": "DIXI Medical, Alcis, Ad-Tech, PMT, NeuroOne, Sensomedical",
+   "repere": "MDR : classe III (règle 7) ; usage de moins de 30 jours",
+   "maj": "24 décembre 2026",
+   "doc": null,
+   "figs": [
+    "seeg1",
+    "seeg2",
+    "seeg3",
+    "seeg4"
+   ],
+   "related": [
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Des électrodes qui traitent au lieu d’enregistrer, et qui restent en place."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "exemples",
+     "text": "Que faire à la réception d’un rappel de lot."
+    },
+    {
+     "to": "mdr",
+     "section": "^la classification",
+     "text": "Pourquoi le contact avec le système nerveux central impose la classe III."
+    }
+   ]
   }
  ],
  "xref": [
@@ -4484,6 +4536,16 @@
    "ENFit",
    "nutrition-enterale",
    "^la connectique"
+  ],
+  [
+   "MICRODEEP",
+   "electrodes-seeg",
+   null
+  ],
+  [
+   "SEEG",
+   "electrodes-seeg",
+   null
   ]
  ],
  "groups": [
@@ -4536,7 +4598,7 @@
    "id": "tete",
    "name": "Tête, sens et douleur",
    "short": "Sens et douleur",
-   "desc": "Ophtalmologie, audition et neurostimulation.",
+   "desc": "Ophtalmologie, audition, neurostimulation et épilepsie.",
    "pastel": "#fbf0c9",
    "ink": "#765c10",
    "dark": "#efdc93"
