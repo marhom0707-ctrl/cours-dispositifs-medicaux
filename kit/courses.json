@@ -154,8 +154,8 @@
   {
    "id": "neurochir",
    "name": "Neurochirurgie et épilepsie",
-   "sub": "Électrodes intracérébrales",
-   "why": "Explorer le cerveau avant d’opérer : l’électrode de SEEG, sa pose et sa surveillance.",
+   "sub": "Épilepsie, neurostimulation, électrodes",
+   "why": "De la première crise à l’implant : comprendre l’épilepsie, puis explorer le cerveau avant d’opérer.",
    "group": "tete"
   }
  ],
@@ -1089,6 +1089,11 @@
      "to": "electrodes-seeg",
      "section": "^complications",
      "text": "Un rappel réel de décembre 2026, étape par étape."
+    },
+    {
+     "to": "epilepsie",
+     "section": "^complications",
+     "text": "Trier un stock au numéro de série : les alertes SenTiva de 2025."
     }
    ]
   },
@@ -2348,6 +2353,11 @@
      "to": "electrodes-seeg",
      "section": null,
      "text": "Les électrodes profondes qui enregistrent, dans le bilan d’épilepsie."
+    },
+    {
+     "to": "epilepsie",
+     "section": "^le dm : la stimulation",
+     "text": "La stimulation du nerf vague dans l’épilepsie."
     }
    ]
   },
@@ -2920,6 +2930,11 @@
      "to": "iud-tracabilite",
      "section": null,
      "text": "Numéro de série du boîtier et de chaque sonde."
+    },
+    {
+     "to": "epilepsie",
+     "section": "^complications",
+     "text": "Le stimulateur du nerf vague : alertes et conditions d’IRM."
     }
    ]
   },
@@ -3401,6 +3416,46 @@
    "grille": true
   },
   {
+   "id": "epilepsie",
+   "short": "Épilepsie et ses DM",
+   "title": "L’épilepsie et ses dispositifs médicaux : du diagnostic à la neurostimulation",
+   "track": "neurochir",
+   "summary": "Comprendre les crises et leur classification 2025, réagir à une crise, choisir entre médicament, chirurgie, laser et neurostimulation : EEG, VNS SenTiva, stimulation profonde, détecteurs, IRM, alertes et prise en charge.",
+   "statut": "Cours issu d’une recherche documentaire",
+   "fabricant": "LivaNova, Medtronic, Precisis, NeuroPace, UNEEG, NightWatch",
+   "repere": "MDR : classe III (règle 8) pour les stimulateurs implantables ; classe I pour l’électrode d’EEG de surface",
+   "maj": "24 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep4"
+   ],
+   "related": [
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "La suite du bilan : localiser le foyer en profondeur avant la chirurgie."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "La même logique d’implant actif, appliquée à la douleur."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Boîtier, sonde, numéro de série, IRM : le parallèle avec le stimulateur cardiaque."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "exemples",
+     "text": "Que faire à la réception d’un rappel comme celui de SenTiva."
+    }
+   ]
+  },
+  {
    "id": "electrodes-seeg",
    "short": "Électrodes SEEG",
    "title": "Les électrodes intracérébrales de SEEG : MICRODEEP et équivalents",
@@ -3418,6 +3473,11 @@
     "seeg4"
    ],
    "related": [
+    {
+     "to": "epilepsie",
+     "section": null,
+     "text": "La vue d’ensemble : la maladie, ses traitements et ses autres DM."
+    },
     {
      "to": "neurostimulation",
      "section": null,
@@ -4546,6 +4606,16 @@
    "SEEG",
    "electrodes-seeg",
    null
+  ],
+  [
+   "Visualase",
+   "epilepsie",
+   "^la chirurgie"
+  ],
+  [
+   "VNS",
+   "epilepsie",
+   "^le dm : la stimulation"
   ]
  ],
  "groups": [

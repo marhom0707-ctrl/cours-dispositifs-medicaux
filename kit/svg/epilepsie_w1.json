@@ -1,0 +1,7 @@
+{"type":"tree","title":"Classer une crise : où commence-t-elle, puis la conscience est-elle conservée ?","widths":[120,210],
+"root":{"label":"Crise","children":[
+{"label":"Focale","sub":"départ d’un seul côté du cerveau","accent":true,"children":[{"label":"Conscience conservée"},{"label":"Conscience altérée"},{"label":"Focale évoluant vers tonico-clonique bilatérale"}]},
+{"label":"Généralisée","sub":"les deux côtés d’emblée","children":[{"label":"Absences"},{"label":"Tonico-clonique généralisée"},{"label":"Autres","sub":"myoclonique, atonique, tonique, spasmes…"}]},
+{"label":"Origine inconnue","sub":"focale ou généralisée ?","children":[{"label":"Conscience conservée ou altérée"}]},
+{"label":"Non classée","children":[{"label":"Informations insuffisantes","sub":"à revoir plus tard"}]}]},
+"note":"Version simplifiée d’après Beniczky et al., ILAE 2025. La classification complète compte 21 types de crises."}
