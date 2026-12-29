@@ -1,0 +1,42 @@
+{
+ "type": "table",
+ "title": "Typhoïde : traiter toujours. Gastro-entérite : rarement",
+ "columns": [
+  "",
+  "Typhoïde",
+  "Gastro-entérite"
+ ],
+ "rows": [
+  [
+   "Réservoir",
+   "L’homme seul",
+   "Les animaux"
+  ],
+  [
+   "Où est la bactérie",
+   "Dans tout le corps",
+   "Dans l’intestin"
+  ],
+  [
+   "Prélèvement",
+   "Hémocultures",
+   "Selles"
+  ],
+  [
+   "Antibiotique",
+   "Toujours",
+   "Formes graves ou terrain fragile"
+  ],
+  [
+   "Déclaration",
+   "Oui",
+   "Seulement si cas groupés"
+  ]
+ ],
+ "first_w": 150,
+ "accent": [
+  3,
+  1
+ ],
+ "note": "D’après l’Institut Pasteur et l’Ordre des médecins."
+}

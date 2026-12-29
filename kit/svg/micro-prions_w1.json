@@ -1,0 +1,27 @@
+{
+ "type": "ladder",
+ "title": "Prion : le patient et le tissu décident du sort du matériel",
+ "steps": [
+  {
+   "q": "Patient suspect ou atteint ?",
+   "sub": "acte sur un tissu à risque",
+   "out": "Inactiver et séquestrer",
+   "out_sub": "Détruire si confirmé",
+   "side_label": "oui"
+  },
+  {
+   "q": "Acte à risque chez un autre patient ?",
+   "sub": "cerveau, rétine, muqueuse olfactive…",
+   "out": "Inactiver",
+   "out_sub": "Produit PSP, puis 134 °C 18 min",
+   "side_label": "oui"
+  }
+ ],
+ "between_label": "non",
+ "final": {
+  "title": "Circuit habituel",
+  "text": "Nettoyage puis stérilisation à 134 °C, 18 minutes"
+ },
+ "final_label_text": "non",
+ "note": "Schéma simplifié. La règle complète est l’instruction DGS/RI3/2011/449 : s’y reporter avant toute décision."
+}

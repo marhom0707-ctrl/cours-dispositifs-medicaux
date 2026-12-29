@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Lyme : le rongeur infecte la tique, pas le cerf",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Rongeurs, oiseaux",
+   "text": "Hôtes compétents : ils infectent la tique.",
+   "accent": true
+  },
+  {
+   "title": "Tique Ixodes",
+   "text": "S’infecte au stade de larve, pique au stade de nymphe."
+  },
+  {
+   "title": "Homme",
+   "text": "Hôte accidentel. Ne transmet pas."
+  }
+ ],
+ "note": [
+  "Cerf, bétail : non compétents. Ils nourrissent les tiques adultes, qui deviennent plus nombreuses, mais ne les infectent pas.",
+  "D’après l’INRS (EFICATT)."
+ ]
+}

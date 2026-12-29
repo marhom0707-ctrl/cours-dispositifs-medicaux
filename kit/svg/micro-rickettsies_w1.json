@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Rickettsies : chacune a son vecteur",
+ "columns": [
+  "",
+  "Vecteur",
+  "Réservoir"
+ ],
+ "rows": [
+  [
+   "Fièvre boutonneuse",
+   "Tique du chien",
+   "Mal établi"
+  ],
+  [
+   "Typhus murin",
+   "Puce du rat",
+   "Rat"
+  ],
+  [
+   "Typhus épidémique",
+   "Pou du corps",
+   "Homme"
+  ]
+ ],
+ "first_w": 200,
+ "accent": [
+  1,
+  1
+ ],
+ "note": "D’après le Manuel MSD et La Revue du Praticien. La fiche de départ attribuait le pou aux deux typhus."
+}

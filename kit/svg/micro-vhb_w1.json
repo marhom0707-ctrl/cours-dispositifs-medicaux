@@ -1,0 +1,42 @@
+{
+ "type": "table",
+ "title": "Hépatite B : trois marqueurs, quatre lectures",
+ "columns": [
+  "",
+  "Ag HBs",
+  "Anti-HBc",
+  "Anti-HBs"
+ ],
+ "rows": [
+  [
+   "Infecté",
+   "Positif",
+   "Positif",
+   "Négatif"
+  ],
+  [
+   "Guéri",
+   "Négatif",
+   "Positif",
+   "Positif"
+  ],
+  [
+   "Vacciné",
+   "Négatif",
+   "Négatif",
+   "Positif"
+  ],
+  [
+   "Jamais en contact",
+   "Négatif",
+   "Négatif",
+   "Négatif"
+  ]
+ ],
+ "first_w": 190,
+ "accent": [
+  0,
+  1
+ ],
+ "note": "Infection de plus de 6 mois avec Ag HBs positif : hépatite B chronique."
+}

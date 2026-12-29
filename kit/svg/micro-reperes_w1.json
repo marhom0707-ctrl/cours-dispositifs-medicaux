@@ -1,0 +1,46 @@
+{
+ "type": "tree",
+ "title": "Le Gram et la forme rangent la plupart des bactéries",
+ "root": {
+  "label": "Bactérie",
+  "sub": "après coloration",
+  "children": [
+   {
+    "label": "Gram positif",
+    "children": [
+     {
+      "label": "Coques",
+      "sub": "Staphylocoque, streptocoques"
+     },
+     {
+      "label": "Bacilles",
+      "sub": "Listeria, C. difficile"
+     }
+    ]
+   },
+   {
+    "label": "Gram négatif",
+    "children": [
+     {
+      "label": "Coques",
+      "sub": "Méningocoque, gonocoque"
+     },
+     {
+      "label": "Bacilles",
+      "sub": "E. coli, Pseudomonas, Legionella…"
+     }
+    ]
+   },
+   {
+    "label": "Mal vue au Gram",
+    "children": [
+     {
+      "label": "Coloration spéciale, PCR ou sérologie",
+      "sub": "Bacille de Koch, Chlamydia, spirochètes",
+      "accent": true
+     }
+    ]
+   }
+  ]
+ }
+}

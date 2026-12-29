@@ -69,6 +69,8 @@
     coreLoading = true;
     loadScript('assets/search-core.js', function () {
       var d = window.__SEARCH__;
+      var gname = {}; d.groups.forEach(function (g) { gname[g.id] = g.name; });
+      d.courses.forEach(function (c) { c.gn = gname[c.g]; c.tn = d.cats[c.k].name; });
       d.courses.forEach(function (c) { c.ft = fold(c.t + ' ' + c.s); c.f = fold(c.t + ' ' + c.s + ' ' + c.m + ' ' + c.gn + ' ' + c.tn); });
       d.cats.forEach(function (t) { t.f = fold(t.name + ' ' + t.sub); });
       var per = {};

@@ -1,0 +1,33 @@
+{
+ "type": "ladder",
+ "title": "C. difficile : un test sensible, puis la recherche de toxine",
+ "steps": [
+  {
+   "q": "Selles liquides ?",
+   "sub": "3 par jour ou plus",
+   "out": "Ne pas tester",
+   "out_sub": "Portage fréquent",
+   "side_label": "non"
+  },
+  {
+   "q": "Test sensible positif ?",
+   "sub": "GDH ou PCR",
+   "out": "Infection écartée",
+   "side_label": "non"
+  },
+  {
+   "q": "Toxine présente ?",
+   "sub": "test immunologique",
+   "out": "Portage ou infection",
+   "out_sub": "À discuter avec la clinique",
+   "side_label": "non"
+  }
+ ],
+ "between_label": "oui",
+ "final": {
+  "title": "Infection confirmée",
+  "text": "Fidaxomicine, précautions contact, lavage des mains"
+ },
+ "final_label_text": "oui",
+ "note": "D’après la fiche de cours et la SFM, 2025."
+}

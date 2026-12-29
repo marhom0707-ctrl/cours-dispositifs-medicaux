@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "VIH : des années sans signe, c’est là qu’il faut dépister",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Contact",
+   "text": "ARN visible vers J10, p24 vers J15, anticorps vers J21."
+  },
+  {
+   "title": "Primo-infection",
+   "text": "Allure de grippe ou rien. Très contagieux."
+  },
+  {
+   "title": "Silence",
+   "text": "Plusieurs années. Les CD4 baissent.",
+   "accent": true
+  },
+  {
+   "title": "Sida",
+   "text": "CD4 sous 200, infections opportunistes, cancers."
+  }
+ ],
+ "note": "D’après la fiche de cours. Évolution sans traitement : environ 8 ans jusqu’au décès."
+}
