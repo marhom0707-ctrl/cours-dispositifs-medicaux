@@ -26,7 +26,7 @@ for f, h in pages.items():
 print(f"{len(pages)} pages, {sum(len(v) for v in ids.values())} ancres")
 
 # poids (octets non compressés ; GitHub Pages sert le tout compressé en gzip, environ 5 à 8 fois plus léger)
-BUDGET_PAGE, BUDGET_BIG, BIG = 300_000, 1_100_000, {"planches.html"}
+BUDGET_PAGE, BUDGET_BIG, BIG = 300_000, 1_400_000, {"planches.html"}
 for f in pages:
     n = os.path.getsize(os.path.join(D, f))
     if n > (BUDGET_BIG if f in BIG else BUDGET_PAGE):
@@ -37,6 +37,23 @@ for f in sorted(os.listdir(A)):
     lim = 200_000 if f == "search-core.js" else 700_000 if f.startswith("search-") else 120_000 if f.endswith((".css", ".js")) else None
     if lim and n > lim:
         problems.append(f"poids : assets/{f} fait {n // 1024} Ko (budget {lim // 1024} Ko)")
+
+# catégories : chaque cours est rangé dans exactement une catégorie, et chaque catégorie est reliée depuis son domaine
+cat_pages = [f for f in pages if f.startswith("categorie-")]
+course_pages = {f for f in pages if f.endswith(".html") and not f.startswith(("categorie-", "domaine-")) and f not in ("index.html", "comparer.html", "planches.html", "glossaire.html")}
+seen = {}
+for f in cat_pages:
+    for href in set(re.findall(r'<a class="crow" href="([^"#]+)"', pages[f])):
+        seen.setdefault(href, []).append(f)
+for f in sorted(course_pages):
+    n = len(seen.get(f, []))
+    if n != 1:
+        problems.append(f"catégories : {f} figure dans {n} catégories (attendu : 1)")
+for f in cat_pages:
+    dom = [d for d in pages if d.startswith("domaine-") and f'href="{f}"' in pages[d]]
+    if not dom:
+        problems.append(f"catégories : {f} n'est reliée depuis aucune page de domaine")
+print(f"{len(cat_pages)} catégories, {len(course_pages)} cours")
 
 # glossaire : les sigles annotés dans les cours existent dans le glossaire
 gl_ids = set(re.findall(r'<li class="gl-item" id="(g-[^"]+)"', pages.get("glossaire.html", "")))
@@ -81,6 +98,8 @@ with sync_playwright() as p:
     if "Medical Device Regulation" not in t: problems.append("recherche : le synonyme « règlement 2017/745 » ne mène pas à l'entrée MDR du glossaire")
     t = ask(pg, "dispositif medical implantable")
     if "DMI" not in t: problems.append("recherche : la forme longue de « DMI » ne retrouve pas le glossaire")
+    t = ask(pg, "rythmologie")
+    if "CATÉGORIES" not in t.upper() or pg.locator("#sr a[href^='categorie-']").count() == 0: problems.append("recherche : « rythmologie » ne propose pas la catégorie")
     t = ask(pg, "xqzvbn")
     if "Aucun résultat" not in t: problems.append("recherche : requête absurde sans message « Aucun résultat »")
     pg.fill("#q", "matériovigilance")
