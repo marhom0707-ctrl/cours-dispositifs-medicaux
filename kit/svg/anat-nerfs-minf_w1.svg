@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 744" role="img" aria-label="La cuisse de face : le quadriceps étend le genou, les adducteurs serrent les cuisses" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La cuisse de face : le quadriceps étend le genou, les adducteurs serrent les cuisses</text>
+<image href="assets/anatomie/anat-nerfs-minf_w1.webp" x="215" y="52" width="330" height="640"/>
+<line x1="149.1" y1="200.5" x2="335.5" y2="199.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="335.5" cy="199.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="204.5" font-weight="600" fill="var(--cds-text-primary)">Ligament inguinal</text>
+<line x1="129.6" y1="266.8" x2="328.0" y2="273.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="328.0" cy="273.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="270.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Veine fémorale</text>
+<text x="24.0" y="285.2" font-size="11.5" fill="var(--cds-text-secondary)">en dedans</text>
+<line x1="133.8" y1="322.8" x2="311.5" y2="329.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="311.5" cy="329.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="326.8" font-weight="600" fill="var(--cds-text-primary)">Long adducteur</text>
+<text x="24.0" y="341.2" font-size="11.5" fill="var(--cds-text-secondary)">nerf obturateur</text>
+<line x1="177.7" y1="360.2" x2="301.5" y2="340.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="301.5" cy="340.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="364.2" font-weight="600" fill="var(--cds-text-primary)">Grande veine saphène</text>
+<text x="24.0" y="378.8" font-size="11.5" fill="var(--cds-text-secondary)">prélevée pour les pontages</text>
+<line x1="90.8" y1="397.8" x2="346.0" y2="344.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="346.0" cy="344.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="401.8" font-weight="600" fill="var(--cds-text-primary)">Sartorius</text>
+<line x1="115.3" y1="560.5" x2="333.5" y2="559.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="333.5" cy="559.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="564.5" font-weight="600" fill="var(--cds-text-primary)">Vaste médial</text>
+<line x1="553.0" y1="151.2" x2="345.5" y2="157.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="345.5" cy="157.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="559.0" y="155.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf fémoral</text>
+<text x="559.0" y="169.8" font-size="11.5" fill="var(--cds-text-secondary)">en dehors</text>
+<line x1="553.0" y1="202.0" x2="409.0" y2="201.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="409.0" cy="201.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="559.0" y="206.0" font-weight="600" fill="var(--cds-text-primary)">Tenseur du fascia lata</text>
+<line x1="553.0" y1="231.5" x2="328.0" y2="245.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="328.0" cy="245.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="559.0" y="235.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère fémorale</text>
+<text x="559.0" y="250.0" font-size="11.5" fill="var(--cds-text-secondary)">au milieu : ponction des</text>
+<text x="559.0" y="264.5" font-size="11.5" fill="var(--cds-text-secondary)">cathétérismes</text>
+<line x1="553.0" y1="423.5" x2="385.0" y2="422.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="385.0" cy="422.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="559.0" y="427.5" font-weight="600" fill="var(--cds-text-primary)">Droit fémoral</text>
+<line x1="553.0" y1="538.5" x2="407.0" y2="537.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="407.0" cy="537.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="559.0" y="542.5" font-weight="600" fill="var(--cds-text-primary)">Vaste latéral</text>
+<text x="24" y="712" font-size="11.5" fill="var(--cds-text-secondary)">Membre inférieur gauche, vu de face. Le milieu du corps est à gauche.</text>
+<text x="24" y="730" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 824" role="img" aria-label="Le nerf radial commande tout l’arrière du bras : s’il est coupé, la main tombe" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le nerf radial commande tout l’arrière du bras : s’il est coupé, la main tombe</text>
+<image href="assets/anatomie/anat-nerfs-msup_w3.webp" x="230" y="52" width="300" height="720"/>
+<line x1="76.7" y1="265.8" x2="368.0" y2="272.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="368.0" cy="272.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="269.8" font-weight="600" fill="var(--cds-text-primary)">Triceps</text>
+<text x="24.0" y="284.2" font-size="11.5" fill="var(--cds-text-secondary)">étend le coude</text>
+<line x1="169.2" y1="471.5" x2="307.0" y2="470.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="307.0" cy="470.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="475.5" font-weight="600" fill="var(--cds-text-primary)">Extenseur des doigts</text>
+<line x1="208.5" y1="494.5" x2="333.5" y2="486.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="333.5" cy="486.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="498.5" font-weight="600" fill="var(--cds-text-primary)">Extenseur ulnaire du carpe</text>
+<line x1="217.3" y1="597.5" x2="298.5" y2="596.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="298.5" cy="596.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="601.5" font-weight="600" fill="var(--cds-text-primary)">Rétinaculum des extenseurs</text>
+<line x1="538.0" y1="154.5" x2="433.5" y2="153.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="433.5" cy="153.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="158.5" font-weight="600" fill="var(--cds-text-primary)">Infra-épineux</text>
+<line x1="538.0" y1="209.0" x2="416.0" y2="208.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="416.0" cy="208.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="213.0" font-weight="600" fill="var(--cds-text-primary)">Grand rond</text>
+<line x1="538.0" y1="246.5" x2="347.0" y2="260.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="347.0" cy="260.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="250.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf radial</text>
+<text x="544.0" y="265.0" font-size="11.5" fill="var(--cds-text-secondary)">contre l’humérus : lésé dans les</text>
+<text x="544.0" y="279.5" font-size="11.5" fill="var(--cds-text-secondary)">fractures de la diaphyse</text>
+<line x1="538.0" y1="410.5" x2="298.5" y2="409.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="298.5" cy="409.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="414.5" font-weight="600" fill="var(--cds-text-primary)">Extenseurs radiaux du carpe</text>
+<text x="24" y="792" font-size="11.5" fill="var(--cds-text-secondary)">Membre supérieur gauche, vu de dos. Chef latéral du triceps en transparence.</text>
+<text x="24" y="810" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

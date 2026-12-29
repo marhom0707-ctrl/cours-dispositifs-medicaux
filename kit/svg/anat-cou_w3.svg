@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Trois paires de glandes salivaires, et le nerf facial qui traverse la plus grosse" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Trois paires de glandes salivaires, et le nerf facial qui traverse la plus grosse</text>
+<image href="assets/anatomie/anat-cou_w3.webp" x="165" y="52" width="430" height="430"/>
+<line x1="143.9" y1="179.0" x2="335.0" y2="257.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="335.0" cy="257.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="183.0" font-weight="600" fill="var(--cds-text-primary)">Artère temporale</text>
+<text x="24.0" y="199.0" font-weight="600" fill="var(--cds-text-primary)">superficielle</text>
+<line x1="85.9" y1="218.0" x2="297.0" y2="276.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="297.0" cy="276.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="222.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Parotide</text>
+<text x="24.0" y="236.5" font-size="11.5" fill="var(--cds-text-secondary)">la plus grosse, devant</text>
+<text x="24.0" y="251.0" font-size="11.5" fill="var(--cds-text-secondary)">l’oreille</text>
+<line x1="98.5" y1="270.0" x2="184.5" y2="289.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="184.5" cy="289.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="274.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf facial</text>
+<text x="24.0" y="288.5" font-size="11.5" fill="var(--cds-text-secondary)">se divise dans la</text>
+<text x="24.0" y="303.0" font-size="11.5" fill="var(--cds-text-secondary)">parotide</text>
+<line x1="137.8" y1="322.0" x2="220.5" y2="303.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="220.5" cy="303.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="326.0" font-weight="600" fill="var(--cds-text-primary)">Canal de Sténon</text>
+<text x="24.0" y="340.5" font-size="11.5" fill="var(--cds-text-secondary)">s’ouvre en face des</text>
+<text x="24.0" y="355.0" font-size="11.5" fill="var(--cds-text-secondary)">molaires du haut</text>
+<line x1="90.7" y1="374.0" x2="261.5" y2="304.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="261.5" cy="304.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="378.0" font-weight="600" fill="var(--cds-text-primary)">Masséter</text>
+<line x1="119.9" y1="397.0" x2="313.5" y2="350.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="313.5" cy="350.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="401.0" font-weight="600" fill="var(--cds-text-primary)">Artère faciale</text>
+<line x1="76.1" y1="420.0" x2="235.5" y2="385.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="235.5" cy="385.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="424.0" font-weight="600" fill="var(--cds-text-primary)">Glande</text>
+<text x="24.0" y="440.0" font-weight="600" fill="var(--cds-text-primary)">submandibulaire</text>
+<line x1="129.4" y1="459.0" x2="317.5" y2="445.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="317.5" cy="445.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="463.0" font-weight="600" fill="var(--cds-text-primary)">Veine jugulaire</text>
+<text x="24.0" y="479.0" font-weight="600" fill="var(--cds-text-primary)">interne</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Côté gauche. L’avant est à gauche. La glande sublinguale est cachée sous la langue.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

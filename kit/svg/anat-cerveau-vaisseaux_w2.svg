@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 504" role="img" aria-label="Les ventricules : quatre cavités où se forme et circule le liquide cérébro-spinal" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les ventricules : quatre cavités où se forme et circule le liquide cérébro-spinal</text>
+<image href="assets/anatomie/anat-cerveau-vaisseaux_w2.webp" x="165" y="52" width="430" height="400"/>
+<line x1="144.4" y1="195.5" x2="369.5" y2="209.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="369.5" cy="209.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="199.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Ventricule latéral</text>
+<text x="24.0" y="214.0" font-size="11.5" fill="var(--cds-text-secondary)">un par hémisphère :</text>
+<text x="24.0" y="228.5" font-size="11.5" fill="var(--cds-text-secondary)">cible de la dérivation</text>
+<line x1="116.6" y1="247.5" x2="362.5" y2="242.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="362.5" cy="242.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="251.5" font-weight="600" fill="var(--cds-text-primary)">3e ventricule</text>
+<text x="24.0" y="266.0" font-size="11.5" fill="var(--cds-text-secondary)">entre les deux thalamus</text>
+<line x1="603.0" y1="262.5" x2="385.0" y2="284.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="385.0" cy="284.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="266.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Aqueduc du</text>
+<text x="609.0" y="282.5" font-weight="600" fill="var(--cds-chart-categorical-1)">mésencéphale</text>
+<text x="609.0" y="297.0" font-size="11.5" fill="var(--cds-text-secondary)">1,5 mm : s’il se bouche,</text>
+<text x="609.0" y="311.5" font-size="11.5" fill="var(--cds-text-secondary)">hydrocéphalie</text>
+<line x1="603.0" y1="330.5" x2="486.5" y2="323.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="486.5" cy="323.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="334.5" font-weight="600" fill="var(--cds-text-primary)">Cervelet</text>
+<line x1="603.0" y1="353.5" x2="403.0" y2="325.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="403.0" cy="325.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="357.5" font-weight="600" fill="var(--cds-text-primary)">4e ventricule</text>
+<text x="609.0" y="372.0" font-size="11.5" fill="var(--cds-text-secondary)">entre pont et cervelet</text>
+<line x1="603.0" y1="391.0" x2="402.5" y2="378.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="402.5" cy="378.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="395.0" font-weight="600" fill="var(--cds-text-primary)">Bulbe</text>
+<text x="24" y="472" font-size="11.5" fill="var(--cds-text-secondary)">Cerveau en transparence, vu du côté gauche. L’avant est à gauche.</text>
+<text x="24" y="490" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>

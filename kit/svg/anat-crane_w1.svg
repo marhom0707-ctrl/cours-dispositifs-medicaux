@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Le crâne de côté : huit os pour protéger, quatorze pour la face" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le crâne de côté : huit os pour protéger, quatorze pour la face</text>
+<image href="assets/anatomie/anat-crane_w1.webp" x="165" y="52" width="430" height="430"/>
+<line x1="76.9" y1="175.5" x2="263.0" y2="174.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="263.0" cy="174.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="179.5" font-weight="600" fill="var(--cds-text-primary)">Frontal</text>
+<line x1="99.8" y1="277.2" x2="299.0" y2="283.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="299.0" cy="283.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="281.2" font-weight="600" fill="var(--cds-text-primary)">Sphénoïde</text>
+<text x="24.0" y="295.8" font-size="11.5" fill="var(--cds-text-secondary)">grande aile, au ptérion</text>
+<line x1="86.1" y1="314.8" x2="189.0" y2="301.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="189.0" cy="301.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="318.8" font-weight="600" fill="var(--cds-text-primary)">Os nasal</text>
+<line x1="116.9" y1="337.8" x2="267.0" y2="316.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="267.0" cy="316.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="341.8" font-weight="600" fill="var(--cds-text-primary)">Zygomatique</text>
+<text x="24.0" y="356.2" font-size="11.5" fill="var(--cds-text-secondary)">la pommette</text>
+<line x1="94.7" y1="375.2" x2="228.5" y2="340.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="228.5" cy="340.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="379.2" font-weight="600" fill="var(--cds-text-primary)">Maxillaire</text>
+<line x1="98.9" y1="398.2" x2="300.5" y2="404.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="300.5" cy="404.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="402.2" font-weight="600" fill="var(--cds-text-primary)">Mandibule</text>
+<text x="24.0" y="416.8" font-size="11.5" fill="var(--cds-text-secondary)">seul os mobile de la</text>
+<text x="24.0" y="431.2" font-size="11.5" fill="var(--cds-text-secondary)">face</text>
+<line x1="603.0" y1="166.5" x2="438.5" y2="165.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="438.5" cy="165.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="170.5" font-weight="600" fill="var(--cds-text-primary)">Pariétal</text>
+<line x1="603.0" y1="272.5" x2="387.5" y2="286.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="387.5" cy="286.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="276.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Temporal</text>
+<text x="609.0" y="291.0" font-size="11.5" fill="var(--cds-text-secondary)">contient l’oreille</text>
+<text x="609.0" y="305.5" font-size="11.5" fill="var(--cds-text-secondary)">moyenne et interne</text>
+<line x1="603.0" y1="324.5" x2="517.0" y2="298.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="517.0" cy="298.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="328.5" font-weight="600" fill="var(--cds-text-primary)">Occipital</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Côté gauche. L’avant est à gauche.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

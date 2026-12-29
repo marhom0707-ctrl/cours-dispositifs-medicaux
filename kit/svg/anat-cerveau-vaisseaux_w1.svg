@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 624" role="img" aria-label="Le polygone de Willis vu d’en bas : une ceinture de secours entre quatre artères" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le polygone de Willis vu d’en bas : une ceinture de secours entre quatre artères</text>
+<image href="assets/anatomie/anat-cerveau-vaisseaux_w1.webp" x="165" y="52" width="430" height="520"/>
+<line x1="138.7" y1="205.0" x2="326.5" y2="226.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="326.5" cy="226.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="209.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère cérébrale</text>
+<text x="24.0" y="225.0" font-weight="600" fill="var(--cds-chart-categorical-1)">moyenne</text>
+<text x="24.0" y="239.5" font-size="11.5" fill="var(--cds-text-secondary)">ou sylvienne : la plus</text>
+<text x="24.0" y="254.0" font-size="11.5" fill="var(--cds-text-secondary)">souvent bouchée</text>
+<line x1="133.0" y1="285.5" x2="379.5" y2="284.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="379.5" cy="284.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="289.5" font-weight="600" fill="var(--cds-text-primary)">Artère basilaire</text>
+<line x1="603.0" y1="205.5" x2="401.0" y2="212.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="401.0" cy="212.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="209.5" font-weight="600" fill="var(--cds-text-primary)">Artère cérébrale</text>
+<text x="609.0" y="225.5" font-weight="600" fill="var(--cds-text-primary)">antérieure</text>
+<line x1="603.0" y1="244.5" x2="380.5" y2="229.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="380.5" cy="229.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="248.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Communicante</text>
+<text x="609.0" y="264.5" font-weight="600" fill="var(--cds-chart-categorical-1)">antérieure</text>
+<text x="609.0" y="279.0" font-size="11.5" fill="var(--cds-text-secondary)">siège fréquent</text>
+<text x="609.0" y="293.5" font-size="11.5" fill="var(--cds-text-secondary)">d’anévrisme</text>
+<line x1="603.0" y1="312.5" x2="404.0" y2="254.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="404.0" cy="254.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="316.5" font-weight="600" fill="var(--cds-text-primary)">Communicante</text>
+<text x="609.0" y="332.5" font-weight="600" fill="var(--cds-text-primary)">postérieure</text>
+<line x1="603.0" y1="351.5" x2="392.0" y2="268.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="392.0" cy="268.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="355.5" font-weight="600" fill="var(--cds-text-primary)">Artère cérébrale</text>
+<text x="609.0" y="371.5" font-weight="600" fill="var(--cds-text-primary)">postérieure</text>
+<line x1="603.0" y1="390.5" x2="461.0" y2="296.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="461.0" cy="296.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="394.5" font-weight="600" fill="var(--cds-text-primary)">Carotide interne</text>
+<text x="609.0" y="409.0" font-size="11.5" fill="var(--cds-text-secondary)">coupée</text>
+<line x1="603.0" y1="428.0" x2="435.0" y2="346.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="435.0" cy="346.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="432.0" font-weight="600" fill="var(--cds-text-primary)">Artère vertébrale</text>
+<text x="24" y="592" font-size="11.5" fill="var(--cds-text-secondary)">Cerveau vu par-dessous. L’avant est en haut, la gauche du patient est à droite.</text>
+<text x="24" y="610" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>

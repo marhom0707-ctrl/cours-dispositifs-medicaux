@@ -55,6 +55,14 @@ function mat(color, opacity, planes) {
   const m = new THREE.MeshStandardMaterial({color, roughness:.62, metalness:0, side:THREE.DoubleSide, transparent:opacity<1, opacity, depthWrite:opacity>=1, clippingPlanes:planes});
   return m;
 }
+// nerfs et canaux trop fins pour être lus : on épaissit la surface de quelques dixièmes de millimètre (option gros, en mm)
+function grossir(g, d) { const q = g.clone(), P = q.getAttribute('position'), N = q.getAttribute('normal'), X = q.index;
+  // certains maillages (côté en miroir) ont des normales tournées vers l'intérieur : le signe du volume le dit
+  const v = k => new THREE.Vector3().fromBufferAttribute(P, k), n = X ? X.count : P.count, o = v(0); let vol = 0;
+  for (let t=0;t<n;t+=3) { const [a,b,c] = [0,1,2].map(j => X ? X.getX(t+j) : t+j), A = v(a), B = v(b), C = v(c);
+    const ar = B.clone().sub(A).cross(C.clone().sub(A)).length(); vol += ar * A.sub(o).dot(new THREE.Vector3().fromBufferAttribute(N, a)); }
+  if (vol < 0) d = -d;
+  for (let i=0;i<P.count;i++) P.setXYZ(i, P.getX(i)+N.getX(i)*d, P.getY(i)+N.getY(i)*d, P.getZ(i)+N.getZ(i)*d); return q; }
 window.render = async spec => {
   const {w, h} = spec; const S = new THREE.Scene(), I = new THREE.Scene(), I2 = new THREE.Scene();
   const planes = (spec.clip||[]).map(c => new THREE.Plane(new THREE.Vector3(...c.n).normalize(), 0).translate(new THREE.Vector3(...c.p)));
@@ -67,7 +75,8 @@ window.render = async spec => {
     const im = new THREE.ShaderMaterial({clipping:true, clippingPlanes:pl, side:THREE.DoubleSide, uniforms:{c:{value:new THREE.Vector3((k&255)/255,((k>>8)&255)/255,1)}},
       vertexShader:IDV, fragmentShader:IDF});
     const b = new THREE.Box3();
-    for (const o of await geom(sid)) {
+    for (const o0 of await geom(sid)) {
+      const o = p.gros ? grossir(o0, p.gros/1000) : o0;
       const a = new THREE.Mesh(o, m);
       S.add(a);
       ((p.opacity ?? 1) >= 1 ? I : I2).add(new THREE.Mesh(o, im));

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="La jambe coupée : quatre loges inextensibles, d’où le risque de syndrome des loges" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La jambe coupée : quatre loges inextensibles, d’où le risque de syndrome des loges</text>
+<image href="assets/anatomie/anat-jambe_w2.webp" x="165" y="52" width="430" height="430"/>
+<line x1="135.4" y1="141.5" x2="364.0" y2="155.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="364.0" cy="155.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="145.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Loge antérieure</text>
+<text x="24.0" y="160.0" font-size="11.5" fill="var(--cds-text-secondary)">relève le pied, nerf</text>
+<text x="24.0" y="174.5" font-size="11.5" fill="var(--cds-text-secondary)">fibulaire profond</text>
+<line x1="118.0" y1="193.5" x2="330.0" y2="166.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="330.0" cy="166.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="197.5" font-weight="600" fill="var(--cds-text-primary)">Artère tibiale</text>
+<text x="24.0" y="213.5" font-weight="600" fill="var(--cds-text-primary)">antérieure</text>
+<line x1="70.6" y1="265.0" x2="320.0" y2="264.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="320.0" cy="264.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="269.0" font-weight="600" fill="var(--cds-text-primary)">Fibula</text>
+<line x1="116.9" y1="288.0" x2="274.5" y2="275.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="274.5" cy="275.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="292.0" font-weight="600" fill="var(--cds-text-primary)">Loge latérale</text>
+<text x="24.0" y="306.5" font-size="11.5" fill="var(--cds-text-secondary)">nerf fibulaire superficiel</text>
+<line x1="603.0" y1="175.5" x2="430.5" y2="189.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="430.5" cy="189.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="179.5" font-weight="600" fill="var(--cds-text-primary)">Tibia</text>
+<text x="609.0" y="194.0" font-size="11.5" fill="var(--cds-text-secondary)">face médiale sous la</text>
+<text x="609.0" y="208.5" font-size="11.5" fill="var(--cds-text-secondary)">peau</text>
+<line x1="603.0" y1="227.5" x2="461.5" y2="191.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="461.5" cy="191.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="231.5" font-weight="600" fill="var(--cds-text-primary)">Grande veine</text>
+<text x="609.0" y="247.5" font-weight="600" fill="var(--cds-text-primary)">saphène</text>
+<line x1="603.0" y1="266.5" x2="389.0" y2="222.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="389.0" cy="222.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="270.5" font-weight="600" fill="var(--cds-text-primary)">Loge postérieure</text>
+<text x="609.0" y="286.5" font-weight="600" fill="var(--cds-text-primary)">profonde</text>
+<text x="609.0" y="301.0" font-size="11.5" fill="var(--cds-text-secondary)">nerf tibial</text>
+<line x1="603.0" y1="320.0" x2="425.0" y2="268.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="425.0" cy="268.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="324.0" font-weight="600" fill="var(--cds-text-primary)">Artère tibiale</text>
+<text x="609.0" y="340.0" font-weight="600" fill="var(--cds-text-primary)">postérieure</text>
+<line x1="603.0" y1="359.0" x2="427.5" y2="312.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="427.5" cy="312.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="363.0" font-weight="600" fill="var(--cds-text-primary)">Loge postérieure</text>
+<text x="609.0" y="379.0" font-weight="600" fill="var(--cds-text-primary)">superficielle</text>
+<text x="609.0" y="393.5" font-size="11.5" fill="var(--cds-text-secondary)">mollet, nerf tibial</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Jambe gauche coupée à mi-hauteur, vue d’en haut. L’avant est en haut, le côté latéral est à gauche.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

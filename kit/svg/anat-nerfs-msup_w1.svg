@@ -1,0 +1,40 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="Le plexus brachial : cinq racines, trois troncs, trois faisceaux, cinq nerfs" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le plexus brachial : cinq racines, trois troncs, trois faisceaux, cinq nerfs</text>
+<image href="assets/anatomie/anat-nerfs-msup_w1.webp" x="165" y="52" width="430" height="460"/>
+<line x1="134.0" y1="112.5" x2="269.0" y2="111.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="269.0" cy="111.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="116.5" font-weight="600" fill="var(--cds-text-primary)">Racines C5 à T1</text>
+<line x1="133.3" y1="135.5" x2="302.0" y2="141.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="302.0" cy="141.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="139.5" font-weight="600" fill="var(--cds-text-primary)">Tronc supérieur</text>
+<text x="24.0" y="154.0" font-size="11.5" fill="var(--cds-text-secondary)">C5-C6</text>
+<line x1="114.0" y1="173.0" x2="300.0" y2="151.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="300.0" cy="151.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="177.0" font-weight="600" fill="var(--cds-text-primary)">Tronc moyen</text>
+<text x="24.0" y="191.5" font-size="11.5" fill="var(--cds-text-secondary)">C7</text>
+<line x1="127.0" y1="210.5" x2="299.0" y2="159.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="299.0" cy="159.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="214.5" font-weight="600" fill="var(--cds-text-primary)">Tronc inférieur</text>
+<text x="24.0" y="229.0" font-size="11.5" fill="var(--cds-text-secondary)">C8-T1</text>
+<line x1="89.3" y1="248.0" x2="298.0" y2="193.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="298.0" cy="193.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="252.0" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<line x1="115.7" y1="271.0" x2="377.0" y2="215.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="377.0" cy="215.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="275.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf axillaire</text>
+<text x="24.0" y="289.5" font-size="11.5" fill="var(--cds-text-secondary)">tourne derrière le col de</text>
+<text x="24.0" y="304.0" font-size="11.5" fill="var(--cds-text-secondary)">l’humérus</text>
+<line x1="603.0" y1="304.0" x2="441.5" y2="303.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="441.5" cy="303.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="308.0" font-weight="600" fill="var(--cds-text-primary)">Nerf radial</text>
+<line x1="603.0" y1="330.0" x2="454.0" y2="329.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="454.0" cy="329.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="334.0" font-weight="600" fill="var(--cds-text-primary)">Nerf ulnaire</text>
+<line x1="603.0" y1="362.5" x2="475.0" y2="361.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="475.0" cy="361.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="366.5" font-weight="600" fill="var(--cds-text-primary)">Nerf médian</text>
+<line x1="603.0" y1="423.5" x2="516.0" y2="430.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="516.0" cy="430.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="427.5" font-weight="600" fill="var(--cds-text-primary)">Nerf</text>
+<text x="609.0" y="443.5" font-weight="600" fill="var(--cds-text-primary)">musculo-cutané</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Côté gauche, vu de face. Clavicule et artère en transparence.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

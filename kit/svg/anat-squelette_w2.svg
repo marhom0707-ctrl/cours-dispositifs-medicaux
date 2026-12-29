@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 804" role="img" aria-label="Les grands muscles de dos : tenir debout, marcher, tirer" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les grands muscles de dos : tenir debout, marcher, tirer</text>
+<image href="assets/anatomie/anat-squelette_w2.webp" x="200" y="52" width="360" height="700"/>
+<line x1="81.4" y1="182.5" x2="364.5" y2="181.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="364.5" cy="181.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="186.5" font-weight="600" fill="var(--cds-text-primary)">Trapèze</text>
+<line x1="85.6" y1="206.5" x2="310.0" y2="205.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="310.0" cy="205.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="210.5" font-weight="600" fill="var(--cds-text-primary)">Deltoïde</text>
+<line x1="118.8" y1="229.5" x2="333.5" y2="212.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="333.5" cy="212.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="233.5" font-weight="600" fill="var(--cds-text-primary)">Infra-épineux</text>
+<line x1="118.7" y1="404.0" x2="349.0" y2="403.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="349.0" cy="403.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="408.0" font-weight="600" fill="var(--cds-text-primary)">Grand fessier</text>
+<line x1="138.6" y1="666.5" x2="348.5" y2="665.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="348.5" cy="665.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="670.5" font-weight="600" fill="var(--cds-text-primary)">Tendon d’Achille</text>
+<line x1="568.0" y1="258.0" x2="452.0" y2="257.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="452.0" cy="257.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="262.0" font-weight="600" fill="var(--cds-text-primary)">Triceps brachial</text>
+<line x1="568.0" y1="281.0" x2="408.5" y2="294.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="408.5" cy="294.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="285.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Grand dorsal</text>
+<text x="574.0" y="299.5" font-size="11.5" fill="var(--cds-text-secondary)">lambeau de reconstruction du</text>
+<text x="574.0" y="314.0" font-size="11.5" fill="var(--cds-text-secondary)">sein</text>
+<line x1="568.0" y1="345.0" x2="423.0" y2="358.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="423.0" cy="358.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="349.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Moyen fessier</text>
+<text x="574.0" y="363.5" font-size="11.5" fill="var(--cds-text-secondary)">injections : quart</text>
+<text x="574.0" y="378.0" font-size="11.5" fill="var(--cds-text-secondary)">supéro-externe de la fesse</text>
+<line x1="568.0" y1="478.5" x2="400.0" y2="477.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="400.0" cy="477.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="482.5" font-weight="600" fill="var(--cds-text-primary)">Ischio-jambiers</text>
+<line x1="568.0" y1="613.5" x2="404.0" y2="612.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="404.0" cy="612.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="617.5" font-weight="600" fill="var(--cds-text-primary)">Triceps sural</text>
+<text x="24" y="772" font-size="11.5" fill="var(--cds-text-secondary)">Vu de dos. La gauche du patient est à gauche.</text>
+<text x="24" y="790" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

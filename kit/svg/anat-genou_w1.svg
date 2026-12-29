@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 584" role="img" aria-label="Le creux poplité : le nerf en surface, l’artère au plus profond" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le creux poplité : le nerf en surface, l’artère au plus profond</text>
+<image href="assets/anatomie/anat-genou_w1.webp" x="165" y="52" width="430" height="480"/>
+<line x1="117.7" y1="149.0" x2="404.5" y2="170.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="404.5" cy="170.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="153.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf fibulaire</text>
+<text x="24.0" y="169.0" font-weight="600" fill="var(--cds-chart-categorical-1)">commun</text>
+<text x="24.0" y="183.5" font-size="11.5" fill="var(--cds-text-secondary)">tourne sous la tête de la</text>
+<text x="24.0" y="198.0" font-size="11.5" fill="var(--cds-text-secondary)">fibula : fragile</text>
+<line x1="128.1" y1="217.0" x2="349.5" y2="189.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="349.5" cy="189.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="221.0" font-weight="600" fill="var(--cds-text-primary)">Biceps fémoral</text>
+<line x1="129.5" y1="409.5" x2="352.5" y2="416.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="352.5" cy="416.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="413.5" font-weight="600" fill="var(--cds-text-primary)">Gastrocnémien</text>
+<text x="24.0" y="429.5" font-weight="600" fill="var(--cds-text-primary)">latéral</text>
+<line x1="603.0" y1="194.0" x2="447.5" y2="193.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="447.5" cy="193.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="198.0" font-weight="600" fill="var(--cds-text-primary)">Semi-membraneux</text>
+<line x1="603.0" y1="220.5" x2="393.0" y2="219.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="393.0" cy="219.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="224.5" font-weight="600" fill="var(--cds-text-primary)">Nerf tibial</text>
+<line x1="603.0" y1="254.5" x2="404.0" y2="253.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="404.0" cy="253.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="258.5" font-weight="600" fill="var(--cds-text-primary)">Veine poplitée</text>
+<line x1="603.0" y1="277.5" x2="417.5" y2="256.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="417.5" cy="256.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="281.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère poplitée</text>
+<text x="609.0" y="296.0" font-size="11.5" fill="var(--cds-text-secondary)">contre l’os : lésée dans</text>
+<text x="609.0" y="310.5" font-size="11.5" fill="var(--cds-text-secondary)">la luxation du genou</text>
+<line x1="603.0" y1="397.5" x2="440.0" y2="404.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="440.0" cy="404.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="401.5" font-weight="600" fill="var(--cds-text-primary)">Gastrocnémien</text>
+<text x="609.0" y="417.5" font-weight="600" fill="var(--cds-text-primary)">médial</text>
+<text x="24" y="552" font-size="11.5" fill="var(--cds-text-secondary)">Genou gauche, vu de dos. Le côté latéral est à gauche.</text>
+<text x="24" y="570" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

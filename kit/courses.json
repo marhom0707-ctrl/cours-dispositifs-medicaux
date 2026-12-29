@@ -564,8 +564,8 @@
   },
   {
    "id": "ana-squelette",
-   "name": "Squelette et articulations",
-   "sub": "Vue d’ensemble, structure de l’os",
+   "name": "Squelette et rachis",
+   "sub": "Os longs, articulations, vertèbres",
    "why": "",
    "group": "ana-bases",
    "icon": "bone"
@@ -580,14 +580,11 @@
   },
   {
    "id": "ana-nerveux",
-   "name": "Cerveau et moelle épinière",
-   "sub": "Lobes, structures profondes, espace péridural",
+   "name": "Cerveau, moelle et nerfs crâniens",
+   "sub": "Lobes, vaisseaux, méninges, douze paires",
    "why": "",
    "group": "ana-tete",
-   "icon": "brain",
-   "planned": [
-    "Les nerfs crâniens"
-   ]
+   "icon": "brain"
   },
   {
    "id": "ana-oeil",
@@ -600,26 +597,23 @@
   {
    "id": "ana-oreille",
    "name": "Oreille et nez",
-   "sub": "Osselets, cochlée, artères du nez",
+   "sub": "Osselets, cochlée, artères du nez, sinus",
    "why": "",
    "group": "ana-tete",
-   "icon": "ear",
-   "planned": [
-    "Les sinus de la face"
-   ]
+   "icon": "ear"
   },
   {
    "id": "ana-face",
-   "name": "Face, mâchoires et dents",
-   "sub": "Os de la face, mandibule, nerf alvéolaire",
+   "name": "Crâne, face et dents",
+   "sub": "Base du crâne, mandibule, muscles de la face",
    "why": "",
    "group": "ana-tete",
    "icon": "tooth"
   },
   {
    "id": "ana-gorge",
-   "name": "Gorge, larynx et trachée",
-   "sub": "Le carrefour air et aliments",
+   "name": "Gorge et cou",
+   "sub": "Larynx, trachée, thyroïde, carotides",
    "why": "",
    "group": "ana-tete",
    "icon": "wind"
@@ -634,16 +628,16 @@
   },
   {
    "id": "ana-poumons",
-   "name": "Poumons et plèvre",
-   "sub": "Lobes, bronches, espace intercostal",
+   "name": "Poumons et paroi du thorax",
+   "sub": "Bronches, plèvre, côtes, diaphragme",
    "why": "",
    "group": "ana-thorax",
    "icon": "lungs"
   },
   {
    "id": "ana-vaisseaux",
-   "name": "Aorte et veines centrales",
-   "sub": "Branches de l’aorte, jugulaire, sous-clavière",
+   "name": "Gros vaisseaux et médiastin",
+   "sub": "Aorte, veines centrales, médiastin",
    "why": "",
    "group": "ana-thorax",
    "icon": "vessels"
@@ -658,14 +652,11 @@
   },
   {
    "id": "ana-digestif",
-   "name": "Tube digestif et voies biliaires",
-   "sub": "Estomac, intestins, bile, pancréas",
+   "name": "Tube digestif et foie",
+   "sub": "Estomac, côlon, foie, bile, pancréas",
    "why": "",
    "group": "ana-abdomen",
-   "icon": "intestine",
-   "planned": [
-    "Le foie"
-   ]
+   "icon": "intestine"
   },
   {
    "id": "ana-rein",
@@ -704,8 +695,8 @@
   },
   {
    "id": "ana-bras",
-   "name": "Bras et coude",
-   "sub": "Os, nerfs et veines du bras",
+   "name": "Bras, coude, muscles et nerfs",
+   "sub": "Plexus brachial, os, veines du bras",
    "why": "",
    "group": "ana-msup",
    "icon": "vessels"
@@ -720,8 +711,8 @@
   },
   {
    "id": "ana-hanche",
-   "name": "Hanche et fémur",
-   "sub": "Tête du fémur, nerf sciatique",
+   "name": "Hanche et cuisse",
+   "sub": "Tête du fémur, muscles, nerf sciatique",
    "why": "",
    "group": "ana-minf",
    "icon": "bone"
@@ -2518,6 +2509,11 @@
      "to": "pansements",
      "section": null,
      "text": "Les pansements, dont les alginates."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
     }
    ]
   },
@@ -2579,6 +2575,11 @@
      "to": "pansements",
      "section": null,
      "text": "Couvrir et suivre la plaie."
+    },
+    {
+     "to": "anat-paroi-thorax",
+     "section": null,
+     "text": "Une cage souple qui protège et qui pompe l’air : côtes, sternum, muscles intercostaux et les trois passages du diaphragme."
     }
    ]
   },
@@ -2650,6 +2651,11 @@
      "to": "ventilation",
      "section": null,
      "text": "VNI, ventilateurs et filtres."
+    },
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "Vingt-quatre vertèbres mobiles, un sacrum et des disques : ce qui porte, ce qui protège la moelle, et à quel niveau se trouve chaque organe."
     }
    ]
   },
@@ -2710,6 +2716,16 @@
      "to": "tubulures",
      "section": null,
      "text": "Choisir la tubulure de pompe."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires."
     }
    ]
   },
@@ -2938,6 +2954,11 @@
      "to": "sondes-intubation",
      "section": null,
      "text": "Avant la trachéotomie : la sonde d’intubation."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires."
     }
    ],
    "maj": "29 décembre 2026",
@@ -3158,6 +3179,11 @@
      "to": "mdr",
      "section": "^la classification",
      "text": "Pourquoi le contact avec le système nerveux central impose la classe III."
+    },
+    {
+     "to": "anat-crane",
+     "section": null,
+     "text": "Huit os pour le cerveau, quatorze pour la face, trois étages à la base et un trou pour chaque nerf."
     }
    ]
   },
@@ -3244,6 +3270,11 @@
      "to": "epilepsie",
      "section": "^le dm : la stimulation",
      "text": "La stimulation du nerf vague dans l’épilepsie."
+    },
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "Vingt-quatre vertèbres mobiles, un sacrum et des disques : ce qui porte, ce qui protège la moelle, et à quel niveau se trouve chaque organe."
     }
    ]
   },
@@ -3894,6 +3925,11 @@
      "to": "biomateriaux",
      "section": null,
      "text": "Le titane des implants forés."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint."
     }
    ],
    "maj": "16 décembre 2026",
@@ -4400,6 +4436,11 @@
      "to": "asahi",
      "section": null,
      "text": "Les gammes de guides Asahi, du coronaire au neurovasculaire."
+    },
+    {
+     "to": "anat-nerfs-minf",
+     "section": null,
+     "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
     }
    ]
   },
@@ -4450,6 +4491,11 @@
      "to": "achats-dmi",
      "section": "acheter",
      "text": "Allotir une gamme à nombreuses références."
+    },
+    {
+     "to": "anat-cerveau-vaisseaux",
+     "section": null,
+     "text": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux."
     }
    ]
   },
@@ -4521,6 +4567,11 @@
      "to": "nutrition-enterale",
      "section": "gastrostomies",
      "text": "Sondes de gastrostomie, boutons et suivi."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
     }
    ]
   },
@@ -5345,6 +5396,11 @@
      "to": "ancres",
      "section": null,
      "text": "Ancres et sutures autour de l'épaule."
+    },
+    {
+     "to": "anat-nerfs-msup",
+     "section": null,
+     "text": "Du cou aux doigts : comment cinq racines donnent cinq nerfs, quel muscle dépend de chacun, et le geste qui teste chaque nerf."
     }
    ]
   },
@@ -6121,7 +6177,10 @@
    "repere": "Prothèses et ostéosynthèse",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6152,6 +6211,57 @@
    ]
   },
   {
+   "id": "anat-rachis",
+   "short": "Rachis",
+   "title": "Le rachis : vertèbres, disques, ligaments et repères de niveau",
+   "track": "ana-squelette",
+   "summary": "Vingt-quatre vertèbres mobiles, un sacrum et des disques : ce qui porte, ce qui protège la moelle, et à quel niveau se trouve chaque organe.",
+   "statut": "Tronc, axe du squelette",
+   "fabricant": "Corps vertébral, arc postérieur, disque, ligament jaune",
+   "repere": "Ponction lombaire, péridurale, vis pédiculaire",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2",
+    "anat3",
+    "anat4"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "La moelle et les racines, à l’intérieur du canal."
+    },
+    {
+     "to": "anat-paroi-thorax",
+     "section": null,
+     "text": "Les côtes, accrochées aux vertèbres thoraciques."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Rachianesthésie et péridurale."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Une électrode dans l’espace péridural."
+    },
+    {
+     "to": "anat-nerfs-minf",
+     "section": null,
+     "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
+    }
+   ]
+  },
+  {
    "id": "anat-peau",
    "short": "Peau et paroi abdominale",
    "title": "La peau et la paroi de l’abdomen, couche par couche",
@@ -6162,7 +6272,9 @@
    "repere": "Plaies, sutures, cœlioscopie",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6203,7 +6315,9 @@
    "repere": "Épilepsie, douleur, anesthésie",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6240,6 +6354,120 @@
      "to": "anesthesie-reanimation",
      "section": null,
      "text": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026."
+    },
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "Vingt-quatre vertèbres mobiles, un sacrum et des disques : ce qui porte, ce qui protège la moelle, et à quel niveau se trouve chaque organe."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint."
+    },
+    {
+     "to": "anat-cerveau-vaisseaux",
+     "section": null,
+     "text": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux."
+    }
+   ]
+  },
+  {
+   "id": "anat-nerfs-craniens",
+   "short": "Nerfs crâniens",
+   "title": "Les douze nerfs crâniens : trajet, rôle et signe d’atteinte",
+   "track": "ana-nerveux",
+   "summary": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint.",
+   "statut": "Tête et cou",
+   "fabricant": "I à XII, tronc cérébral, trijumeau, facial, vague",
+   "repere": "Examen neurologique, anesthésie dentaire, stimulation du vague",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Le cerveau et le tronc cérébral d’où ils sortent."
+    },
+    {
+     "to": "anat-crane",
+     "section": null,
+     "text": "Les trous par où ils passent."
+    },
+    {
+     "to": "anat-face",
+     "section": null,
+     "text": "Les muscles et les dents qu’ils commandent."
+    },
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Les nerfs II, III, IV et VI au travail."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Facial, vague et accessoire dans le cou."
+    },
+    {
+     "to": "irrigation-dentaire",
+     "section": null,
+     "text": "Éviter le nerf alvéolaire inférieur."
+    }
+   ]
+  },
+  {
+   "id": "anat-cerveau-vaisseaux",
+   "short": "Vaisseaux du cerveau, méninges et ventricules",
+   "title": "Autour du cerveau : artères, méninges, ventricules et sinus veineux",
+   "track": "ana-nerveux",
+   "summary": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux.",
+   "statut": "Tête",
+   "fabricant": "Polygone de Willis, dure-mère, ventricules, sinus sagittal",
+   "repere": "AVC, thrombectomie, dérivation ventriculaire",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2",
+    "anat3"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Les lobes et les structures profondes."
+    },
+    {
+     "to": "anat-crane",
+     "section": null,
+     "text": "L’os et l’artère méningée moyenne."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Les carotides avant leur entrée dans le crâne."
+    },
+    {
+     "to": "asahi",
+     "section": null,
+     "text": "Naviguer dans les petites artères avec un guide."
     }
    ]
   },
@@ -6254,7 +6482,9 @@
    "repere": "Cataracte, rétine, glaucome",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6301,6 +6531,11 @@
      "to": "surface-oculaire",
      "section": null,
      "text": "Lentille de contact pansement et lavage d’urgence après projection chimique."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint."
     }
    ]
   },
@@ -6315,7 +6550,9 @@
    "repere": "Surdité, épistaxis",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6356,7 +6593,9 @@
    "repere": "Fractures, implants dentaires",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6378,6 +6617,60 @@
      "to": "irrigation-dentaire",
      "section": null,
      "text": "Pompe péristaltique, tubulure à usage unique et échauffement de l’os lors du forage."
+    },
+    {
+     "to": "anat-crane",
+     "section": null,
+     "text": "Huit os pour le cerveau, quatorze pour la face, trois étages à la base et un trou pour chaque nerf."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint."
+    }
+   ]
+  },
+  {
+   "id": "anat-crane",
+   "short": "Crâne",
+   "title": "Le crâne : la voûte, la base et ses trous",
+   "track": "ana-face",
+   "summary": "Huit os pour le cerveau, quatorze pour la face, trois étages à la base et un trou pour chaque nerf.",
+   "statut": "Tête",
+   "fabricant": "Voûte, trois fosses, ptérion, foramen magnum",
+   "repere": "Volet crânien, hématome extra-dural, voie de l’hypophyse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-face",
+     "section": null,
+     "text": "Les os de la face et la mâchoire."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Ce qui sort par les trous de la base."
+    },
+    {
+     "to": "anat-cerveau-vaisseaux",
+     "section": null,
+     "text": "Les méninges et les vaisseaux, sous l’os."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "Des électrodes à travers la voûte."
     }
    ]
   },
@@ -6392,7 +6685,9 @@
    "repere": "Intubation, trachéotomie",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6419,6 +6714,66 @@
      "to": "canules-tracheotomie",
      "section": null,
      "text": "PVC, armée ou souple, chemise interne, valve de phonation (jamais ballonnet gonflé) et pince de Laborde."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires."
+    }
+   ]
+  },
+  {
+   "id": "anat-cou",
+   "short": "Cou, thyroïde et glandes salivaires",
+   "title": "Le cou : muscles, thyroïde, carotides et glandes salivaires",
+   "track": "ana-gorge",
+   "summary": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires.",
+   "statut": "Cou",
+   "fabricant": "Sterno-cléido-mastoïdien, thyroïde, carotide, parotide",
+   "repere": "Voie jugulaire, thyroïdectomie, trachéotomie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2",
+    "anat3"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Pharynx, larynx et trachée."
+    },
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "La suite des carotides et des jugulaires dans le thorax."
+    },
+    {
+     "to": "anat-nerfs-craniens",
+     "section": null,
+     "text": "Facial, vague et accessoire traversent le cou."
+    },
+    {
+     "to": "canules-tracheotomie",
+     "section": null,
+     "text": "Ouvrir la trachée sous la thyroïde."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Piquer la jugulaire interne."
+    },
+    {
+     "to": "anat-cerveau-vaisseaux",
+     "section": null,
+     "text": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux."
     }
    ]
   },
@@ -6433,7 +6788,9 @@
    "repere": "Chirurgie, rythmologie, angioplastie",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6475,6 +6832,11 @@
      "to": "sphere9",
      "section": null,
      "text": "Le cathéter tout-en-un du système Affera."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
     }
    ]
   },
@@ -6489,7 +6851,9 @@
    "repere": "Ventilation, oxygène, drainage",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6526,6 +6890,66 @@
      "to": "drainage",
      "section": null,
      "text": "Gravité, capillarité et aspiration."
+    },
+    {
+     "to": "anat-paroi-thorax",
+     "section": null,
+     "text": "Une cage souple qui protège et qui pompe l’air : côtes, sternum, muscles intercostaux et les trois passages du diaphragme."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
+    }
+   ]
+  },
+  {
+   "id": "anat-paroi-thorax",
+   "short": "Paroi du thorax et diaphragme",
+   "title": "La paroi du thorax : côtes, muscles intercostaux et diaphragme",
+   "track": "ana-poumons",
+   "summary": "Une cage souple qui protège et qui pompe l’air : côtes, sternum, muscles intercostaux et les trois passages du diaphragme.",
+   "statut": "Thorax",
+   "fabricant": "Sternum, côtes, paquet intercostal, diaphragme",
+   "repere": "Drain pleural, sternotomie, hernie hiatale",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat3",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Ce que la cage contient de chaque côté."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Ce qu’elle contient au milieu."
+    },
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "Les vertèbres qui portent les côtes."
+    },
+    {
+     "to": "drainage",
+     "section": null,
+     "text": "Poser un drain au bord supérieur d’une côte."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
     }
    ]
   },
@@ -6540,7 +6964,9 @@
    "repere": "Endoprothèses, cathéters centraux",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6572,6 +6998,70 @@
      "to": "radifocus",
      "section": null,
      "text": "Le guide hydrophile Radifocus Guide Wire M et la famille autour."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
+    },
+    {
+     "to": "anat-cou",
+     "section": null,
+     "text": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
+    }
+   ]
+  },
+  {
+   "id": "anat-mediastin",
+   "short": "Médiastin",
+   "title": "Le médiastin : ce qui se trouve entre les deux poumons",
+   "track": "ana-vaisseaux",
+   "summary": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment.",
+   "statut": "Thorax, au milieu",
+   "fabricant": "Trachée, œsophage, crosse de l’aorte, veine azygos",
+   "repere": "Cathéter central, échographie trans-œsophagienne",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "L’organe du médiastin moyen."
+    },
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "L’aorte et les veines centrales en détail."
+    },
+    {
+     "to": "anat-paroi-thorax",
+     "section": null,
+     "text": "Les murs qui entourent ce couloir."
+    },
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "De chaque côté du médiastin."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "La pointe du cathéter dans la veine cave supérieure."
     }
    ]
   },
@@ -6586,7 +7076,9 @@
    "repere": "Reconstruction, implants",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6617,7 +7109,9 @@
    "repere": "Sondes, endoscopie, chirurgie de l’obésité",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6654,6 +7148,60 @@
      "to": "obesite",
      "section": null,
      "text": "Indications, preuves (SOS, mortalité, diabète), parcours et RCP, anneau, sleeve, bypass, dérivation, nouvelles techniques et dispositifs endoscopiques ; HAS 2024, remboursement de Wegovy et Mounjaro et ballon Allurion au 27 novembre 2026."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
+    }
+   ]
+  },
+  {
+   "id": "anat-foie",
+   "short": "Foie, veine porte et rate",
+   "title": "Le foie : huit segments, une double entrée de sang et la veine porte",
+   "track": "ana-digestif",
+   "summary": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée.",
+   "statut": "Abdomen, en haut à droite",
+   "fabricant": "Segments I à VIII, veine porte, artère hépatique, voie biliaire",
+   "repere": "Hépatectomie, TIPS, varices œsophagiennes",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "Le tube digestif, dont le sang arrive au foie."
+    },
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "L’aorte et la veine cave voisines."
+    },
+    {
+     "to": "anat-paroi-thorax",
+     "section": null,
+     "text": "Les côtes et le diaphragme qui le couvrent."
+    },
+    {
+     "to": "endoscopie-digestive",
+     "section": null,
+     "text": "Atteindre la voie biliaire par la papille."
+    },
+    {
+     "to": "hemostatiques",
+     "section": null,
+     "text": "Arrêter un saignement du foie."
     }
    ]
   },
@@ -6668,7 +7216,9 @@
    "repere": "Calculs, sondes JJ, urétéroscopie",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6709,7 +7259,9 @@
    "repere": "Sondes, incontinence, prolapsus",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6755,7 +7307,9 @@
    "repere": "Fractures, prothèse de hanche",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6796,7 +7350,9 @@
    "repere": "Ancres, prothèses, instabilité",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6833,6 +7389,11 @@
      "to": "protheses-epaule-coude",
      "section": null,
      "text": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone."
+    },
+    {
+     "to": "anat-nerfs-msup",
+     "section": null,
+     "text": "Du cou aux doigts : comment cinq racines donnent cinq nerfs, quel muscle dépend de chacun, et le geste qui teste chaque nerf."
     }
    ]
   },
@@ -6847,7 +7408,9 @@
    "repere": "Plaques, haubans, PICC",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6884,6 +7447,56 @@
      "to": "picc-midline",
      "section": null,
      "text": "Central ou périphérique, quel produit, combien de temps, valves et bouchons, rinçage pulsé."
+    },
+    {
+     "to": "anat-nerfs-msup",
+     "section": null,
+     "text": "Du cou aux doigts : comment cinq racines donnent cinq nerfs, quel muscle dépend de chacun, et le geste qui teste chaque nerf."
+    }
+   ]
+  },
+  {
+   "id": "anat-nerfs-msup",
+   "short": "Muscles et nerfs du membre supérieur",
+   "title": "Le membre supérieur : plexus brachial, muscles et nerfs",
+   "track": "ana-bras",
+   "summary": "Du cou aux doigts : comment cinq racines donnent cinq nerfs, quel muscle dépend de chacun, et le geste qui teste chaque nerf.",
+   "statut": "Épaule, bras, avant-bras, main",
+   "fabricant": "Plexus C5 à T1, médian, ulnaire, radial",
+   "repere": "Bloc nerveux, garrot, installation au bloc",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2",
+    "anat3"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "La coiffe et le deltoïde."
+    },
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Les os et le pli du coude."
+    },
+    {
+     "to": "anat-main",
+     "section": null,
+     "text": "Le canal carpien et les tendons."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": null,
+     "text": "À chaque plaque son nerf à protéger."
     }
    ]
   },
@@ -6898,7 +7511,9 @@
    "repere": "Vis, prothèses, libération du canal",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6925,6 +7540,11 @@
      "to": "instruments-coupe",
      "section": null,
      "text": "Lames de scie oscillantes et réciproques, fraises boule, compatibilité avec le moteur, et couteaux endoscopiques ou mini-invasifs de libération du canal carpien."
+    },
+    {
+     "to": "anat-nerfs-msup",
+     "section": null,
+     "text": "Du cou aux doigts : comment cinq racines donnent cinq nerfs, quel muscle dépend de chacun, et le geste qui teste chaque nerf."
     }
    ]
   },
@@ -6939,7 +7559,9 @@
    "repere": "Prothèses, fractures du col",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -6981,6 +7603,60 @@
      "to": "osteo-vis-canulees",
      "section": null,
      "text": "Vis canulées standards et sans tête, mécanismes de compression, gammes, ablation du matériel et kit universel, alertes ANSM 2026."
+    },
+    {
+     "to": "anat-nerfs-minf",
+     "section": null,
+     "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
+    }
+   ]
+  },
+  {
+   "id": "anat-nerfs-minf",
+   "short": "Muscles et nerfs du membre inférieur",
+   "title": "Le membre inférieur : triangle fémoral, muscles et nerf sciatique",
+   "track": "ana-hanche",
+   "summary": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique.",
+   "statut": "Fesse, cuisse et jambe",
+   "fabricant": "Triangle fémoral, quadriceps, nerf sciatique",
+   "repere": "Ponction fémorale, injection dans la fesse, sciatique",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "L’articulation et ses muscles proches."
+    },
+    {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Le creux poplité et les tendons."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Les loges sous le genou."
+    },
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "D’où partent les racines L2 à S3."
+    },
+    {
+     "to": "radifocus",
+     "section": null,
+     "text": "Accès par l’artère fémorale."
     }
    ]
   },
@@ -6995,7 +7671,9 @@
    "repere": "Ligamentoplastie, suture, prothèse",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -7027,6 +7705,11 @@
      "to": "protheses-genou",
      "section": null,
      "text": "PTG à conservation du LCP, postéro-stabilisée ou ultracongruente, plateau fixe ou mobile, prothèse unicompartimentale, prothèses contraintes et à charnière rotatoire, pièces de reprise, registres et rappel Exactech."
+    },
+    {
+     "to": "anat-nerfs-minf",
+     "section": null,
+     "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
     }
    ]
   },
@@ -7041,7 +7724,10 @@
    "repere": "Fixateurs, stents, chirurgie du pied",
    "maj": "29 décembre 2026",
    "doc": null,
-   "figs": [],
+   "figs": [
+    "anat1",
+    "anat2"
+   ],
    "labels": {
     "statut": "Région",
     "fabricant": "Structures clés",
@@ -7083,6 +7769,11 @@
      "to": "pied-cheville",
      "section": null,
      "text": "Agrafes en nitinol, implants d'arthroérèse sous-talienne de l'enfant, dispositifs de réparation du tendon d'Achille (TENOLIG, PARS) et fraises de chirurgie percutanée de l'avant-pied."
+    },
+    {
+     "to": "anat-nerfs-minf",
+     "section": null,
+     "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
     }
    ]
   },
@@ -9365,6 +10056,81 @@
    "gabapentine",
    "med-douleur-neuropathique",
    null
+  ],
+  [
+   "veine porte",
+   "anat-foie",
+   "la veine porte"
+  ],
+  [
+   "polygone de Willis",
+   "anat-cerveau-vaisseaux",
+   "arteres"
+  ],
+  [
+   "méninges",
+   "anat-cerveau-vaisseaux",
+   "meninges"
+  ],
+  [
+   "plexus brachial",
+   "anat-nerfs-msup",
+   "plexus"
+  ],
+  [
+   "trijumeau",
+   "anat-nerfs-craniens",
+   "le trijumeau"
+  ],
+  [
+   "nerf vague",
+   "anat-nerfs-craniens",
+   "ensemble"
+  ],
+  [
+   "nerf facial",
+   "anat-nerfs-craniens",
+   "facial"
+  ],
+  [
+   "triangle fémoral",
+   "anat-nerfs-minf",
+   "triangle"
+  ],
+  [
+   "thyroïde",
+   "anat-cou",
+   "thyroide"
+  ],
+  [
+   "médiastin",
+   "anat-mediastin",
+   null
+  ],
+  [
+   "diaphragme",
+   "anat-paroi-thorax",
+   "diaphragme"
+  ],
+  [
+   "ligament jaune",
+   "anat-rachis",
+   "entre deux"
+  ],
+  [
+   "base du crâne",
+   "anat-crane",
+   "la base"
+  ],
+  [
+   "creux poplité",
+   "anat-genou",
+   "poplite"
+  ],
+  [
+   "syndrome des loges",
+   "anat-jambe",
+   "loges"
   ]
  ],
  "groups": [

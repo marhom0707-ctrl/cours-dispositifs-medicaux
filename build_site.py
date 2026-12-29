@@ -833,6 +833,12 @@ def build_planches():
 {"".join(str(d) for d in pls)}
 </main>
 </div></div>'''
+    # la galerie réunit tous les schémas : on raccourcit ce qui se répète des milliers de fois (rendu identique)
+    alias = {"--cds-text-secondary": "--a", "--cds-text-primary": "--b", "--cds-chart-axis": "--c", "--cds-chart-reference-tint": "--d", "--cds-chart-categorical-1": "--e", "--cds-chart-grid": "--f"}
+    layout = layout.replace(' font-weight="400"', "")
+    for full, short in alias.items():
+        layout = layout.replace(f"var({full})", f"var({short})")
+    layout = layout.replace('<ul class="thumbs">', f'<ul class="thumbs" style="{";".join(f"{s}:var({f})" for f, s in alias.items())}">')
     add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours, classés par domaine.",
              body={"header": header("planches"), "layout": layout}, current="planches")
 

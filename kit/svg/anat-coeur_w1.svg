@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Les valves tiennent à des piliers : si un cordage casse, la valve fuit" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les valves tiennent à des piliers : si un cordage casse, la valve fuit</text>
+<image href="assets/anatomie/anat-coeur_w1.webp" x="165" y="52" width="430" height="430"/>
+<line x1="125.9" y1="201.8" x2="339.5" y2="208.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="339.5" cy="208.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="205.8" font-weight="600" fill="var(--cds-text-primary)">Valve aortique</text>
+<text x="24.0" y="220.2" font-size="11.5" fill="var(--cds-text-secondary)">au centre</text>
+<line x1="136.3" y1="270.0" x2="309.0" y2="269.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="309.0" cy="269.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="274.0" font-weight="600" fill="var(--cds-text-primary)">Valve tricuspide</text>
+<line x1="92.1" y1="365.0" x2="378.5" y2="372.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="378.5" cy="372.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="369.0" font-weight="600" fill="var(--cds-text-primary)">Piliers du</text>
+<text x="24.0" y="385.0" font-weight="600" fill="var(--cds-text-primary)">ventricule droit</text>
+<line x1="603.0" y1="192.5" x2="390.5" y2="191.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="390.5" cy="191.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="196.5" font-weight="600" fill="var(--cds-text-primary)">Valve pulmonaire</text>
+<line x1="603.0" y1="288.2" x2="419.0" y2="294.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="419.0" cy="294.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="292.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Valve mitrale</text>
+<text x="609.0" y="306.8" font-size="11.5" fill="var(--cds-text-secondary)">deux feuillets</text>
+<line x1="603.0" y1="331.5" x2="502.0" y2="338.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="502.0" cy="338.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="335.5" font-weight="600" fill="var(--cds-text-primary)">Piliers du</text>
+<text x="609.0" y="351.5" font-weight="600" fill="var(--cds-text-primary)">ventricule gauche</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Cœur en transparence, vu de face. Chaque voile est montré avec ses cordages ; l’oreillette et le ventricule sont juste esquissés.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>
