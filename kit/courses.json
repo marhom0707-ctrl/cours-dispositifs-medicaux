@@ -6225,7 +6225,9 @@
     "anat1",
     "anat2",
     "anat3",
-    "anat4"
+    "anat4",
+    "anat5",
+    "anat6"
    ],
    "labels": {
     "statut": "Région",
@@ -6643,7 +6645,8 @@
    "doc": null,
    "figs": [
     "anat1",
-    "anat2"
+    "anat2",
+    "anat3"
    ],
    "labels": {
     "statut": "Région",
@@ -6686,7 +6689,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Région",
@@ -6789,7 +6793,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Région",
@@ -7110,7 +7115,9 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2",
+    "anat3"
    ],
    "labels": {
     "statut": "Région",
@@ -7217,7 +7224,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Région",
@@ -7260,7 +7268,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Région",
@@ -7308,7 +7317,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "anat1"
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Région",
@@ -7726,7 +7736,8 @@
    "doc": null,
    "figs": [
     "anat1",
-    "anat2"
+    "anat2",
+    "anat3"
    ],
    "labels": {
     "statut": "Région",

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="Rectum et canal anal : entourés par les muscles du plancher pelvien" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Rectum et canal anal : entourés par les muscles du plancher pelvien</text>
+<image href="assets/anatomie/anat-digestif_w3.webp" x="165" y="52" width="430" height="460"/>
+<line x1="72.2" y1="358.5" x2="337.5" y2="357.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="337.5" cy="357.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="362.5" font-weight="600" fill="var(--cds-text-primary)">Vessie</text>
+<line x1="87.3" y1="408.0" x2="379.5" y2="449.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="379.5" cy="449.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="412.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Faisceau</text>
+<text x="24.0" y="428.0" font-weight="600" fill="var(--cds-chart-categorical-1)">pubo-anal</text>
+<text x="24.0" y="442.5" font-size="11.5" fill="var(--cds-text-secondary)">tire le canal anal vers</text>
+<text x="24.0" y="457.0" font-size="11.5" fill="var(--cds-text-secondary)">l’avant</text>
+<line x1="86.4" y1="476.0" x2="364.0" y2="477.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="364.0" cy="477.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="480.0" font-weight="600" fill="var(--cds-text-primary)">Prostate</text>
+<text x="24.0" y="494.5" font-size="11.5" fill="var(--cds-text-secondary)">se palpe à travers le</text>
+<text x="24.0" y="509.0" font-size="11.5" fill="var(--cds-text-secondary)">rectum</text>
+<line x1="603.0" y1="188.0" x2="463.0" y2="187.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="463.0" cy="187.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="192.0" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="603.0" y1="252.0" x2="442.0" y2="273.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="442.0" cy="273.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="256.0" font-weight="600" fill="var(--cds-text-primary)">Rectum et bas du</text>
+<text x="609.0" y="272.0" font-weight="600" fill="var(--cds-text-primary)">sigmoïde</text>
+<text x="609.0" y="286.5" font-size="11.5" fill="var(--cds-text-secondary)">le rectum commence en</text>
+<text x="609.0" y="301.0" font-size="11.5" fill="var(--cds-text-secondary)">S3</text>
+<line x1="603.0" y1="378.0" x2="440.0" y2="399.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="440.0" cy="399.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="382.0" font-weight="600" fill="var(--cds-text-primary)">Faisceau</text>
+<text x="609.0" y="398.0" font-weight="600" fill="var(--cds-text-primary)">ilio-coccygien</text>
+<text x="609.0" y="412.5" font-size="11.5" fill="var(--cds-text-secondary)">les deux font partie de</text>
+<text x="609.0" y="427.0" font-size="11.5" fill="var(--cds-text-secondary)">l’élévateur de l’anus</text>
+<line x1="603.0" y1="470.8" x2="475.5" y2="477.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="475.5" cy="477.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="474.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Sphincter externe</text>
+<text x="609.0" y="489.2" font-size="11.5" fill="var(--cds-text-secondary)">strié : volontaire</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Bassin d’homme, vu du côté gauche, os coxal retiré. L’avant est à gauche.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

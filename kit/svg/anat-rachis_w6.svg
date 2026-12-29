@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 604" role="img" aria-label="Le sacrum de dos : cinq vertèbres soudées et une porte vers le canal" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le sacrum de dos : cinq vertèbres soudées et une porte vers le canal</text>
+<image href="assets/anatomie/anat-rachis_w6.webp" x="165" y="52" width="430" height="500"/>
+<line x1="112.3" y1="268.5" x2="337.0" y2="290.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="337.0" cy="290.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="272.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Trous sacrés</text>
+<text x="24.0" y="288.5" font-weight="600" fill="var(--cds-chart-categorical-1)">postérieurs</text>
+<text x="24.0" y="303.0" font-size="11.5" fill="var(--cds-text-secondary)">quatre de chaque côté :</text>
+<text x="24.0" y="317.5" font-size="11.5" fill="var(--cds-text-secondary)">neuromodulation en S3</text>
+<line x1="75.7" y1="459.5" x2="379.5" y2="458.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="379.5" cy="458.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="463.5" font-weight="600" fill="var(--cds-text-primary)">Coccyx</text>
+<line x1="603.0" y1="118.5" x2="380.0" y2="117.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="117.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="122.5" font-weight="600" fill="var(--cds-text-primary)">L5</text>
+<line x1="603.0" y1="199.8" x2="380.0" y2="214.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="214.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="203.8" font-weight="600" fill="var(--cds-text-primary)">Crête sacrée</text>
+<text x="609.0" y="219.8" font-weight="600" fill="var(--cds-text-primary)">médiane</text>
+<text x="609.0" y="234.2" font-size="11.5" fill="var(--cds-text-secondary)">reste des épineuses</text>
+<line x1="603.0" y1="329.5" x2="533.5" y2="328.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="533.5" cy="328.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="333.5" font-weight="600" fill="var(--cds-text-primary)">Os coxal</text>
+<line x1="603.0" y1="364.5" x2="380.0" y2="378.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="380.0" cy="378.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="368.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Hiatus sacré</text>
+<text x="609.0" y="383.0" font-size="11.5" fill="var(--cds-text-secondary)">entrée de l’anesthésie</text>
+<text x="609.0" y="397.5" font-size="11.5" fill="var(--cds-text-secondary)">caudale</text>
+<text x="24" y="572" font-size="11.5" fill="var(--cds-text-secondary)">Vu de dos. La gauche du patient est à gauche.</text>
+<text x="24" y="590" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

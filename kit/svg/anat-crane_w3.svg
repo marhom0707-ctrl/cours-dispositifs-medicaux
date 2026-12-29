@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 624" role="img" aria-label="La base du crâne vue d’en dessous : palais devant, foramen magnum au milieu" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La base du crâne vue d’en dessous : palais devant, foramen magnum au milieu</text>
+<image href="assets/anatomie/anat-crane_w3.webp" x="165" y="52" width="430" height="520"/>
+<line x1="136.2" y1="181.0" x2="263.0" y2="180.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="263.0" cy="180.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="185.0" font-weight="600" fill="var(--cds-text-primary)">Os zygomatique</text>
+<line x1="96.5" y1="227.8" x2="335.0" y2="242.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="335.0" cy="242.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="231.8" font-weight="600" fill="var(--cds-text-primary)">Processus</text>
+<text x="24.0" y="247.8" font-weight="600" fill="var(--cds-text-primary)">ptérygoïde</text>
+<text x="24.0" y="262.2" font-size="11.5" fill="var(--cds-text-secondary)">en arrière des dents</text>
+<line x1="142.8" y1="325.8" x2="350.0" y2="332.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="350.0" cy="332.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="329.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Condyle occipital</text>
+<text x="24.0" y="344.2" font-size="11.5" fill="var(--cds-text-secondary)">posé sur l’atlas</text>
+<line x1="603.0" y1="148.5" x2="395.0" y2="162.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.0" cy="162.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="152.5" font-weight="600" fill="var(--cds-text-primary)">Palais osseux</text>
+<text x="609.0" y="167.0" font-size="11.5" fill="var(--cds-text-secondary)">maxillaires, puis os</text>
+<text x="609.0" y="181.5" font-size="11.5" fill="var(--cds-text-secondary)">palatins</text>
+<line x1="603.0" y1="319.0" x2="497.5" y2="318.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="497.5" cy="318.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="323.0" font-weight="600" fill="var(--cds-text-primary)">Os temporal</text>
+<line x1="603.0" y1="375.8" x2="427.0" y2="382.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="427.0" cy="382.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="379.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Foramen magnum</text>
+<text x="609.0" y="394.2" font-size="11.5" fill="var(--cds-text-secondary)">la moelle y passe</text>
+<text x="24" y="592" font-size="11.5" fill="var(--cds-text-secondary)">Mandibule retirée. L’avant est en haut, la droite du patient est à gauche.</text>
+<text x="24" y="610" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

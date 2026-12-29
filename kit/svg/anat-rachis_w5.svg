@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 504" role="img" aria-label="Atlas et axis : un anneau qui tourne autour d’une dent" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Atlas et axis : un anneau qui tourne autour d’une dent</text>
+<image href="assets/anatomie/anat-rachis_w5.webp" x="165" y="52" width="430" height="400"/>
+<line x1="95.0" y1="98.5" x2="275.0" y2="112.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="275.0" cy="112.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="102.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Atlas (C1)</text>
+<text x="24.0" y="117.0" font-size="11.5" fill="var(--cds-text-secondary)">un anneau, sans corps</text>
+<text x="24.0" y="131.5" font-size="11.5" fill="var(--cds-text-secondary)">ni disque</text>
+<line x1="151.4" y1="154.5" x2="210.0" y2="168.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="210.0" cy="168.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="158.5" font-weight="600" fill="var(--cds-text-primary)">Trou transversaire</text>
+<text x="24.0" y="173.0" font-size="11.5" fill="var(--cds-text-secondary)">passage de l’artère</text>
+<text x="24.0" y="187.5" font-size="11.5" fill="var(--cds-text-secondary)">vertébrale</text>
+<line x1="46.7" y1="319.5" x2="353.0" y2="333.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="353.0" cy="333.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="323.5" font-weight="600" fill="var(--cds-text-primary)">C3</text>
+<text x="24.0" y="338.0" font-size="11.5" fill="var(--cds-text-secondary)">première vertèbre</text>
+<text x="24.0" y="352.5" font-size="11.5" fill="var(--cds-text-secondary)">cervicale type</text>
+<line x1="603.0" y1="117.8" x2="371.0" y2="124.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="371.0" cy="124.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="121.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Dent de l’axis</text>
+<text x="609.0" y="136.2" font-size="11.5" fill="var(--cds-text-secondary)">le pivot de la rotation</text>
+<line x1="603.0" y1="271.5" x2="365.5" y2="270.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="365.5" cy="270.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="275.5" font-weight="600" fill="var(--cds-text-primary)">Axis (C2)</text>
+<text x="24" y="472" font-size="11.5" fill="var(--cds-text-secondary)">Vues d’en haut et de l’arrière. La gauche du patient est à gauche.</text>
+<text x="24" y="490" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>
