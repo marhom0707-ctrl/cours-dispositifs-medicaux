@@ -1,6 +1,10 @@
 # Cours de santé
 
-Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies). Pour l'instant, seule la matière « Dispositifs médicaux » a du contenu (94 cours, 315 schémas) ; les autres sont des pages « en préparation ».
+Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies). 138 cours et 315 schémas : 92 cours en « Dispositifs médicaux », 21 en « Anatomie », 18 en « Pathologies », 7 en « Médicaments ». Les rappels d'anatomie, de maladies et de médicaments des cours de DM ont leur propre cours ; le cours de DM garde ce qui sert au dispositif et commence par un renvoi « À revoir d'abord ». Les catégories sans cours montrent des renvois et la liste des cours à écrire.
+
+**Où ranger un cours ?** Son sujet principal décide : un produit va en Dispositifs médicaux ou en Médicaments, une maladie en Pathologies, une partie du corps en Anatomie. Un cours n'est rangé qu'à un endroit ; les autres matières y renvoient (`links`).
+
+**Trames :** une par matière (`trame-<id>.html`, contenu dans `data/trames.json`), avec les sections à remplir et un bouton pour copier le modèle.
 
 Organisation : matière → partie → domaine → catégorie → cours (`matiere-<id>.html`, `domaine-<id>.html`, `categorie-<id>.html`, `<cours>.html`). Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
 
@@ -46,6 +50,7 @@ recherche (synonymes, fautes de frappe, filtre par domaine), bandeau « à revé
 | `assets/anatomie/`, `outils/anatomie/` | Images des planches d’anatomie (CC BY-SA 4.0) et scripts qui les fabriquent : voir `outils/anatomie/LISEZMOI.md`. |
 | `assets/fonts/` | Polices IBM Plex Sans et Mono, hébergées localement (licence SIL OFL, voir `OFL.txt`) : aucune requête vers un service tiers. |
 | `data/glossaire.json` | Glossaire (voir ci-dessus). |
+| `data/trames.json` | Trame d'un cours pour chaque matière : fiche, sections, schémas, sources. |
 | `check_site.py` | Contrôles automatiques du site construit. |
 
 ## Ajouter ou modifier un cours

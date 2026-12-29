@@ -40,7 +40,7 @@ for f in sorted(os.listdir(A)):
 
 # catégories : chaque cours est rangé dans exactement une catégorie, et chaque catégorie est reliée depuis son domaine
 cat_pages = [f for f in pages if f.startswith("categorie-")]
-course_pages = {f for f in pages if f.endswith(".html") and not f.startswith(("categorie-", "domaine-", "matiere-")) and f not in ("index.html", "comparer.html", "planches.html", "glossaire.html")}
+course_pages = {f for f in pages if f.endswith(".html") and not f.startswith(("categorie-", "domaine-", "matiere-", "trame-")) and f not in ("index.html", "comparer.html", "planches.html", "glossaire.html")}
 seen = {}
 for f in cat_pages:
     for href in set(re.findall(r'<a class="crow" href="([^"#]+)"', pages[f])):
@@ -62,6 +62,10 @@ dom_pages = [d for d in pages if d.startswith("domaine-")]
 for d in dom_pages:
     if not any(f'href="{d}"' in pages[f] for f in subj_pages):
         problems.append(f"matières : {d} n'est reliée depuis aucune page de matière")
+for f in subj_pages:
+    tr = f.replace("matiere-", "trame-")
+    if tr not in pages or f'href="{tr}"' not in pages[f]:
+        problems.append(f"trames : {f} n'est pas reliée à sa trame")
 print(f"{len(subj_pages)} matières, {len(dom_pages)} domaines, {len(cat_pages)} catégories, {len(course_pages)} cours")
 
 # glossaire : les sigles annotés dans les cours existent dans le glossaire
@@ -140,6 +144,9 @@ with sync_playwright() as p:
     if not old.locator("#stale").is_visible() or old.locator("#stale-list li").count() == 0: problems.append("fraîcheur : la section « À revérifier » de l'accueil reste vide")
     pg.goto("file://" + os.path.join(D, "sutures.html")); pg.wait_for_timeout(150)
     if pg.locator("#fresh").is_visible(): problems.append("fraîcheur : bandeau affiché sur un cours à jour")
+    # trame : le bouton « Copier » annonce un résultat
+    pg.goto("file://" + os.path.join(D, "trame-medicaments.html")); pg.locator("[data-copy]").click(); pg.wait_for_timeout(200)
+    if "Copier" in pg.locator("[data-copy]").inner_text(): problems.append("trame : le bouton « Copier la trame » ne répond pas")
     # thème sombre : bascule sans erreur
     pg.goto("file://" + os.path.join(D, "index.html")); pg.wait_for_timeout(100)
     t0 = pg.evaluate("document.documentElement.dataset.theme")
