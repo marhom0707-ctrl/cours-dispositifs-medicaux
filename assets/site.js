@@ -261,7 +261,7 @@
     if (r.gs.length && r.gs[0].s >= 60) html += renderGl(r.gs);
     if (r.ts.length) {
       html += '<h3>Catégories</h3><ul>' + r.ts.slice(0, 4).map(function (t) {
-        return '<li><a class="g-' + t.g + '" href="' + t.href + '"><b><i></i>' + esc(t.name) + ' <small>' + t.n + ' cours</small></b><span>' + esc(t.gn) + ' · ' + esc(t.sub) + '</span></a></li>';
+        return '<li><a class="g-' + t.g + '" href="' + t.href + '"><b><i></i>' + esc(t.name) + ' <small>' + (t.n ? t.n + ' cours' : 'à venir') + '</small></b><span>' + esc(t.gn) + ' · ' + esc(t.sub) + '</span></a></li>';
       }).join('') + '</ul>';
     }
     if (r.cs.length) {
@@ -432,6 +432,19 @@
           if (it.tagName === 'DETAILS' && g !== 'all') it.open = show;
         });
       });
+    });
+  });
+
+  // ---- bouton « Copier la trame » --------------------------------------------------------
+  $$('[data-copy]').forEach(function (b) {
+    on(b, 'click', function () {
+      var src = doc.getElementById(b.getAttribute('data-copy')), lab = $('span', b), old = 'Copier la trame';
+      function done(ok) {
+        lab.textContent = ok ? 'Trame copiée, colle-la dans Word' : 'Texte affiché en bas : copie-le à la main';
+        setTimeout(function () { lab.textContent = old; }, 4000);
+      }
+      function manual() { src.hidden = false; src.select(); var ok = false; try { ok = doc.execCommand('copy'); } catch (e) {} if (ok) src.hidden = true; done(ok); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(src.value).then(function () { done(true); }, manual); else manual();
     });
   });
 })();

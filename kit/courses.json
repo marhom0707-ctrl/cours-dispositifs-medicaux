@@ -110,11 +110,18 @@
   },
   {
    "id": "epilepsie",
-   "name": "Épilepsie et exploration",
-   "sub": "Classification, SEEG, électrodes",
+   "name": "Exploration de l’épilepsie",
+   "sub": "Électrodes profondes, SEEG",
    "why": "Comprendre l’épilepsie résistante, puis localiser le foyer par électrodes avant d’opérer.",
    "group": "neuro",
-   "icon": "brain"
+   "icon": "brain",
+   "links": [
+    {
+     "to": "epilepsie",
+     "section": null,
+     "text": "La maladie, ses traitements et ses dispositifs : rangé dans Pathologies."
+    }
+   ]
   },
   {
    "id": "douleur",
@@ -190,11 +197,18 @@
   },
   {
    "id": "digestif",
-   "name": "Endoscopie et chirurgie digestive",
-   "sub": "Prothèses digestives et obésité",
-   "why": "D’abord les DMI de l’endoscopie digestive ; ensuite la chirurgie et l’endoscopie de l’obésité, qui s’appuient sur les mêmes gestes.",
+   "name": "Endoscopie digestive",
+   "sub": "Prothèses, clips et drainages",
+   "why": "Les DMI de l’endoscopie digestive : rouvrir, boucher, drainer.",
    "group": "digestif",
-   "icon": "scope"
+   "icon": "scope",
+   "links": [
+    {
+     "to": "obesite",
+     "section": null,
+     "text": "Techniques chirurgicales et endoscopiques : rangé dans Pathologies."
+    }
+   ]
   },
   {
    "id": "nutrition",
@@ -291,6 +305,1174 @@
    "why": "Les ancres de l’arthroscopie d’épaule et les implants de la chirurgie de la main.",
    "group": "ortho",
    "icon": "scissors"
+  },
+  {
+   "id": "med-pharmaco",
+   "name": "Pharmacologie générale",
+   "sub": "Devenir du médicament, interactions",
+   "why": "",
+   "group": "med-bases",
+   "icon": "flask",
+   "planned": [
+    "Pharmacocinétique : absorption, distribution, métabolisme, élimination",
+    "Pharmacodynamie : récepteurs, effet, marge thérapeutique",
+    "Interactions médicamenteuses"
+   ]
+  },
+  {
+   "id": "med-voies",
+   "name": "Formes et voies d’administration",
+   "sub": "Voie orale, injectable, inhalée, par sonde",
+   "why": "",
+   "group": "med-bases",
+   "icon": "syringe",
+   "planned": [
+    "Formes orales : ce qui s’écrase et ce qui ne s’écrase pas",
+    "Voies injectables : débits, dilutions, incompatibilités"
+   ],
+   "links": [
+    {
+     "to": "abord-parenteral",
+     "section": "^indications",
+     "text": "Quel abord veineux pour quel traitement."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": "nebulisation",
+     "text": "Déposer un médicament dans les bronches : la nébulisation."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": "^administrer",
+     "text": "Administrer par une sonde de nutrition."
+    }
+   ]
+  },
+  {
+   "id": "med-circuit",
+   "name": "Circuit et bon usage à l’hôpital",
+   "sub": "Prescription, dispensation, sécurité",
+   "why": "",
+   "group": "med-bases",
+   "icon": "package",
+   "planned": [
+    "Circuit du médicament à l’hôpital",
+    "Médicaments à risque et erreurs évitables",
+    "Pharmacovigilance"
+   ],
+   "links": [
+    {
+     "to": "evaluation-hospitaliere",
+     "section": "^pourquoi un dm",
+     "text": "Pourquoi un DM ne s’évalue pas comme un médicament."
+    }
+   ]
+  },
+  {
+   "id": "med-anesthesiques",
+   "name": "Anesthésiques et curares",
+   "sub": "Hypnotiques, gaz, curares, anesthésiques locaux",
+   "why": "",
+   "group": "med-anesth",
+   "icon": "monitor",
+   "planned": [
+    "Hypnotiques et gaz halogénés",
+    "Curares et antagonistes",
+    "Anesthésiques locaux"
+   ],
+   "links": [
+    {
+     "to": "anesthesie-reanimation",
+     "section": "hypnose",
+     "text": "Mesurer l’effet : hypnose, nociception, curarisation."
+    }
+   ]
+  },
+  {
+   "id": "med-antalgiques",
+   "name": "Antalgiques",
+   "sub": "Paliers, opioïdes, douleur neuropathique",
+   "why": "",
+   "group": "med-anesth",
+   "icon": "pulse",
+   "planned": [
+    "Antalgiques non opioïdes et AINS",
+    "Opioïdes",
+    "Médicaments de la douleur neuropathique"
+   ],
+   "links": [
+    {
+     "to": "neurostimulation",
+     "section": "^les traitements",
+     "text": "Douleur neuropathique : de la pharmacologie à la neuromodulation."
+    }
+   ]
+  },
+  {
+   "id": "med-antiepileptiques",
+   "name": "Antiépileptiques",
+   "sub": "Choix, interactions, grossesse",
+   "why": "",
+   "group": "med-neuro",
+   "icon": "brain",
+   "planned": [
+    "Antiépileptiques : classes et choix selon la crise"
+   ],
+   "links": [
+    {
+     "to": "epilepsie",
+     "section": "^les medicaments",
+     "text": "Les médicaments de l’épilepsie : ce que la pharmacie doit savoir."
+    }
+   ]
+  },
+  {
+   "id": "med-psychotropes",
+   "name": "Psychotropes",
+   "sub": "Antidépresseurs, neuroleptiques, anxiolytiques",
+   "why": "",
+   "group": "med-neuro",
+   "icon": "brain",
+   "planned": [
+    "Antidépresseurs",
+    "Antipsychotiques",
+    "Benzodiazépines et apparentés"
+   ]
+  },
+  {
+   "id": "med-cardiovasc",
+   "name": "Cardiovasculaire",
+   "sub": "Antihypertenseurs, antiarythmiques, hypolipémiants",
+   "why": "",
+   "group": "med-cardio",
+   "icon": "heart",
+   "planned": [
+    "Antihypertenseurs",
+    "Antiarythmiques",
+    "Insuffisance cardiaque",
+    "Hypolipémiants"
+   ]
+  },
+  {
+   "id": "med-hemostase",
+   "name": "Coagulation et hémostase",
+   "sub": "Anticoagulants, antiagrégants, médicaments dérivés du sang",
+   "why": "",
+   "group": "med-cardio",
+   "icon": "drop",
+   "planned": [
+    "Anticoagulants oraux et héparines",
+    "Antiagrégants plaquettaires"
+   ],
+   "links": [
+    {
+     "to": "hemostatiques",
+     "section": "action specifique",
+     "text": "Colles de fibrine et TachoSil : les hémostatiques à statut de médicament."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": "^anticoagulation",
+     "text": "Anticoaguler sous assistance circulatoire : le dilemme."
+    }
+   ]
+  },
+  {
+   "id": "med-inhales",
+   "name": "Médicaments inhalés et oxygène",
+   "sub": "Asthme, BPCO, oxygène médicinal",
+   "why": "",
+   "group": "med-respi",
+   "icon": "lungs",
+   "planned": [
+    "Bronchodilatateurs et corticoïdes inhalés",
+    "Oxygène médicinal"
+   ],
+   "links": [
+    {
+     "to": "oxygenotherapie",
+     "section": "^indications",
+     "text": "Quand donner de l’oxygène, et avec quel objectif."
+    }
+   ]
+  },
+  {
+   "id": "med-metabolisme",
+   "name": "Diabète et obésité",
+   "sub": "Insulines, antidiabétiques, analogues du GLP-1",
+   "why": "",
+   "group": "med-digestif",
+   "icon": "drop",
+   "planned": [
+    "Insulines",
+    "Antidiabétiques non insuliniques",
+    "Médicaments de l’obésité"
+   ],
+   "links": [
+    {
+     "to": "obesite",
+     "section": "^ce qui a bouge",
+     "text": "Wegovy et Mounjaro : l’état de la prise en charge."
+    }
+   ]
+  },
+  {
+   "id": "med-digestifs",
+   "name": "Digestif et nutrition",
+   "sub": "Antiacides, laxatifs, nutrition parentérale",
+   "why": "",
+   "group": "med-digestif",
+   "icon": "intestine",
+   "planned": [
+    "Inhibiteurs de la pompe à protons",
+    "Laxatifs et antidiarrhéiques",
+    "Nutrition parentérale"
+   ],
+   "links": [
+    {
+     "to": "nutrition-enterale",
+     "section": "^rappels",
+     "text": "Les mélanges de nutrition entérale."
+    }
+   ]
+  },
+  {
+   "id": "med-antibiotiques",
+   "name": "Antibiotiques",
+   "sub": "Familles, spectre, antibioprophylaxie",
+   "why": "",
+   "group": "med-infectio",
+   "icon": "microbe",
+   "planned": [
+    "Bêta-lactamines",
+    "Aminosides et glycopeptides",
+    "Antibioprophylaxie en chirurgie"
+   ],
+   "links": [
+    {
+     "to": "ciments-osseux",
+     "section": "^le dm",
+     "text": "Les antibiotiques dans le ciment osseux."
+    }
+   ]
+  },
+  {
+   "id": "med-antiseptiques",
+   "name": "Antiseptiques et autres anti-infectieux",
+   "sub": "Antiseptiques, antifongiques, antiviraux",
+   "why": "",
+   "group": "med-infectio",
+   "icon": "shield",
+   "planned": [
+    "Antiseptiques : familles et associations à éviter",
+    "Antifongiques",
+    "Antiviraux"
+   ]
+  },
+  {
+   "id": "med-anticancereux",
+   "name": "Anticancéreux",
+   "sub": "Chimiothérapie, thérapies ciblées, immunothérapie",
+   "why": "",
+   "group": "med-onco",
+   "icon": "shield",
+   "planned": [
+    "Chimiothérapies cytotoxiques",
+    "Thérapies ciblées et immunothérapie"
+   ]
+  },
+  {
+   "id": "med-immuno",
+   "name": "Immunosuppresseurs et biothérapies",
+   "sub": "Greffe, maladies auto-immunes",
+   "why": "",
+   "group": "med-onco",
+   "icon": "shield",
+   "planned": [
+    "Corticoïdes",
+    "Immunosuppresseurs et biothérapies"
+   ]
+  },
+  {
+   "id": "med-oeil",
+   "name": "Médicaments de l’œil",
+   "sub": "Collyres, anti-VEGF",
+   "why": "",
+   "group": "med-ophta",
+   "icon": "eye",
+   "planned": [
+    "Collyres du glaucome",
+    "Anti-VEGF intravitréens",
+    "Collyres anti-infectieux et anti-inflammatoires"
+   ],
+   "links": [
+    {
+     "to": "injection-intravitreenne",
+     "section": "^indications",
+     "text": "L’injection intravitréenne : dans quels cas."
+    }
+   ]
+  },
+  {
+   "id": "ana-squelette",
+   "name": "Squelette et articulations",
+   "sub": "Vue d’ensemble, structure de l’os",
+   "why": "",
+   "group": "ana-bases",
+   "icon": "bone",
+   "planned": [
+    "Vocabulaire et plans de coupe",
+    "Structure de l’os et de l’articulation"
+   ],
+   "links": [
+    {
+     "to": "ortho-implants",
+     "section": "^pathologies",
+     "text": "Des articulations aux stratégies thérapeutiques."
+    }
+   ],
+   "plates": [
+    "ortho-implants:1",
+    "osteo-enclouage:1"
+   ]
+  },
+  {
+   "id": "ana-peau",
+   "name": "Peau et paroi abdominale",
+   "sub": "Couches de la peau, muscles de la paroi",
+   "why": "",
+   "group": "ana-bases",
+   "icon": "suture",
+   "planned": [
+    "La peau et la cicatrisation",
+    "La paroi abdominale"
+   ],
+   "links": [
+    {
+     "to": "sutures",
+     "section": "^rappels",
+     "text": "Cicatrisation : ce que le fil doit accompagner."
+    }
+   ],
+   "plates": [
+    "pansements:1",
+    "abord-chirurgical:1",
+    "abord-chirurgical:2",
+    "sutures:1"
+   ]
+  },
+  {
+   "id": "ana-nerveux",
+   "name": "Cerveau et moelle épinière",
+   "sub": "Lobes, structures profondes, espace péridural",
+   "why": "",
+   "group": "ana-tete",
+   "icon": "brain",
+   "planned": [
+    "Le cerveau : lobes et fonctions",
+    "La moelle épinière et ses enveloppes",
+    "Les nerfs crâniens"
+   ],
+   "plates": [
+    "epilepsie:1",
+    "electrodes-seeg:1",
+    "neurostimulation:1",
+    "anesthesie-reanimation:1"
+   ]
+  },
+  {
+   "id": "ana-oeil",
+   "name": "Œil et voies lacrymales",
+   "sub": "Cornée, cristallin, rétine, larmes",
+   "why": "",
+   "group": "ana-tete",
+   "icon": "eye",
+   "planned": [
+    "L’œil : segments antérieur et postérieur"
+   ],
+   "links": [
+    {
+     "to": "ophtalmo-dmi",
+     "section": "^rappels",
+     "text": "L’anatomie de l’œil en rappel."
+    }
+   ],
+   "plates": [
+    "ophtalmo-dmi:1",
+    "phaco:1",
+    "macula:1",
+    "surface-oculaire:1"
+   ]
+  },
+  {
+   "id": "ana-oreille",
+   "name": "Oreille et nez",
+   "sub": "Osselets, cochlée, artères du nez",
+   "why": "",
+   "group": "ana-tete",
+   "icon": "ear",
+   "planned": [
+    "L’oreille : externe, moyenne, interne",
+    "Les fosses nasales et les sinus"
+   ],
+   "links": [
+    {
+     "to": "otologie",
+     "section": "^rappels",
+     "text": "L’oreille et l’audiométrie en rappel."
+    }
+   ],
+   "plates": [
+    "otologie:1",
+    "epistaxis:1"
+   ]
+  },
+  {
+   "id": "ana-face",
+   "name": "Face, mâchoires et dents",
+   "sub": "Os de la face, mandibule, nerf alvéolaire",
+   "why": "",
+   "group": "ana-tete",
+   "icon": "tooth",
+   "planned": [
+    "Le massif facial",
+    "La mandibule et les dents"
+   ],
+   "plates": [
+    "maxillo-facial:1",
+    "maxillo-facial:2",
+    "irrigation-dentaire:1"
+   ]
+  },
+  {
+   "id": "ana-gorge",
+   "name": "Gorge, larynx et trachée",
+   "sub": "Le carrefour air et aliments",
+   "why": "",
+   "group": "ana-tete",
+   "icon": "wind",
+   "planned": [
+    "Pharynx et larynx",
+    "La trachée cervicale et la thyroïde"
+   ],
+   "plates": [
+    "voies-aeriennes:1",
+    "sondes-intubation:1",
+    "canules-tracheotomie:1"
+   ]
+  },
+  {
+   "id": "ana-coeur",
+   "name": "Cœur et coronaires",
+   "sub": "Cavités, valves, artères coronaires, veines",
+   "why": "",
+   "group": "ana-thorax",
+   "icon": "heart",
+   "planned": [
+    "Le cœur : cavités et valves",
+    "Les artères coronaires",
+    "Le tissu de conduction"
+   ],
+   "links": [
+    {
+     "to": "rythmologie-implantable",
+     "section": "^rappels",
+     "text": "L’influx cardiaque et l’ECG en rappel."
+    }
+   ],
+   "plates": [
+    "chirurgie-cardiaque:1",
+    "chirurgie-cardiaque:2",
+    "chirurgie-cardiaque:3",
+    "flexability:1",
+    "sphere9:1",
+    "rythmologie-implantable:1",
+    "asahi:1"
+   ]
+  },
+  {
+   "id": "ana-poumons",
+   "name": "Poumons et plèvre",
+   "sub": "Lobes, bronches, espace intercostal",
+   "why": "",
+   "group": "ana-thorax",
+   "icon": "lungs",
+   "planned": [
+    "Poumons et arbre bronchique",
+    "La plèvre et la paroi thoracique"
+   ],
+   "plates": [
+    "ventilation:1",
+    "oxygenotherapie:1",
+    "drainage:1"
+   ]
+  },
+  {
+   "id": "ana-vaisseaux",
+   "name": "Aorte et veines centrales",
+   "sub": "Branches de l’aorte, jugulaire, sous-clavière",
+   "why": "",
+   "group": "ana-thorax",
+   "icon": "vessels",
+   "planned": [
+    "L’aorte et ses branches",
+    "Les veines centrales"
+   ],
+   "plates": [
+    "vasculaire:1",
+    "abord-parenteral:1"
+   ]
+  },
+  {
+   "id": "ana-sein",
+   "name": "Sein",
+   "sub": "Glande, muscle grand pectoral",
+   "why": "",
+   "group": "ana-thorax",
+   "icon": "venus",
+   "planned": [
+    "Le sein et la région axillaire"
+   ],
+   "plates": [
+    "mammaires:1"
+   ]
+  },
+  {
+   "id": "ana-digestif",
+   "name": "Tube digestif et voies biliaires",
+   "sub": "Estomac, intestins, bile, pancréas",
+   "why": "",
+   "group": "ana-abdomen",
+   "icon": "intestine",
+   "planned": [
+    "L’estomac et l’œsophage",
+    "L’intestin grêle et le côlon",
+    "Foie, voies biliaires et pancréas"
+   ],
+   "links": [
+    {
+     "to": "nutrition-enterale",
+     "section": "^rappels",
+     "text": "Le tube digestif vu par la nutrition."
+    }
+   ],
+   "plates": [
+    "abord-digestif:1",
+    "obesite:1",
+    "endoscopie-digestive:1"
+   ]
+  },
+  {
+   "id": "ana-rein",
+   "name": "Reins et uretères",
+   "sub": "Calices, bassinet, rétrécissements",
+   "why": "",
+   "group": "ana-abdomen",
+   "icon": "kidney",
+   "planned": [
+    "Le rein et le néphron",
+    "L’uretère"
+   ],
+   "plates": [
+    "acces-ureteral:1",
+    "endoprotheses-ureterales:1"
+   ]
+  },
+  {
+   "id": "ana-pelvis",
+   "name": "Vessie et organes génitaux",
+   "sub": "Urètre, prostate, utérus, plancher pelvien",
+   "why": "",
+   "group": "ana-bassin",
+   "icon": "venus",
+   "planned": [
+    "La vessie et l’urètre",
+    "L’appareil génital féminin",
+    "L’appareil génital masculin",
+    "Le plancher pelvien"
+   ],
+   "plates": [
+    "urologie:1",
+    "sondes-urinaires:1",
+    "gynecologie:1"
+   ]
+  },
+  {
+   "id": "ana-os-bassin",
+   "name": "Os du bassin",
+   "sub": "Anneau pelvien, acétabulum",
+   "why": "",
+   "group": "ana-bassin",
+   "icon": "bone",
+   "planned": [
+    "L’anneau pelvien"
+   ],
+   "plates": [
+    "osteo-plaques-inf:1",
+    "reprise-hanche:1"
+   ]
+  },
+  {
+   "id": "ana-epaule",
+   "name": "Épaule",
+   "sub": "Coiffe, labrum, clavicule",
+   "why": "",
+   "group": "ana-msup",
+   "icon": "bone",
+   "planned": [
+    "L’articulation de l’épaule",
+    "La coiffe des rotateurs"
+   ],
+   "links": [
+    {
+     "to": "ancres",
+     "section": "^rappels",
+     "text": "La coiffe et ses lésions en rappel."
+    }
+   ],
+   "plates": [
+    "protheses-epaule-coude:1",
+    "ancres:1",
+    "ancres:2",
+    "epaule-instabilite-ac:1",
+    "epaule-instabilite-ac:2"
+   ]
+  },
+  {
+   "id": "ana-bras",
+   "name": "Bras et coude",
+   "sub": "Os, nerfs et veines du bras",
+   "why": "",
+   "group": "ana-msup",
+   "icon": "vessels",
+   "planned": [
+    "Le coude",
+    "Nerfs et vaisseaux du bras"
+   ],
+   "plates": [
+    "osteo-plaques-sup:1",
+    "protheses-epaule-coude:2",
+    "osteo-broches-cerclage:1",
+    "picc-midline:1"
+   ]
+  },
+  {
+   "id": "ana-main",
+   "name": "Poignet et main",
+   "sub": "Carpe, canal carpien, tendons",
+   "why": "",
+   "group": "ana-msup",
+   "icon": "body",
+   "planned": [
+    "Le poignet et le carpe",
+    "Tendons et nerfs de la main"
+   ],
+   "links": [
+    {
+     "to": "main",
+     "section": "^rappels",
+     "text": "La main utile au chirurgien."
+    }
+   ],
+   "plates": [
+    "main:1",
+    "main:2",
+    "instruments-coupe:1"
+   ]
+  },
+  {
+   "id": "ana-hanche",
+   "name": "Hanche et fémur",
+   "sub": "Tête du fémur, nerf sciatique",
+   "why": "",
+   "group": "ana-minf",
+   "icon": "bone",
+   "planned": [
+    "L’articulation de la hanche",
+    "La vascularisation de la tête fémorale"
+   ],
+   "plates": [
+    "ortho-mise-en-oeuvre:1",
+    "ortho-mise-en-oeuvre:2",
+    "osteo-vis-canulees:1"
+   ]
+  },
+  {
+   "id": "ana-genou",
+   "name": "Genou",
+   "sub": "Ligaments, ménisques, tendons",
+   "why": "",
+   "group": "ana-minf",
+   "icon": "bone",
+   "planned": [
+    "Le genou : ligaments et ménisques"
+   ],
+   "links": [
+    {
+     "to": "protheses-genou",
+     "section": "^rappels",
+     "text": "Des ligaments à la contrainte."
+    }
+   ],
+   "plates": [
+    "ligamentoplastie-genou:1",
+    "ligamentoplastie-genou:2",
+    "menisque:1",
+    "protheses-genou:1"
+   ]
+  },
+  {
+   "id": "ana-jambe",
+   "name": "Jambe, cheville et pied",
+   "sub": "Tibia, artères de jambe, voûte plantaire",
+   "why": "",
+   "group": "ana-minf",
+   "icon": "body",
+   "planned": [
+    "La jambe et ses loges",
+    "La cheville et le pied",
+    "Les artères du membre inférieur"
+   ],
+   "plates": [
+    "osteo-fixateurs:1",
+    "vasculaire:2",
+    "radifocus:1",
+    "pied-cheville:1",
+    "pied-cheville:2"
+   ]
+  },
+  {
+   "id": "pat-epilepsie",
+   "name": "Épilepsie",
+   "sub": "Crises, diagnostic, traitements",
+   "why": "La maladie, de la première crise à la neurostimulation.",
+   "group": "pat-neuro",
+   "icon": "pulse",
+   "links": [
+    {
+     "to": "electrodes-seeg",
+     "section": "^rappels",
+     "text": "L’épilepsie focale et l’enregistrement en profondeur."
+    }
+   ]
+  },
+  {
+   "id": "pat-douleur",
+   "name": "Douleur",
+   "sub": "Douleur aiguë, chronique, neuropathique",
+   "why": "",
+   "group": "pat-neuro",
+   "icon": "bolt",
+   "planned": [
+    "Douleur chronique et neuropathique"
+   ],
+   "links": [
+    {
+     "to": "neurostimulation",
+     "section": "^rappels",
+     "text": "La douleur neuropathique et la théorie du portillon."
+    },
+    {
+     "to": "neurostimulation",
+     "section": "^indications",
+     "text": "Reconnaître une douleur neuropathique."
+    }
+   ]
+  },
+  {
+   "id": "pat-neurodeg",
+   "name": "AVC et maladies neurodégénératives",
+   "sub": "AVC, Parkinson, sclérose en plaques",
+   "why": "",
+   "group": "pat-neuro",
+   "icon": "brain",
+   "planned": [
+    "Accident vasculaire cérébral",
+    "Maladie de Parkinson",
+    "Sclérose en plaques",
+    "Maladie d’Alzheimer"
+   ]
+  },
+  {
+   "id": "pat-oeil",
+   "name": "Maladies de l’œil",
+   "sub": "Cataracte, glaucome, rétine",
+   "why": "",
+   "group": "pat-ophta",
+   "icon": "eye",
+   "planned": [
+    "Cataracte",
+    "Glaucome",
+    "DMLA"
+   ],
+   "links": [
+    {
+     "to": "phaco",
+     "section": "^rappels",
+     "text": "La cataracte et sa classification."
+    },
+    {
+     "to": "macula",
+     "section": "^rappels",
+     "text": "Le trou maculaire et sa classification."
+    },
+    {
+     "to": "ophtalmo-dmi",
+     "section": "glaucome",
+     "text": "Le glaucome et ses dispositifs de drainage."
+    },
+    {
+     "to": "surface-oculaire",
+     "section": "lavage",
+     "text": "La projection chimique dans l’œil."
+    }
+   ]
+  },
+  {
+   "id": "pat-orl-face",
+   "name": "Maladies ORL et de la face",
+   "sub": "Surdité, épistaxis, traumatismes",
+   "why": "",
+   "group": "pat-orl",
+   "icon": "ear",
+   "planned": [
+    "Surdités",
+    "Épistaxis"
+   ],
+   "links": [
+    {
+     "to": "otologie",
+     "section": "^rappels",
+     "text": "Le degré de surdité et l’audiométrie."
+    },
+    {
+     "to": "epistaxis",
+     "section": "^indications",
+     "text": "L’épistaxis : quand tamponner."
+    },
+    {
+     "to": "maxillo-facial",
+     "section": "^indications",
+     "text": "Les fractures de la face et la reconstruction."
+    }
+   ]
+  },
+  {
+   "id": "pat-rythme",
+   "name": "Troubles du rythme",
+   "sub": "Bradycardies, fibrillation atriale",
+   "why": "",
+   "group": "pat-cardio",
+   "icon": "heart-pulse",
+   "planned": [
+    "Fibrillation atriale",
+    "Bradycardies et blocs"
+   ],
+   "links": [
+    {
+     "to": "rythmologie-implantable",
+     "section": "^rappels",
+     "text": "L’ECG et les bradycardies."
+    },
+    {
+     "to": "sphere9",
+     "section": "^rappels",
+     "text": "La fibrillation atriale en rappel."
+    },
+    {
+     "to": "flexability",
+     "section": "^rappels",
+     "text": "Les arythmies traitées par ablation."
+    }
+   ]
+  },
+  {
+   "id": "pat-coeur",
+   "name": "Valves, coronaires et insuffisance cardiaque",
+   "sub": "Valvulopathies, infarctus",
+   "why": "",
+   "group": "pat-cardio",
+   "icon": "heart",
+   "planned": [
+    "Valvulopathies",
+    "Syndrome coronarien et infarctus",
+    "Insuffisance cardiaque"
+   ],
+   "links": [
+    {
+     "to": "chirurgie-cardiaque",
+     "section": "^indications",
+     "text": "De la lésion du cœur à l’implant."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": "willebrand acquis",
+     "text": "Le syndrome de Willebrand acquis sous assistance."
+    }
+   ]
+  },
+  {
+   "id": "pat-arteres",
+   "name": "Artères et veines",
+   "sub": "Athérome, anévrisme, thrombose",
+   "why": "",
+   "group": "pat-cardio",
+   "icon": "vessels",
+   "planned": [
+    "Artériopathie des membres inférieurs",
+    "Anévrisme de l’aorte",
+    "Thrombose veineuse"
+   ],
+   "links": [
+    {
+     "to": "vasculaire",
+     "section": "^rappels",
+     "text": "L’athérome, l’aorte et ses maladies."
+    }
+   ]
+  },
+  {
+   "id": "pat-poumons",
+   "name": "Maladies respiratoires",
+   "sub": "BPCO, asthme, insuffisance respiratoire",
+   "why": "",
+   "group": "pat-respi",
+   "icon": "lungs",
+   "planned": [
+    "BPCO",
+    "Asthme",
+    "Pneumothorax et épanchement pleural"
+   ],
+   "links": [
+    {
+     "to": "oxygenotherapie",
+     "section": "^rappels",
+     "text": "Hypoxémie et hypercapnie."
+    },
+    {
+     "to": "ventilation",
+     "section": "^rappels",
+     "text": "Pourquoi ventiler."
+    },
+    {
+     "to": "drainage",
+     "section": "^indications",
+     "text": "Quel drainage pour quelle situation."
+    }
+   ]
+  },
+  {
+   "id": "pat-obesite",
+   "name": "Obésité et nutrition",
+   "sub": "Obésité sévère, dénutrition",
+   "why": "L’obésité comme maladie chronique, puis la dénutrition.",
+   "group": "pat-digestif",
+   "icon": "scale",
+   "planned": [
+    "Dénutrition"
+   ],
+   "links": [
+    {
+     "to": "nutrition-enterale",
+     "section": "^rappels",
+     "text": "La dénutrition en rappel."
+    }
+   ]
+  },
+  {
+   "id": "pat-tube",
+   "name": "Tube digestif, foie et voies biliaires",
+   "sub": "Sténoses, calculs, cancers",
+   "why": "",
+   "group": "pat-digestif",
+   "icon": "intestine",
+   "planned": [
+    "Cancer colorectal",
+    "Calculs biliaires et pancréatite",
+    "Hernies de la paroi"
+   ],
+   "links": [
+    {
+     "to": "endoscopie-digestive",
+     "section": "^indications",
+     "text": "Rouvrir, boucher, drainer : quand l’endoscopie traite."
+    },
+    {
+     "to": "abord-digestif",
+     "section": "^les stomies",
+     "text": "Les stomies et leur appareillage."
+    }
+   ]
+  },
+  {
+   "id": "pat-urinaire",
+   "name": "Appareil urinaire",
+   "sub": "Incontinence, obstruction, calculs",
+   "why": "",
+   "group": "pat-uro",
+   "icon": "kidney",
+   "planned": [
+    "Incontinence urinaire",
+    "Calculs urinaires",
+    "Hypertrophie de la prostate"
+   ],
+   "links": [
+    {
+     "to": "urologie",
+     "section": "^indications",
+     "text": "Quel trouble, quel dispositif."
+    },
+    {
+     "to": "endoprotheses-ureterales",
+     "section": "^indications",
+     "text": "L’obstruction de l’uretère."
+    }
+   ]
+  },
+  {
+   "id": "pat-gyneco",
+   "name": "Gynécologie et sein",
+   "sub": "Prolapsus, cancer du sein",
+   "why": "",
+   "group": "pat-uro",
+   "icon": "venus",
+   "planned": [
+    "Prolapsus génital",
+    "Cancer du sein"
+   ],
+   "links": [
+    {
+     "to": "gynecologie",
+     "section": "^indications",
+     "text": "Incontinence d’effort et prolapsus."
+    },
+    {
+     "to": "mammaires",
+     "section": "^indications",
+     "text": "La reconstruction du sein."
+    }
+   ]
+  },
+  {
+   "id": "pat-fractures",
+   "name": "Fractures",
+   "sub": "Consolidation, fractures par région",
+   "why": "",
+   "group": "pat-ortho",
+   "icon": "bone",
+   "planned": [
+    "Consolidation osseuse et pseudarthrose",
+    "Fracture de l’extrémité supérieure du fémur",
+    "Fracture du poignet"
+   ],
+   "links": [
+    {
+     "to": "ortho-implants",
+     "section": "^la fracture",
+     "text": "La fracture de près : de l’ostéosynthèse à la prothèse."
+    },
+    {
+     "to": "osteo-plaques-inf",
+     "section": "^rappels",
+     "text": "Quelle fracture, quel implant."
+    },
+    {
+     "to": "osteo-fixateurs",
+     "section": "^indications",
+     "text": "Fractures ouvertes : quand fixer de l’extérieur."
+    }
+   ]
+  },
+  {
+   "id": "pat-articulations",
+   "name": "Arthrose, ligaments et tendons",
+   "sub": "Genou, épaule, main, pied",
+   "why": "",
+   "group": "pat-ortho",
+   "icon": "body",
+   "planned": [
+    "Arthrose de la hanche et du genou",
+    "Rupture du ligament croisé antérieur"
+   ],
+   "links": [
+    {
+     "to": "ortho-implants",
+     "section": "^pathologies",
+     "text": "Les pathologies de l’articulation et leurs stratégies."
+    },
+    {
+     "to": "menisque",
+     "section": "^rappels",
+     "text": "Le ménisque et ses lésions."
+    },
+    {
+     "to": "ancres",
+     "section": "^rappels",
+     "text": "La coiffe des rotateurs et ses lésions."
+    },
+    {
+     "to": "epaule-instabilite-ac",
+     "section": "^rappels",
+     "text": "L’épaule instable et la disjonction acromio-claviculaire."
+    },
+    {
+     "to": "main",
+     "section": "^pathologies",
+     "text": "La main : de la lésion à l’implant."
+    }
+   ]
+  },
+  {
+   "id": "pat-plaies",
+   "name": "Plaies et cicatrisation",
+   "sub": "Escarre, ulcère, pied diabétique",
+   "why": "",
+   "group": "pat-general",
+   "icon": "suture",
+   "planned": [
+    "Escarre",
+    "Ulcère de jambe",
+    "Pied diabétique"
+   ],
+   "links": [
+    {
+     "to": "pansements",
+     "section": "^rappels",
+     "text": "Les phases et les types de plaies."
+    }
+   ]
+  },
+  {
+   "id": "pat-infections",
+   "name": "Infections",
+   "sub": "Infections du site opératoire, prion",
+   "why": "",
+   "group": "pat-general",
+   "icon": "microbe",
+   "planned": [
+    "Infection du site opératoire",
+    "Infection sur prothèse",
+    "Infection sur cathéter"
+   ],
+   "links": [
+    {
+     "to": "sterilisation",
+     "section": "prion",
+     "text": "Le risque prion (ATNC)."
+    }
+   ]
+  },
+  {
+   "id": "pat-metabo",
+   "name": "Diabète et maladies métaboliques",
+   "sub": "Diabète, troubles de la thyroïde",
+   "why": "",
+   "group": "pat-general",
+   "icon": "drop",
+   "planned": [
+    "Diabète de type 1 et de type 2",
+    "Troubles de la thyroïde"
+   ]
   }
  ],
  "courses": [
@@ -2222,7 +3404,7 @@
    "id": "epilepsie",
    "short": "Épilepsie et ses DM",
    "title": "L’épilepsie et ses dispositifs médicaux : du diagnostic à la neurostimulation",
-   "track": "epilepsie",
+   "track": "pat-epilepsie",
    "summary": "Comprendre les crises et leur classification 2025, réagir à une crise, choisir entre médicament, chirurgie, laser et neurostimulation : EEG, VNS SenTiva, stimulation profonde, détecteurs, IRM, alertes et prise en charge.",
    "statut": "Cours issu d’une recherche documentaire",
    "fabricant": "LivaNova, Medtronic, Precisis, NeuroPace, UNEEG, NightWatch",
@@ -2257,7 +3439,12 @@
      "section": "exemples",
      "text": "Que faire à la réception d’un rappel comme celui de SenTiva."
     }
-   ]
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Statut des DM"
+   }
   },
   {
    "id": "electrodes-seeg",
@@ -3482,7 +4669,7 @@
    "id": "obesite",
    "short": "Obésité sévère : chirurgie",
    "title": "Obésité sévère : techniques chirurgicales et endoscopiques",
-   "track": "digestif",
+   "track": "pat-obesite",
    "summary": "Indications, preuves (SOS, mortalité, diabète), parcours et RCP, anneau, sleeve, bypass, dérivation, nouvelles techniques et dispositifs endoscopiques ; HAS 2024, remboursement de Wegovy et Mounjaro et ballon Allurion au 27 novembre 2026.",
    "statut": "Cours du DU DMI, chirurgie digestive et bariatrique",
    "fabricant": "DU DMI, mars 2026",
@@ -5963,7 +7150,7 @@
    "id": "neuro",
    "name": "Neurologie et douleur",
    "short": "Neurologie",
-   "desc": "Épilepsie, exploration du cerveau, neurostimulation et douleur.",
+   "desc": "Exploration de l’épilepsie, neurostimulation et douleur.",
    "part": "spec",
    "icon": "brain",
    "color": "#6d3fb0",
@@ -6019,7 +7206,7 @@
    "id": "digestif",
    "name": "Gastro-entérologie et chirurgie digestive",
    "short": "Digestif",
-   "desc": "Endoscopie, obésité, sondes, stomies et nutrition entérale.",
+   "desc": "Endoscopie, sondes, stomies et nutrition entérale.",
    "part": "spec",
    "icon": "intestine",
    "color": "#8c6200",
@@ -6070,6 +7257,356 @@
    "ink": "#7c5a3a",
    "dark": "#d9b48f",
    "subject": "dm"
+  },
+  {
+   "id": "med-bases",
+   "name": "Bases et bon usage",
+   "short": "Bases",
+   "desc": "Du principe actif au patient : ce qu’il faut savoir avant d’ouvrir une classe.",
+   "part": "med-socle",
+   "icon": "flask",
+   "color": "#4452c6",
+   "color_dark": "#9ba7ff",
+   "pastel": "#e5e7f7",
+   "ink": "#4452c6",
+   "dark": "#9ba7ff",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-anesth",
+   "name": "Anesthésie et douleur",
+   "short": "Anesthésie, douleur",
+   "desc": "Endormir, curariser, soulager.",
+   "part": "med-classes",
+   "icon": "monitor",
+   "color": "#0a7396",
+   "color_dark": "#5cc8ea",
+   "pastel": "#ddebf0",
+   "ink": "#0a7396",
+   "dark": "#5cc8ea",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-neuro",
+   "name": "Système nerveux et psychiatrie",
+   "short": "Système nerveux",
+   "desc": "Épilepsie, maladies neurologiques, psychotropes.",
+   "part": "med-classes",
+   "icon": "brain",
+   "color": "#5f7010",
+   "color_dark": "#bfd764",
+   "pastel": "#e9ebde",
+   "ink": "#5f7010",
+   "dark": "#bfd764",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-cardio",
+   "name": "Cœur, vaisseaux et sang",
+   "short": "Cœur et sang",
+   "desc": "Tension, rythme, coagulation.",
+   "part": "med-classes",
+   "icon": "heart",
+   "color": "#a8480f",
+   "color_dark": "#ffab75",
+   "pastel": "#f5e6dd",
+   "ink": "#a8480f",
+   "dark": "#ffab75",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-respi",
+   "name": "Appareil respiratoire",
+   "short": "Respiratoire",
+   "desc": "Bronchodilatateurs, corticoïdes inhalés, oxygène.",
+   "part": "med-classes",
+   "icon": "lungs",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff",
+   "pastel": "#ece3f4",
+   "ink": "#7a3fb0",
+   "dark": "#c4a0ff",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-digestif",
+   "name": "Digestif, métabolisme et nutrition",
+   "short": "Digestif, métabolisme",
+   "desc": "Diabète, obésité, estomac, nutrition artificielle.",
+   "part": "med-classes",
+   "icon": "intestine",
+   "color": "#b0304f",
+   "color_dark": "#ff93ac",
+   "pastel": "#f6e1e6",
+   "ink": "#b0304f",
+   "dark": "#ff93ac",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-infectio",
+   "name": "Anti-infectieux",
+   "short": "Anti-infectieux",
+   "desc": "Antibiotiques, antiseptiques, antifongiques, antiviraux.",
+   "part": "med-classes",
+   "icon": "microbe",
+   "color": "#2d7a3e",
+   "color_dark": "#7fd694",
+   "pastel": "#e0ede3",
+   "ink": "#2d7a3e",
+   "dark": "#7fd694",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-onco",
+   "name": "Cancérologie et immunologie",
+   "short": "Cancer, immunologie",
+   "desc": "Chimiothérapies, thérapies ciblées, immunosuppresseurs.",
+   "part": "med-classes",
+   "icon": "shield",
+   "color": "#8a5a00",
+   "color_dark": "#f0c060",
+   "pastel": "#f1e8d8",
+   "ink": "#8a5a00",
+   "dark": "#f0c060",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-ophta",
+   "name": "Ophtalmologie",
+   "short": "Ophtalmologie",
+   "desc": "Collyres et injections dans l’œil.",
+   "part": "med-classes",
+   "icon": "eye",
+   "color": "#0b7a70",
+   "color_dark": "#5fd6ca",
+   "pastel": "#dcedeb",
+   "ink": "#0b7a70",
+   "dark": "#5fd6ca",
+   "subject": "medicaments"
+  },
+  {
+   "id": "ana-bases",
+   "name": "Squelette, peau et parois",
+   "short": "Squelette, peau",
+   "desc": "Les repères communs à toutes les régions.",
+   "part": "ana-socle",
+   "icon": "bone",
+   "color": "#4452c6",
+   "color_dark": "#9ba7ff",
+   "pastel": "#e5e7f7",
+   "ink": "#4452c6",
+   "dark": "#9ba7ff",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-tete",
+   "name": "Tête et cou",
+   "short": "Tête et cou",
+   "desc": "Cerveau, œil, oreille, face et gorge.",
+   "part": "ana-regions",
+   "icon": "brain",
+   "color": "#0a7396",
+   "color_dark": "#5cc8ea",
+   "pastel": "#ddebf0",
+   "ink": "#0a7396",
+   "dark": "#5cc8ea",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-thorax",
+   "name": "Thorax",
+   "short": "Thorax",
+   "desc": "Cœur, gros vaisseaux, poumons et sein.",
+   "part": "ana-regions",
+   "icon": "heart",
+   "color": "#5f7010",
+   "color_dark": "#bfd764",
+   "pastel": "#e9ebde",
+   "ink": "#5f7010",
+   "dark": "#bfd764",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-abdomen",
+   "name": "Abdomen",
+   "short": "Abdomen",
+   "desc": "Tube digestif, voies biliaires, reins et uretères.",
+   "part": "ana-regions",
+   "icon": "intestine",
+   "color": "#a8480f",
+   "color_dark": "#ffab75",
+   "pastel": "#f5e6dd",
+   "ink": "#a8480f",
+   "dark": "#ffab75",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-bassin",
+   "name": "Bassin et organes génitaux",
+   "short": "Bassin",
+   "desc": "Vessie, prostate, utérus et anneau osseux.",
+   "part": "ana-regions",
+   "icon": "venus",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff",
+   "pastel": "#ece3f4",
+   "ink": "#7a3fb0",
+   "dark": "#c4a0ff",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-msup",
+   "name": "Membre supérieur",
+   "short": "Membre supérieur",
+   "desc": "De l’épaule aux doigts.",
+   "part": "ana-regions",
+   "icon": "body",
+   "color": "#b0304f",
+   "color_dark": "#ff93ac",
+   "pastel": "#f6e1e6",
+   "ink": "#b0304f",
+   "dark": "#ff93ac",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-minf",
+   "name": "Membre inférieur",
+   "short": "Membre inférieur",
+   "desc": "De la hanche aux orteils.",
+   "part": "ana-regions",
+   "icon": "bone",
+   "color": "#2d7a3e",
+   "color_dark": "#7fd694",
+   "pastel": "#e0ede3",
+   "ink": "#2d7a3e",
+   "dark": "#7fd694",
+   "subject": "anatomie"
+  },
+  {
+   "id": "pat-neuro",
+   "name": "Neurologie et douleur",
+   "short": "Neurologie",
+   "desc": "Épilepsie, douleur, maladies du cerveau et des nerfs.",
+   "part": "pat-spec",
+   "icon": "brain",
+   "color": "#4452c6",
+   "color_dark": "#9ba7ff",
+   "pastel": "#e5e7f7",
+   "ink": "#4452c6",
+   "dark": "#9ba7ff",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-ophta",
+   "name": "Ophtalmologie",
+   "short": "Ophtalmologie",
+   "desc": "Cataracte, glaucome, rétine, urgences de l’œil.",
+   "part": "pat-spec",
+   "icon": "eye",
+   "color": "#0a7396",
+   "color_dark": "#5cc8ea",
+   "pastel": "#ddebf0",
+   "ink": "#0a7396",
+   "dark": "#5cc8ea",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-orl",
+   "name": "ORL et maxillo-facial",
+   "short": "ORL, face",
+   "desc": "Surdité, saignement de nez, fractures de la face.",
+   "part": "pat-spec",
+   "icon": "ear",
+   "color": "#5f7010",
+   "color_dark": "#bfd764",
+   "pastel": "#e9ebde",
+   "ink": "#5f7010",
+   "dark": "#bfd764",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-cardio",
+   "name": "Cardiologie et vasculaire",
+   "short": "Cardiologie",
+   "desc": "Rythme, valves, coronaires et artères.",
+   "part": "pat-spec",
+   "icon": "heart",
+   "color": "#a8480f",
+   "color_dark": "#ffab75",
+   "pastel": "#f5e6dd",
+   "ink": "#a8480f",
+   "dark": "#ffab75",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-respi",
+   "name": "Pneumologie",
+   "short": "Pneumologie",
+   "desc": "Insuffisance respiratoire, asthme, BPCO, plèvre.",
+   "part": "pat-spec",
+   "icon": "lungs",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff",
+   "pastel": "#ece3f4",
+   "ink": "#7a3fb0",
+   "dark": "#c4a0ff",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-digestif",
+   "name": "Digestif et nutrition",
+   "short": "Digestif",
+   "desc": "Obésité, dénutrition, maladies du tube digestif.",
+   "part": "pat-spec",
+   "icon": "intestine",
+   "color": "#b0304f",
+   "color_dark": "#ff93ac",
+   "pastel": "#f6e1e6",
+   "ink": "#b0304f",
+   "dark": "#ff93ac",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-uro",
+   "name": "Urologie et gynécologie",
+   "short": "Uro, gynéco",
+   "desc": "Incontinence, calculs, prolapsus, sein.",
+   "part": "pat-spec",
+   "icon": "kidney",
+   "color": "#2d7a3e",
+   "color_dark": "#7fd694",
+   "pastel": "#e0ede3",
+   "ink": "#2d7a3e",
+   "dark": "#7fd694",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-ortho",
+   "name": "Orthopédie et traumatologie",
+   "short": "Orthopédie",
+   "desc": "Fractures, arthrose, ligaments et tendons.",
+   "part": "pat-spec",
+   "icon": "bone",
+   "color": "#8a5a00",
+   "color_dark": "#f0c060",
+   "pastel": "#f1e8d8",
+   "ink": "#8a5a00",
+   "dark": "#f0c060",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-general",
+   "name": "Plaies, infections et métabolisme",
+   "short": "Transversal",
+   "desc": "Plaies chroniques, infections, diabète, cancer.",
+   "part": "pat-trans",
+   "icon": "microbe",
+   "color": "#0b7a70",
+   "color_dark": "#5fd6ca",
+   "pastel": "#dcedeb",
+   "ink": "#0b7a70",
+   "dark": "#5fd6ca",
+   "subject": "pathologies"
   }
  ],
  "parts": [
@@ -6090,6 +7627,42 @@
    "name": "Spécialités, de la tête aux pieds",
    "desc": "Un domaine par spécialité médicale ou chirurgicale.",
    "subject": "dm"
+  },
+  {
+   "id": "med-socle",
+   "name": "Bases du médicament",
+   "desc": "Ce qui vaut pour toutes les classes : voies, circuit, bon usage.",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-classes",
+   "name": "Classes par système",
+   "desc": "Une classe de médicaments par cours, rangée selon l’organe ou le système visé.",
+   "subject": "medicaments"
+  },
+  {
+   "id": "ana-socle",
+   "name": "Repères et tissus",
+   "desc": "Le squelette d’ensemble, la peau et la paroi : à lire avant les régions.",
+   "subject": "anatomie"
+  },
+  {
+   "id": "ana-regions",
+   "name": "Régions, de la tête aux pieds",
+   "desc": "Un domaine par région du corps.",
+   "subject": "anatomie"
+  },
+  {
+   "id": "pat-spec",
+   "name": "Spécialités, de la tête aux pieds",
+   "desc": "Un domaine par spécialité, dans le même ordre que les dispositifs médicaux.",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-trans",
+   "name": "Maladies transversales",
+   "desc": "Ce qui concerne plusieurs organes à la fois.",
+   "subject": "pathologies"
   }
  ],
  "subjects": [

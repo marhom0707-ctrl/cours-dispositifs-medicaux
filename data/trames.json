@@ -1,0 +1,393 @@
+{
+ "dm": {
+  "titre": "La trame d’un cours sur un dispositif médical",
+  "intro": "Un cours par dispositif ou famille de dispositifs. C’est la trame des cours déjà en ligne.",
+  "question": "À quoi sert ce dispositif, comment le choisir et comment l’utiliser sans risque ?",
+  "fiche": [
+   [
+    "Statut",
+    "DM ou DMI, classe, usage unique ou non"
+   ],
+   [
+    "Fabricant",
+    "Fabricants et gammes cités"
+   ],
+   [
+    "Repère réglementaire",
+    "Règle de classement, LPPR, avis HAS"
+   ]
+  ],
+  "exemple": "sutures",
+  "schemas": "Le dispositif et ses parties ; le geste en étapes ; la planche d’anatomie de la zone.",
+  "sources": [
+   "Notice du fabricant",
+   "HAS (CNEDiMTS)",
+   "LPPR et Légifrance",
+   "ANSM",
+   "Euro-Pharmat",
+   "PubMed"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "5 à 8 puces à lire en une minute : à quoi il sert, quand l’utiliser, le piège à éviter."
+   },
+   {
+    "titre": "Rappels",
+    "quoi": "L’anatomie et la maladie, en renvoyant aux cours d’anatomie et de pathologie."
+   },
+   {
+    "titre": "Indications",
+    "quoi": "Quand l’utiliser, quand ne pas l’utiliser."
+   },
+   {
+    "titre": "Le geste pas à pas",
+    "quoi": "Les étapes dans l’ordre, avec le matériel de chacune."
+   },
+   {
+    "titre": "Le DM",
+    "quoi": "Parties, tailles, variantes, matériaux."
+   },
+   {
+    "titre": "Les gammes par fabricant",
+    "quoi": "Un tableau : fabricant, nom, différence utile.",
+    "option": true
+   },
+   {
+    "titre": "Ce que dit la littérature",
+    "quoi": "Études principales, recommandations, niveau de preuve."
+   },
+   {
+    "titre": "Les autres DM et DMI du circuit",
+    "quoi": "Ce qu’il faut avoir autour pour que le dispositif serve."
+   },
+   {
+    "titre": "Réglementation, traçabilité et achats",
+    "quoi": "Classe, IUD, carte d’implant, remboursement."
+   },
+   {
+    "titre": "Complications et vigilance",
+    "quoi": "Ce qui peut arriver, quoi surveiller, quoi déclarer."
+   },
+   {
+    "titre": "Tableau comparatif",
+    "quoi": "Les options côte à côte.",
+    "option": true
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "6 à 10 questions avec leur réponse courte, réutilisables en cartes Anki."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
+ },
+ "medicaments": {
+  "titre": "La trame d’un cours sur un médicament",
+  "intro": "Un cours par classe (par exemple les héparines), pas par spécialité : les molécules se comparent dans un tableau.",
+  "question": "Pour quel patient, à quelle dose, avec quelle surveillance ?",
+  "fiche": [
+   [
+    "Classe",
+    "Classe pharmacologique et code ATC"
+   ],
+   [
+    "Molécules",
+    "DCI, avec un exemple de spécialité"
+   ],
+   [
+    "Prescription",
+    "Liste I ou II, stupéfiant, réserve hospitalière, prescription restreinte"
+   ]
+  ],
+  "schemas": "La cible et le mécanisme d’action ; l’arbre de choix entre molécules ; la conduite à tenir en cas de surdosage.",
+  "sources": [
+   "RCP et notice (base de données publique des médicaments)",
+   "HAS (Commission de la transparence)",
+   "ANSM, dont le thésaurus des interactions",
+   "CRAT pour la grossesse et l’allaitement",
+   "OMéDIT et SFPC",
+   "PubMed"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "5 à 8 puces à lire en une minute : la cible, l’indication principale, le risque majeur, la surveillance."
+   },
+   {
+    "titre": "Rappels : la maladie et la cible",
+    "quoi": "Le strict nécessaire, avec un lien vers le cours de pathologie."
+   },
+   {
+    "titre": "Mécanisme d’action",
+    "quoi": "Récepteur ou enzyme visé, effet obtenu, délai d’action."
+   },
+   {
+    "titre": "Les molécules de la classe",
+    "quoi": "Un tableau : DCI, spécialité, forme, dosage, particularité."
+   },
+   {
+    "titre": "Pharmacocinétique utile",
+    "quoi": "Demi-vie, élimination par le rein ou le foie, passage du placenta : seulement ce qui change la prescription."
+   },
+   {
+    "titre": "Indications",
+    "quoi": "Celles de l’AMM, puis la place dans la stratégie."
+   },
+   {
+    "titre": "Posologie et adaptation",
+    "quoi": "Dose usuelle, dose maximale, insuffisance rénale ou hépatique, sujet âgé, enfant."
+   },
+   {
+    "titre": "Contre-indications et précautions",
+    "quoi": "Absolues d’abord, puis relatives ; grossesse et allaitement."
+   },
+   {
+    "titre": "Interactions",
+    "quoi": "Contre-indiquées et déconseillées d’abord, avec le mécanisme."
+   },
+   {
+    "titre": "Effets indésirables et surveillance",
+    "quoi": "Fréquents, puis graves ; quel examen, à quel rythme."
+   },
+   {
+    "titre": "Préparer et administrer pas à pas",
+    "quoi": "Reconstitution, dilution, débit, incompatibilités, matériel : lien vers le cours DM (tubulure, cathéter, sonde)."
+   },
+   {
+    "titre": "Surdosage et antidote",
+    "quoi": "Signes, conduite à tenir, antidote.",
+    "option": true
+   },
+   {
+    "titre": "Circuit à l’hôpital",
+    "quoi": "Stockage, liste, traçabilité (dont médicaments dérivés du sang), médicament à risque."
+   },
+   {
+    "titre": "Ce que dit la littérature",
+    "quoi": "Essais principaux et recommandations."
+   },
+   {
+    "titre": "Conseils au patient",
+    "quoi": "Prise, oubli, signes d’alerte."
+   },
+   {
+    "titre": "Tableau comparatif",
+    "quoi": "Les molécules côte à côte : ce qui fait choisir l’une ou l’autre."
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "6 à 10 questions avec leur réponse courte, réutilisables en cartes Anki."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
+ },
+ "anatomie": {
+  "titre": "La trame d’un cours d’anatomie",
+  "intro": "Un cours par organe ou par région. Les planches viennent d’abord, le texte les commente.",
+  "question": "Où est la structure, avec quoi est-elle en rapport et que risque-t-on d’abîmer en y accédant ?",
+  "fiche": [
+   [
+    "Région",
+    "Région et système"
+   ],
+   [
+    "Structures clés",
+    "Les 3 à 5 noms à savoir placer"
+   ],
+   [
+    "Intérêt pratique",
+    "Les gestes et dispositifs concernés"
+   ]
+  ],
+  "schemas": "Une vue d’ensemble pour situer ; une vue de détail légendée ; une coupe ; les vaisseaux et nerfs à éviter.",
+  "sources": [
+   "Terminologia Anatomica (noms officiels)",
+   "Collèges d’enseignants et sites universitaires d’anatomie",
+   "Z-Anatomy pour les planches (CC BY-SA 4.0)",
+   "PubMed pour les variations"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "5 à 8 puces à lire en une minute : la situation, les rapports majeurs, le piège chirurgical."
+   },
+   {
+    "titre": "Situer : où, et entre quoi",
+    "quoi": "Région, repères à la surface de la peau, projection."
+   },
+   {
+    "titre": "Vue d’ensemble",
+    "quoi": "La planche générale, puis les parties dans un ordre fixe."
+   },
+   {
+    "titre": "Os et articulations",
+    "quoi": "Surfaces, ligaments, mouvements.",
+    "option": true
+   },
+   {
+    "titre": "Muscles et tendons",
+    "quoi": "Un tableau : origine, terminaison, action, nerf.",
+    "option": true
+   },
+   {
+    "titre": "Structure et parois",
+    "quoi": "Couches et cavités, pour un organe.",
+    "option": true
+   },
+   {
+    "titre": "Artères, veines et lymphatiques",
+    "quoi": "D’où vient le sang, où il repart, quelles suppléances."
+   },
+   {
+    "titre": "Nerfs",
+    "quoi": "Trajet, territoire, signe si le nerf est atteint."
+   },
+   {
+    "titre": "Rapports et zones à risque",
+    "quoi": "Ce qui est devant, derrière, à côté, et ce qu’un geste peut léser."
+   },
+   {
+    "titre": "Fonction",
+    "quoi": "À quoi sert la structure, en quelques lignes."
+   },
+   {
+    "titre": "Variations et âge",
+    "quoi": "Variantes fréquentes, différences chez l’enfant et le sujet âgé.",
+    "option": true
+   },
+   {
+    "titre": "Lire l’imagerie",
+    "quoi": "Repères en radiographie, scanner, IRM ou échographie.",
+    "option": true
+   },
+   {
+    "titre": "Application : gestes, dispositifs et maladies",
+    "quoi": "Voies d’abord et liens vers les cours DM et pathologies concernés."
+   },
+   {
+    "titre": "Tableau récapitulatif",
+    "quoi": "Structure, rôle, vaisseau, nerf, risque."
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "6 à 10 questions avec leur réponse courte, réutilisables en cartes Anki."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
+ },
+ "pathologies": {
+  "titre": "La trame d’un cours sur une pathologie",
+  "intro": "Un cours par maladie. Les traitements sont présentés ici, leur détail est dans les cours médicaments et dispositifs.",
+  "question": "Comment reconnaît-on la maladie, que fait-on, et dans quel ordre ?",
+  "fiche": [
+   [
+    "Spécialité",
+    "Spécialité et organe atteint"
+   ],
+   [
+    "Fréquence",
+    "Prévalence ou incidence en France, avec l’année"
+   ],
+   [
+    "Référence",
+    "Recommandation principale et sa date"
+   ]
+  ],
+  "exemple": "epilepsie",
+  "schemas": "Le mécanisme de la maladie ; l’arbre diagnostique ; la stratégie de traitement par étapes ; la planche d’anatomie.",
+  "sources": [
+   "HAS (recommandations, guides de parcours)",
+   "Sociétés savantes",
+   "Santé publique France pour les chiffres",
+   "Collèges d’enseignants",
+   "Orphanet pour les maladies rares",
+   "PubMed"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "5 à 8 puces à lire en une minute : la définition, le signe clé, l’examen clé, le traitement de base, l’urgence."
+   },
+   {
+    "titre": "Définition et chiffres",
+    "quoi": "Définition, fréquence, population touchée."
+   },
+   {
+    "titre": "Rappels : anatomie et fonctionnement normal",
+    "quoi": "Court, avec un lien vers le cours d’anatomie."
+   },
+   {
+    "titre": "Causes et facteurs de risque",
+    "quoi": "Ce qui se modifie, ce qui ne se modifie pas."
+   },
+   {
+    "titre": "Physiopathologie",
+    "quoi": "De la cause au symptôme, en schéma."
+   },
+   {
+    "titre": "Classification",
+    "quoi": "Stades ou scores qui changent la prise en charge.",
+    "option": true
+   },
+   {
+    "titre": "Signes et formes cliniques",
+    "quoi": "Signes typiques, formes trompeuses, signes de gravité."
+   },
+   {
+    "titre": "Diagnostic pas à pas",
+    "quoi": "Interrogatoire, examen, examens complémentaires, diagnostics à écarter."
+   },
+   {
+    "titre": "Urgences : quand agir tout de suite",
+    "quoi": "Signes d’alerte et premiers gestes.",
+    "option": true
+   },
+   {
+    "titre": "Indications : qui relève de quel traitement ?",
+    "quoi": "La stratégie par étapes, avec les objectifs."
+   },
+   {
+    "titre": "Les médicaments",
+    "quoi": "Classes et place de chacune, avec un lien vers les cours médicaments."
+   },
+   {
+    "titre": "Les dispositifs médicaux et la chirurgie",
+    "quoi": "Quel DM, à quel moment, avec un lien vers les cours DM."
+   },
+   {
+    "titre": "Ce que dit la littérature",
+    "quoi": "Recommandations en vigueur, essais principaux."
+   },
+   {
+    "titre": "Complications et vigilance",
+    "quoi": "De la maladie, puis des traitements."
+   },
+   {
+    "titre": "Suivi et vie quotidienne",
+    "quoi": "Rythme du suivi, éducation du patient, prévention."
+   },
+   {
+    "titre": "Tableau comparatif",
+    "quoi": "Les options de traitement côte à côte.",
+    "option": true
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "6 à 10 questions avec leur réponse courte, réutilisables en cartes Anki."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
+ }
+}

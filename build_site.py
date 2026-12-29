@@ -7,6 +7,7 @@ Principe : le kit (dossier kit/) fabrique le contenu des cours (kit/build.py -> 
 Ce script lit ce résultat, en extrait les cours, tableaux et schémas, puis les remet en page :
   index.html            accueil (domaines, mises à jour récentes, outils)
   domaine-<id>.html     un domaine : ses parcours et ses cours
+  trame-<id>.html       le modèle à remplir d'une matière (data/trames.json)
   <id-du-cours>.html    un cours (arbre de navigation, sommaire, cours liés, précédent / suivant)
   comparer.html         « même rubrique dans chaque cours »
   planches.html         galerie de tous les schémas
@@ -73,7 +74,11 @@ BY_ID = {c["id"]: c for c in COURSES}
 for _t in TRACKS.values():
     _t["page"] = "categorie-" + _t["id"]
     _t["courses"] = [c for c in COURSES if c["track"] == _t["id"]]
-CATS = [t for t in TRACKS.values() if t["courses"]]   # catégories de cours, dans l'ordre d'affichage
+    _t.setdefault("links", []); _t.setdefault("plates", []); _t.setdefault("planned", [])
+# catégories affichées : celles qui ont un cours, ou une trame (renvois, planches d'anatomie, sujets à venir)
+CATS = [t for t in TRACKS.values() if t["courses"] or t["links"] or t["plates"] or t["planned"]]
+TRAMES = json.load(open(os.path.join(ROOT, "data", "trames.json"), encoding="utf-8"))
+BY_ID_FIGS = {c["id"]: list(c["figs"]) for c in COURSES}
 for c in COURSES:
     c["group"] = TRACKS[c["track"]]["group"]
 
@@ -217,7 +222,61 @@ for c in COURSES:
     c["rel"] = [(a["href"], a.find("b").get_text(), a.find("span").get_text()) for a in v.select("aside.related li a")]
     c["text"] = " ".join(s.get_text(" ") for s in c["secs"])
 GROUP_COURSES = {gid: [c for c in COURSES if c["group"] == gid] for gid in GROUPS}
-USED_GROUPS = [GROUPS[g] for g in GROUPS if GROUP_COURSES[g]]
+USED_GROUPS = [GROUPS[g] for g in GROUPS if GROUP_COURSES[g]]                                  # domaines qui ont des cours (recherche, comparer, schémas)
+NAV_GROUPS = [GROUPS[g] for g in GROUPS if any(t["group"] == g for t in CATS)]                 # domaines affichés dans la navigation
+_shorts = [g["short"] for g in USED_GROUPS]
+for g in GROUPS.values():   # « Neurologie » existe dans deux matières : on précise laquelle dans les filtres
+    g["label"] = f'{g["short"]} ({SUBJ[g["subject"]]["short"].lower()})' if g["subject"] != SUBJECTS[0]["id"] else g["short"]
+
+
+def ncours(n):
+    return plural(n, "cours") if n else "à venir"
+
+
+# ---------- 3 bis. renvois et planches d'anatomie des catégories ----------
+def _norm(t):
+    return slug(t).replace("-", " ")
+
+
+def _plate(ref):
+    """« cours:n » -> vignette (lien, titre, image) de la n-ième planche d'anatomie du cours, reprise de la galerie."""
+    cid, n = ref.split(":")
+    k = BY_ID_FIGS[cid].index(f"anat{n}") + 1
+    svg = open(os.path.join(KIT, "svg", f"{cid}_w{k}.svg"), encoding="utf-8").read()
+    label = html.unescape(re.search(r'aria-label="([^"]*)"', svg).group(1))
+    for a in VIEWS["planches"].select("a.thumb"):
+        if a["href"].startswith(f"#{cid}-schema-") and a.find("b").get_text() == label:
+            return dict(href=f'{cid}.html{a["href"]}', label=label, img=str(a.find("span", class_="thumb-svg")), course=BY_ID[cid])
+    sys.exit(f"planche introuvable : {ref}")
+
+
+for t in CATS:
+    out = []
+    for l in t["links"]:
+        c = BY_ID[l["to"]]
+        sec = next((s for s in c["secs"] if re.search(l["section"], _norm(s["data-title"]))), None) if l.get("section") else None
+        if l.get("section") and sec is None:
+            sys.exit(f"renvoi sans cible : {t['id']} -> {l['to']} / {l['section']}")
+        out.append(dict(href=c["id"] + ".html" + (f'#{sec["id"]}' if sec else ""), course=c, text=l["text"]))
+    t["links"] = out
+    t["plates"] = [_plate(p) for p in t["plates"]]
+
+
+def extras(t, h="h2"):
+    """Ce qu'une catégorie montre en plus de ses cours : planches, renvois vers d'autres matières, sujets à venir."""
+    o = ""
+    if t["plates"]:
+        o += f'<section class="extra"><{h}>Planches déjà en ligne</{h}><ul class="thumbs">' + "".join(
+            f'<li><a class="thumb" href="{p["href"]}">{p["img"]}<span class="thumb-cap"><b>{esc(p["label"])}</b><span>Dans le cours : {esc(p["course"]["short"])}</span></span></a></li>' for p in t["plates"]) + ('</ul><p class="credit">Planches 3D adaptées de <a href="https://www.z-anatomy.com/" rel="noopener">Z-Anatomy</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a> ; crédit complet sous chaque planche, dans son cours.</p></section>'
+                                                                 if any("<img" in p["img"] for p in t["plates"]) else "</ul></section>")
+    if t["links"]:
+        o += f'<section class="extra related"><{h}>À lire dans une autre matière</{h}><ul>' + "".join(
+            f'<li><a class="g-{l["course"]["group"]}" href="{l["href"]}"><small>{esc(SUBJ[l["course"]["subject"]]["short"])}</small><b>{esc(l["course"]["short"])} {ico("i-arrow")}</b><span>{esc(l["text"])}</span></a></li>' for l in t["links"]) + "</ul></section>"
+    if t["planned"]:
+        o += f'<section class="extra"><{h}>Cours à écrire</{h}><ul class="planned">' + "".join(f"<li>{esc(x)}</li>" for x in t["planned"]) + "</ul></section>"
+    return o
+
+
 MONTHS = {m: i for i, m in enumerate("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(), 1)}
 
 
@@ -289,7 +348,7 @@ def cat_tile(t, with_group=False):
     n = len(t["courses"])
     tag = f'<em>{esc(GROUPS[gid]["short"])}</em>' if with_group else ""
     return (f'<li><a class="ctile g-{gid}" href="{t["page"]}.html"><span class="gi">{cicon(t)}</span>'
-            f'<span class="ct"><b>{esc(t["name"])}</b><small>{esc(t.get("sub", ""))}</small></span><span class="cn">{n}<i>{"cours" if n > 1 else "cours"}</i></span>{tag}</a></li>')
+            f'<span class="ct"><b>{esc(t["name"])}</b><small>{esc(t.get("sub", ""))}</small></span>{f'<span class="cn">{n}<i>cours</i></span>' if n else f'<span class="soon">{plural(len(t["plates"]), "planche") if t["plates"] else "À venir"}</span>'}{tag}</a></li>')
 
 
 def subj_switch(cls):
@@ -307,10 +366,10 @@ def header(current):
         return ' aria-current="page"' if current == k else ""
     def mcol(g):
         return (f'<div class="mcol g-{g["id"]}"><a class="mhead" href="{GPAGE[g["id"]]}.html">{gicon(g["id"])}<span><b>{esc(g["name"])}</b>'
-                f'<small>{plural(len(GROUP_COURSES[g["id"]]), "cours")}</small></span></a><ul>' +
-                "".join(f'<li><a href="{t["page"]}.html">{cicon(t)}<span>{esc(t["name"])}</span><em>{len(t["courses"])}</em></a></li>' for t in CATS if t["group"] == g["id"]) +
+                f'<small>{ncours(len(GROUP_COURSES[g["id"]]))}</small></span></a><ul>' +
+                "".join(f'<li><a href="{t["page"]}.html">{cicon(t)}<span>{esc(t["name"])}</span><em>{len(t["courses"]) or ""}</em></a></li>' for t in CATS if t["group"] == g["id"]) +
                 '</ul></div>')
-    cur_groups = [g for g in USED_GROUPS if g["subject"] == CURS]
+    cur_groups = [g for g in NAV_GROUPS if g["subject"] == CURS]
     mega = subj_switch("msubj") + "".join(
         f'<section class="mpart{" wide" if len([g for g in cur_groups if g["part"] == pt["id"]]) > 3 else ""}"><h2>{esc(pt["name"])}</h2><div class="mgrid">{"".join(mcol(g) for g in cur_groups if g["part"] == pt["id"])}</div></section>'
         for pt in PARTS if any(g["part"] == pt["id"] for g in cur_groups))
@@ -341,7 +400,7 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
         return ' aria-current="page"' if cur_page == p else ""
     groups = []
     last_part = None
-    for g in [x for x in USED_GROUPS if x["subject"] == CURS]:
+    for g in [x for x in NAV_GROUPS if x["subject"] == CURS]:
         gid = g["id"]
         if g["part"] != last_part:
             last_part = g["part"]
@@ -349,21 +408,22 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
         tracks = ""
         for tid, t in TRACKS.items():
             cs = [c for c in COURSES if c["track"] == tid]
-            if t["group"] != gid or not cs:
+            if t["group"] != gid or t not in CATS:
                 continue
             items = "".join(
                 f'<li><a href="{c["id"]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if c["id"] == cur_course else ""}>{esc(c["short"])}</a></li>'
                 for c in cs)
-            tracks += f'<a class="tt" href="{t["page"]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if cur_page == t["page"] else ""}>{cicon(t)}{esc(t["name"])}</a><ol>{items}</ol>'
+            tracks += f'<a class="tt" href="{t["page"]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if cur_page == t["page"] else ""}>{cicon(t)}{esc(t["name"])}</a>' + (f"<ol>{items}</ol>" if items else "")
         opened = " open" if gid == cur_group else ""
         groups.append(
-            f'<details class="tg g-{gid}"{opened}><summary>{gicon(gid)}<span>{esc(g["short"])}</span><em>{len(GROUP_COURSES[gid])}</em></summary>'
+            f'<details class="tg g-{gid}"{opened}><summary>{gicon(gid)}<span>{esc(g["short"])}</span><em>{len(GROUP_COURSES[gid]) or ""}</em></summary>'
             f'<div class="tg-body"><a class="tg-all" href="{GPAGE[gid]}.html"{" aria-current=" + chr(34) + "page" + chr(34) if cur_page == GPAGE[gid] else ""}>Vue d’ensemble du domaine →</a>{tracks}</div></details>')
     return f'''<nav class="tree" id="tree" aria-label="Parcourir les cours">
   <div class="tree-top"><span>Parcourir les cours</span><button class="hbtn" type="button" data-close-tree aria-label="Fermer">{ico("i-close")}</button></div>
   <div class="tree-body">
     <div class="tree-tools"><a href="index.html"{cur("index")}>Accueil</a><a href="comparer.html"{cur("comparer")}>Comparer les cours</a><a href="planches.html"{cur("planches")}>Schémas</a><a href="glossaire.html"{cur("glossaire")}>Glossaire</a></div>
     {subj_switch("tsubj")}
+    <div class="tree-tools"><a href="trame-{CURS}.html"{cur("trame-" + CURS)}>Trame d’un cours</a></div>
     {"".join(groups) or '<p class="tpart">Premiers cours bientôt</p>'}
   </div>
 </nav>'''
@@ -382,7 +442,7 @@ def footer():
 </footer>'''
 
 
-SEARCH_CHIPS = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["short"])}</button>' for g in USED_GROUPS)
+SEARCH_CHIPS = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["label"])}</button>' for g in USED_GROUPS)
 SEARCH_DLG = f'''<div class="dlg" id="search" role="dialog" aria-modal="true" aria-label="Rechercher dans les cours" hidden>
   <div class="dlg-box">
     <div class="dlg-field">{ico("i-search")}<input id="q" type="search" placeholder="Rechercher un cours ou un terme : LPP, IUD, PEEK…" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-controls="sr"><kbd>Échap</kbd></div>
@@ -501,9 +561,12 @@ def build_home():
     for x in SUBJECTS:
         sid = x["id"]
         cs = SUBJ_COURSES[sid]
-        ng = len([g for g in USED_GROUPS if g["subject"] == sid])
+        nav = [g for g in NAV_GROUPS if g["subject"] == sid]
+        ncat = len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid])
+        ng = len(nav)
+        npl = sum(len(t["plates"]) for t in CATS if GROUPS[t["group"]]["subject"] == sid)
         stat = (f'<span class="cn">{len(cs)}<i>cours</i></span>' if cs else '<span class="soon">À venir</span>')
-        sub = (f'{plural(ng, "domaine")} · {plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}' if cs else "En préparation")
+        sub = f'{plural(ng, "domaine")} · {plural(ncat, "catégorie")}' + (f' · {plural(npl, "planche")}' if npl else "")
         scards += (f'<li><a class="scard s-{sid}{"" if cs else " empty"}" href="{SPAGE[sid]}.html"><span class="gi">{ico("c-" + x["icon"] if x["icon"] in CAT_ICONS else "c-default")}</span>'
                    f'<span class="sb"><b>{esc(x["name"])}</b><span>{esc(x.get("desc", ""))}</span><small>{sub}</small></span>{stat}</a></li>')
     recent = sorted(COURSES, key=lambda c: maj_key(c), reverse=True)[:6]
@@ -542,7 +605,7 @@ def build_subject(x):
     sid = x["id"]
     set_subj(sid)
     cs = SUBJ_COURSES[sid]
-    gs = [g for g in USED_GROUPS if g["subject"] == sid]
+    gs = [g for g in NAV_GROUPS if g["subject"] == sid]
     bands = ""
     for pt in PARTS:
         pgs = [g for g in gs if g["part"] == pt["id"]]
@@ -553,17 +616,17 @@ def build_subject(x):
             gid = g["id"]
             cats = [t for t in CATS if t["group"] == gid]
             bands += (f'<section class="dband g-{gid}" id="d-{gid}" aria-labelledby="h-d-{gid}"><header>{gicon(gid)}<div><h2 id="h-d-{gid}"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a></h2>'
-                      f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{plural(len(GROUP_COURSES[gid]), "cours")} {ico("i-arrow")}</a></header>'
+                      f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{ncours(len(GROUP_COURSES[gid]))} {ico("i-arrow")}</a></header>'
                       f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
     jump = "".join(f'<a class="pill g-{g["id"]}" href="#d-{g["id"]}"><i></i>{esc(g["short"])}</a>' for g in gs)
     n_fig = sum(c["figs"] for c in cs)
-    stats = (f'<div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(len(gs), "domaine")}</span>'
-             f'<span class="pill stat">{plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span></div>') if cs else ""
-    if cs:
-        content = f'<nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}'
-    else:
-        content = (f'<section class="soonbox"><h2>En préparation</h2><p>Cette matière n’a pas encore de cours. Les premiers arriveront bientôt, rangés comme ceux des autres matières : '
-                   f'domaines, catégories, puis cours avec schémas, tableaux comparatifs et questions de révision.</p></section>')
+    npl = sum(len(t["plates"]) for t in CATS if GROUPS[t["group"]]["subject"] == sid)
+    pl_stat = f'<span class="pill stat">{plural(npl, "planche")}</span>' if npl else ""
+    stats = (f'<div class="pills"><span class="pill stat">{plural(len(cs), "cours") if cs else "cours à venir"}</span><span class="pill stat">{plural(len(gs), "domaine")}</span>'
+             f'<span class="pill stat">{plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}</span>' + (f'<span class="pill stat">{plural(n_fig, "schéma")}</span>' if n_fig else "") + pl_stat + "</div>")
+    tr = TRAMES[sid]
+    trame = (f'<a class="trame-link" href="trame-{sid}.html">{ico("i-doc")}<span><b>{esc(tr["titre"])}</b><span>{plural(len(tr["sections"]), "section")} à remplir, avec ce qu’il faut écrire dans chacune.</span></span>{ico("i-arrow")}</a>')
+    content = f'{trame}<nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}'
     others = "".join(f'<a class="pill s-{y["id"]}" href="{SPAGE[y["id"]]}.html"><i></i>{esc(y["short"])}</a>' for y in SUBJECTS if y["id"] != sid)
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_page=SPAGE[sid])}
@@ -588,16 +651,16 @@ def build_domain(g):
     for t in cats:
         why = f'<p class="track-why">{esc(t["why"])}</p>' if t.get("why") else ""
         blocks += (f'<section class="track" id="c-{t["id"]}"><div class="track-head"><span class="gi">{cicon(t)}</span><div><h2><a href="{t["page"]}.html">{esc(t["name"])}</a></h2>'
-                   f'<span>{esc(t.get("sub", ""))}</span></div><a class="dall" href="{t["page"]}.html">{plural(len(t["courses"]), "cours")} {ico("i-arrow")}</a></div>{why}'
-                   f'<ul class="cards">{"".join(course_card(c) for c in t["courses"])}</ul></section>')
-    others = "".join(f'<a class="pill g-{x["id"]}" href="{GPAGE[x["id"]]}.html"><i></i>{esc(x["short"])}</a>' for x in USED_GROUPS if x["id"] != gid)
+                   f'<span>{esc(t.get("sub", ""))}</span></div><a class="dall" href="{t["page"]}.html">{ncours(len(t["courses"]))} {ico("i-arrow")}</a></div>{why}'
+                   + (f'<ul class="cards">{"".join(course_card(c) for c in t["courses"])}</ul>' if t["courses"] else "") + extras(t, "h3") + "</section>")
+    others = "".join(f'<a class="pill g-{x["id"]}" href="{GPAGE[x["id"]]}.html"><i></i>{esc(x["short"])}</a>' for x in NAV_GROUPS if x["id"] != gid and x["subject"] == g["subject"])
     n_fig = sum(c["figs"] for c in cs)
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_group=gid, cur_page=GPAGE[gid])}
 <main id="main">
 {crumbs([("Accueil", "index.html"), (SUBJ[g["subject"]]["short"], SPAGE[g["subject"]] + ".html"), (g["name"], None)])}
 <section class="dhead"><span class="gi">{ico(icon_of(gid))}</span><p class="eyebrow">Domaine</p><h1>{esc(g["name"])}</h1><p>{esc(g.get("desc", ""))}</p>
-<div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(len(cats), "catégorie")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span></div>
+<div class="pills"><span class="pill stat">{plural(len(cs), "cours") if cs else "cours à venir"}</span><span class="pill stat">{plural(len(cats), "catégorie")}</span>{f'<span class="pill stat">{plural(n_fig, "schéma")}</span>' if n_fig else ""}</div>
 <nav class="pills pills-cat" aria-label="Catégories du domaine">{pills}</nav></section>
 {blocks}
 <section class="more" aria-label="Autres domaines"><h2>Autres domaines</h2><div class="pills">{others}</div></section>
@@ -625,17 +688,20 @@ def build_category(t):
         sib = (f'<section class="more" aria-labelledby="h-sib"><h2 id="h-sib">Autres catégories de « {esc(g["short"])} »</h2><ul class="ctiles">'
                + "".join(cat_tile(x) for x in sibs) + "</ul></section>")
     why = f'<p class="lead">{esc(t["why"])}</p>' if t.get("why") else ""
+    stats = (f'<div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span><span class="pill stat">environ {minutes} min de lecture</span></div>'
+             if cs else f'<div class="pills"><span class="pill stat">cours à venir</span><a class="pill" href="trame-{g["subject"]}.html">{ico("i-doc")}Trame d’un cours</a></div>')
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_group=gid, cur_page=t["page"])}
 <main id="main">
 {crumbs([("Accueil", "index.html"), (SUBJ[g["subject"]]["short"], SPAGE[g["subject"]] + ".html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], None)])}
 <section class="dhead chead-cat"><span class="gi">{cicon(t)}</span><p class="eyebrow"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a> · catégorie</p><h1>{esc(t["name"])}</h1><p>{esc(t.get("sub", ""))}</p>{why}
-<div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span><span class="pill stat">environ {minutes} min de lecture</span></div></section>
-<ol class="crows">{rows}</ol>
+{stats}</section>
+{f'<ol class="crows">{rows}</ol>' if rows else ""}
+{extras(t)}
 {sib}
 </main>
 </div></div>'''
-    add_page(t["page"], title=f"{t['name']} · {g['short']} · {SITE_TITLE}", desc=f"{t['name']} : {t.get('sub', '')}. {plural(len(cs), 'cours')} en {SUBJ[g['subject']]['name'].lower()}.",
+    add_page(t["page"], title=f"{t['name']} · {g['short']} · {SITE_TITLE}", desc=f"{t['name']} : {t.get('sub', '')}. {plural(len(cs), 'cours') if cs else 'Cours à venir'} en {SUBJ[g['subject']]['name'].lower()}.",
              body={"header": header("categorie"), "layout": layout}, current="categorie", cls="has-tree", gid=gid)
 
 
@@ -667,8 +733,8 @@ def build_course(i, c):
     if c["rel"]:
         rel = ('<section class="related" aria-labelledby="h-rel"><h2 id="h-rel">Pour aller plus loin</h2><ul>' +
                "".join(f'<li><a href="{h}"><b>{esc(b)} {ico("i-arrow")}</b><span>{esc(txt)}</span></a></li>' for h, b, txt in c["rel"]) + "</ul></section>")
-    prev = COURSES[i - 1] if i > 0 else None
-    nxt = COURSES[i + 1] if i + 1 < len(COURSES) else None
+    prev = COURSES[i - 1] if i > 0 and COURSES[i - 1]["subject"] == c["subject"] else None   # on reste dans la matière
+    nxt = COURSES[i + 1] if i + 1 < len(COURSES) and COURSES[i + 1]["subject"] == c["subject"] else None
     pn = '<nav class="prevnext" aria-label="Cours précédent et suivant">'
     pn += (f'<a class="pn prev g-{prev["group"]}" href="{prev["id"]}.html"><small>← Cours précédent{pn_cat(prev, c)}</small><b>{esc(prev["short"])}</b></a>' if prev
            else '<a class="pn prev" href="index.html"><small>Retour</small><b>Tous les cours</b></a>')
@@ -702,8 +768,45 @@ def build_course(i, c):
 
 
 def chips(sel):
-    items = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["short"])}</button>' for g in USED_GROUPS)
+    items = "".join(f'<button class="chip g-{g["id"]}" type="button" data-g="{g["id"]}" aria-pressed="false"><i></i>{esc(g["label"])}</button>' for g in USED_GROUPS)
     return f'<div class="chips" data-filter="{sel}"><button class="chip" type="button" data-g="all" aria-pressed="true">Tous</button>{items}</div>'
+
+
+def matter(gid):
+    """« · Pathologies » après le nom d'un domaine hors dispositifs médicaux (deux matières peuvent avoir le même domaine)."""
+    x = SUBJ[GROUPS[gid]["subject"]]
+    return "" if x is SUBJECTS[0] else f' · {x["short"]}'
+
+
+def build_trame(x):
+    sid = x["id"]
+    set_subj(sid)
+    tr = TRAMES[sid]
+    name = "trame-" + sid
+    rows = "".join(f'<li><b>{esc(q["titre"])}{" <em>si utile</em>" if q.get("option") else ""}</b><span>{esc(q["quoi"])}</span></li>' for q in tr["sections"])
+    fiche = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in tr["fiche"])
+    txt = "\n".join(["TITRE DU COURS", "", "FICHE"] + [f"{k} : [{v}]" for k, v in tr["fiche"]] + ["Mis à jour : [date]", ""] +
+                    [f'{n}. {q["titre"]}{" (si utile)" if q.get("option") else ""}\n[{q["quoi"]}]\n' for n, q in enumerate(tr["sections"], 1)])
+    ex = tr.get("exemple")
+    exh = f'<a class="pill" href="{ex}.html">Voir un cours fait sur ce modèle : {esc(BY_ID[ex]["short"])}</a>' if ex else ""
+    others = "".join(f'<a class="pill s-{y["id"]}" href="trame-{y["id"]}.html"><i></i>{esc(y["short"])}</a>' for y in SUBJECTS if y["id"] != sid)
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_page=name)}
+<main id="main">
+{crumbs([("Accueil", "index.html"), (x["name"], SPAGE[sid] + ".html"), ("Trame", None)])}
+<section class="dhead s-{sid}"><span class="gi">{ico("i-doc")}</span><p class="eyebrow">Trame · {esc(x["name"])}</p><h1>{esc(tr["titre"])}</h1><p>{esc(tr["intro"])}</p>
+<div class="pills"><button class="pill copy" type="button" data-copy="trame-txt">{ico("i-doc")}<span>Copier la trame</span></button>{exh}</div></section>
+<section class="extra trame"><h2>La question à garder en tête</h2><p>{esc(tr["question"])}</p></section>
+<section class="extra trame"><h2>La fiche en tête de cours</h2><dl class="spec">{fiche}</dl></section>
+<section class="extra trame"><h2>Les sections, dans l’ordre</h2><ol class="tsecs">{rows}</ol></section>
+<section class="extra trame"><h2>Les schémas à prévoir</h2><p>{esc(tr["schemas"])}</p></section>
+<section class="extra trame"><h2>Où chercher d’abord</h2><ul class="planned">{"".join(f"<li>{esc(q)}</li>" for q in tr["sources"])}</ul></section>
+<textarea id="trame-txt" hidden readonly>{esc(txt)}</textarea>
+<section class="more" aria-label="Autres trames"><h2>Les autres trames</h2><div class="pills">{others}</div></section>
+</main>
+</div></div>'''
+    add_page(name, title=f"{tr['titre']} · {SITE_TITLE}", desc=tr["intro"],
+             body={"header": header("matiere"), "layout": layout}, current="matiere", cls=f"has-tree s-{sid}")
 
 
 def build_compare():
@@ -712,6 +815,7 @@ def build_compare():
     cmps, block = [], v.find("section", class_="block")
     for d in v.find_all("div", class_="cmp"):
         d["class"] = d.get("class", []) + [f"g-{d['data-group']}"]
+        d.h3.string = GROUPS[d["data-group"]]["name"] + matter(d["data-group"])
         cmps.append(d)
     unknown_links["comparer"] = fix_links(v, "comparer")
     layout = f'''<div class="shell"><div class="layout">
@@ -736,6 +840,7 @@ def build_planches():
         d["class"] = d.get("class", []) + [f"g-{d['data-group']}"]
         for li in d.find_all("li", attrs={"data-track": True}):
             li["class"] = li.get("class", []) + [f"g-{TRACKS[li['data-track']]['group']}"]
+        d.summary.b.string = GROUPS[d["data-group"]]["name"] + matter(d["data-group"])
         pls.append(d)
     unknown_links["planches"] = fix_links(v, "planches")
     n = sum(c["figs"] for c in COURSES)
@@ -788,7 +893,8 @@ def build_glossary():
 build_home()
 for x in SUBJECTS:
     build_subject(x)
-for g in USED_GROUPS:
+    build_trame(x)
+for g in NAV_GROUPS:
     build_domain(g)
 for t in CATS:
     build_category(t)
@@ -822,9 +928,9 @@ for c in COURSES:
         text = re.sub(r"^#\s*", "", text)
         core_secs.append([cidx[c["id"]], sec["id"], sec["data-title"]])
         texts[c["group"]].append(text)
-courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"], "tn": TRACKS[c["track"]]["name"]} for c in COURSES]
-cats_idx = [{"id": t["id"], "name": t["name"], "sub": t.get("sub", ""), "g": t["group"], "gn": GROUPS[t["group"]]["short"], "href": t["page"] + ".html", "n": len(t["courses"])} for t in CATS]
-groups_idx = [{"id": g["id"], "name": g["name"], "short": g["short"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html", "len": sum(len(t) for t in texts[g["id"]])} for g in USED_GROUPS]
+courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"] + matter(c["group"]), "tn": TRACKS[c["track"]]["name"]} for c in COURSES]
+cats_idx = [{"id": t["id"], "name": t["name"], "sub": t.get("sub", ""), "g": t["group"], "gn": GROUPS[t["group"]]["label"], "href": t["page"] + ".html", "n": len(t["courses"])} for t in CATS]
+groups_idx = [{"id": g["id"], "name": g["name"] + matter(g["id"]), "short": g["label"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html", "len": sum(len(t) for t in texts[g["id"]])} for g in USED_GROUPS]
 
 
 def syn_terms(e):
