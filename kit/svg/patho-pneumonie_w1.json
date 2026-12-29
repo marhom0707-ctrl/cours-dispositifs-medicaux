@@ -1,0 +1,42 @@
+{
+ "type": "tree",
+ "title": "Pneumonie : le terrain choisit l’antibiotique",
+ "root": {
+  "label": "Pneumonie",
+  "sub": "de l’adulte",
+  "children": [
+   {
+    "label": "En ville",
+    "children": [
+     {
+      "label": "Sans comorbidité",
+      "sub": "Amoxicilline",
+      "accent": true
+     },
+     {
+      "label": "Avec comorbidité",
+      "sub": "Amoxicilline-acide clavulanique"
+     },
+     {
+      "label": "Bactérie atypique",
+      "sub": "Macrolide"
+     }
+    ]
+   },
+   {
+    "label": "À l’hôpital",
+    "children": [
+     {
+      "label": "Non grave",
+      "sub": "Amoxicilline, avec ou sans acide clavulanique, ou C3G"
+     },
+     {
+      "label": "Grave",
+      "sub": "C3G injectable et macrolide"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "D’après la SPILF et la SPLF, 2025. Durée : 3, 5 ou 7 jours selon la date de stabilité."
+}

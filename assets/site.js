@@ -73,6 +73,7 @@
       d.cats.forEach(function (t) { t.f = fold(t.name + ' ' + t.sub); });
       var per = {};
       d.sections = d.sections.map(function (r) {
+        if (typeof r[1] === 'number') r[1] = d.st[r[1]];
         var c = d.courses[r[0]], k = per[c.g] = (per[c.g] || 0) + 1;
         return { c: c, p: c.p, id: r[2] || secId(c.p, r[1]), t: r[1], g: c.g, k: k - 1, ft: fold(r[1]), f: '', x: '' };
       });

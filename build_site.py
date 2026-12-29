@@ -931,9 +931,16 @@ def syn_terms(e):
     return out
 
 
+# les titres de sections répétés (« L’essentiel en bref »…) sont écrits une fois dans une table ; site.js les remet en place
+_n = {}
+for r in core_secs:
+    _n[r[1]] = _n.get(r[1], 0) + 1
+sec_titles = [t for t, k in _n.items() if k > 1]
+_pos = {t: i for i, t in enumerate(sec_titles)}
+core_secs = [[r[0], _pos.get(r[1], r[1])] + r[2:] for r in core_secs]
 gl_idx = [{"id": e["id"], "a": " · ".join(e["a"]), "l": e["l"], "d": e["d"]} for e in GL_ENTRIES]
 syn_idx = [syn_terms(e) for e in GL_ENTRIES]
-core_js = "window.__SEARCH__=" + json.dumps({"courses": courses_idx, "sections": core_secs, "groups": groups_idx, "cats": cats_idx, "gl": gl_idx, "syn": syn_idx},
+core_js = "window.__SEARCH__=" + json.dumps({"courses": courses_idx, "sections": core_secs, "st": sec_titles, "groups": groups_idx, "cats": cats_idx, "gl": gl_idx, "syn": syn_idx},
                                            ensure_ascii=False, separators=(",", ":")) + ";"
 text_js = {gid: f'(window.__ST=window.__ST||{{}})[{json.dumps(gid)}]=' + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ";"
            for gid, t in texts.items() if t}

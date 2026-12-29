@@ -1,0 +1,27 @@
+{
+ "type": "table",
+ "title": "Pupilles et peau : deux indices pour trouver le toxique",
+ "columns": [
+  "",
+  "Peau sèche ou normale",
+  "Peau humide"
+ ],
+ "rows": [
+  [
+   "Pupilles serrées",
+   "Opioïde : respiration lente",
+   "Organophosphoré : salive, bronches pleines"
+  ],
+  [
+   "Pupilles larges",
+   "Anticholinergique : confusion, rétention",
+   "Cocaïne, amphétamine, syndrome sérotoninergique"
+  ]
+ ],
+ "first_w": 150,
+ "accent": [
+  0,
+  1
+ ],
+ "note": "Repères pour orienter. Une association de toxiques brouille le tableau."
+}
