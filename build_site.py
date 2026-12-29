@@ -134,7 +134,7 @@ def esc(s):
 
 
 def plural(n, mot):
-    return f"{n} {mot}{'s' if n > 1 else ''}"
+    return f"{n} {mot}{'s' if n > 1 and not mot.endswith(('s', 'x', 'z')) else ''}"
 
 
 # ---------- 1. page unique fabriquée par le kit ----------
