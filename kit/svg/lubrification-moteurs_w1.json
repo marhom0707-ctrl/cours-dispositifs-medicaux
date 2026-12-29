@@ -1,0 +1,35 @@
+{
+ "type": "ladder",
+ "title": "Pas de notice, pas d’huile",
+ "between_label": "oui",
+ "steps": [
+  {
+   "q": "La notice demande une lubrification ?",
+   "out": "Ne pas lubrifier",
+   "out_sub": "Stryker, phaco, fragmatome",
+   "side_label": "non",
+   "accent": true
+  },
+  {
+   "q": "J’ai l’huile désignée, non périmée ?",
+   "out": "Ne pas remplacer par une autre",
+   "out_sub": "Appeler le référent",
+   "side_label": "non"
+  },
+  {
+   "q": "La pièce est propre et sèche ?",
+   "out": "Retour au lavage",
+   "side_label": "non"
+  },
+  {
+   "q": "C’est la bonne étape ?",
+   "out": "Attendre l’étape prévue",
+   "out_sub": "Lavage ou recomposition",
+   "side_label": "non"
+  }
+ ],
+ "final": {
+  "title": "Lubrifier, actionner, essuyer, tracer",
+  "text": "Aux points et à la dose de la fiche"
+ }
+}

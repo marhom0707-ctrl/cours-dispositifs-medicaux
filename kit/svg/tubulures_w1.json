@@ -1,0 +1,57 @@
+{
+ "type": "tree",
+ "title": "Le produit d’abord, la pompe ensuite",
+ "widths": [
+  130,
+  210
+ ],
+ "root": {
+  "label": "Quel produit ?",
+  "children": [
+   {
+    "label": "Médicament, soluté",
+    "sub": "Filtre 15 µm",
+    "children": [
+     {
+      "label": "Pompe Optima",
+      "sub": "MS10"
+     },
+     {
+      "label": "Pompe Agilia",
+      "sub": "VLST00"
+     }
+    ]
+   },
+   {
+    "label": "Produit sanguin",
+    "sub": "Filtre 200 µm",
+    "accent": true,
+    "children": [
+     {
+      "label": "Pompe Optima",
+      "sub": "MS50T"
+     },
+     {
+      "label": "Pompe Agilia",
+      "sub": "VLTR00"
+     }
+    ]
+   },
+   {
+    "label": "Nutrition entérale",
+    "sub": "Raccord ENFit",
+    "children": [
+     {
+      "label": "Pompe Amika",
+      "sub": "Tubulure Amika"
+     },
+     {
+      "label": "Pompe Kangaroo",
+      "sub": "Tubulure e-Pump"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "D’après l’arbre décisionnel du support de cours."
+}

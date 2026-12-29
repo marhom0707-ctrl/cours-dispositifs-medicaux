@@ -1,0 +1,47 @@
+{
+ "type": "table",
+ "title": "Plus de distances nettes, plus de compromis",
+ "columns": [
+  "Implant",
+  "Loin",
+  "Intermédiaire",
+  "Près",
+  "Halos"
+ ],
+ "first_w": 170,
+ "rows": [
+  [
+   "Monofocal",
+   "Oui",
+   "Non",
+   "Non",
+   "Rares"
+  ],
+  [
+   "Monofocal « plus »",
+   "Oui",
+   "Un peu",
+   "Non",
+   "Rares"
+  ],
+  [
+   "EDOF",
+   "Oui",
+   "Oui",
+   "Partiel",
+   "Peu"
+  ],
+  [
+   "Multifocal",
+   "Oui",
+   "Oui",
+   "Oui",
+   "Fréquents"
+  ]
+ ],
+ "accent": [
+  3,
+  4
+ ],
+ "note": "Réglage habituel pour la vision de loin. Chaque type existe ou peut exister en version torique, qui corrige l’astigmatisme. Source : support de cours."
+}

@@ -1,0 +1,41 @@
+{
+ "type": "tree",
+ "title": "La contrainte de l’opération choisit la sonde",
+ "widths": [
+  190
+ ],
+ "root": {
+  "label": "Quelle contrainte ?",
+  "children": [
+   {
+    "label": "Aucune",
+    "sub": "Sonde standard à ballonnet"
+   },
+   {
+    "label": "Risque d’écrasement",
+    "sub": "Sonde armée"
+   },
+   {
+    "label": "Visage opéré",
+    "sub": "Sonde préformée, orale ou nasale"
+   },
+   {
+    "label": "Larynx opéré",
+    "sub": "Sonde microlaryngée"
+   },
+   {
+    "label": "Laser",
+    "sub": "Sonde laser à double ballonnet"
+   },
+   {
+    "label": "Un seul poumon",
+    "sub": "Sonde double lumière"
+   },
+   {
+    "label": "Orifice du cou",
+    "sub": "Sonde de Montandon"
+   }
+  ]
+ },
+ "note": "Source : support de cours."
+}

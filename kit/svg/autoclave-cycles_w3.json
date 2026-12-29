@@ -1,0 +1,32 @@
+{
+ "type": "ladder",
+ "title": "Un graphique non conforme arrête toute la charge",
+ "between_label": "oui",
+ "steps": [
+  {
+   "q": "Tests du jour et de la semaine conformes ?",
+   "out": "Ne pas utiliser l’appareil",
+   "side_label": "non"
+  },
+  {
+   "q": "Graphique identique à la référence ?",
+   "out": "Refuser toute la charge",
+   "side_label": "non",
+   "accent": true
+  },
+  {
+   "q": "Dispositif d’épreuve viré ?",
+   "out": "Refuser toute la charge",
+   "side_label": "non"
+  },
+  {
+   "q": "Emballage sec, intact, identifié ?",
+   "out": "Refuser l’objet, reconditionner",
+   "side_label": "non"
+  }
+ ],
+ "final": {
+  "title": "Libérer et signer",
+  "text": "Personne habilitée par le pharmacien responsable"
+ }
+}

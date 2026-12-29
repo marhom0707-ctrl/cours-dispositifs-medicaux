@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Écouvillonner : un seul sens, jusqu’au propre",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Le bon écouvillon",
+   "text": "Les fibres touchent la paroi ; il est plus long que le canal"
+  },
+  {
+   "title": "Un seul sens",
+   "text": "Entrer par l’extrémité sans brosse, pas de va-et-vient",
+   "accent": true
+  },
+  {
+   "title": "Autant qu’il faut",
+   "text": "S’arrêter quand il ressort propre"
+  },
+  {
+   "title": "Un outil entretenu",
+   "text": "Lavé chaque jour, remplacé régulièrement"
+  }
+ ],
+ "note": "Source : support de cours."
+}

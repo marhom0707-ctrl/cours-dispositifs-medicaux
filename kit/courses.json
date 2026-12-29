@@ -61,12 +61,28 @@
    "icon": "barcode"
   },
   {
+   "id": "sterilisation",
+   "name": "Stérilisation",
+   "sub": "Circuit, autoclave, moteurs",
+   "why": "Le circuit complet d’abord, puis le cycle d’autoclave, enfin le cas difficile des moteurs : les laver et les lubrifier.",
+   "group": "pharma",
+   "icon": "shield"
+  },
+  {
    "id": "materiaux",
    "name": "Matériaux et biomatériaux",
    "sub": "Ce dont sont faits les dispositifs",
    "why": "Ce que les matériaux permettent et ce qu’ils interdisent : le socle pour comprendre tous les implants qui suivent.",
    "group": "bases",
    "icon": "flask"
+  },
+  {
+   "id": "abord",
+   "name": "Abord chirurgical et plaies",
+   "sub": "Ouvrir, entrer, cicatriser",
+   "why": "Au début de l’opération, ouvrir ou passer par des trocarts ; après, conduire la plaie jusqu’à la cicatrisation.",
+   "group": "bases",
+   "icon": "scissors"
   },
   {
    "id": "bases",
@@ -1043,6 +1059,11 @@
      "to": "evaluation-hospitaliere",
      "section": "referencer",
      "text": "Avant le circuit : le référencement."
+    },
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Le circuit parallèle des dispositifs réutilisables."
     }
    ]
   },
@@ -1159,6 +1180,11 @@
      "to": "sutures",
      "section": "^reglementation",
      "text": "Les sutures : exemptées, sauf celles de classe III."
+    },
+    {
+     "to": "implants-intraoculaires",
+     "section": null,
+     "text": "Un DMI posé en grand nombre."
     }
    ]
   },
@@ -1212,6 +1238,153 @@
      "to": "sphere9",
      "section": null,
      "text": "Un exemple concret à évaluer avec la grille (présenté en COMEDIMS)."
+    }
+   ]
+  },
+  {
+   "id": "sterilisation",
+   "short": "Circuit de stérilisation",
+   "title": "La stérilisation à l’hôpital : le circuit du dispositif réutilisable, de la prédésinfection au bloc",
+   "track": "sterilisation",
+   "summary": "Les neuf étapes du dispositif réutilisable, la marche en avant, les emballages et le risque prion.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Sans objet : circuit hospitalier",
+   "repere": "BPPH, ligne directrice n° 1 ; CSP R6111-18 et suivants ; instruction 2011/449",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "st1",
+    "st2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "autoclave-cycles",
+     "section": null,
+     "text": "L’étape 7 en détail : tests, graphique, libération."
+    },
+    {
+     "to": "lavage-moteurs",
+     "section": null,
+     "text": "Le lavage manuel des pièces difficiles."
+    },
+    {
+     "to": "circuit-dm",
+     "section": null,
+     "text": "Le circuit des dispositifs à usage unique, à comparer."
+    }
+   ]
+  },
+  {
+   "id": "autoclave-cycles",
+   "short": "Valider un cycle d’autoclave",
+   "title": "Valider un cycle d’autoclave : tests, graphique, libération de la charge",
+   "track": "sterilisation",
+   "summary": "Test de vide, Bowie-Dick, trois phases du cycle, indicateurs et décision de libérer ou refuser la charge.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Sans objet : équipement hospitalier",
+   "repere": "NF EN 285, NF EN ISO 17665 ; arrêté du 20 novembre 2017",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ac1",
+    "ac2",
+    "ac3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Le circuit complet autour de l’autoclave."
+    },
+    {
+     "to": "lubrification-moteurs",
+     "section": null,
+     "text": "Ce qu’on fait juste avant d’emballer."
+    }
+   ]
+  },
+  {
+   "id": "lavage-moteurs",
+   "short": "Lavage des moteurs",
+   "title": "Le lavage manuel des moteurs chirurgicaux : brosser, écouvillonner, rincer",
+   "track": "sterilisation",
+   "summary": "Démonter, brosser, écouvillonner, irriguer : moteurs avec ou sans calage, et choix des brosses.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Stryker (exemple de notice)",
+   "repere": "Notice de retraitement du fabricant",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "lm1",
+    "lm2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "lubrification-moteurs",
+     "section": null,
+     "text": "L’étape suivante, si la notice la demande."
+    },
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "La place du lavage dans le circuit."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": null,
+     "text": "À quoi servent ces moteurs au bloc."
+    }
+   ]
+  },
+  {
+   "id": "lubrification-moteurs",
+   "short": "Lubrification des moteurs",
+   "title": "Lubrifier les moteurs et pièces à main : quelle huile, à quelle étape, et quand s’abstenir",
+   "track": "sterilisation",
+   "summary": "Faut-il huiler, avec quelle huile et à quelle étape : moteurs, pièces à main dentaires, robot, et les cas interdits.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "NSK, Bien-Air, Synthes, Arthrex, B. Braun, Stryker, Euromi",
+   "repere": "Notice de retraitement du fabricant",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "lu1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "lavage-moteurs",
+     "section": null,
+     "text": "L’étape d’avant : une pièce propre et sèche."
+    },
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "Les pièces à main de phaco, à ne jamais huiler."
+    },
+    {
+     "to": "irrigation-dentaire",
+     "section": null,
+     "text": "Le moteur de chirurgie dentaire et sa tubulure."
     }
    ]
   },
@@ -1328,6 +1501,88 @@
    ]
   },
   {
+   "id": "abord-chirurgical",
+   "short": "DM de l’abord chirurgical",
+   "title": "Les DM de l’abord chirurgical : bistouris, électrochirurgie, trocarts et cœlioscopie",
+   "track": "abord",
+   "summary": "Lames, bistouri électrique et plaque neutre, trocarts, pneumopéritoine, écarteurs et sacs d’extraction.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Applied Medical, Asept InMed, Landanger",
+   "repere": "Recommandations HAS 2016 (pneumopéritoine) et 2018 (bistouri électrique)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ab1",
+    "ab2",
+    "ab3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "sutures",
+     "section": null,
+     "text": "Fermer ce qui a été ouvert."
+    },
+    {
+     "to": "agrafage",
+     "section": null,
+     "text": "Les agrafeuses qui passent par les trocarts."
+    },
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Le retour des instruments réutilisables."
+    },
+    {
+     "to": "obesite",
+     "section": null,
+     "text": "Une grande indication de la cœlioscopie."
+    }
+   ]
+  },
+  {
+   "id": "pansements",
+   "short": "Pansements et pression négative",
+   "title": "Les pansements : reconnaître la plaie, choisir la famille, et la pression négative",
+   "track": "abord",
+   "summary": "Reconnaître la plaie, choisir parmi douze familles, poser et arrêter la pression négative.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Coloplast, Convatec, Hartmann, Urgo, Smith+Nephew, Mölnlycke",
+   "repere": "LPPR ; fiche HAS sur la pression négative (2011)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "pa1",
+    "pa2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "hemostatiques",
+     "section": null,
+     "text": "Cellulose oxydée et collagène : arrêter un saignement."
+    },
+    {
+     "to": "drainage",
+     "section": null,
+     "text": "Évacuer le liquide avant de couvrir."
+    },
+    {
+     "to": "financement",
+     "section": null,
+     "text": "Comprendre la LPPR."
+    }
+   ]
+  },
+  {
    "id": "sutures",
    "short": "Sutures chirurgicales",
    "title": "Sutures chirurgicales : fils, aiguilles, crantées et antibactériennes",
@@ -1388,6 +1643,11 @@
      "to": "agrafage",
      "section": null,
      "text": "Clips et agrafeuses : l’autre famille de fermeture."
+    },
+    {
+     "to": "abord-chirurgical",
+     "section": null,
+     "text": "Ouvrir avant de fermer : lames et trocarts."
     }
    ]
   },
@@ -1427,6 +1687,11 @@
      "to": "hemostatiques",
      "section": null,
      "text": "Compléter l’hémostase d’une tranche d’agrafage."
+    },
+    {
+     "to": "abord-chirurgical",
+     "section": null,
+     "text": "Les trocarts qui laissent passer l’agrafeuse."
     }
    ]
   },
@@ -1488,6 +1753,11 @@
      "to": "drainage",
      "section": null,
      "text": "Évacuer ce qui saigne ou suinte encore."
+    },
+    {
+     "to": "pansements",
+     "section": null,
+     "text": "Les pansements, dont les alginates."
     }
    ]
   },
@@ -1533,6 +1803,11 @@
      "to": "abord-digestif",
      "section": null,
      "text": "Sondes d’aspiration digestive et stomies."
+    },
+    {
+     "to": "pansements",
+     "section": null,
+     "text": "Couvrir et suivre la plaie."
     }
    ]
   },
@@ -1637,6 +1912,92 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Déclarer un incident sur cathéter ou pompe."
+    },
+    {
+     "to": "picc-midline",
+     "section": null,
+     "text": "PICC et midline en détail."
+    },
+    {
+     "to": "tubulures",
+     "section": null,
+     "text": "Choisir la tubulure de pompe."
+    }
+   ]
+  },
+  {
+   "id": "picc-midline",
+   "short": "PICC et midline",
+   "title": "PICC et midline : reconnaître, choisir, entretenir, ne pas confondre",
+   "track": "anesthesie",
+   "summary": "Central ou périphérique, quel produit, combien de temps, valves et bouchons, rinçage pulsé.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "BD (Bard)",
+   "repere": "Guides CPias 2025-2026 et AP-HP 2025",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "pm1",
+    "pm2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Tous les abords, du cathéter court à la chambre."
+    },
+    {
+     "to": "tubulures",
+     "section": null,
+     "text": "Ce qu’on branche dessus."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "La chambre implantable en coupe."
+    }
+   ]
+  },
+  {
+   "id": "tubulures",
+   "short": "Tubulures de pompe",
+   "title": "Les tubulures de pompe : perfusion, transfusion et nutrition entérale",
+   "track": "anesthesie",
+   "summary": "Six tubulures comparées : perfusion, transfusion, nutrition entérale, avec la pompe qui va avec.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Fresenius Kabi, Cardinal Health",
+   "repere": "ISO 80369-3 (ENFit) et 80369-7 (Luer) ; classe IIa",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "tu1",
+    "tu2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Les modes d’administration et leur précision."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Sondes, pompes et ENFit."
+    },
+    {
+     "to": "picc-midline",
+     "section": null,
+     "text": "Le cathéter au bout de la ligne."
     }
    ]
   },
@@ -1649,7 +2010,7 @@
    "statut": "Cours du DES de pharmacie hospitalière, actualisé",
    "fabricant": "Multiples (non détaillés)",
    "repere": "HAS-SFAR 2026 ; ISO 5361",
-   "maj": "11 décembre 2026",
+   "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
     "vo1",
@@ -1681,6 +2042,49 @@
      "to": "canules-tracheotomie",
      "section": null,
      "text": "Les canules de trachéotomie en détail, et la valve de phonation."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "Les modèles de sondes et le matériel en détail."
+    }
+   ]
+  },
+  {
+   "id": "sondes-intubation",
+   "short": "Sondes d’intubation",
+   "title": "Les sondes d’intubation et le matériel d’intubation : modèles, vidéolaryngoscopes, mandrins",
+   "track": "respi",
+   "summary": "Standard, armée, préformée, laser, double lumière ; vidéolaryngoscopes, mandrins et accessoires.",
+   "statut": "Support de formation hospitalière, actualisé",
+   "fabricant": "Airtraq, McGrath (Medtronic)",
+   "repere": "ISO 5361 ; recommandations SFAR-HAS 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "si1",
+    "si2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "La stratégie complète et l’intubation difficile."
+    },
+    {
+     "to": "canules-tracheotomie",
+     "section": null,
+     "text": "L’étape d’après quand la ventilation dure."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Filtres et circuit."
     }
    ]
   },
@@ -1694,7 +2098,8 @@
    "fabricant": "Passy-Muir, Teleflex, Smiths Medical et autres (n.d.)",
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; HAS flash sécurité 2024",
    "figs": [
-    "ct1"
+    "ct1",
+    "ct2"
    ],
    "related": [
     {
@@ -1711,9 +2116,14 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Alertes sur les valves de phonation."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "Avant la trachéotomie : la sonde d’intubation."
     }
    ],
-   "maj": "16 décembre 2026",
+   "maj": "29 décembre 2026",
    "doc": null,
    "grille": true
   },
@@ -2003,6 +2413,50 @@
      "to": "surface-oculaire",
      "section": null,
      "text": "Lentille thérapeutique et lavage oculaire."
+    },
+    {
+     "to": "implants-intraoculaires",
+     "section": null,
+     "text": "Choisir et comparer les implants de cataracte."
+    }
+   ]
+  },
+  {
+   "id": "implants-intraoculaires",
+   "short": "Implants intraoculaires",
+   "title": "Les implants intraoculaires : matériau, forme, optique, et l’implant de secours",
+   "track": "ophta",
+   "summary": "Matériau, forme, optique (monofocal, EDOF, multifocal, torique) et implant de secours sans sac capsulaire.",
+   "statut": "DMI, support de formation actualisé",
+   "fabricant": "Alcon, Hoya, Johnson & Johnson, Zeiss, Ophtec, Soleko",
+   "repere": "DMI ; ISO 11979",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "io1",
+    "io2",
+    "io3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "ophtalmo-dmi",
+     "section": null,
+     "text": "Tous les DMI de l’œil et la position de la HAS."
+    },
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "L’opération qui précède la pose."
+    },
+    {
+     "to": "guide-tracabilite-dmi",
+     "section": null,
+     "text": "Tracer chaque implant posé."
     }
    ]
   },
@@ -2067,6 +2521,16 @@
      "to": "colorants-irrigation-intraoculaire",
      "section": null,
      "text": "Le BSS et le bleu trypan."
+    },
+    {
+     "to": "implants-intraoculaires",
+     "section": null,
+     "text": "L’implant posé à la fin."
+    },
+    {
+     "to": "lubrification-moteurs",
+     "section": null,
+     "text": "Pourquoi ne jamais huiler ces pièces à main."
     }
    ]
   },
@@ -3121,6 +3585,11 @@
      "to": "financement",
      "section": null,
      "text": "Comprendre la LPPR et ses forfaits à domicile."
+    },
+    {
+     "to": "tubulures",
+     "section": null,
+     "text": "Les tubulures Amika et Kangaroo comparées."
     }
    ]
   },
@@ -3511,6 +3980,11 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Un composant fracturé ou un défaut d’implant se déclare."
+    },
+    {
+     "to": "lavage-moteurs",
+     "section": null,
+     "text": "Laver les moteurs après l’intervention."
     }
    ]
   },

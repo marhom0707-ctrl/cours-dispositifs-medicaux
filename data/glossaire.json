@@ -767,6 +767,54 @@
    "l": "mort subite inattendue dans l’épilepsie",
    "c": "clin",
    "d": "Décès soudain d’une personne épileptique, sans autre cause retrouvée ; le risque augmente avec les crises tonico-cloniques."
+  },
+  {
+   "a": [
+    "DMR"
+   ],
+   "l": "dispositif médical réutilisable",
+   "c": "hop",
+   "d": "DM conçu pour servir plusieurs fois, à condition d’être nettoyé, désinfecté ou stérilisé entre deux patients selon la notice du fabricant."
+  },
+  {
+   "a": [
+    "PICC"
+   ],
+   "l": "cathéter central à insertion périphérique",
+   "c": "clin",
+   "d": "Cathéter posé par une veine du bras et dont l’extrémité arrive à l’entrée du cœur : c’est une voie centrale (peripherally inserted central catheter)."
+  },
+  {
+   "a": [
+    "TPN"
+   ],
+   "l": "traitement des plaies par pression négative",
+   "c": "clin",
+   "d": "Pansement étanche relié à un générateur qui applique une dépression sur la plaie pour évacuer l’exsudat et préparer la fermeture."
+  },
+  {
+   "a": [
+    "ATNC"
+   ],
+   "l": "agent transmissible non conventionnel",
+   "c": "clin",
+   "d": "Le prion : protéine infectieuse très résistante aux procédés habituels de désinfection et de stérilisation."
+  },
+  {
+   "a": [
+    "EDOF"
+   ],
+   "l": "profondeur de champ étendue",
+   "c": "mat",
+   "d": "Type d’implant intraoculaire qui étire la zone de vision nette du loin vers l’intermédiaire (extended depth of focus)."
+  },
+  {
+   "a": [
+    "CMC"
+   ],
+   "l": "carboxyméthylcellulose",
+   "c": "mat",
+   "d": "Polymère absorbant dérivé de la cellulose, qui gélifie au contact de l’exsudat ; base des hydrocolloïdes et des hydrofibres."
   }
  ]
 }

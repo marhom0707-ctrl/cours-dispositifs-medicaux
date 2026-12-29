@@ -1,0 +1,30 @@
+{
+ "type": "ladder",
+ "title": "Le laveur seulement si la notice et le calage le permettent",
+ "between_label": "oui",
+ "steps": [
+  {
+   "q": "Prénettoyage fait ?",
+   "sub": "Démonter, brosser, écouvillonner, irriguer",
+   "out": "Commencer par là",
+   "side_label": "non"
+  },
+  {
+   "q": "La notice autorise le laveur ?",
+   "out": "Lavage manuel complet",
+   "side_label": "non",
+   "accent": true
+  },
+  {
+   "q": "Un calage incline les pièces ?",
+   "out": "Lavage manuel complet",
+   "out_sub": "L’eau stagnerait dans les canaux",
+   "side_label": "non"
+  }
+ ],
+ "final": {
+  "title": "Laveur-désinfecteur",
+  "text": "Panier intérieur et panier extérieur séparés"
+ },
+ "note": "Lavage manuel : bain pour une pièce immergeable, chiffonnette imprégnée sinon, 15 minutes de contact dans le support de cours."
+}

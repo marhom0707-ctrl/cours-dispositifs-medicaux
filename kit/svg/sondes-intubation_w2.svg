@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" role="img" aria-label="Le ballonnet assure l’étanchéité, l’œil de Murphy sert de secours" font-family="inherit">
+<text x="24" y="28" font-size="15" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Le ballonnet assure l’étanchéité, l’œil de Murphy sert de secours</text>
+<path d="M110 96 C250 84 400 100 480 190 C510 224 520 250 524 282" fill="none" stroke="var(--cds-text-primary)" stroke-width="16" stroke-linecap="butt"/><path d="M110 96 C250 84 400 100 480 190 C510 224 520 250 524 282" fill="none" stroke="var(--cds-chart-grid)" stroke-width="11"/><rect x="72" y="82" width="40" height="28" rx="4" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-text-primary)" stroke-width="1.8"/><ellipse cx="507" cy="228" rx="34" ry="22" transform="rotate(66 507 228)" fill="var(--cds-chart-reference-tint)" fill-opacity=".85" stroke="var(--cds-chart-categorical-1)" stroke-width="2.4"/><ellipse cx="522" cy="271" rx="3.5" ry="6" fill="var(--cds-text-primary)"/><path d="M488 206 C430 130 330 118 262 128 C230 134 214 160 200 190" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="1.8"/><ellipse cx="196" cy="206" rx="13" ry="18" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-categorical-1)" stroke-width="2"/><line x1="160" y1="92" x2="160" y2="99" stroke="var(--cds-text-primary)" stroke-width="1.4"/>
+<line x1="190" y1="92" x2="190" y2="99" stroke="var(--cds-text-primary)" stroke-width="1.4"/>
+<line x1="220" y1="92" x2="220" y2="99" stroke="var(--cds-text-primary)" stroke-width="1.4"/>
+<line x1="250" y1="92" x2="250" y2="99" stroke="var(--cds-text-primary)" stroke-width="1.4"/>
+<text x="72" y="70" font-size="12" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Raccord de 15 mm</text>
+<text x="210" y="70" font-size="12" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Graduations : profondeur</text>
+<text x="100" y="246" font-size="12" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Ballonnet témoin et valve</text>
+<text x="100" y="262" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">on y branche le manomètre</text>
+<text x="560" y="214" font-size="12" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Ballonnet</text>
+<text x="560" y="230" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">20 à 30 cmH₂O</text>
+<line x1="536" y1="222" x2="556" y2="216" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="560" y="268" font-size="12" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Œil de Murphy</text>
+<text x="560" y="284" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">secours si le bout se bouche</text>
+<line x1="530" y1="271" x2="556" y2="266" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="24" y="318" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">Schéma simplifié, d’après le support de cours ; raccord de 15 mm : cours « Voies aériennes ».</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 342" role="img" aria-label="Le mandrin entre et ressort, la chemise reste en place" font-family="inherit">
+<text x="24" y="28" font-size="15" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Le mandrin entre et ressort, la chemise reste en place</text>
+<path d="M60 172 H330" stroke="var(--cds-chart-axis)" stroke-width="1.5"/><rect x="60" y="172" width="270" height="34" fill="var(--cds-chart-reference-tint)"/><path d="M60 206 H330" stroke="var(--cds-chart-axis)" stroke-width="1.5"/><rect x="184" y="126" width="22" height="150" fill="var(--cds-chart-grid)" stroke="var(--cds-text-primary)" stroke-width="1.8"/><line x1="184" y1="180" x2="206" y2="174" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="191" x2="206" y2="185" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="202" x2="206" y2="196" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="213" x2="206" y2="207" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="224" x2="206" y2="218" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="235" x2="206" y2="229" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="246" x2="206" y2="240" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<line x1="184" y1="257" x2="206" y2="251" stroke="var(--cds-text-primary)" stroke-width="1.2"/>
+<rect x="166" y="82" width="58" height="46" rx="6" fill="var(--cds-chart-grid)" stroke="var(--cds-text-primary)" stroke-width="1.8"/><rect x="172" y="62" width="46" height="20" rx="4" fill="none" stroke="var(--cds-text-primary)" stroke-width="1.8"/><rect x="178" y="44" width="34" height="18" rx="6" fill="var(--cds-chart-categorical-1)"/><path d="M188 276 H202 L195 298 Z" fill="var(--cds-chart-categorical-1)"/><line x1="224" y1="108" x2="262" y2="108" stroke="var(--cds-text-primary)" stroke-width="5"/>
+<line x1="248" y1="98" x2="248" y2="118" stroke="var(--cds-text-primary)" stroke-width="3"/>
+<text x="60" y="166" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">peau</text>
+<text x="60" y="224" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">cavité, gonflée au CO₂</text>
+<line x1="214" y1="53" x2="372" y2="48" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="380" y="52" font-size="13" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Mandrin</text>
+<text x="380" y="69" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">perce ou écarte la paroi, puis se retire</text>
+<line x1="220" y1="72" x2="372" y2="84" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="380" y="88" font-size="13" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Réducteur</text>
+<text x="380" y="105" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">joint étanche, adapté au diamètre de l’instrument</text>
+<line x1="264" y1="108" x2="372" y2="120" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="380" y="124" font-size="13" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Robinet</text>
+<text x="380" y="141" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">insuffle le CO₂, évacue les fumées</text>
+<line x1="208" y1="236" x2="372" y2="232" stroke="var(--cds-chart-axis)" stroke-width="1"/>
+<text x="380" y="236" font-size="13" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Chemise</text>
+<text x="380" y="253" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">reste en place ; filetée ou lisse à ballonnet</text>
+<text x="24" y="328" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">Coupe simplifiée, d’après la description du support de cours.</text>
+</svg>
