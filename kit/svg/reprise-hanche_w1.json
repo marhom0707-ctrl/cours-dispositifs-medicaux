@@ -1,0 +1,20 @@
+{
+ "type": "table",
+ "title": "La perte osseuse choisit l'implant de reprise",
+ "subtitle": "Classification de Paprosky, cotyle puis fémur",
+ "columns": ["Type", "Ce qui manque", "Solution habituelle"],
+ "first_w": 130,
+ "rows": [
+  ["Cotyle I", "Peu de chose, bord intact", "Cupule hémisphérique"],
+  ["Cotyle IIA à IIC", "Toit ou paroi médiale, bord en partie tenu", "Cupule hémisphérique, augments si besoin"],
+  ["Cotyle IIIA", "Bord de 10 h à 2 h, migration en haut et en dehors", "Augments ; cage et greffe si bord incompétent"],
+  ["Cotyle IIIB", "Bord de 9 h à 5 h, migration en haut et en dedans", "Augments, cage et greffe, cup-cage"],
+  ["Fémur I", "Métaphyse peu touchée", "Tige primaire"],
+  ["Fémur II", "Métaphyse détruite, diaphyse intacte", "Tige longue ou modulaire"],
+  ["Fémur IIIA", "Au moins 4 cm de diaphyse saine", "Tige longue"],
+  ["Fémur IIIB", "Moins de 4 cm de diaphyse saine", "Tige modulaire cannelée, greffe impactée, composite"],
+  ["Fémur IV", "Diaphyse non porteuse", "Greffe impactée, composite, prothèse de reconstruction"]
+ ],
+ "accent": [7, 2],
+ "note": "D'après Orthobullets, THA Revision. Simplifié : la décision réelle tient aussi compte de l'âge, de l'infection et des parties molles."
+}

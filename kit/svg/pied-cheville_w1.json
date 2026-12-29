@@ -1,0 +1,12 @@
+{
+ "type": "cards",
+ "cols": 2,
+ "title": "Quatre gestes, quatre familles de DM du pied",
+ "cards": [
+  {"title": "Agrafe en nitinol", "text": "Posée ouverte, elle tend à se refermer : compression continue du foyer d'arthrodèse ou d'ostéotomie", "accent": true},
+  {"title": "Implant sous-talien", "text": "Butée dans le sinus du tarse ou vis calcanéenne : corrige le pied plat souple de l'enfant, souvent retiré ensuite"},
+  {"title": "Tendon d'Achille", "text": "Suture percutanée ou mini-open (TENOLIG, PARS, Akilink) ou ancres calcanéennes sans nœud"},
+  {"title": "Fraise percutanée", "text": "Shannon ou Wedge de 2 à 4,3 mm, usage unique, sous irrigation continue"}
+ ],
+ "note": "Données fabricant ; EFORT Open Rev 2021 ; avis CNEDiMTS 2024 ; Diagnostics 2024."
+}

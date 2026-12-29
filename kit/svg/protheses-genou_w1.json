@@ -1,0 +1,15 @@
+{
+ "type": "table",
+ "title": "Moins il reste de ligaments, plus la prothèse est contrainte",
+ "columns": ["Design", "Ligaments nécessaires", "Ce qui stabilise", "Usage type"],
+ "first_w": 150,
+ "rows": [
+  ["Unicompartimentale", "Les deux croisés et les collatéraux", "Le genou du patient", "Arthrose d'un seul compartiment"],
+  ["PTG à conservation du LCP (CR)", "Croisé postérieur et collatéraux", "Le croisé postérieur", "PTG primaire"],
+  ["PTG postéro-stabilisée ou ultracongruente", "Collatéraux", "Plot et came, ou cuvette profonde", "PTG primaire"],
+  ["Contrainte (CCK)", "Collatéraux partiels", "Plot haut et large", "Reprise, laxité"],
+  ["Charnière rotatoire", "Aucun collatéral requis", "Axe qui lie fémur et tibia, tiges longues", "Reprise complexe, tumeur, instabilité majeure"]
+ ],
+ "accent": [4, 2],
+ "note": "D'après AAOS OrthoInfo et Xu 2022 ; simplifié."
+}

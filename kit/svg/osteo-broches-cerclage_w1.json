@@ -1,0 +1,51 @@
+{
+ "type": "tree",
+ "title": "La forme de l'implant dit son usage",
+ "root": {
+  "label": "Ostéosynthèse par fil et tige",
+  "children": [
+   {
+    "label": "Fil fin lisse",
+    "sub": "broche de Kirschner",
+    "children": [
+     {
+      "label": "Main, poignet, enfant, fixation provisoire"
+     }
+    ]
+   },
+   {
+    "label": "Tige plus grosse",
+    "sub": "clou de Steinmann",
+    "children": [
+     {
+      "label": "Traction, fixation temporaire"
+     }
+    ]
+   },
+   {
+    "label": "Tiges précintrées",
+    "sub": "clous élastiques",
+    "children": [
+     {
+      "label": "Diaphyses de l'enfant",
+      "accent": true
+     }
+    ]
+   },
+   {
+    "label": "Fil ou câble serré",
+    "sub": "cerclage",
+    "children": [
+     {
+      "label": "Hauban, fractures périprothétiques"
+     }
+    ]
+   }
+  ]
+ },
+ "widths": [
+  200,
+  200
+ ],
+ "note": "Indications : connaissance générale et Clujul Medical 2014."
+}

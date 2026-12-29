@@ -1,0 +1,25 @@
+{
+ "type": "tree",
+ "title": "Le type de lésion décide de la technique et du DM",
+ "widths": [170, 210],
+ "root": {
+  "label": "Lésion méniscale réparable",
+  "sub": "périphérique, vascularisée, traumatique",
+  "children": [
+   {"label": "Verticale longitudinale", "children": [
+     {"label": "All-inside", "text": "2 ancrages PEEK ou polyester et fil coulissant (FAST-FIX, TrueSpan, AIR+)", "accent": true},
+     {"label": "In-out ou outside-in", "text": "aiguilles longues, fil noué sur la capsule"}
+   ]},
+   {"label": "Horizontale ou radiaire", "children": [
+     {"label": "All-suture circonférentielle", "text": "point qui entoure le ménisque (NovoStitch Pro)"}
+   ]},
+   {"label": "Racine", "children": [
+     {"label": "Réinsertion transtibiale", "text": "fils tirés dans un tunnel, bouton ou ancre"}
+   ]},
+   {"label": "Ramp (ménisque médial)", "children": [
+     {"label": "Crochet ou lasso postéro-médial", "text": "QuickPass, Accu-Pass, Slingshot"}
+   ]}
+  ]
+ },
+ "note": "HAS 2008 et avis CNEDiMTS ; Pizza 2024 ; pages fabricants."
+}

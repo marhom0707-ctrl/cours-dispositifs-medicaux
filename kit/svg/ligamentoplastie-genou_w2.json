@@ -1,0 +1,11 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "title": "Trois autogreffes, trois taux de reprise à 2 ans",
+ "cards": [
+  {"title": "Os-tendon-os", "text": "Cicatrisation os-os, deux vis d'interférence. Reprise 1,2 %. Douleurs antérieures.", "accent": true},
+  {"title": "Ischio-jambiers (DT4)", "text": "Tendon seul, suspension au fémur. Reprise 2,5 %. Échecs si diamètre inférieur à 8 mm."},
+  {"title": "Quadricipital", "text": "Section large. Reprise 3,6 %. Fracture de rotule si baguette osseuse."}
+ ],
+ "note": "Registre norvégien, cité par Medicina 2024."
+}

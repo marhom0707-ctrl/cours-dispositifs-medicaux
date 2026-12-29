@@ -1,0 +1,14 @@
+{
+ "type": "table",
+ "title": "Seule l'autogreffe apporte des cellules vivantes",
+ "columns": ["", "Ostéogenèse", "Ostéoinduction", "Ostéoconduction"],
+ "first_w": 190,
+ "rows": [
+  ["Autogreffe", "Oui", "Oui", "Oui"],
+  ["Allogreffe viro-inactivée", "Non", "Faible ou nulle", "Oui"],
+  ["Os déminéralisé (DBM)", "Non", "Variable selon le lot", "Oui"],
+  ["Substitut synthétique", "Non", "Non", "Oui"]
+ ],
+ "accent": [0, 1],
+ "note": "Définitions : HAS 2013. Répartition des propriétés : connaissance générale."
+}

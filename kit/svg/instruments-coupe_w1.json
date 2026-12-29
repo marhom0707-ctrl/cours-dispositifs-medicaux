@@ -1,0 +1,25 @@
+{
+ "type": "tree",
+ "title": "Trois familles d'instruments de coupe, un point de contrôle commun : l'attache du moteur",
+ "widths": [190, 200],
+ "root": {
+  "label": "Instruments de coupe à usage unique",
+  "sub": "Non implantables, règle 6",
+  "children": [
+   {"label": "Lames de scie", "sub": "Sur moteur", "children": [
+     {"label": "Oscillantes et sagittales", "text": "Coupes d'arthroplastie, microlames main et pied"},
+     {"label": "Réciproques", "text": "Va-et-vient dans l'axe"},
+     {"label": "Compatibilité de l'attache", "text": "Lame déclarée compatible avec la référence exacte du moteur", "accent": true}
+   ]},
+   {"label": "Fraises moteur", "sub": "Boule de 3 et 6 mm", "children": [
+     {"label": "Carbure de tungstène", "text": "Coupe"},
+     {"label": "Diamantée", "text": "Abrasion fine"}
+   ]},
+   {"label": "Couteaux de canal carpien", "sub": "Ligament annulaire antérieur", "children": [
+     {"label": "Endoscopiques", "text": "Une voie (Agee, Centerline) ou deux voies (Chow)"},
+     {"label": "Mini-invasifs", "text": "KnifeLight, Kémis H3, KeriKnife"}
+   ]}
+  ]
+ },
+ "note": "Connaissance générale ; pages Stryker et Arthrex ; libellés fournisseurs."
+}

@@ -1,0 +1,22 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "De la vis qui plaque à la vis qui verrouille",
+ "cards": [
+  {
+   "title": "Vis non verrouillée",
+   "text": "Serre la plaque contre l'os et comprime ; tient par friction"
+  },
+  {
+   "title": "Vis verrouillée fixe",
+   "text": "Tête filetée dans la plaque : angle stable imposé"
+  },
+  {
+   "title": "Vis verrouillée polyaxiale",
+   "text": "Angle choisi dans un cône, puis verrouillé : vise les fragments épiphysaires",
+   "accent": true
+  }
+ ],
+ "note": "D'après AO Surgery Reference ; angles des cônes selon le fabricant."
+}

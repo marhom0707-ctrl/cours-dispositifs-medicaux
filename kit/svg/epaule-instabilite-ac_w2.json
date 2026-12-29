@@ -1,0 +1,16 @@
+{
+ "type": "table",
+ "title": "En disjonction acromio-claviculaire, l'implant se discute au type III et s'impose à partir du type IV",
+ "columns": ["Type", "Lésion", "Conduite"],
+ "first_w": 90,
+ "rows": [
+  ["I", "Entorse acromio-claviculaire, radio normale", "Fonctionnel"],
+  ["II", "Rupture acromio-claviculaire, écart augmenté de moins de 25 %", "Fonctionnel"],
+  ["III", "Rupture acromio-claviculaire et coraco-claviculaire, écart de 25 à 100 %", "Discuté : chirurgie chez le sujet actif"],
+  ["IV", "Clavicule déplacée en arrière dans le trapèze", "Chirurgie"],
+  ["V", "Écart augmenté de 100 à 300 %", "Chirurgie"],
+  ["VI", "Clavicule sous la coracoïde ou l'acromion", "Chirurgie"]
+ ],
+ "accent": [3, 2],
+ "note": "Classification de Rockwood d'après Med Sci Monit 2024 (PMC11577671)."
+}
