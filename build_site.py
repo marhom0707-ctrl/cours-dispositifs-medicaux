@@ -81,8 +81,24 @@ for c in COURSES:
 GROUP_COLORS = {g["id"]: (g.get("color", g.get("ink", "#0a6c8f")), g.get("color_dark", g.get("dark", "#55c0e2"))) for g in CFG["groups"]}
 DEFAULT_COLORS = ("#0a6c8f", "#55c0e2")
 PARTS = CFG.get("parts") or [dict(id="all", name="Domaines", desc="")]
-for _g in CFG["groups"]:
+SUBJECTS = CFG.get("subjects") or [dict(id="dm", name="Dispositifs médicaux", short="Dispositifs médicaux", desc="", icon="wrench", color="#0a6c8f", color_dark="#55c0e2")]
+SUBJ = {x["id"]: x for x in SUBJECTS}
+for _g in GROUPS.values():
     _g.setdefault("part", PARTS[0]["id"])
+    _g.setdefault("subject", SUBJECTS[0]["id"])
+for _p in PARTS:
+    _p.setdefault("subject", SUBJECTS[0]["id"])
+for c in COURSES:
+    c["subject"] = GROUPS[c["group"]]["subject"]
+SPAGE = {x["id"]: "matiere-" + x["id"] for x in SUBJECTS}
+SUBJ_COURSES = {x["id"]: [c for c in COURSES if c["subject"] == x["id"]] for x in SUBJECTS}
+ACTIVE = [x for x in SUBJECTS if SUBJ_COURSES[x["id"]]]   # matières qui ont déjà des cours
+CURS = (ACTIVE or SUBJECTS)[0]["id"]                       # matière affichée dans le menu et l'arbre de la page en cours
+
+
+def set_subj(sid=None):
+    global CURS
+    CURS = sid if sid in SUBJ else (ACTIVE or SUBJECTS)[0]["id"]
 
 
 def icon_of(gid):
@@ -92,6 +108,9 @@ def icon_of(gid):
 
 # icônes des catégories (champ « icon » d'un parcours dans kit/courses.json) : tracés 24 x 24, trait seul
 CAT_ICONS = {
+    "wrench": '<path d="M14.5 6.5a4 4 0 0 0 5 5L10 21a2.1 2.1 0 0 1-3-3z"/><path d="M14.5 6.5a4 4 0 0 1 5-3l-2.5 2.5.5 2.5 2.5.5L22 6.5"/>',
+    "body": '<circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M7 9.5l5-1 5 1M9.5 21l2.5-7 2.5 7"/>',
+    "microbe": '<circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
     "shield-check": '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/>',
     "pill": '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.2 7.2l5.6 9.6"/>',
     "scissors": '<circle cx="6" cy="7" r="2.6"/><circle cx="6" cy="17" r="2.6"/><path d="M8 8.6L20 18M8 15.4L20 6"/>',
@@ -273,6 +292,16 @@ def cat_tile(t, with_group=False):
             f'<span class="ct"><b>{esc(t["name"])}</b><small>{esc(t.get("sub", ""))}</small></span><span class="cn">{n}<i>{"cours" if n > 1 else "cours"}</i></span>{tag}</a></li>')
 
 
+def subj_switch(cls):
+    """Rangée de liens vers les matières (la matière courante est mise en avant)."""
+    items = ""
+    for x in SUBJECTS:
+        n = len(SUBJ_COURSES[x["id"]])
+        items += (f'<a class="sw s-{x["id"]}{" on" if x["id"] == CURS else ""}" href="{SPAGE[x["id"]]}.html"><span class="gi">{ico("c-" + x["icon"] if x["icon"] in CAT_ICONS else "c-default")}</span>'
+                  f'<b>{esc(x["short"])}</b><em>{plural(n, "cours") if n else "bientôt"}</em></a>')
+    return f'<nav class="{cls}" aria-label="Matières">{items}</nav>'
+
+
 def header(current):
     def cur(k):
         return ' aria-current="page"' if current == k else ""
@@ -281,15 +310,18 @@ def header(current):
                 f'<small>{plural(len(GROUP_COURSES[g["id"]]), "cours")}</small></span></a><ul>' +
                 "".join(f'<li><a href="{t["page"]}.html">{cicon(t)}<span>{esc(t["name"])}</span><em>{len(t["courses"])}</em></a></li>' for t in CATS if t["group"] == g["id"]) +
                 '</ul></div>')
-    mega = "".join(
-        f'<section class="mpart"><h2>{esc(pt["name"])}</h2><div class="mgrid">{"".join(mcol(g) for g in USED_GROUPS if g["part"] == pt["id"])}</div></section>'
-        for pt in PARTS if any(g["part"] == pt["id"] for g in USED_GROUPS))
+    cur_groups = [g for g in USED_GROUPS if g["subject"] == CURS]
+    mega = subj_switch("msubj") + "".join(
+        f'<section class="mpart{" wide" if len([g for g in cur_groups if g["part"] == pt["id"]]) > 3 else ""}"><h2>{esc(pt["name"])}</h2><div class="mgrid">{"".join(mcol(g) for g in cur_groups if g["part"] == pt["id"])}</div></section>'
+        for pt in PARTS if any(g["part"] == pt["id"] for g in cur_groups))
+    if not cur_groups:
+        mega += f'<p class="msoon">{esc(SUBJ[CURS]["name"])} : les premiers cours arrivent bientôt.</p>'
     return f'''<header class="hdr">
   <div class="hdr-in">
     <button class="hbtn only-narrow" type="button" data-open-tree aria-label="Ouvrir la liste des cours">{ico("i-menu")}</button>
-    <a class="brand" href="index.html">{LOGO}<span><b>Cours DM</b><small>Dispositifs médicaux</small></span></a>
+    <a class="brand" href="index.html">{LOGO}<span><b>Cours Santé</b><small>Médecine et pharmacie</small></span></a>
     <nav class="nav" aria-label="Navigation principale">
-      <button type="button" data-mega aria-expanded="false" aria-controls="mega"{' aria-current="true"' if current in ("domaine", "categorie") else ""}>Catégories {ico("i-chev")}</button>
+      <button type="button" data-mega aria-expanded="false" aria-controls="mega"{' aria-current="true"' if current in ("domaine", "categorie", "matiere") else ""}>Parcourir {ico("i-chev")}</button>
       <a href="comparer.html"{cur("comparer")}>Comparer</a>
       <a href="planches.html"{cur("planches")}>Schémas</a>
       <a href="glossaire.html"{cur("glossaire")}>Glossaire</a>
@@ -309,7 +341,7 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
         return ' aria-current="page"' if cur_page == p else ""
     groups = []
     last_part = None
-    for g in USED_GROUPS:
+    for g in [x for x in USED_GROUPS if x["subject"] == CURS]:
         gid = g["id"]
         if g["part"] != last_part:
             last_part = g["part"]
@@ -331,18 +363,19 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
   <div class="tree-top"><span>Parcourir les cours</span><button class="hbtn" type="button" data-close-tree aria-label="Fermer">{ico("i-close")}</button></div>
   <div class="tree-body">
     <div class="tree-tools"><a href="index.html"{cur("index")}>Accueil</a><a href="comparer.html"{cur("comparer")}>Comparer les cours</a><a href="planches.html"{cur("planches")}>Schémas</a><a href="glossaire.html"{cur("glossaire")}>Glossaire</a></div>
-    {"".join(groups)}
+    {subj_switch("tsubj")}
+    {"".join(groups) or '<p class="tpart">Premiers cours bientôt</p>'}
   </div>
 </nav>'''
 
 
 def footer():
-    gl = "".join(f'<li><a href="{GPAGE[g["id"]]}.html">{esc(g["name"])}</a></li>' for g in USED_GROUPS)
+    gl = "".join(f'<li><a href="{SPAGE[x["id"]]}.html">{esc(x["name"])}</a></li>' for x in SUBJECTS)
     return f'''<footer class="foot">
   <div class="foot-in">
-    <div><a class="brand" href="index.html">{LOGO}<span><b>Cours DM</b></span></a>
-      <p>Cours sur les dispositifs médicaux : de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.</p></div>
-    <div><h2>Domaines</h2><ul>{gl}</ul></div>
+    <div><a class="brand" href="index.html">{LOGO}<span><b>Cours Santé</b></span></a>
+      <p>Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie et pathologies, avec schémas, tableaux comparatifs et questions de révision.</p></div>
+    <div><h2>Matières</h2><ul>{gl}</ul></div>
     <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><a href="glossaire.html">Glossaire</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
   </div>
   <div class="foot-legal"><p>{esc(KIT_FOOT)} Site pédagogique personnel, non officiel : il ne remplace ni les textes réglementaires en vigueur ni les notices des fabricants. Vérifier la source avant toute décision.</p></div>
@@ -457,35 +490,32 @@ FRESH_DATA = ""
 
 
 def build_home():
+    set_subj()
     global FRESH_DATA
     FRESH_DATA = ('<script type="application/json" id="fresh-data">' + json.dumps(
         [[c["id"], c["short"], c["iso"], c["maj"], c["group"], GROUPS[c["group"]]["short"]] for c in COURSES if c["iso"]],
         ensure_ascii=False, separators=(",", ":")) + "</script>")
     n_fig = sum(c["figs"] for c in COURSES)
     n_src = sum(c["srcs"] for c in COURSES)
-    bands = ""
-    for pt in PARTS:
-        gs = [g for g in USED_GROUPS if g["part"] == pt["id"]]
-        if not gs:
-            continue
-        bands += f'<div class="part"><h3>{esc(pt["name"])}</h3><p>{esc(pt.get("desc", ""))}</p></div>'
-        for g in gs:
-            gid = g["id"]
-            cats = [t for t in CATS if t["group"] == gid]
-            bands += (f'<section class="dband g-{gid}" id="d-{gid}" aria-labelledby="h-d-{gid}"><header>{gicon(gid)}<div><h4 id="h-d-{gid}"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a></h4>'
-                      f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{plural(len(GROUP_COURSES[gid]), "cours")} {ico("i-arrow")}</a></header>'
-                      f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
-    jump = "".join(f'<a class="pill g-{g["id"]}" href="#d-{g["id"]}"><i></i>{esc(g["short"])}</a>' for g in USED_GROUPS)
+    scards = ""
+    for x in SUBJECTS:
+        sid = x["id"]
+        cs = SUBJ_COURSES[sid]
+        ng = len([g for g in USED_GROUPS if g["subject"] == sid])
+        stat = (f'<span class="cn">{len(cs)}<i>cours</i></span>' if cs else '<span class="soon">À venir</span>')
+        sub = (f'{plural(ng, "domaine")} · {plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}' if cs else "En préparation")
+        scards += (f'<li><a class="scard s-{sid}{"" if cs else " empty"}" href="{SPAGE[sid]}.html"><span class="gi">{ico("c-" + x["icon"] if x["icon"] in CAT_ICONS else "c-default")}</span>'
+                   f'<span class="sb"><b>{esc(x["name"])}</b><span>{esc(x.get("desc", ""))}</span><small>{sub}</small></span>{stat}</a></li>')
     recent = sorted(COURSES, key=lambda c: maj_key(c), reverse=True)[:6]
     rcards = "".join(course_card(c, tag=GROUPS[c["group"]]["short"], when=True) for c in recent)
     hero = f'''<section class="hero">
   <svg class="hero-pulse" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 78H430l28-44 40 82 34-70 24 32H820l28-34 36 70 30-54H1440"/></svg>
   <div class="hero-in">
     <p class="eyebrow">{esc(SITE_EYEBROW)}</p>
-    <h1>Les dispositifs médicaux, <span>du texte réglementaire au bloc opératoire</span></h1>
-    <p class="lead">Un cours par famille de dispositifs : indications, geste, littérature, circuit hospitalier, réglementation et vigilance. Avec schémas, tableaux comparatifs et questions de révision.</p>
+    <h1>Comprendre le soin, <span>des dispositifs aux maladies</span></h1>
+    <p class="lead">Des cours sourcés sur les dispositifs médicaux, les médicaments, l’anatomie et les pathologies. Avec schémas, tableaux comparatifs et questions de révision.</p>
     <button class="hero-search" type="button" data-search>{ico("i-search")}<span>Rechercher un cours, un terme (LPP, IUD, PEEK…)</span><kbd>/</kbd></button>
-    <ul class="stats"><li><b>{len(COURSES)}</b><span>cours</span></li><li><b>{len(USED_GROUPS)}</b><span>domaines</span></li><li><b>{len(CATS)}</b><span>catégories</span></li><li><b>{n_fig}</b><span>schémas</span></li><li><b>{n_src}</b><span>sources</span></li></ul>
+    <ul class="stats"><li><b>{len(COURSES)}</b><span>cours</span></li><li><b>{len(ACTIVE)}</b><span>{"matière" if len(ACTIVE) < 2 else "matières"} sur {len(SUBJECTS)}</span></li><li><b>{len(USED_GROUPS)}</b><span>domaines</span></li><li><b>{n_fig}</b><span>schémas</span></li><li><b>{n_src}</b><span>sources</span></li></ul>
   </div>
 </section>'''
     tools = f'''<ul class="tools">
@@ -497,19 +527,60 @@ def build_home():
     layout = f'''<main id="main">
 {hero}
 <div class="shell">
-  <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Parcourir par spécialité</h2><p>{len(CATS)} catégories de cours, regroupées en {len(USED_GROUPS)} domaines.</p></div>
-    <nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}</section>
+  <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Les matières</h2><p>Choisir une matière, puis un domaine et une catégorie.</p></div>
+    <ul class="scards">{scards}</ul></section>
   <section class="section" aria-labelledby="h-rec"><div class="section-head"><h2 id="h-rec">Mis à jour récemment</h2><p>Les derniers cours vérifiés sur le web.</p></div><ul class="cards">{rcards}</ul></section>
   <section class="section" id="stale" aria-labelledby="h-stale" hidden><div class="section-head"><h2 id="h-stale">À revérifier</h2><p>Cours mis à jour il y a plus de six mois : la réglementation et les gammes évoluent.</p></div><ul class="cards" id="stale-list"></ul></section>
   <section class="section" aria-labelledby="h-out"><div class="section-head"><h2 id="h-out">Outils</h2></div>{tools}</section>
 </div>
 </main>'''
-    add_page("index", title=SITE_TITLE + " · Dispositifs médicaux", desc="Cours sur les dispositifs médicaux : un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière, avec schémas, tableaux comparatifs et questions de révision.",
+    add_page("index", title=SITE_TITLE + " · Médecine et pharmacie", desc="Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie et pathologies, avec schémas, tableaux comparatifs et questions de révision.",
              body={"header": header("home"), "layout": tree(cur_page="index") + layout + FRESH_DATA}, current="home")
+
+
+def build_subject(x):
+    sid = x["id"]
+    set_subj(sid)
+    cs = SUBJ_COURSES[sid]
+    gs = [g for g in USED_GROUPS if g["subject"] == sid]
+    bands = ""
+    for pt in PARTS:
+        pgs = [g for g in gs if g["part"] == pt["id"]]
+        if not pgs:
+            continue
+        bands += f'<div class="part"><h3>{esc(pt["name"])}</h3><p>{esc(pt.get("desc", ""))}</p></div>'
+        for g in pgs:
+            gid = g["id"]
+            cats = [t for t in CATS if t["group"] == gid]
+            bands += (f'<section class="dband g-{gid}" id="d-{gid}" aria-labelledby="h-d-{gid}"><header>{gicon(gid)}<div><h2 id="h-d-{gid}"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a></h2>'
+                      f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{plural(len(GROUP_COURSES[gid]), "cours")} {ico("i-arrow")}</a></header>'
+                      f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
+    jump = "".join(f'<a class="pill g-{g["id"]}" href="#d-{g["id"]}"><i></i>{esc(g["short"])}</a>' for g in gs)
+    n_fig = sum(c["figs"] for c in cs)
+    stats = (f'<div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(len(gs), "domaine")}</span>'
+             f'<span class="pill stat">{plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span></div>') if cs else ""
+    if cs:
+        content = f'<nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}'
+    else:
+        content = (f'<section class="soonbox"><h2>En préparation</h2><p>Cette matière n’a pas encore de cours. Les premiers arriveront bientôt, rangés comme ceux des autres matières : '
+                   f'domaines, catégories, puis cours avec schémas, tableaux comparatifs et questions de révision.</p></section>')
+    others = "".join(f'<a class="pill s-{y["id"]}" href="{SPAGE[y["id"]]}.html"><i></i>{esc(y["short"])}</a>' for y in SUBJECTS if y["id"] != sid)
+    layout = f'''<div class="shell"><div class="layout">
+{tree(cur_page=SPAGE[sid])}
+<main id="main">
+{crumbs([("Accueil", "index.html"), (x["name"], None)])}
+<section class="dhead s-{sid}"><span class="gi">{ico("c-" + x["icon"] if x["icon"] in CAT_ICONS else "c-default")}</span><p class="eyebrow">Matière</p><h1>{esc(x["name"])}</h1><p>{esc(x.get("desc", ""))}</p>{stats}</section>
+{content}
+<section class="more" aria-label="Autres matières"><h2>Autres matières</h2><div class="pills">{others}</div></section>
+</main>
+</div></div>'''
+    add_page(SPAGE[sid], title=f"{x['name']} · {SITE_TITLE}", desc=f"{x['name']} : {x.get('desc', '')}",
+             body={"header": header("matiere"), "layout": layout}, current="matiere", cls=f"has-tree s-{sid}")
 
 
 def build_domain(g):
     gid = g["id"]
+    set_subj(g["subject"])
     cs = GROUP_COURSES[gid]
     cats = [t for t in CATS if t["group"] == gid]
     pills = "".join(f'<a class="pill" href="#c-{t["id"]}">{cicon(t)}{esc(t["name"])}</a>' for t in cats)
@@ -524,7 +595,7 @@ def build_domain(g):
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_group=gid, cur_page=GPAGE[gid])}
 <main id="main">
-{crumbs([("Accueil", "index.html"), (g["name"], None)])}
+{crumbs([("Accueil", "index.html"), (SUBJ[g["subject"]]["short"], SPAGE[g["subject"]] + ".html"), (g["name"], None)])}
 <section class="dhead"><span class="gi">{ico(icon_of(gid))}</span><p class="eyebrow">Domaine</p><h1>{esc(g["name"])}</h1><p>{esc(g.get("desc", ""))}</p>
 <div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(len(cats), "catégorie")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span></div>
 <nav class="pills pills-cat" aria-label="Catégories du domaine">{pills}</nav></section>
@@ -538,6 +609,7 @@ def build_domain(g):
 
 def build_category(t):
     gid = t["group"]
+    set_subj(GROUPS[gid]["subject"])
     g = GROUPS[gid]
     cs = t["courses"]
     n_fig = sum(c["figs"] for c in cs)
@@ -556,14 +628,14 @@ def build_category(t):
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_group=gid, cur_page=t["page"])}
 <main id="main">
-{crumbs([("Accueil", "index.html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], None)])}
+{crumbs([("Accueil", "index.html"), (SUBJ[g["subject"]]["short"], SPAGE[g["subject"]] + ".html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], None)])}
 <section class="dhead chead-cat"><span class="gi">{cicon(t)}</span><p class="eyebrow"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a> · catégorie</p><h1>{esc(t["name"])}</h1><p>{esc(t.get("sub", ""))}</p>{why}
 <div class="pills"><span class="pill stat">{plural(len(cs), "cours")}</span><span class="pill stat">{plural(n_fig, "schéma")}</span><span class="pill stat">environ {minutes} min de lecture</span></div></section>
 <ol class="crows">{rows}</ol>
 {sib}
 </main>
 </div></div>'''
-    add_page(t["page"], title=f"{t['name']} · {g['short']} · {SITE_TITLE}", desc=f"{t['name']} : {t.get('sub', '')}. {plural(len(cs), 'cours')} sur les dispositifs médicaux.",
+    add_page(t["page"], title=f"{t['name']} · {g['short']} · {SITE_TITLE}", desc=f"{t['name']} : {t.get('sub', '')}. {plural(len(cs), 'cours')} en {SUBJ[g['subject']]['name'].lower()}.",
              body={"header": header("categorie"), "layout": layout}, current="categorie", cls="has-tree", gid=gid)
 
 
@@ -573,6 +645,7 @@ def pn_cat(x, c):
 
 
 def build_course(i, c):
+    set_subj(c["subject"])
     gid = c["group"]
     g = GROUPS[gid]
     t = TRACKS[c["track"]]
@@ -605,7 +678,7 @@ def build_course(i, c):
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_course=c["id"], cur_group=gid)}
 <main id="main">
-{crumbs([("Accueil", "index.html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], t["page"] + ".html"), (c["short"], None)])}
+{crumbs([("Accueil", "index.html"), (SUBJ[c["subject"]]["short"], SPAGE[c["subject"]] + ".html"), (g["short"], GPAGE[gid] + ".html"), (t["name"], t["page"] + ".html"), (c["short"], None)])}
 <article>
 <header class="chead">
   <p class="kicker"><a class="dom" href="{GPAGE[gid]}.html">{ico(icon_of(gid))}{esc(g["name"])}</a><a class="cat" href="{t["page"]}.html">{cicon(t)}{esc(t["name"])}</a><span>cours {c["n"]} sur {len(sibs)}</span></p>
@@ -634,6 +707,7 @@ def chips(sel):
 
 
 def build_compare():
+    set_subj()
     v = BeautifulSoup(str(VIEWS["comparer"]), "html.parser").find(True)
     cmps, block = [], v.find("section", class_="block")
     for d in v.find_all("div", class_="cmp"):
@@ -650,11 +724,12 @@ def build_compare():
 {str(block) if block else ""}
 </main>
 </div></div>'''
-    add_page("comparer", title=f"Comparer les cours · {SITE_TITLE}", desc="Une ligne par cours, une colonne par rubrique : lecture transversale des cours sur les dispositifs médicaux.",
+    add_page("comparer", title=f"Comparer les cours · {SITE_TITLE}", desc="Une ligne par cours, une colonne par rubrique : lecture transversale des cours.",
              body={"header": header("comparer"), "layout": layout}, current="comparer")
 
 
 def build_planches():
+    set_subj()
     v = BeautifulSoup(str(VIEWS["planches"]), "html.parser").find(True)
     pls = []
     for d in v.find_all("details", class_="pl"):
@@ -673,11 +748,12 @@ def build_planches():
 {"".join(str(d) for d in pls)}
 </main>
 </div></div>'''
-    add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours sur les dispositifs médicaux, classés par domaine.",
+    add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours, classés par domaine.",
              body={"header": header("planches"), "layout": layout}, current="planches")
 
 
 def build_glossary():
+    set_subj()
     # où chaque sigle est utilisé (cours triés par nombre d'occurrences)
     for e in GL_ENTRIES:
         use = sorted(((len(e["rx"].findall(c["text"])), c) for c in COURSES), key=lambda x: -x[0])
@@ -705,11 +781,13 @@ def build_glossary():
 <p class="gl-note">Définitions courtes, rédigées pour situer un terme ; le détail et les sources sont dans les cours. En cas de doute, la référence reste le texte en vigueur.</p>
 </main>
 </div></div>'''
-    add_page("glossaire", title=f"Glossaire · {SITE_TITLE}", desc="Glossaire des sigles et termes des cours sur les dispositifs médicaux : MDR, UDI, LPP, PMCF, ASA…",
+    add_page("glossaire", title=f"Glossaire · {SITE_TITLE}", desc="Glossaire des sigles et termes des cours : MDR, UDI, LPP, PMCF, ASA…",
              body={"header": header("glossaire"), "layout": layout}, current="glossaire", cls="has-tree")
 
 
 build_home()
+for x in SUBJECTS:
+    build_subject(x)
 for g in USED_GROUPS:
     build_domain(g)
 for t in CATS:
@@ -773,6 +851,9 @@ css += open(os.path.join(ASSETS, "site.css"), encoding="utf-8").read()
 light = "".join(f"--c-{gid}:{GROUP_COLORS.get(gid, DEFAULT_COLORS)[0]};" for gid in GROUPS)
 dark = "".join(f"--c-{gid}:{GROUP_COLORS.get(gid, DEFAULT_COLORS)[1]};" for gid in GROUPS)
 css += "\n/* couleurs de domaine (générées) */\n:root{" + light + "}\n:root[data-theme=\"dark\"]{" + dark + "}\n"
+for x in SUBJECTS:
+    light += ""
+css += "".join(f":root{{--c-s-{x['id']}:{x['color']};}}:root[data-theme=\"dark\"]{{--c-s-{x['id']}:{x['color_dark']};}}.s-{x['id']}{{--track:var(--c-s-{x['id']});}}\n" for x in SUBJECTS)
 for gid in GROUPS:
     css += (f".g-{gid}{{--track:var(--c-{gid});--track-bright:var(--c-{gid});--cds-chart-categorical-1:var(--c-{gid});"
             f"--cds-chart-reference-tint:color-mix(in srgb,var(--c-{gid}) 11%,var(--surface));}}\n")
