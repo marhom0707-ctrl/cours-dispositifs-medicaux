@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="Deux glandes surrénales, coiffant les reins, mais deux veines très différentes" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Deux glandes surrénales, coiffant les reins, mais deux veines très différentes</text>
+<image href="assets/anatomie/anat-rein_w2.webp" x="165" y="52" width="430" height="460"/>
+<line x1="138.2" y1="177.5" x2="298.0" y2="191.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="298.0" cy="191.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="181.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Surrénale droite</text>
+<text x="24.0" y="196.0" font-size="11.5" fill="var(--cds-text-secondary)">veine très courte, droit</text>
+<text x="24.0" y="210.5" font-size="11.5" fill="var(--cds-text-secondary)">dans la cave</text>
+<line x1="101.1" y1="263.5" x2="360.5" y2="270.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="360.5" cy="270.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="267.5" font-weight="600" fill="var(--cds-text-primary)">Veine cave</text>
+<text x="24.0" y="283.5" font-weight="600" fill="var(--cds-text-primary)">inférieure</text>
+<line x1="156.4" y1="302.5" x2="335.5" y2="281.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="335.5" cy="281.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="306.5" font-weight="600" fill="var(--cds-text-primary)">Veine rénale droite</text>
+<line x1="80.4" y1="410.0" x2="303.0" y2="409.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="303.0" cy="409.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="414.0" font-weight="600" fill="var(--cds-text-primary)">Uretère</text>
+<line x1="603.0" y1="139.5" x2="473.5" y2="153.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="473.5" cy="153.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="143.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Surrénale gauche</text>
+<text x="609.0" y="158.0" font-size="11.5" fill="var(--cds-text-secondary)">sa veine rejoint la</text>
+<text x="609.0" y="172.5" font-size="11.5" fill="var(--cds-text-secondary)">rénale gauche</text>
+<line x1="603.0" y1="238.0" x2="395.5" y2="237.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.5" cy="237.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="242.0" font-weight="600" fill="var(--cds-text-primary)">Aorte</text>
+<line x1="603.0" y1="261.0" x2="395.0" y2="268.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.0" cy="268.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="265.0" font-weight="600" fill="var(--cds-text-primary)">Veine rénale</text>
+<text x="609.0" y="281.0" font-weight="600" fill="var(--cds-text-primary)">gauche</text>
+<text x="609.0" y="295.5" font-size="11.5" fill="var(--cds-text-secondary)">passe devant l’aorte</text>
+<line x1="603.0" y1="357.2" x2="447.5" y2="371.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="447.5" cy="371.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="361.2" font-weight="600" fill="var(--cds-text-primary)">Veine gonadique</text>
+<text x="609.0" y="377.2" font-weight="600" fill="var(--cds-text-primary)">gauche</text>
+<text x="609.0" y="391.8" font-size="11.5" fill="var(--cds-text-secondary)">rejoint la rénale gauche</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Vu de face. La droite du patient est à gauche.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D ; reins et uretères : Human Reference Atlas (CC BY 4.0), adaptés. CC BY-SA 4.0.</text></svg>

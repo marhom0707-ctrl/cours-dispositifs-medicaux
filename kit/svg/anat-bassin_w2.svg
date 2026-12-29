@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 574" role="img" aria-label="Les artères du bassin : l’iliaque interne se divise en éventail" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les artères du bassin : l’iliaque interne se divise en éventail</text>
+<image href="assets/anatomie/anat-bassin_w2.webp" x="165" y="52" width="430" height="470"/>
+<line x1="79.5" y1="277.0" x2="371.0" y2="276.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="371.0" cy="276.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="281.0" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="603.0" y1="147.0" x2="498.0" y2="146.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="498.0" cy="146.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="151.0" font-weight="600" fill="var(--cds-text-primary)">Iliaque commune</text>
+<line x1="603.0" y1="198.5" x2="471.0" y2="212.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="471.0" cy="212.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="202.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Iliaque interne</text>
+<text x="609.0" y="217.0" font-size="11.5" fill="var(--cds-text-secondary)">embolisée en cas</text>
+<text x="609.0" y="231.5" font-size="11.5" fill="var(--cds-text-secondary)">d’hémorragie du bassin</text>
+<line x1="603.0" y1="257.5" x2="434.0" y2="264.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="434.0" cy="264.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="261.5" font-weight="600" fill="var(--cds-text-primary)">Glutéale</text>
+<text x="609.0" y="277.5" font-weight="600" fill="var(--cds-text-primary)">supérieure</text>
+<line x1="603.0" y1="296.5" x2="554.0" y2="274.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="554.0" cy="274.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="300.5" font-weight="600" fill="var(--cds-text-primary)">Épigastrique</text>
+<text x="609.0" y="316.5" font-weight="600" fill="var(--cds-text-primary)">inférieure</text>
+<line x1="603.0" y1="335.5" x2="485.5" y2="277.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="485.5" cy="277.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="339.5" font-weight="600" fill="var(--cds-text-primary)">Iliaque externe</text>
+<text x="609.0" y="354.0" font-size="11.5" fill="var(--cds-text-secondary)">devient fémorale</text>
+<line x1="603.0" y1="373.0" x2="424.5" y2="310.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="424.5" cy="310.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="377.0" font-weight="600" fill="var(--cds-text-primary)">Glutéale inférieure</text>
+<line x1="603.0" y1="396.0" x2="412.5" y2="313.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="412.5" cy="313.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="400.0" font-weight="600" fill="var(--cds-text-primary)">Pudendale interne</text>
+<text x="609.0" y="414.5" font-size="11.5" fill="var(--cds-text-secondary)">périnée et organes</text>
+<text x="609.0" y="429.0" font-size="11.5" fill="var(--cds-text-secondary)">génitaux</text>
+<line x1="603.0" y1="448.0" x2="422.0" y2="337.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="422.0" cy="337.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="452.0" font-weight="600" fill="var(--cds-text-primary)">Obturatrice</text>
+<text x="24" y="542" font-size="11.5" fill="var(--cds-text-secondary)">Moitié gauche du bassin, vue de l’intérieur. L’avant est à droite.</text>
+<text x="24" y="560" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>
