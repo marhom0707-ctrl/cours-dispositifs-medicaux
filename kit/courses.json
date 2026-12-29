@@ -1,6 +1,6 @@
 {
  "site": {
-  "title": "Cours Dispositifs Médicaux",
+  "title": "Cours de santé",
   "eyebrow": "Carnet de cours"
  },
  "tracks": [
@@ -5914,7 +5914,8 @@
    "color_dark": "#9ba7ff",
    "pastel": "#e5e7f7",
    "ink": "#4452c6",
-   "dark": "#9ba7ff"
+   "dark": "#9ba7ff",
+   "subject": "dm"
   },
   {
    "id": "pharma",
@@ -5927,7 +5928,8 @@
    "color_dark": "#5cc8ea",
    "pastel": "#ddebf0",
    "ink": "#0a7396",
-   "dark": "#5cc8ea"
+   "dark": "#5cc8ea",
+   "subject": "dm"
   },
   {
    "id": "bases",
@@ -5940,7 +5942,8 @@
    "color_dark": "#bfd764",
    "pastel": "#e9ebde",
    "ink": "#5f7010",
-   "dark": "#bfd764"
+   "dark": "#bfd764",
+   "subject": "dm"
   },
   {
    "id": "anesth",
@@ -5953,7 +5956,8 @@
    "color_dark": "#4fcfa8",
    "pastel": "#ddece8",
    "ink": "#0b7a5a",
-   "dark": "#4fcfa8"
+   "dark": "#4fcfa8",
+   "subject": "dm"
   },
   {
    "id": "neuro",
@@ -5966,7 +5970,8 @@
    "color_dark": "#bd9fff",
    "pastel": "#ebe4f4",
    "ink": "#6d3fb0",
-   "dark": "#bd9fff"
+   "dark": "#bd9fff",
+   "subject": "dm"
   },
   {
    "id": "ophta",
@@ -5979,7 +5984,8 @@
    "color_dark": "#75b3ff",
    "pastel": "#e0e9f5",
    "ink": "#2563b8",
-   "dark": "#75b3ff"
+   "dark": "#75b3ff",
+   "subject": "dm"
   },
   {
    "id": "orl",
@@ -5992,7 +5998,8 @@
    "color_dark": "#ffae6b",
    "pastel": "#f6e7dd",
    "ink": "#c0560b",
-   "dark": "#ffae6b"
+   "dark": "#ffae6b",
+   "subject": "dm"
   },
   {
    "id": "cardio",
@@ -6005,7 +6012,8 @@
    "color_dark": "#ff8fa4",
    "pastel": "#f4e1e5",
    "ink": "#b42a44",
-   "dark": "#ff8fa4"
+   "dark": "#ff8fa4",
+   "subject": "dm"
   },
   {
    "id": "digestif",
@@ -6018,7 +6026,8 @@
    "color_dark": "#f2c14e",
    "pastel": "#efe9db",
    "ink": "#8c6200",
-   "dark": "#f2c14e"
+   "dark": "#f2c14e",
+   "subject": "dm"
   },
   {
    "id": "uro",
@@ -6031,7 +6040,8 @@
    "color_dark": "#5fd6d6",
    "pastel": "#ddecec",
    "ink": "#0b7a7a",
-   "dark": "#5fd6d6"
+   "dark": "#5fd6d6",
+   "subject": "dm"
   },
   {
    "id": "gyneco",
@@ -6044,7 +6054,8 @@
    "color_dark": "#ff9ccb",
    "pastel": "#f5e2ec",
    "ink": "#b5337a",
-   "dark": "#ff9ccb"
+   "dark": "#ff9ccb",
+   "subject": "dm"
   },
   {
    "id": "ortho",
@@ -6057,24 +6068,66 @@
    "color_dark": "#d9b48f",
    "pastel": "#ede8e3",
    "ink": "#7c5a3a",
-   "dark": "#d9b48f"
+   "dark": "#d9b48f",
+   "subject": "dm"
   }
  ],
  "parts": [
   {
    "id": "cadre",
    "name": "Cadre et organisation",
-   "desc": "Les règles du jeu et le circuit à l’hôpital : à lire avant les spécialités."
+   "desc": "Les règles du jeu et le circuit à l’hôpital : à lire avant les spécialités.",
+   "subject": "dm"
   },
   {
    "id": "socle",
    "name": "Socle transversal",
-   "desc": "Ce que tous les blocs utilisent : matériaux, fermeture, anesthésie, respiration."
+   "desc": "Ce que tous les blocs utilisent : matériaux, fermeture, anesthésie, respiration.",
+   "subject": "dm"
   },
   {
    "id": "spec",
    "name": "Spécialités, de la tête aux pieds",
-   "desc": "Un domaine par spécialité médicale ou chirurgicale."
+   "desc": "Un domaine par spécialité médicale ou chirurgicale.",
+   "subject": "dm"
+  }
+ ],
+ "subjects": [
+  {
+   "id": "dm",
+   "name": "Dispositifs médicaux",
+   "short": "Dispositifs médicaux",
+   "desc": "Du texte réglementaire au bloc opératoire : un cours par famille de dispositifs, avec la réglementation, la pharmacie hospitalière et les spécialités.",
+   "icon": "wrench",
+   "color": "#0a6c8f",
+   "color_dark": "#55c0e2"
+  },
+  {
+   "id": "medicaments",
+   "name": "Médicaments",
+   "short": "Médicaments",
+   "desc": "Classes thérapeutiques, mécanismes, indications, effets indésirables et bon usage.",
+   "icon": "pill",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff"
+  },
+  {
+   "id": "anatomie",
+   "name": "Anatomie",
+   "short": "Anatomie",
+   "desc": "Structures du corps humain, région par région, avec les repères utiles au soin et à la chirurgie.",
+   "icon": "body",
+   "color": "#b3542a",
+   "color_dark": "#ffab85"
+  },
+  {
+   "id": "pathologies",
+   "name": "Pathologies",
+   "short": "Pathologies",
+   "desc": "Maladies par spécialité : physiopathologie, diagnostic, prise en charge et suivi.",
+   "icon": "microbe",
+   "color": "#2d7a3e",
+   "color_dark": "#7fd694"
   }
  ]
 }

@@ -40,7 +40,7 @@ for f in sorted(os.listdir(A)):
 
 # catégories : chaque cours est rangé dans exactement une catégorie, et chaque catégorie est reliée depuis son domaine
 cat_pages = [f for f in pages if f.startswith("categorie-")]
-course_pages = {f for f in pages if f.endswith(".html") and not f.startswith(("categorie-", "domaine-")) and f not in ("index.html", "comparer.html", "planches.html", "glossaire.html")}
+course_pages = {f for f in pages if f.endswith(".html") and not f.startswith(("categorie-", "domaine-", "matiere-")) and f not in ("index.html", "comparer.html", "planches.html", "glossaire.html")}
 seen = {}
 for f in cat_pages:
     for href in set(re.findall(r'<a class="crow" href="([^"#]+)"', pages[f])):
@@ -53,7 +53,16 @@ for f in cat_pages:
     dom = [d for d in pages if d.startswith("domaine-") and f'href="{f}"' in pages[d]]
     if not dom:
         problems.append(f"catégories : {f} n'est reliée depuis aucune page de domaine")
-print(f"{len(cat_pages)} catégories, {len(course_pages)} cours")
+# matières : chaque domaine est relié depuis la page de sa matière, et chaque matière depuis l'accueil
+subj_pages = [f for f in pages if f.startswith("matiere-")]
+for f in subj_pages:
+    if f'href="{f}"' not in pages["index.html"]:
+        problems.append(f"matières : {f} n'est pas reliée depuis l'accueil")
+dom_pages = [d for d in pages if d.startswith("domaine-")]
+for d in dom_pages:
+    if not any(f'href="{d}"' in pages[f] for f in subj_pages):
+        problems.append(f"matières : {d} n'est reliée depuis aucune page de matière")
+print(f"{len(subj_pages)} matières, {len(dom_pages)} domaines, {len(cat_pages)} catégories, {len(course_pages)} cours")
 
 # glossaire : les sigles annotés dans les cours existent dans le glossaire
 gl_ids = set(re.findall(r'<li class="gl-item" id="(g-[^"]+)"', pages.get("glossaire.html", "")))

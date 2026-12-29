@@ -572,8 +572,40 @@ abbr.gl:hover, abbr.gl:focus-visible { background: var(--brand-soft); border-rad
 .jump { gap: 6px; }
 
 .mega-in { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
-.mpart + .mpart { margin-top: 0; padding-top: 0; border-top: 0; }
-.mpart:nth-child(3) { grid-column: 1 / -1; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
-.mpart:nth-child(-n+2) .mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.mpart:nth-child(-n+2) .mhead small { display: none; }
-@media (max-width: 900px) { .mega-in { grid-template-columns: minmax(0, 1fr); } .mpart:nth-child(3) { margin-top: 0; } .mpart:nth-child(-n+2) .mgrid { grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); } .mpart { margin-bottom: 14px; } }
+
+/* matières */
+.mpart.wide { grid-column: 1 / -1; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.mpart:not(.wide) .mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mpart:not(.wide) .mhead small { display: none; }
+.msoon { grid-column: 1 / -1; color: var(--muted); }
+.msubj, .tsubj { display: flex; flex-wrap: wrap; gap: 8px; }
+.msubj { grid-column: 1 / -1; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.sw { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font-size: .84rem; text-decoration: none; }
+.sw .gi { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: color-mix(in srgb, var(--track) 14%, var(--surface)); color: var(--track); }
+.sw .gi svg { width: 15px; height: 15px; }
+.sw em { font: 400 .68rem/1 var(--font-mono); font-style: normal; color: var(--muted); }
+.sw:hover { border-color: var(--track); }
+.sw.on { border-color: var(--track); background: color-mix(in srgb, var(--track) 10%, var(--surface)); font-weight: 600; }
+.tsubj { margin: 10px 6px 4px; gap: 6px; }
+.tsubj .sw { padding: 4px 9px 4px 5px; font-size: .78rem; }
+.tsubj .sw em { display: none; }
+.scards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.scard { position: relative; display: flex; align-items: flex-start; gap: 16px; height: 100%; padding: 22px 22px 20px; border: 1px solid var(--line); border-top: 5px solid var(--track); border-radius: 16px; background: linear-gradient(180deg, color-mix(in srgb, var(--track) 7%, var(--surface)), var(--surface) 65%); color: var(--ink); text-decoration: none; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
+.scard:hover { transform: translateY(-3px); color: var(--ink); box-shadow: 0 12px 30px rgb(10 37 64 / .14); }
+.scard .gi { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 14px; background: color-mix(in srgb, var(--track) 15%, var(--surface)); color: var(--track); }
+.scard .gi svg { width: 28px; height: 28px; }
+.scard .sb { display: grid; gap: 6px; flex: 1; min-width: 0; }
+.scard .sb b { font-size: 1.2rem; line-height: 1.25; font-weight: 650; }
+.scard .sb > span { color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.scard .sb small { font: 500 .72rem/1.3 var(--font-mono); color: var(--track); }
+.scard .cn { font-size: 1.5rem; }
+.scard.empty { border-style: dashed; border-top-style: solid; background: var(--surface); }
+.soon { padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; font: 500 .66rem/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.dhead.s-dm, .dhead[class*="s-"] { border-left-color: var(--track); }
+.soonbox { margin-top: 22px; padding: 26px 28px; border: 1px dashed var(--line); border-radius: 16px; background: var(--surface); }
+.soonbox h2 { margin: 0 0 8px; font-size: 1.2rem; }
+.soonbox p { margin: 0; max-width: 62ch; color: var(--muted); }
+.dband h2 { margin: 0; font-size: 1.2rem; font-weight: 650; }
+.dband h2 a { color: var(--ink); text-decoration: none; }
+.dband h2 a:hover { color: var(--track); }
+.mpart + .mpart:not(.wide) { margin-top: 0; padding-top: 0; border-top: 0; }
