@@ -589,7 +589,7 @@ abbr.gl:hover, abbr.gl:focus-visible { background: var(--brand-soft); border-rad
 .tsubj { margin: 10px 6px 4px; gap: 6px; }
 .tsubj .sw { padding: 4px 9px 4px 5px; font-size: .78rem; }
 .tsubj .sw em { display: none; }
-.scards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.scards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
 .scard { position: relative; display: flex; align-items: flex-start; gap: 16px; height: 100%; padding: 22px 22px 20px; border: 1px solid var(--line); border-top: 5px solid var(--track); border-radius: 16px; background: linear-gradient(180deg, color-mix(in srgb, var(--track) 7%, var(--surface)), var(--surface) 65%); color: var(--ink); text-decoration: none; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
 .scard:hover { transform: translateY(-3px); color: var(--ink); box-shadow: 0 12px 30px rgb(10 37 64 / .14); }
 .scard .gi { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 14px; background: color-mix(in srgb, var(--track) 15%, var(--surface)); color: var(--track); }
