@@ -9,154 +9,184 @@
    "name": "Droit et réglementation",
    "sub": "D’où viennent les règles",
    "why": "Le socle : comment s’organise le droit, puis le règlement européen qui encadre tous les DM. À lire avant le reste.",
-   "group": "reg"
+   "group": "reg",
+   "icon": "scale"
   },
   {
    "id": "fabricant",
-   "name": "Le fabricant",
-   "sub": "De l’idée au marquage CE, puis à l’export",
-   "why": "Le parcours vu du fabricant : la vue d’ensemble d’abord, puis la qualité, les risques, le dossier technique, la clinique, la traçabilité et l’export.",
-   "group": "reg"
+   "name": "Du concept au marquage CE",
+   "sub": "Innovation, qualité, risques, dossier technique",
+   "why": "Le parcours vu du fabricant : la vue d’ensemble d’abord, puis le système qualité, la gestion des risques et le dossier technique qui mènent au marquage CE.",
+   "group": "reg",
+   "icon": "badge"
+  },
+  {
+   "id": "preuves",
+   "name": "Preuves, traçabilité et export",
+   "sub": "Clinique, IUD, EUDAMED, FDA",
+   "why": "Une fois le dispositif marqué : les preuves cliniques à produire, l’identification et la traçabilité de chaque dispositif, puis l’export.",
+   "group": "reg",
+   "icon": "barcode"
   },
   {
    "id": "acces",
    "name": "Accès au marché en France",
    "sub": "Évaluation et remboursement",
    "why": "Le marquage CE ne suffit pas : d’abord l’évaluation par la HAS, ensuite le financement.",
-   "group": "reg"
+   "group": "reg",
+   "icon": "euro"
   },
   {
    "id": "vigilance",
    "name": "Vigilance",
    "sub": "Après la mise sur le marché",
    "why": "L’autorité d’abord, puis le circuit du signalement de l’hôpital jusqu’au fabricant.",
-   "group": "reg"
+   "group": "reg",
+   "icon": "alert"
   },
   {
    "id": "hopital",
-   "name": "Pharmacie hospitalière : circuit et évaluation",
+   "name": "Pharmacie hospitalière",
    "sub": "Achats, circuit des DMI et évaluation",
    "why": "Le circuit d’un DMI de la demande du bloc à la traçabilité, puis comment évaluer un DM avant de le référencer.",
-   "group": "hop"
+   "group": "hop",
+   "icon": "package"
+  },
+  {
+   "id": "materiaux",
+   "name": "Matériaux et biomatériaux",
+   "sub": "Ce dont sont faits les dispositifs",
+   "why": "Ce que les matériaux permettent et ce qu’ils interdisent : le socle pour comprendre tous les implants qui suivent.",
+   "group": "hop",
+   "icon": "flask"
   },
   {
    "id": "bases",
-   "name": "Bases chirurgicales",
-   "sub": "Fermeture, hémostase et drainage",
-   "why": "Le point de départ : fermer, assurer l’hémostase et drainer, des gestes communs à toutes les spécialités.",
-   "group": "hop"
+   "name": "Sutures, hémostase et drainage",
+   "sub": "Fermer, arrêter le saignement, drainer",
+   "why": "Le point de départ du bloc : fermer, assurer l’hémostase et drainer, des gestes communs à toutes les spécialités.",
+   "group": "hop",
+   "icon": "suture"
   },
   {
    "id": "anesthesie",
-   "name": "Anesthésie-réanimation",
-   "sub": "Monitorage, perfusion, ventilation",
-   "why": "Surtout des DM non implantables, avec la chambre implantable comme point de contact avec les DMI.",
-   "group": "hop"
-  },
-  {
-   "id": "abords",
-   "name": "Abords : perfusion et nutrition",
-   "sub": "Cathéters, chambres, sondes et stomies",
-   "why": "Les deux portes d’entrée les plus courantes à la pharmacie : la veine et le tube digestif.",
-   "group": "hop"
+   "name": "Anesthésie, perfusion et nutrition",
+   "sub": "Monitorage, abords veineux et digestifs",
+   "why": "Surtout des DM non implantables, avec la chambre implantable comme point de contact avec les DMI ; puis les deux portes d’entrée les plus courantes : la veine et le tube digestif.",
+   "group": "hop",
+   "icon": "drop"
   },
   {
    "id": "respi",
    "name": "Voies aériennes et respiration",
    "sub": "Intubation, oxygène, ventilation",
    "why": "D’abord libérer les voies aériennes, puis oxygéner et aspirer, enfin ventiler.",
-   "group": "hop"
+   "group": "hop",
+   "icon": "lungs"
   },
   {
    "id": "endovasculaire",
-   "name": "Abord endovasculaire : guides et cathéters",
+   "name": "Abord endovasculaire",
    "sub": "Introducteur, guide, cathéter",
    "why": "Les consommables communs à presque tous les gestes endovasculaires : à lire avant les implants posés sur guide.",
-   "group": "coeur"
+   "group": "coeur",
+   "icon": "guidewire"
   },
   {
    "id": "cardiovasc",
    "name": "Chirurgie vasculaire et cardiaque",
    "sub": "Vaisseaux, aorte et assistances circulatoires",
    "why": "D’abord les DMI qui restaurent ou remplacent un vaisseau ; ensuite les pompes qui assistent le cœur et leur hémocompatibilité.",
-   "group": "coeur"
+   "group": "coeur",
+   "icon": "vessels"
   },
   {
    "id": "rythmo",
    "name": "Rythmologie",
    "sub": "Stimulateurs, défibrillateurs, ablation",
    "why": "D’abord les DMI implantés (stimulateur, défibrillateur, auricule) ; ensuite l’ablation, avec ses cathéters et ses consoles.",
-   "group": "coeur"
+   "group": "coeur",
+   "icon": "pulse"
   },
   {
    "id": "ortho",
    "name": "Orthopédie",
-   "sub": "Arthroscopie de l’épaule",
+   "sub": "Implants, prothèses et arthroscopie",
    "why": "Un seul cours pour l’instant : l’implant, sa pose et tout le matériel autour.",
-   "group": "loco"
+   "group": "loco",
+   "icon": "bone"
   },
   {
    "id": "maxillo",
    "name": "Chirurgie maxillo-faciale",
-   "sub": "Plaques, sur mesure, ATM",
+   "sub": "Plaques, sur mesure, ATM, dentaire",
    "why": "Ostéosynthèse en titane, DM sur mesure et prothèses d’articulation temporo-mandibulaire.",
-   "group": "loco"
+   "group": "loco",
+   "icon": "tooth"
   },
   {
    "id": "digestif",
-   "name": "Chirurgie digestive et endoscopie",
+   "name": "Digestif et endoscopie",
    "sub": "Prothèses digestives et obésité",
    "why": "D’abord les DMI de l’endoscopie digestive ; ensuite la chirurgie et l’endoscopie de l’obésité, qui s’appuient sur les mêmes gestes.",
-   "group": "visc"
+   "group": "visc",
+   "icon": "scope"
   },
   {
    "id": "urologie",
    "name": "Urologie",
-   "sub": "Incontinence, neuromodulation, drainage",
+   "sub": "Incontinence, neuromodulation, sondes, accès",
    "why": "Les DMI de la continence et du drainage urinaire, avec la surveillance renforcée des bandelettes.",
-   "group": "visc"
+   "group": "visc",
+   "icon": "kidney"
   },
   {
    "id": "gyneco",
-   "name": "Gynécologie",
-   "sub": "Bandelettes, prolapsus, mailles",
-   "why": "Les DMI du plancher pelvien et la leçon de sécurité des mailles.",
-   "group": "visc"
-  },
-  {
-   "id": "plastique",
-   "name": "Chirurgie plastique",
-   "sub": "Implants mammaires et expansion",
-   "why": "Un implant à forte histoire de sécurité : retrait de lot, registre, traçabilité.",
-   "group": "visc"
+   "name": "Gynécologie, sein et plastique",
+   "sub": "Bandelettes, mailles, implants mammaires",
+   "why": "Les DMI du plancher pelvien et la leçon de sécurité des mailles, puis un implant à forte histoire de sécurité : retrait de lot, registre, traçabilité.",
+   "group": "visc",
+   "icon": "venus"
   },
   {
    "id": "ophta",
-   "name": "Ophtalmologie",
-   "sub": "Cataracte et rétine",
-   "why": "D’abord la cataracte et sa console ; ensuite la vitrectomie, qui se fait sur les mêmes machines.",
-   "group": "tete"
+   "name": "Cataracte et segment antérieur",
+   "sub": "DMI, phacoémulsification, couteaux, colorants",
+   "why": "D’abord les DMI de l’œil, puis la cataracte et sa console, avec ses consommables : couteaux, colorants et irrigation.",
+   "group": "tete",
+   "icon": "lens"
+  },
+  {
+   "id": "retine",
+   "name": "Rétine et injections",
+   "sub": "Trou maculaire, injection intravitréenne",
+   "why": "La vitrectomie se fait sur les mêmes machines que la cataracte ; l’injection intravitréenne est le geste le plus répandu.",
+   "group": "tete",
+   "icon": "syringe"
+  },
+  {
+   "id": "oculaire",
+   "name": "Champ opératoire et surface oculaire",
+   "sub": "Asepsie, lentilles, larmes",
+   "why": "",
+   "group": "tete",
+   "icon": "shield"
   },
   {
    "id": "orl",
    "name": "ORL et audition",
-   "sub": "Implants d’oreille",
+   "sub": "Implants d’oreille et épistaxis",
    "why": "Des implants à ancrage osseux à l’implant cochléaire : restaurer l’audition.",
-   "group": "tete"
+   "group": "tete",
+   "icon": "ear"
   },
   {
-   "id": "douleur",
-   "name": "Douleur et neurostimulation",
-   "sub": "TENS et stimulation médullaire",
-   "why": "Du TENS à l’implant actif : la neurostimulation face à la douleur neuropathique.",
-   "group": "tete"
-  },
-  {
-   "id": "neurochir",
-   "name": "Neurochirurgie et épilepsie",
-   "sub": "Épilepsie, neurostimulation, électrodes",
-   "why": "De la première crise à l’implant : comprendre l’épilepsie, puis explorer le cerveau avant d’opérer.",
-   "group": "tete"
+   "id": "neuro",
+   "name": "Neurologie, épilepsie et douleur",
+   "sub": "Neurostimulation, électrodes, épilepsie",
+   "why": "De la douleur neuropathique à l’épilepsie : la neurostimulation, puis comprendre l’épilepsie et explorer le cerveau avant d’opérer.",
+   "group": "tete",
+   "icon": "bolt"
   }
  ],
  "courses": [
@@ -456,7 +486,7 @@
    "id": "evaluation-clinique",
    "short": "Évaluation clinique",
    "title": "Évaluation clinique et investigation clinique des DM",
-   "track": "fabricant",
+   "track": "preuves",
    "summary": "Évaluation clinique (article 61 du MDR), équivalence, investigation obligatoire pour les implants et la classe III sauf quatre exceptions, règles de l’investigation, puis PMS, PMCF, PSUR et SSCP après la mise sur le marché.",
    "statut": "Cours du DU DMI, réglementation",
    "fabricant": "Snitem ; Medtronic",
@@ -501,7 +531,7 @@
    "id": "iud-tracabilite",
    "short": "Traçabilité, IUD, EUDAMED",
    "title": "Traçabilité des DM : IUD, carte d’implant et EUDAMED",
-   "track": "fabricant",
+   "track": "preuves",
    "summary": "Le système d’identifiant unique (IUD-ID, IUD-IP, entités d’attribution, échéances), la chaîne de traçabilité et la conservation, la carte d’implant et ses dispenses, EUDAMED (modules, calendrier réel) et le lien avec la pharmacie hospitalière.",
    "statut": "Cours du DU DMI, réglementation",
    "fabricant": "Snitem ; Medtronic",
@@ -572,7 +602,7 @@
    "id": "export",
    "short": "Export : FDA et ANVISA",
    "title": "Enregistrer un DM à l’export : États-Unis (FDA) et Brésil (ANVISA)",
-   "track": "fabricant",
+   "track": "preuves",
    "summary": "Les étapes d’un enregistrement hors Europe, puis deux cas : États-Unis (enregistrement annuel, 510(k), De Novo, PMA, QMSR) et Brésil (classes, notificação et registro, détenteur local, BPF, INMETRO).",
    "statut": "Cours du DU DMI, enregistrement export",
    "fabricant": "Industrie du DM (direction des affaires réglementaires)",
@@ -725,6 +755,161 @@
      "to": "evaluation-hospitaliere",
      "section": null,
      "text": "Côté hôpital : évaluer un DM."
+    }
+   ]
+  },
+  {
+   "id": "ansm",
+   "short": "L’ANSM et les DM",
+   "title": "L’ANSM et ses missions sur les dispositifs médicaux",
+   "track": "vigilance",
+   "summary": "Le rôle de l’autorité française sur les DM : missions (article L5311-1), cadre du marquage CE, direction DMDIV, leviers de surveillance du marché et cinq exemples réels, avec l’état au 26 novembre 2026.",
+   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
+   "fabricant": "ANSM (DAPTEC, DMDIV)",
+   "repere": "Code de la santé publique, articles L5311-1 et L5312-1 ; règlement (UE) 2017/745",
+   "maj": "26 novembre 2026",
+   "doc": null,
+   "figs": [
+    "an1",
+    "an2",
+    "an3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Le volet incidents de la surveillance du marché, détaillé de l’hôpital au fabricant."
+    },
+    {
+     "to": "mdr",
+     "section": "^definition",
+     "text": "La définition du DM, l’annexe XVI et le rôle des organismes notifiés."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": "eudamed",
+     "text": "EUDAMED : la base européenne où l’ANSM voit les acteurs, les certificats et les alertes."
+    },
+    {
+     "to": "droit",
+     "section": "responsabilite administrative",
+     "text": "Les sanctions de l’ANSM vues sous l’angle du droit."
+    },
+    {
+     "to": "mammaires",
+     "section": "^reglementation",
+     "text": "Le retrait de 2019 des implants macrotexturés."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "Surveillance renforcée des bandelettes."
+    },
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Surveillance des implants pelviens."
+    }
+   ]
+  },
+  {
+   "id": "materiovigilance",
+   "short": "Matériovigilance",
+   "title": "Matériovigilance : à l’hôpital, chez le fabricant, à l’ANSM",
+   "track": "vigilance",
+   "summary": "Comment un incident lié à un DM remonte du soignant au correspondant local, à l’ANSM et au fabricant, et ce que le fabricant doit notifier (MIR, tendances, FSCA, FSN), avec l’état d’EUDAMED au 26 novembre 2026.",
+   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
+   "fabricant": "CHU de Lille (matériovigilance) ; industrie du DM (point de vue du fabricant)",
+   "repere": "Code de la santé publique, L5212-2 et R5212-14 ; règlement (UE) 2017/745, articles 86 à 92",
+   "maj": "26 novembre 2026",
+   "doc": null,
+   "figs": [
+    "mv1",
+    "mv2",
+    "mv3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "ansm",
+     "section": "^la surveillance",
+     "text": "Ce que l’autorité fait de ces signalements : inspections, décisions de police sanitaire."
+    },
+    {
+     "to": "gestion-risques",
+     "section": "rapport revue production",
+     "text": "Le retour du terrain dans l’analyse de risque du fabricant."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": "^la chaine",
+     "text": "La traçabilité qui permet de retrouver lots et patients après une alerte."
+    },
+    {
+     "to": "droit",
+     "section": "responsabilite penale",
+     "text": "Les infractions liées aux DM, dont le défaut de signalement."
+    },
+    {
+     "to": "mammaires",
+     "section": "^complications",
+     "text": "Un cas d’école : retrait de 2019, lymphome anaplasique, registre."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Alertes sur électrodes et générateurs."
+    },
+    {
+     "to": "endoscopie-digestive",
+     "section": null,
+     "text": "Alertes ANSM sur les duodénoscopes."
+    },
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Mailles : enquêtes et surveillance renforcée."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Alertes sur cathéters, pompes et ventilateurs."
+    },
+    {
+     "to": "maxillo-facial",
+     "section": null,
+     "text": "Alerte sur les prothèses d’ATM."
+    },
+    {
+     "to": "asahi",
+     "section": null,
+     "text": "Exemple concret : fracture de guide et fragment retenu."
+    },
+    {
+     "to": "circuit-dm",
+     "section": "circuits particuliers",
+     "text": "La quarantaine et les retours dans le circuit."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": "^complications",
+     "text": "Un rappel réel de décembre 2026, étape par étape."
+    },
+    {
+     "to": "epilepsie",
+     "section": "^complications",
+     "text": "Trier un stock au numéro de série : les alertes SenTiva de 2025."
     }
    ]
   },
@@ -943,161 +1128,6 @@
    ]
   },
   {
-   "id": "ansm",
-   "short": "L’ANSM et les DM",
-   "title": "L’ANSM et ses missions sur les dispositifs médicaux",
-   "track": "vigilance",
-   "summary": "Le rôle de l’autorité française sur les DM : missions (article L5311-1), cadre du marquage CE, direction DMDIV, leviers de surveillance du marché et cinq exemples réels, avec l’état au 26 novembre 2026.",
-   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
-   "fabricant": "ANSM (DAPTEC, DMDIV)",
-   "repere": "Code de la santé publique, articles L5311-1 et L5312-1 ; règlement (UE) 2017/745",
-   "maj": "26 novembre 2026",
-   "doc": null,
-   "figs": [
-    "an1",
-    "an2",
-    "an3"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Origine du cours",
-    "repere": "Texte de référence"
-   },
-   "grille": false,
-   "related": [
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Le volet incidents de la surveillance du marché, détaillé de l’hôpital au fabricant."
-    },
-    {
-     "to": "mdr",
-     "section": "^definition",
-     "text": "La définition du DM, l’annexe XVI et le rôle des organismes notifiés."
-    },
-    {
-     "to": "iud-tracabilite",
-     "section": "eudamed",
-     "text": "EUDAMED : la base européenne où l’ANSM voit les acteurs, les certificats et les alertes."
-    },
-    {
-     "to": "droit",
-     "section": "responsabilite administrative",
-     "text": "Les sanctions de l’ANSM vues sous l’angle du droit."
-    },
-    {
-     "to": "mammaires",
-     "section": "^reglementation",
-     "text": "Le retrait de 2019 des implants macrotexturés."
-    },
-    {
-     "to": "urologie",
-     "section": null,
-     "text": "Surveillance renforcée des bandelettes."
-    },
-    {
-     "to": "gynecologie",
-     "section": null,
-     "text": "Surveillance des implants pelviens."
-    }
-   ]
-  },
-  {
-   "id": "materiovigilance",
-   "short": "Matériovigilance",
-   "title": "Matériovigilance : à l’hôpital, chez le fabricant, à l’ANSM",
-   "track": "vigilance",
-   "summary": "Comment un incident lié à un DM remonte du soignant au correspondant local, à l’ANSM et au fabricant, et ce que le fabricant doit notifier (MIR, tendances, FSCA, FSN), avec l’état d’EUDAMED au 26 novembre 2026.",
-   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, vigilance",
-   "fabricant": "CHU de Lille (matériovigilance) ; industrie du DM (point de vue du fabricant)",
-   "repere": "Code de la santé publique, L5212-2 et R5212-14 ; règlement (UE) 2017/745, articles 86 à 92",
-   "maj": "26 novembre 2026",
-   "doc": null,
-   "figs": [
-    "mv1",
-    "mv2",
-    "mv3"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Origine du cours",
-    "repere": "Texte de référence"
-   },
-   "grille": false,
-   "related": [
-    {
-     "to": "ansm",
-     "section": "^la surveillance",
-     "text": "Ce que l’autorité fait de ces signalements : inspections, décisions de police sanitaire."
-    },
-    {
-     "to": "gestion-risques",
-     "section": "rapport revue production",
-     "text": "Le retour du terrain dans l’analyse de risque du fabricant."
-    },
-    {
-     "to": "iud-tracabilite",
-     "section": "^la chaine",
-     "text": "La traçabilité qui permet de retrouver lots et patients après une alerte."
-    },
-    {
-     "to": "droit",
-     "section": "responsabilite penale",
-     "text": "Les infractions liées aux DM, dont le défaut de signalement."
-    },
-    {
-     "to": "mammaires",
-     "section": "^complications",
-     "text": "Un cas d’école : retrait de 2019, lymphome anaplasique, registre."
-    },
-    {
-     "to": "neurostimulation",
-     "section": null,
-     "text": "Alertes sur électrodes et générateurs."
-    },
-    {
-     "to": "endoscopie-digestive",
-     "section": null,
-     "text": "Alertes ANSM sur les duodénoscopes."
-    },
-    {
-     "to": "gynecologie",
-     "section": null,
-     "text": "Mailles : enquêtes et surveillance renforcée."
-    },
-    {
-     "to": "anesthesie-reanimation",
-     "section": null,
-     "text": "Alertes sur cathéters, pompes et ventilateurs."
-    },
-    {
-     "to": "maxillo-facial",
-     "section": null,
-     "text": "Alerte sur les prothèses d’ATM."
-    },
-    {
-     "to": "asahi",
-     "section": null,
-     "text": "Exemple concret : fracture de guide et fragment retenu."
-    },
-    {
-     "to": "circuit-dm",
-     "section": "circuits particuliers",
-     "text": "La quarantaine et les retours dans le circuit."
-    },
-    {
-     "to": "electrodes-seeg",
-     "section": "^complications",
-     "text": "Un rappel réel de décembre 2026, étape par étape."
-    },
-    {
-     "to": "epilepsie",
-     "section": "^complications",
-     "text": "Trier un stock au numéro de série : les alertes SenTiva de 2025."
-    }
-   ]
-  },
-  {
    "id": "biomateriaux",
    "short": "Matériaux et biomatériaux",
    "title": "Matériaux, biomatériaux et biocompatibilité : trois générations de DM",
@@ -1107,7 +1137,7 @@
    "repere": "Règlement (UE) 2017/745, article 2 et annexe VIII ; série ISO 10993",
    "maj": "27 novembre 2026",
    "doc": null,
-   "track": "bases",
+   "track": "materiaux",
    "figs": [
     "bm1",
     "bm2",
@@ -1163,7 +1193,7 @@
    "repere": "MDR, annexe VIII règle 14 (classe III) et article 1, paragraphe 8",
    "maj": "27 novembre 2026",
    "doc": null,
-   "track": "bases",
+   "track": "materiaux",
    "figs": [
     "fo1",
     "fo2",
@@ -1419,21 +1449,20 @@
    ]
   },
   {
-   "id": "ortho-implants",
-   "short": "Implants en ortho-traumatologie",
-   "title": "Les implants en orthopédie-traumatologie : prothèses, ostéosynthèse, substituts",
-   "track": "ortho",
-   "summary": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux : définitions, pathologies concernées et stratégies, matériaux, mécanique et histoire des prothèses. La porte d’entrée du parcours Orthopédie.",
-   "statut": "Cours du DU DMI, implants orthopédiques",
-   "fabricant": "Service d’orthopédie, CHRU de Lille",
-   "repere": "Prothèses de hanche, genou, épaule : classe III (directive 2005/50/CE, puis MDR, règle 8)",
+   "id": "anesthesie-reanimation",
+   "short": "DM en anesthésie-réanimation",
+   "track": "anesthesie",
+   "title": "Les DM en anesthésie-réanimation : monitorage, voies d’abord, perfusion et ventilation",
+   "summary": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026.",
+   "statut": "Cours du DU DMI, anesthésie-réanimation",
+   "fabricant": "Service d’anesthésie-réanimation pédiatrique, hôpital Jeanne de Flandre, CHU de Lille",
+   "repere": "MDR, annexe VIII, règles 6 à 8 (selon la durée et le contact avec le système circulatoire central) ; n.d. dans le support",
    "maj": "27 novembre 2026",
    "doc": null,
    "figs": [
-    "oi1",
-    "oi2",
-    "oi3",
-    "oi4"
+    "an1",
+    "an2",
+    "an3"
    ],
    "labels": {
     "statut": "Nature",
@@ -1443,179 +1472,329 @@
    "grille": true,
    "related": [
     {
-     "to": "ortho-mise-en-oeuvre",
-     "section": "^les protheses de hanche",
-     "text": "La suite : composants d’une prothèse de hanche, complications et critères de jugement."
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Alertes sur cathéters, pompes et ventilateurs."
     },
     {
-     "to": "ancres",
-     "section": "^reglementation",
-     "text": "Un implant très proche en orthopédie : l’ancre, avec les mêmes matériaux (titane, PEEK, résorbables)."
+     "to": "financement",
+     "section": null,
+     "text": "Perfusion à domicile et PERFADOM."
     },
     {
-     "to": "biomateriaux",
-     "section": "trois generations",
-     "text": "Les mêmes matériaux vus sous l’angle des biomatériaux et de la biocompatibilité."
+     "to": "iud-tracabilite",
+     "section": null,
+     "text": "Traçabilité de la chambre implantable."
     },
     {
-     "to": "mdr",
-     "section": "^la classification",
-     "text": "Classe III des prothèses articulaires (règle 8)."
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "Swan-Ganz, PiCCO et ECMO : monitorage et assistance."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Cathéters et perfusion en détail."
+    },
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Intubation et trachéotomie en détail."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "VNI, ventilateurs et filtres."
     }
    ]
   },
   {
-   "id": "ortho-mise-en-oeuvre",
-   "short": "Prothèses : pose et critères",
-   "title": "Implants orthopédiques : mise en œuvre, complications et critères de jugement",
-   "track": "ortho",
-   "summary": "Comment on pose et on choisit une prothèse (surtout de hanche : couples de frottement, fixation, règles d’assemblage, robots), ce qui peut mal tourner (rupture de céramique) et comment on juge un implant : fonction, qualité de vie, survie, coût.",
-   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, orthopédie",
-   "fabricant": "Service d’orthopédie, hôpital Salengro, CHRU de Lille",
-   "repere": "MDR : prothèses articulaires en classe III (directive 2005/50/CE) ; recommandations HAS sur les prothèses de hanche, novembre 2014",
-   "maj": "27 novembre 2026",
+   "id": "abord-parenteral",
+   "short": "Abord parentéral",
+   "track": "anesthesie",
+   "title": "Abord parentéral : cathéters, chambres implantables et perfusion",
+   "summary": "Choisir entre cathéter court, midline, PICC, central et chambre ; administrer avec la bonne précision ; connecteurs, DEHP, complications.",
+   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
+   "fabricant": "Multiples (non détaillés)",
+   "repere": "ISO 80369 (connecteurs) ; SF2H 2019",
+   "maj": "11 décembre 2026",
    "doc": null,
    "figs": [
-    "om1",
-    "om2",
-    "om3",
-    "om4"
+    "pp1",
+    "pp2"
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Origine du cours",
+    "fabricant": "Fabricants",
     "repere": "Texte de référence"
    },
    "grille": true,
    "related": [
     {
-     "to": "ortho-implants",
-     "section": "^materiaux",
-     "text": "Définitions, matériaux et historique dont ce cours est la suite."
+     "to": "abord-digestif",
+     "section": null,
+     "text": "L’autre voie : nutrition entérale et ENFit."
     },
     {
-     "to": "financement",
-     "section": "^la lpp",
-     "text": "Codes LPPR par composant d’une prothèse."
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Nourrir par l’intestin quand il fonctionne."
     },
     {
-     "to": "has-cnedimts",
-     "section": "^criteres",
-     "text": "Avis de la CNEDiMTS et critères de jugement des implants."
-    },
-    {
-     "to": "iud-tracabilite",
-     "section": "^la chaine",
-     "text": "Traçabilité d’une prothèse, composant par composant."
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Chambre en coupe et perfusion au bloc."
     },
     {
      "to": "materiovigilance",
      "section": null,
-     "text": "Un composant fracturé ou un défaut d’implant se déclare."
+     "text": "Déclarer un incident sur cathéter ou pompe."
     }
    ]
   },
   {
-   "id": "ancres",
-   "short": "Ancres filetées de coiffe",
-   "title": "Ancres filetées de coiffe des rotateurs",
-   "track": "ortho",
-   "summary": "Une vis implantée dans la grosse tubérosité de l’humérus, qui porte les fils replaquant le tendon rompu sur son empreinte osseuse.",
-   "statut": "DMI (implant)",
-   "fabricant": "Arthrex, DePuy Mitek, Smith+Nephew, CONMED",
-   "repere": "Classe IIb ou III selon le matériau",
-   "maj": "5 novembre 2026",
-   "doc": "https://claude.ai/artifact/XoCxJBYt6CFHma6Z8yQ8Rs",
-   "figs": [
-    "c90c1b5c-df1e",
-    "def913d2-4a81",
-    "a20e1518-9d4b"
-   ],
-   "related": [
-    {
-     "to": "sutures",
-     "section": "le fil",
-     "text": "Les bases sur les fils : résorbable ou non, monofilament ou tressé, calibres."
-    },
-    {
-     "to": "flexability",
-     "section": "^reglementation",
-     "text": "Un DM à usage unique non implantable : compare sa réglementation et son financement avec ceux d’un implant."
-    },
-    {
-     "to": "smartablate",
-     "section": "^reglementation",
-     "text": "Un équipement et son consommable captif : utile pour comparer les points d’un cahier des charges."
-    },
-    {
-     "to": "phaco",
-     "section": "^reglementation",
-     "text": "Un autre implant, l’implant intraoculaire : radié de la LPP et financé dans le GHS."
-    },
-    {
-     "to": "financement",
-     "section": "^la lpp",
-     "text": "La LPPR en détail : titres, nom de marque ou ligne générique, durée d’inscription."
-    },
-    {
-     "to": "ortho-implants",
-     "section": "^materiaux",
-     "text": "L’orthopédie en général : familles d’implants, matériaux et historique."
-    },
-    {
-     "to": "main",
-     "section": "^les protheses",
-     "text": "Autre usage des ancres, au poignet et à la main."
-    }
-   ]
-  },
-  {
-   "id": "main",
-   "short": "Implants de la main",
-   "title": "Implants et dispositifs médicaux en chirurgie de la main",
-   "track": "ortho",
-   "summary": "Vis, plaques, prothèses de la base du pouce et du poignet, pyrocarbone, ancres, sutures et conduits nerveux : chaque structure de la main a son implant, avec classes MDR et état FDA au 27 novembre 2026.",
-   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, chirurgie de la main",
-   "fabricant": "Service d’orthopédie 1 et traumatologie, SOS Mains, CHU de Lille",
-   "repere": "MDR 2017/745, annexe VIII règle 8 : prothèses articulaires classe III, vis et plaques classe IIb",
-   "maj": "27 novembre 2026",
+   "id": "abord-digestif",
+   "short": "Abord digestif",
+   "track": "anesthesie",
+   "title": "Abord digestif : sondes, gastrostomies et stomies",
+   "summary": "Nutrition entérale, aspiration, tamponnement et appareillage des stomies.",
+   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
+   "fabricant": "Multiples (non détaillés)",
+   "repere": "ISO 80369-3 (ENFit)",
+   "maj": "11 décembre 2026",
    "doc": null,
    "figs": [
-    "ma1",
-    "ma2",
-    "ma3"
+    "ad1",
+    "ad2"
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Origine du cours",
+    "fabricant": "Fabricants",
     "repere": "Texte de référence"
    },
    "grille": true,
    "related": [
     {
-     "to": "ancres",
-     "section": "^reglementation",
-     "text": "Les ancres décrites en détail, y compris leur usage au poignet."
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Le cours complet sur la nutrition par sonde."
     },
     {
-     "to": "ortho-implants",
-     "section": "^materiaux",
-     "text": "Matériaux et mécanique des implants orthopédiques."
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Quand le tube digestif ne suffit pas."
     },
     {
-     "to": "ortho-mise-en-oeuvre",
-     "section": "^les protheses de hanche",
-     "text": "Prothèses articulaires : pose, complications, critères de jugement."
+     "to": "drainage",
+     "section": null,
+     "text": "Drain ou sonde : la différence."
     },
     {
-     "to": "sutures",
-     "section": "le fil",
-     "text": "Fils fins 8-0 à 11-0 pour la microchirurgie."
+     "to": "endoscopie-digestive",
+     "section": null,
+     "text": "Gestes et DM par voie endoscopique."
+    }
+   ]
+  },
+  {
+   "id": "nutrition-enterale",
+   "short": "Nutrition entérale",
+   "track": "anesthesie",
+   "title": "La nutrition entérale : sondes, gastrostomies, pompes et connectique ENFit",
+   "summary": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile.",
+   "statut": "Cours issu d’une recherche documentaire",
+   "fabricant": "Avanos, Nutricia, Fresenius Kabi, Vygon, Compat, AMT",
+   "repere": "ISO 80369-3 (ENFit), ISO 20695 ; classes I à III",
+   "maj": "23 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ne1",
+    "ne2",
+    "ne3",
+    "ne4",
+    "ne5",
+    "ne6"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "abord-digestif",
+     "section": null,
+     "text": "La vue d’ensemble : aspiration, tamponnement et stomies."
     },
     {
-     "to": "iud-tracabilite",
-     "section": "^la carte",
-     "text": "Quelles pièces de la main ont ou non une carte d’implant."
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "L’alternative quand l’intestin ne fonctionne pas."
+    },
+    {
+     "to": "endoscopie-digestive",
+     "section": "^autres dm",
+     "text": "La pose endoscopique de la gastrostomie."
+    },
+    {
+     "to": "financement",
+     "section": null,
+     "text": "Comprendre la LPPR et ses forfaits à domicile."
+    }
+   ]
+  },
+  {
+   "id": "voies-aeriennes",
+   "short": "Voies aériennes",
+   "track": "respi",
+   "title": "Voies aériennes : intubation, masques laryngés et trachéotomie",
+   "summary": "Du moins au plus invasif : canule, supraglottique, sonde, trachéotomie.",
+   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
+   "fabricant": "Multiples (non détaillés)",
+   "repere": "HAS-SFAR 2026 ; ISO 5361",
+   "maj": "11 décembre 2026",
+   "doc": null,
+   "figs": [
+    "vo1",
+    "vo2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Oxygéner et aspirer ensuite."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Brancher la machine et filtrer."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Place dans le circuit d’anesthésie."
+    },
+    {
+     "to": "canules-tracheotomie",
+     "section": null,
+     "text": "Les canules de trachéotomie en détail, et la valve de phonation."
+    }
+   ]
+  },
+  {
+   "id": "canules-tracheotomie",
+   "short": "Canules de trachéotomie",
+   "title": "Les canules de trachéotomie : modèles, valve de phonation et pince de Laborde",
+   "track": "respi",
+   "summary": "PVC, armée ou souple, chemise interne, valve de phonation (jamais ballonnet gonflé) et pince de Laborde.",
+   "statut": "DM stériles, non implantables (court à long terme)",
+   "fabricant": "Passy-Muir, Teleflex, Smiths Medical et autres (n.d.)",
+   "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; HAS flash sécurité 2024",
+   "figs": [
+    "ct1"
+   ],
+   "related": [
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Intubation et trachéotomie : le cours de base."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "La ventilation d’un patient trachéotomisé."
+    },
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Alertes sur les valves de phonation."
+    }
+   ],
+   "maj": "16 décembre 2026",
+   "doc": null,
+   "grille": true
+  },
+  {
+   "id": "oxygenotherapie",
+   "short": "Oxygène et aspiration",
+   "track": "respi",
+   "title": "Oxygène, nébulisation et aspiration trachéo-bronchique",
+   "summary": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration.",
+   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
+   "fabricant": "Multiples (non détaillés)",
+   "repere": "SRLF-SFMU (oxygène) ; AARC 2022",
+   "maj": "11 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ox1",
+    "ox2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Sondes et canules à aspirer."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Quand l’oxygène ne suffit plus."
+    },
+    {
+     "to": "financement",
+     "section": null,
+     "text": "Prestations à domicile."
+    }
+   ]
+  },
+  {
+   "id": "ventilation",
+   "short": "Ventilation et filtres",
+   "track": "respi",
+   "title": "Ventilation mécanique, VNI et filtres respiratoires",
+   "summary": "Indications de la VNI, interfaces, filtres et humidification, ventilation protectrice.",
+   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
+   "fabricant": "Multiples (non détaillés)",
+   "repere": "ERS/ATS 2017 ; ESICM 2023",
+   "maj": "11 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ve1",
+    "ve2"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Interfaces invasives."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Haut débit et oxygène."
+    },
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Rappels de ventilateurs."
     }
    ]
   },
@@ -1884,76 +2063,21 @@
    ]
   },
   {
-   "id": "mammaires",
-   "short": "Prothèses mammaires et expansion",
-   "title": "Prothèses mammaires et prothèses d’expansion",
-   "track": "plastique",
-   "summary": "Choix d’un procédé de reconstruction, implant mammaire (nature, paroi, forme), expandeur, complications, retrait des macrotexturés de 2019, traçabilité, registre obligatoire de 2024 et état au 27 novembre 2026.",
-   "statut": "Cours du DU Implantologie, chirurgie plastique",
-   "fabricant": "DU Implantologie, Université de Lille",
-   "repere": "MDR 2017/745, annexe VIII règle 8 : classe III ; décision ANSM du 2 avril 2019",
+   "id": "rythmologie-implantable",
+   "short": "Stimulateurs, DAI, auricule",
+   "title": "Rythmologie interventionnelle : stimulateurs, défibrillateurs, Holter implantable, occlusion d’auricule",
+   "track": "rythmo",
+   "summary": "Le tour des DMI actifs du cœur : stimulateurs et code des modes, resynchronisation, stimulateurs sans sonde, défibrillateurs (endocavitaire, sous-cutané, extravasculaire), Holter implantable et occlusion d’auricule, avec avis HAS et alertes vérifiés au 27 novembre 2026.",
+   "statut": "Cours du DU DMI, rythmologie interventionnelle",
+   "fabricant": "Lille (rattachement n.d.)",
+   "repere": "MDR, règle 8 : classe III (implants actifs, contact avec le cœur) ; ESC 2021 stimulation et resynchronisation",
    "maj": "27 novembre 2026",
    "doc": null,
    "figs": [
-    "mm1",
-    "mm2",
-    "mm3"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Intervenant",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "iud-tracabilite",
-     "section": "^la carte",
-     "text": "Carte d’implant : les implants mammaires n’en sont pas dispensés."
-    },
-    {
-     "to": "materiovigilance",
-     "section": "exemples",
-     "text": "Rappels, retrait de 2019 et lymphome anaplasique : la vigilance sur un implant."
-    },
-    {
-     "to": "ansm",
-     "section": "surveillance",
-     "text": "Décision de retrait du 2 avril 2019 et surveillance du marché."
-    },
-    {
-     "to": "financement",
-     "section": "^la lpp",
-     "text": "Inscription LPP des implants mammaires."
-    },
-    {
-     "to": "biomateriaux",
-     "section": "biocompatibilite",
-     "text": "Silicone, enveloppe et bio-incompatibilité."
-    },
-    {
-     "to": "gynecologie",
-     "section": null,
-     "text": "Autres implants de classe III : mailles et retraits."
-    }
-   ]
-  },
-  {
-   "id": "gynecologie",
-   "short": "DMI en gynécologie",
-   "title": "Les DMI en gynécologie : bandelettes, pessaires, prothèses de prolapsus et sécurité des mailles",
-   "track": "gyneco",
-   "summary": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026.",
-   "statut": "Cours du DU DMI, gynécologie pelvienne",
-   "fabricant": "Service de chirurgie gynécologique, hôpital Jeanne de Flandre, CHU de Lille",
-   "repere": "MDR 2017/745, annexe VIII règle 8 : mailles chirurgicales en classe III ; arrêtés du 25 avril 2025",
-   "maj": "27 novembre 2026",
-   "doc": null,
-   "figs": [
-    "gy1",
-    "gy2",
-    "gy3",
-    "gy4"
+    "ri1",
+    "ri2",
+    "ri3",
+    "ri4"
    ],
    "labels": {
     "statut": "Nature",
@@ -1963,31 +2087,463 @@
    "grille": true,
    "related": [
     {
-     "to": "urologie",
+     "to": "flexability",
      "section": null,
-     "text": "Les mêmes bandelettes, vues par l’urologue."
+     "text": "Ablation : une situation à risque pour un porteur de stimulateur ou de défibrillateur."
     },
     {
-     "to": "mammaires",
+     "to": "sphere9",
      "section": null,
-     "text": "Autre implant de classe III : traçabilité, registre, retraits."
+     "text": "Autre cathéter d’ablation, côté fibrillation atriale."
+    },
+    {
+     "to": "chirurgie-cardiaque",
+     "section": null,
+     "text": "Équipe de chirurgie cardiaque sur site, sondes épicardiques, clip d’auricule."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "L’autre grande famille de DMI actifs."
     },
     {
      "to": "iud-tracabilite",
-     "section": "^la carte",
-     "text": "Document d’identification de l’implant pour bandelettes et prothèses."
+     "section": null,
+     "text": "Numéro de série du boîtier et de chaque sonde."
     },
     {
-     "to": "ansm",
+     "to": "epilepsie",
+     "section": "^complications",
+     "text": "Le stimulateur du nerf vague : alertes et conditions d’IRM."
+    }
+   ]
+  },
+  {
+   "id": "flexability",
+   "short": "FlexAbility SE",
+   "title": "FlexAbility SE (Abbott) : cathéter d’ablation Sensor Enabled",
+   "track": "rythmo",
+   "summary": "Cathéter d’ablation par radiofréquence irrigué, à pointe flexible et capteur magnétique. Il ne fonctionne qu’avec un générateur, une pompe et une cartographie 3D.",
+   "statut": "DM à usage unique, non implantable",
+   "fabricant": "Abbott",
+   "repere": "PMA FDA P110016",
+   "maj": "5 novembre 2026",
+   "doc": "https://claude.ai/artifact/LZJvLGAt7t8ZdBj5TVYF8N",
+   "figs": [
+    "a7d4e251-b5a9",
+    "3f63fffa-09c5"
+   ],
+   "related": [
+    {
+     "to": "smartablate",
      "section": null,
-     "text": "Surveillance renforcée des implants pelviens."
+     "text": "Même geste, l’autre moitié du circuit : le générateur et la pompe, vus chez le concurrent Biosense Webster."
+    },
+    {
+     "to": "smartablate",
+     "section": "^tableau comparatif",
+     "text": "Son tableau comparatif situe l’Ampere d’Abbott face au SmartAblate, au nGEN et à l’INTELLAGEN."
+    },
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Autre spécialité, même grille : compare la traçabilité d’un DMI avec celle d’un DM non implantable."
+    },
+    {
+     "to": "sphere9",
+     "section": null,
+     "text": "Le cathéter de nouvelle génération : champ pulsé et radiofréquence avec un seul cathéter, et ses résultats face à la RF."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
+    }
+   ]
+  },
+  {
+   "id": "sphere9",
+   "short": "Sphere-9",
+   "title": "Sphere-9 (Medtronic) : cathéter d’ablation par champ pulsé et radiofréquence",
+   "track": "rythmo",
+   "summary": "Le cathéter tout-en-un du système Affera : cartographie, champ pulsé et radiofréquence avec une pointe en treillis de 9 mm. Non implantable, mais captif d’un système entier.",
+   "statut": "DM non implantable, usage unique",
+   "fabricant": "Medtronic (Affera)",
+   "repere": "PMA FDA P240013 ; marquage CE 2023 ; réf. AFR-00001",
+   "maj": "25 novembre 2026",
+   "doc": null,
+   "figs": [
+    "sph1",
+    "sph2",
+    "sph3",
+    "sph4",
+    "sph5",
+    "sph6"
+   ],
+   "related": [
+    {
+     "to": "flexability",
+     "section": null,
+     "text": "Le cathéter d’ablation par radiofréquence irriguée classique, avec les rappels sur les arythmies : le point de comparaison du Sphere-9."
+    },
+    {
+     "to": "smartablate",
+     "section": "^reglementation",
+     "text": "Le générateur et la pompe d’un autre fournisseur : mêmes questions d’achat pour un système captif."
+    },
+    {
+     "to": "smartablate",
+     "section": "^tableau comparatif",
+     "text": "Le tableau des générateurs RF, à comparer aux deux générateurs et à la pompe du système Affera."
+    },
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Autre spécialité, même grille : traçabilité d’un implant face à celle d’un cathéter non implantable."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
+    }
+   ]
+  },
+  {
+   "id": "smartablate",
+   "short": "SmartAblate",
+   "title": "SmartAblate (Biosense Webster) : générateur et pompe d’ablation",
+   "track": "rythmo",
+   "summary": "Le système d’énergie et d’irrigation de l’ablation par radiofréquence : générateur RF, pompe, télécommande. Ni cathéter ni implant.",
+   "statut": "Équipement non implantable",
+   "fabricant": "Biosense Webster (J&J MedTech), fabriqué par Stockert GmbH",
+   "repere": "PMA FDA P990071, classe III",
+   "maj": "5 novembre 2026",
+   "doc": "https://claude.ai/artifact/UjxuydbkL2eMHJ9MwcbqRC",
+   "figs": [
+    "d8636e0d-d970",
+    "ea0a1706-b7d0"
+   ],
+   "related": [
+    {
+     "to": "flexability",
+     "section": null,
+     "text": "Le cathéter que ce type de système alimente, avec les rappels sur les arythmies et l’ablation RF irriguée."
+    },
+    {
+     "to": "flexability",
+     "section": "circuit autour",
+     "text": "Le circuit équivalent chez Abbott : Ampere, Cool Point et EnSite."
+    },
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Autre spécialité, même grille : les achats d’un implant (kits, allotissement) face à ceux d’un système captif."
+    },
+    {
+     "to": "phaco",
+     "section": "^reglementation",
+     "text": "Autre console à pompe et consommables captifs, en ophtalmologie : mêmes questions pour un marché."
+    },
+    {
+     "to": "sphere9",
+     "section": "circuit autour",
+     "text": "Un cathéter à double énergie et son système captif (générateurs, pompe, cartographie) chez Medtronic."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "exemples",
+     "text": "Un exemple de circuit d’alerte : rappel de lot, action corrective, information de sécurité."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
+    }
+   ]
+  },
+  {
+   "id": "ortho-implants",
+   "short": "Implants en ortho-traumatologie",
+   "title": "Les implants en orthopédie-traumatologie : prothèses, ostéosynthèse, substituts",
+   "track": "ortho",
+   "summary": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux : définitions, pathologies concernées et stratégies, matériaux, mécanique et histoire des prothèses. La porte d’entrée du parcours Orthopédie.",
+   "statut": "Cours du DU DMI, implants orthopédiques",
+   "fabricant": "Service d’orthopédie, CHRU de Lille",
+   "repere": "Prothèses de hanche, genou, épaule : classe III (directive 2005/50/CE, puis MDR, règle 8)",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "oi1",
+    "oi2",
+    "oi3",
+    "oi4"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "^les protheses de hanche",
+     "text": "La suite : composants d’une prothèse de hanche, complications et critères de jugement."
+    },
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Un implant très proche en orthopédie : l’ancre, avec les mêmes matériaux (titane, PEEK, résorbables)."
+    },
+    {
+     "to": "biomateriaux",
+     "section": "trois generations",
+     "text": "Les mêmes matériaux vus sous l’angle des biomatériaux et de la biocompatibilité."
+    },
+    {
+     "to": "mdr",
+     "section": "^la classification",
+     "text": "Classe III des prothèses articulaires (règle 8)."
+    }
+   ]
+  },
+  {
+   "id": "ortho-mise-en-oeuvre",
+   "short": "Prothèses : pose et critères",
+   "title": "Implants orthopédiques : mise en œuvre, complications et critères de jugement",
+   "track": "ortho",
+   "summary": "Comment on pose et on choisit une prothèse (surtout de hanche : couples de frottement, fixation, règles d’assemblage, robots), ce qui peut mal tourner (rupture de céramique) et comment on juge un implant : fonction, qualité de vie, survie, coût.",
+   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, orthopédie",
+   "fabricant": "Service d’orthopédie, hôpital Salengro, CHRU de Lille",
+   "repere": "MDR : prothèses articulaires en classe III (directive 2005/50/CE) ; recommandations HAS sur les prothèses de hanche, novembre 2014",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "om1",
+    "om2",
+    "om3",
+    "om4"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "ortho-implants",
+     "section": "^materiaux",
+     "text": "Définitions, matériaux et historique dont ce cours est la suite."
+    },
+    {
+     "to": "financement",
+     "section": "^la lpp",
+     "text": "Codes LPPR par composant d’une prothèse."
+    },
+    {
+     "to": "has-cnedimts",
+     "section": "^criteres",
+     "text": "Avis de la CNEDiMTS et critères de jugement des implants."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": "^la chaine",
+     "text": "Traçabilité d’une prothèse, composant par composant."
     },
     {
      "to": "materiovigilance",
      "section": null,
-     "text": "Déclaration des complications de mailles."
+     "text": "Un composant fracturé ou un défaut d’implant se déclare."
     }
    ]
+  },
+  {
+   "id": "ancres",
+   "short": "Ancres filetées de coiffe",
+   "title": "Ancres filetées de coiffe des rotateurs",
+   "track": "ortho",
+   "summary": "Une vis implantée dans la grosse tubérosité de l’humérus, qui porte les fils replaquant le tendon rompu sur son empreinte osseuse.",
+   "statut": "DMI (implant)",
+   "fabricant": "Arthrex, DePuy Mitek, Smith+Nephew, CONMED",
+   "repere": "Classe IIb ou III selon le matériau",
+   "maj": "5 novembre 2026",
+   "doc": "https://claude.ai/artifact/XoCxJBYt6CFHma6Z8yQ8Rs",
+   "figs": [
+    "c90c1b5c-df1e",
+    "def913d2-4a81",
+    "a20e1518-9d4b"
+   ],
+   "related": [
+    {
+     "to": "sutures",
+     "section": "le fil",
+     "text": "Les bases sur les fils : résorbable ou non, monofilament ou tressé, calibres."
+    },
+    {
+     "to": "flexability",
+     "section": "^reglementation",
+     "text": "Un DM à usage unique non implantable : compare sa réglementation et son financement avec ceux d’un implant."
+    },
+    {
+     "to": "smartablate",
+     "section": "^reglementation",
+     "text": "Un équipement et son consommable captif : utile pour comparer les points d’un cahier des charges."
+    },
+    {
+     "to": "phaco",
+     "section": "^reglementation",
+     "text": "Un autre implant, l’implant intraoculaire : radié de la LPP et financé dans le GHS."
+    },
+    {
+     "to": "financement",
+     "section": "^la lpp",
+     "text": "La LPPR en détail : titres, nom de marque ou ligne générique, durée d’inscription."
+    },
+    {
+     "to": "ortho-implants",
+     "section": "^materiaux",
+     "text": "L’orthopédie en général : familles d’implants, matériaux et historique."
+    },
+    {
+     "to": "main",
+     "section": "^les protheses",
+     "text": "Autre usage des ancres, au poignet et à la main."
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "short": "Implants de la main",
+   "title": "Implants et dispositifs médicaux en chirurgie de la main",
+   "track": "ortho",
+   "summary": "Vis, plaques, prothèses de la base du pouce et du poignet, pyrocarbone, ancres, sutures et conduits nerveux : chaque structure de la main a son implant, avec classes MDR et état FDA au 27 novembre 2026.",
+   "statut": "Cours du DU DMI et du Master 2 DM et biomatériaux, chirurgie de la main",
+   "fabricant": "Service d’orthopédie 1 et traumatologie, SOS Mains, CHU de Lille",
+   "repere": "MDR 2017/745, annexe VIII règle 8 : prothèses articulaires classe III, vis et plaques classe IIb",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "ma1",
+    "ma2",
+    "ma3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Les ancres décrites en détail, y compris leur usage au poignet."
+    },
+    {
+     "to": "ortho-implants",
+     "section": "^materiaux",
+     "text": "Matériaux et mécanique des implants orthopédiques."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "^les protheses de hanche",
+     "text": "Prothèses articulaires : pose, complications, critères de jugement."
+    },
+    {
+     "to": "sutures",
+     "section": "le fil",
+     "text": "Fils fins 8-0 à 11-0 pour la microchirurgie."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": "^la carte",
+     "text": "Quelles pièces de la main ont ou non une carte d’implant."
+    }
+   ]
+  },
+  {
+   "id": "maxillo-facial",
+   "short": "Chirurgie maxillo-faciale",
+   "track": "maxillo",
+   "title": "Les DMI en chirurgie maxillo-faciale et stomatologie : plaques, grilles, prothèses et implants sur mesure",
+   "summary": "Ostéosynthèse en titane, chirurgie orthognathique, plancher d’orbite, reconstruction mandibulaire et implants dentaires, DM sur mesure et impression 3D (MDR), prothèses d’ATM évaluées par la HAS, remboursement et alertes jusqu’en 2026.",
+   "statut": "Cours du DU DMI, chirurgie maxillo-faciale et stomatologie",
+   "fabricant": "Département universitaire de chirurgie maxillofaciale et stomatologie, hôpital Roger Salengro, CHU de Lille",
+   "repere": "MDR : article 21, article 52 § 8 et annexe XIII (dispositifs sur mesure) ; règle 8, classe IIb par défaut",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "mx1",
+    "mx2",
+    "mx3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "mdr",
+     "section": "^evaluation de la conformite",
+     "text": "DM sur mesure : article 21, annexe XIII."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": "^la carte",
+     "text": "Plaques et vis exemptées de carte d’implant ; sur mesure sans IUD."
+    },
+    {
+     "to": "ortho-implants",
+     "section": "^materiaux",
+     "text": "Ostéosynthèse et titane."
+    },
+    {
+     "to": "biomateriaux",
+     "section": "deuxieme generation",
+     "text": "Titane, PLA et polyéthylène."
+    },
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Alerte sur les prothèses d’ATM."
+    },
+    {
+     "to": "irrigation-dentaire",
+     "section": null,
+     "text": "L’irrigation du forage implantaire."
+    }
+   ]
+  },
+  {
+   "id": "irrigation-dentaire",
+   "short": "Irrigation dentaire",
+   "title": "L’irrigation en chirurgie dentaire et implantaire : tubulure de moteur chirurgical",
+   "track": "maxillo",
+   "summary": "Pompe péristaltique, tubulure à usage unique et échauffement de l’os lors du forage.",
+   "statut": "Accessoire de DM actif, usage unique",
+   "fabricant": "NSK, Hygitech, VIDU, Omnia",
+   "repere": "Classe n.d.",
+   "figs": [
+    "id1"
+   ],
+   "related": [
+    {
+     "to": "maxillo-facial",
+     "section": null,
+     "text": "Les implants dentaires et la reconstruction."
+    },
+    {
+     "to": "biomateriaux",
+     "section": null,
+     "text": "Le titane des implants forés."
+    }
+   ],
+   "maj": "16 décembre 2026",
+   "doc": null,
+   "grille": true
   },
   {
    "id": "endoscopie-digestive",
@@ -2292,20 +2848,21 @@
    "grille": true
   },
   {
-   "id": "neurostimulation",
-   "short": "Neurostimulation : TENS, SCS",
-   "title": "Douleurs neuropathiques et neurostimulation : TENS et stimulation médullaire",
-   "track": "douleur",
-   "summary": "De la douleur neuropathique à la neurostimulation : théorie du portillon, TENS, stimulation médullaire en deux temps (test de 7 à 15 jours, implantation si la douleur baisse d’au moins 50 %), remboursement, classe MDR et alertes.",
-   "statut": "Cours du DU DMI, douleur et neurostimulation",
-   "fabricant": "Service de neurochirurgie, CHU de Lille",
-   "repere": "MDR : classe III (neurostimulateur implantable actif) ; LPP, avis CNEDiMTS",
+   "id": "gynecologie",
+   "short": "DMI en gynécologie",
+   "title": "Les DMI en gynécologie : bandelettes, pessaires, prothèses de prolapsus et sécurité des mailles",
+   "track": "gyneco",
+   "summary": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026.",
+   "statut": "Cours du DU DMI, gynécologie pelvienne",
+   "fabricant": "Service de chirurgie gynécologique, hôpital Jeanne de Flandre, CHU de Lille",
+   "repere": "MDR 2017/745, annexe VIII règle 8 : mailles chirurgicales en classe III ; arrêtés du 25 avril 2025",
    "maj": "27 novembre 2026",
    "doc": null,
    "figs": [
-    "ns1",
-    "ns2",
-    "ns3"
+    "gy1",
+    "gy2",
+    "gy3",
+    "gy4"
    ],
    "labels": {
     "statut": "Nature",
@@ -2314,770 +2871,85 @@
    },
    "grille": true,
    "related": [
-    {
-     "to": "iud-tracabilite",
-     "section": "^la carte",
-     "text": "Un DMI actif : carte d’implant et compatibilité IRM du système complet."
-    },
-    {
-     "to": "materiovigilance",
-     "section": "exemples",
-     "text": "Défaillances d’électrodes et de générateurs : alertes FDA et ANSM."
-    },
-    {
-     "to": "financement",
-     "section": "^la lpp",
-     "text": "LPP sous nom de marque et tarifs du TENS."
-    },
-    {
-     "to": "has-cnedimts",
-     "section": null,
-     "text": "Avis CNEDiMTS sur les systèmes de stimulation médullaire."
-    },
-    {
-     "to": "assistances-circulatoires",
-     "section": null,
-     "text": "Autre DMI actif implantable."
-    },
-    {
-     "to": "rythmologie-implantable",
-     "section": null,
-     "text": "Autre grande famille de DMI actifs."
-    },
     {
      "to": "urologie",
      "section": null,
-     "text": "Neuromodulation sacrée."
+     "text": "Les mêmes bandelettes, vues par l’urologue."
     },
     {
-     "to": "electrodes-seeg",
+     "to": "mammaires",
      "section": null,
-     "text": "Les électrodes profondes qui enregistrent, dans le bilan d’épilepsie."
-    },
-    {
-     "to": "epilepsie",
-     "section": "^le dm : la stimulation",
-     "text": "La stimulation du nerf vague dans l’épilepsie."
-    }
-   ]
-  },
-  {
-   "id": "otologie",
-   "short": "DMI en otologie",
-   "title": "Les DMI en otologie : implants d’oreille moyenne, d’oreille interne et transducteurs",
-   "track": "orl",
-   "summary": "Du bilan audiométrique au DMI : implants à ancrage osseux, implant d’oreille moyenne, implants cochléaires et du tronc cérébral, prothèses ossiculaires, avec indications, classes MDR et avis HAS à jour.",
-   "statut": "Cours du DU DMI, otologie",
-   "fabricant": "DU DMI, Université de Lille",
-   "repere": "MDR : implants actifs de classe III (avis HAS) ; n.d. dans le support",
-   "maj": "27 novembre 2026",
-   "doc": null,
-   "figs": [
-    "ot1",
-    "ot2",
-    "ot3"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Origine du cours",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "neurostimulation",
-     "section": null,
-     "text": "Autre implant actif avec électrode et boîtier."
-    },
-    {
-     "to": "iud-tracabilite",
-     "section": null,
-     "text": "Carte d’implant et traçabilité des implants cochléaires."
-    },
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Rappels de lots d’implants cochléaires."
-    },
-    {
-     "to": "has-cnedimts",
-     "section": null,
-     "text": "Avis CNEDiMTS par produit."
-    },
-    {
-     "to": "financement",
-     "section": "^la lpp",
-     "text": "Inscription LPPR sous nom de marque."
-    },
-    {
-     "to": "epistaxis",
-     "section": null,
-     "text": "Autre DM de l’ORL : la sonde à ballonnet nasale."
-    }
-   ]
-  },
-  {
-   "id": "epistaxis",
-   "short": "Épistaxis",
-   "title": "L’épistaxis : sondes à ballonnet (PVC, double ballonnet en silicone)",
-   "track": "orl",
-   "summary": "Tamponnement par ballonnet : un ou deux ballonnets, indications SFORL, contre-indications et complications.",
-   "statut": "DM stériles à usage unique, non implantables",
-   "fabricant": "n.d.",
-   "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; SFORL",
-   "figs": [
-    "epx1"
-   ],
-   "related": [
-    {
-     "to": "hemostatiques",
-     "section": null,
-     "text": "Autre façon d’arrêter un saignement."
-    },
-    {
-     "to": "maxillo-facial",
-     "section": null,
-     "text": "Autre chirurgie de la face."
-    },
-    {
-     "to": "otologie",
-     "section": null,
-     "text": "Autre DM de l’ORL."
-    }
-   ],
-   "maj": "16 décembre 2026",
-   "doc": null,
-   "grille": true
-  },
-  {
-   "id": "maxillo-facial",
-   "short": "Chirurgie maxillo-faciale",
-   "track": "maxillo",
-   "title": "Les DMI en chirurgie maxillo-faciale et stomatologie : plaques, grilles, prothèses et implants sur mesure",
-   "summary": "Ostéosynthèse en titane, chirurgie orthognathique, plancher d’orbite, reconstruction mandibulaire et implants dentaires, DM sur mesure et impression 3D (MDR), prothèses d’ATM évaluées par la HAS, remboursement et alertes jusqu’en 2026.",
-   "statut": "Cours du DU DMI, chirurgie maxillo-faciale et stomatologie",
-   "fabricant": "Département universitaire de chirurgie maxillofaciale et stomatologie, hôpital Roger Salengro, CHU de Lille",
-   "repere": "MDR : article 21, article 52 § 8 et annexe XIII (dispositifs sur mesure) ; règle 8, classe IIb par défaut",
-   "maj": "27 novembre 2026",
-   "doc": null,
-   "figs": [
-    "mx1",
-    "mx2",
-    "mx3"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Origine du cours",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "mdr",
-     "section": "^evaluation de la conformite",
-     "text": "DM sur mesure : article 21, annexe XIII."
+     "text": "Autre implant de classe III : traçabilité, registre, retraits."
     },
     {
      "to": "iud-tracabilite",
      "section": "^la carte",
-     "text": "Plaques et vis exemptées de carte d’implant ; sur mesure sans IUD."
+     "text": "Document d’identification de l’implant pour bandelettes et prothèses."
     },
     {
-     "to": "ortho-implants",
-     "section": "^materiaux",
-     "text": "Ostéosynthèse et titane."
-    },
-    {
-     "to": "biomateriaux",
-     "section": "deuxieme generation",
-     "text": "Titane, PLA et polyéthylène."
+     "to": "ansm",
+     "section": null,
+     "text": "Surveillance renforcée des implants pelviens."
     },
     {
      "to": "materiovigilance",
      "section": null,
-     "text": "Alerte sur les prothèses d’ATM."
-    },
-    {
-     "to": "irrigation-dentaire",
-     "section": null,
-     "text": "L’irrigation du forage implantaire."
+     "text": "Déclaration des complications de mailles."
     }
    ]
   },
   {
-   "id": "irrigation-dentaire",
-   "short": "Irrigation dentaire",
-   "title": "L’irrigation en chirurgie dentaire et implantaire : tubulure de moteur chirurgical",
-   "track": "maxillo",
-   "summary": "Pompe péristaltique, tubulure à usage unique et échauffement de l’os lors du forage.",
-   "statut": "Accessoire de DM actif, usage unique",
-   "fabricant": "NSK, Hygitech, VIDU, Omnia",
-   "repere": "Classe n.d.",
-   "figs": [
-    "id1"
-   ],
-   "related": [
-    {
-     "to": "maxillo-facial",
-     "section": null,
-     "text": "Les implants dentaires et la reconstruction."
-    },
-    {
-     "to": "biomateriaux",
-     "section": null,
-     "text": "Le titane des implants forés."
-    }
-   ],
-   "maj": "16 décembre 2026",
-   "doc": null,
-   "grille": true
-  },
-  {
-   "id": "anesthesie-reanimation",
-   "short": "DM en anesthésie-réanimation",
-   "track": "anesthesie",
-   "title": "Les DM en anesthésie-réanimation : monitorage, voies d’abord, perfusion et ventilation",
-   "summary": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026.",
-   "statut": "Cours du DU DMI, anesthésie-réanimation",
-   "fabricant": "Service d’anesthésie-réanimation pédiatrique, hôpital Jeanne de Flandre, CHU de Lille",
-   "repere": "MDR, annexe VIII, règles 6 à 8 (selon la durée et le contact avec le système circulatoire central) ; n.d. dans le support",
+   "id": "mammaires",
+   "short": "Prothèses mammaires et expansion",
+   "title": "Prothèses mammaires et prothèses d’expansion",
+   "track": "gyneco",
+   "summary": "Choix d’un procédé de reconstruction, implant mammaire (nature, paroi, forme), expandeur, complications, retrait des macrotexturés de 2019, traçabilité, registre obligatoire de 2024 et état au 27 novembre 2026.",
+   "statut": "Cours du DU Implantologie, chirurgie plastique",
+   "fabricant": "DU Implantologie, Université de Lille",
+   "repere": "MDR 2017/745, annexe VIII règle 8 : classe III ; décision ANSM du 2 avril 2019",
    "maj": "27 novembre 2026",
    "doc": null,
    "figs": [
-    "an1",
-    "an2",
-    "an3"
+    "mm1",
+    "mm2",
+    "mm3"
    ],
    "labels": {
     "statut": "Nature",
-    "fabricant": "Origine du cours",
+    "fabricant": "Intervenant",
     "repere": "Texte de référence"
    },
    "grille": true,
    "related": [
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Alertes sur cathéters, pompes et ventilateurs."
-    },
-    {
-     "to": "financement",
-     "section": null,
-     "text": "Perfusion à domicile et PERFADOM."
-    },
     {
      "to": "iud-tracabilite",
-     "section": null,
-     "text": "Traçabilité de la chambre implantable."
-    },
-    {
-     "to": "assistances-circulatoires",
-     "section": null,
-     "text": "Swan-Ganz, PiCCO et ECMO : monitorage et assistance."
-    },
-    {
-     "to": "abord-parenteral",
-     "section": null,
-     "text": "Cathéters et perfusion en détail."
-    },
-    {
-     "to": "voies-aeriennes",
-     "section": null,
-     "text": "Intubation et trachéotomie en détail."
-    },
-    {
-     "to": "ventilation",
-     "section": null,
-     "text": "VNI, ventilateurs et filtres."
-    }
-   ]
-  },
-  {
-   "id": "abord-parenteral",
-   "short": "Abord parentéral",
-   "track": "abords",
-   "title": "Abord parentéral : cathéters, chambres implantables et perfusion",
-   "summary": "Choisir entre cathéter court, midline, PICC, central et chambre ; administrer avec la bonne précision ; connecteurs, DEHP, complications.",
-   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
-   "fabricant": "Multiples (non détaillés)",
-   "repere": "ISO 80369 (connecteurs) ; SF2H 2019",
-   "maj": "11 décembre 2026",
-   "doc": null,
-   "figs": [
-    "pp1",
-    "pp2"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "abord-digestif",
-     "section": null,
-     "text": "L’autre voie : nutrition entérale et ENFit."
-    },
-    {
-     "to": "nutrition-enterale",
-     "section": null,
-     "text": "Nourrir par l’intestin quand il fonctionne."
-    },
-    {
-     "to": "anesthesie-reanimation",
-     "section": null,
-     "text": "Chambre en coupe et perfusion au bloc."
-    },
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Déclarer un incident sur cathéter ou pompe."
-    }
-   ]
-  },
-  {
-   "id": "abord-digestif",
-   "short": "Abord digestif",
-   "track": "abords",
-   "title": "Abord digestif : sondes, gastrostomies et stomies",
-   "summary": "Nutrition entérale, aspiration, tamponnement et appareillage des stomies.",
-   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
-   "fabricant": "Multiples (non détaillés)",
-   "repere": "ISO 80369-3 (ENFit)",
-   "maj": "11 décembre 2026",
-   "doc": null,
-   "figs": [
-    "ad1",
-    "ad2"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "nutrition-enterale",
-     "section": null,
-     "text": "Le cours complet sur la nutrition par sonde."
-    },
-    {
-     "to": "abord-parenteral",
-     "section": null,
-     "text": "Quand le tube digestif ne suffit pas."
-    },
-    {
-     "to": "drainage",
-     "section": null,
-     "text": "Drain ou sonde : la différence."
-    },
-    {
-     "to": "endoscopie-digestive",
-     "section": null,
-     "text": "Gestes et DM par voie endoscopique."
-    }
-   ]
-  },
-  {
-   "id": "nutrition-enterale",
-   "short": "Nutrition entérale",
-   "track": "abords",
-   "title": "La nutrition entérale : sondes, gastrostomies, pompes et connectique ENFit",
-   "summary": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile.",
-   "statut": "Cours issu d’une recherche documentaire",
-   "fabricant": "Avanos, Nutricia, Fresenius Kabi, Vygon, Compat, AMT",
-   "repere": "ISO 80369-3 (ENFit), ISO 20695 ; classes I à III",
-   "maj": "23 décembre 2026",
-   "doc": null,
-   "figs": [
-    "ne1",
-    "ne2",
-    "ne3",
-    "ne4",
-    "ne5",
-    "ne6"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants cités"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "abord-digestif",
-     "section": null,
-     "text": "La vue d’ensemble : aspiration, tamponnement et stomies."
-    },
-    {
-     "to": "abord-parenteral",
-     "section": null,
-     "text": "L’alternative quand l’intestin ne fonctionne pas."
-    },
-    {
-     "to": "endoscopie-digestive",
-     "section": "^autres dm",
-     "text": "La pose endoscopique de la gastrostomie."
-    },
-    {
-     "to": "financement",
-     "section": null,
-     "text": "Comprendre la LPPR et ses forfaits à domicile."
-    }
-   ]
-  },
-  {
-   "id": "voies-aeriennes",
-   "short": "Voies aériennes",
-   "track": "respi",
-   "title": "Voies aériennes : intubation, masques laryngés et trachéotomie",
-   "summary": "Du moins au plus invasif : canule, supraglottique, sonde, trachéotomie.",
-   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
-   "fabricant": "Multiples (non détaillés)",
-   "repere": "HAS-SFAR 2026 ; ISO 5361",
-   "maj": "11 décembre 2026",
-   "doc": null,
-   "figs": [
-    "vo1",
-    "vo2"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "oxygenotherapie",
-     "section": null,
-     "text": "Oxygéner et aspirer ensuite."
-    },
-    {
-     "to": "ventilation",
-     "section": null,
-     "text": "Brancher la machine et filtrer."
-    },
-    {
-     "to": "anesthesie-reanimation",
-     "section": null,
-     "text": "Place dans le circuit d’anesthésie."
-    },
-    {
-     "to": "canules-tracheotomie",
-     "section": null,
-     "text": "Les canules de trachéotomie en détail, et la valve de phonation."
-    }
-   ]
-  },
-  {
-   "id": "canules-tracheotomie",
-   "short": "Canules de trachéotomie",
-   "title": "Les canules de trachéotomie : modèles, valve de phonation et pince de Laborde",
-   "track": "respi",
-   "summary": "PVC, armée ou souple, chemise interne, valve de phonation (jamais ballonnet gonflé) et pince de Laborde.",
-   "statut": "DM stériles, non implantables (court à long terme)",
-   "fabricant": "Passy-Muir, Teleflex, Smiths Medical et autres (n.d.)",
-   "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; HAS flash sécurité 2024",
-   "figs": [
-    "ct1"
-   ],
-   "related": [
-    {
-     "to": "voies-aeriennes",
-     "section": null,
-     "text": "Intubation et trachéotomie : le cours de base."
-    },
-    {
-     "to": "ventilation",
-     "section": null,
-     "text": "La ventilation d’un patient trachéotomisé."
-    },
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Alertes sur les valves de phonation."
-    }
-   ],
-   "maj": "16 décembre 2026",
-   "doc": null,
-   "grille": true
-  },
-  {
-   "id": "oxygenotherapie",
-   "short": "Oxygène et aspiration",
-   "track": "respi",
-   "title": "Oxygène, nébulisation et aspiration trachéo-bronchique",
-   "summary": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration.",
-   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
-   "fabricant": "Multiples (non détaillés)",
-   "repere": "SRLF-SFMU (oxygène) ; AARC 2022",
-   "maj": "11 décembre 2026",
-   "doc": null,
-   "figs": [
-    "ox1",
-    "ox2"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "voies-aeriennes",
-     "section": null,
-     "text": "Sondes et canules à aspirer."
-    },
-    {
-     "to": "ventilation",
-     "section": null,
-     "text": "Quand l’oxygène ne suffit plus."
-    },
-    {
-     "to": "financement",
-     "section": null,
-     "text": "Prestations à domicile."
-    }
-   ]
-  },
-  {
-   "id": "ventilation",
-   "short": "Ventilation et filtres",
-   "track": "respi",
-   "title": "Ventilation mécanique, VNI et filtres respiratoires",
-   "summary": "Indications de la VNI, interfaces, filtres et humidification, ventilation protectrice.",
-   "statut": "Cours du DES de pharmacie hospitalière, actualisé",
-   "fabricant": "Multiples (non détaillés)",
-   "repere": "ERS/ATS 2017 ; ESICM 2023",
-   "maj": "11 décembre 2026",
-   "doc": null,
-   "figs": [
-    "ve1",
-    "ve2"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Fabricants",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "voies-aeriennes",
-     "section": null,
-     "text": "Interfaces invasives."
-    },
-    {
-     "to": "oxygenotherapie",
-     "section": null,
-     "text": "Haut débit et oxygène."
-    },
-    {
-     "to": "materiovigilance",
-     "section": null,
-     "text": "Rappels de ventilateurs."
-    }
-   ]
-  },
-  {
-   "id": "rythmologie-implantable",
-   "short": "Stimulateurs, DAI, auricule",
-   "title": "Rythmologie interventionnelle : stimulateurs, défibrillateurs, Holter implantable, occlusion d’auricule",
-   "track": "rythmo",
-   "summary": "Le tour des DMI actifs du cœur : stimulateurs et code des modes, resynchronisation, stimulateurs sans sonde, défibrillateurs (endocavitaire, sous-cutané, extravasculaire), Holter implantable et occlusion d’auricule, avec avis HAS et alertes vérifiés au 27 novembre 2026.",
-   "statut": "Cours du DU DMI, rythmologie interventionnelle",
-   "fabricant": "Lille (rattachement n.d.)",
-   "repere": "MDR, règle 8 : classe III (implants actifs, contact avec le cœur) ; ESC 2021 stimulation et resynchronisation",
-   "maj": "27 novembre 2026",
-   "doc": null,
-   "figs": [
-    "ri1",
-    "ri2",
-    "ri3",
-    "ri4"
-   ],
-   "labels": {
-    "statut": "Nature",
-    "fabricant": "Origine du cours",
-    "repere": "Texte de référence"
-   },
-   "grille": true,
-   "related": [
-    {
-     "to": "flexability",
-     "section": null,
-     "text": "Ablation : une situation à risque pour un porteur de stimulateur ou de défibrillateur."
-    },
-    {
-     "to": "sphere9",
-     "section": null,
-     "text": "Autre cathéter d’ablation, côté fibrillation atriale."
-    },
-    {
-     "to": "chirurgie-cardiaque",
-     "section": null,
-     "text": "Équipe de chirurgie cardiaque sur site, sondes épicardiques, clip d’auricule."
-    },
-    {
-     "to": "neurostimulation",
-     "section": null,
-     "text": "L’autre grande famille de DMI actifs."
-    },
-    {
-     "to": "iud-tracabilite",
-     "section": null,
-     "text": "Numéro de série du boîtier et de chaque sonde."
-    },
-    {
-     "to": "epilepsie",
-     "section": "^complications",
-     "text": "Le stimulateur du nerf vague : alertes et conditions d’IRM."
-    }
-   ]
-  },
-  {
-   "id": "flexability",
-   "short": "FlexAbility SE",
-   "title": "FlexAbility SE (Abbott) : cathéter d’ablation Sensor Enabled",
-   "track": "rythmo",
-   "summary": "Cathéter d’ablation par radiofréquence irrigué, à pointe flexible et capteur magnétique. Il ne fonctionne qu’avec un générateur, une pompe et une cartographie 3D.",
-   "statut": "DM à usage unique, non implantable",
-   "fabricant": "Abbott",
-   "repere": "PMA FDA P110016",
-   "maj": "5 novembre 2026",
-   "doc": "https://claude.ai/artifact/LZJvLGAt7t8ZdBj5TVYF8N",
-   "figs": [
-    "a7d4e251-b5a9",
-    "3f63fffa-09c5"
-   ],
-   "related": [
-    {
-     "to": "smartablate",
-     "section": null,
-     "text": "Même geste, l’autre moitié du circuit : le générateur et la pompe, vus chez le concurrent Biosense Webster."
-    },
-    {
-     "to": "smartablate",
-     "section": "^tableau comparatif",
-     "text": "Son tableau comparatif situe l’Ampere d’Abbott face au SmartAblate, au nGEN et à l’INTELLAGEN."
-    },
-    {
-     "to": "ancres",
-     "section": "^reglementation",
-     "text": "Autre spécialité, même grille : compare la traçabilité d’un DMI avec celle d’un DM non implantable."
-    },
-    {
-     "to": "sphere9",
-     "section": null,
-     "text": "Le cathéter de nouvelle génération : champ pulsé et radiofréquence avec un seul cathéter, et ses résultats face à la RF."
-    },
-    {
-     "to": "rythmologie-implantable",
-     "section": null,
-     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
-    }
-   ]
-  },
-  {
-   "id": "sphere9",
-   "short": "Sphere-9",
-   "title": "Sphere-9 (Medtronic) : cathéter d’ablation par champ pulsé et radiofréquence",
-   "track": "rythmo",
-   "summary": "Le cathéter tout-en-un du système Affera : cartographie, champ pulsé et radiofréquence avec une pointe en treillis de 9 mm. Non implantable, mais captif d’un système entier.",
-   "statut": "DM non implantable, usage unique",
-   "fabricant": "Medtronic (Affera)",
-   "repere": "PMA FDA P240013 ; marquage CE 2023 ; réf. AFR-00001",
-   "maj": "25 novembre 2026",
-   "doc": null,
-   "figs": [
-    "sph1",
-    "sph2",
-    "sph3",
-    "sph4",
-    "sph5",
-    "sph6"
-   ],
-   "related": [
-    {
-     "to": "flexability",
-     "section": null,
-     "text": "Le cathéter d’ablation par radiofréquence irriguée classique, avec les rappels sur les arythmies : le point de comparaison du Sphere-9."
-    },
-    {
-     "to": "smartablate",
-     "section": "^reglementation",
-     "text": "Le générateur et la pompe d’un autre fournisseur : mêmes questions d’achat pour un système captif."
-    },
-    {
-     "to": "smartablate",
-     "section": "^tableau comparatif",
-     "text": "Le tableau des générateurs RF, à comparer aux deux générateurs et à la pompe du système Affera."
-    },
-    {
-     "to": "ancres",
-     "section": "^reglementation",
-     "text": "Autre spécialité, même grille : traçabilité d’un implant face à celle d’un cathéter non implantable."
-    },
-    {
-     "to": "rythmologie-implantable",
-     "section": null,
-     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
-    }
-   ]
-  },
-  {
-   "id": "smartablate",
-   "short": "SmartAblate",
-   "title": "SmartAblate (Biosense Webster) : générateur et pompe d’ablation",
-   "track": "rythmo",
-   "summary": "Le système d’énergie et d’irrigation de l’ablation par radiofréquence : générateur RF, pompe, télécommande. Ni cathéter ni implant.",
-   "statut": "Équipement non implantable",
-   "fabricant": "Biosense Webster (J&J MedTech), fabriqué par Stockert GmbH",
-   "repere": "PMA FDA P990071, classe III",
-   "maj": "5 novembre 2026",
-   "doc": "https://claude.ai/artifact/UjxuydbkL2eMHJ9MwcbqRC",
-   "figs": [
-    "d8636e0d-d970",
-    "ea0a1706-b7d0"
-   ],
-   "related": [
-    {
-     "to": "flexability",
-     "section": null,
-     "text": "Le cathéter que ce type de système alimente, avec les rappels sur les arythmies et l’ablation RF irriguée."
-    },
-    {
-     "to": "flexability",
-     "section": "circuit autour",
-     "text": "Le circuit équivalent chez Abbott : Ampere, Cool Point et EnSite."
-    },
-    {
-     "to": "ancres",
-     "section": "^reglementation",
-     "text": "Autre spécialité, même grille : les achats d’un implant (kits, allotissement) face à ceux d’un système captif."
-    },
-    {
-     "to": "phaco",
-     "section": "^reglementation",
-     "text": "Autre console à pompe et consommables captifs, en ophtalmologie : mêmes questions pour un marché."
-    },
-    {
-     "to": "sphere9",
-     "section": "circuit autour",
-     "text": "Un cathéter à double énergie et son système captif (générateurs, pompe, cartographie) chez Medtronic."
+     "section": "^la carte",
+     "text": "Carte d’implant : les implants mammaires n’en sont pas dispensés."
     },
     {
      "to": "materiovigilance",
      "section": "exemples",
-     "text": "Un exemple de circuit d’alerte : rappel de lot, action corrective, information de sécurité."
+     "text": "Rappels, retrait de 2019 et lymphome anaplasique : la vigilance sur un implant."
     },
     {
-     "to": "rythmologie-implantable",
+     "to": "ansm",
+     "section": "surveillance",
+     "text": "Décision de retrait du 2 avril 2019 et surveillance du marché."
+    },
+    {
+     "to": "financement",
+     "section": "^la lpp",
+     "text": "Inscription LPP des implants mammaires."
+    },
+    {
+     "to": "biomateriaux",
+     "section": "biocompatibilite",
+     "text": "Silicone, enveloppe et bio-incompatibilité."
+    },
+    {
+     "to": "gynecologie",
      "section": null,
-     "text": "Stimulateurs et défibrillateurs : les DMI implantés de la même spécialité."
+     "text": "Autres implants de classe III : mailles et retraits."
     }
    ]
   },
@@ -3207,10 +3079,76 @@
    ]
   },
   {
+   "id": "couteaux-ophtalmiques",
+   "short": "Couteaux ophtalmiques",
+   "title": "Les couteaux ophtalmiques à usage unique : crescent, couteau de ponction, lancette",
+   "track": "ophta",
+   "summary": "Les lames qui font les incisions de l’œil : formes, rôles, fabricants et critères d’achat.",
+   "statut": "Instruments chirurgicaux à usage unique",
+   "fabricant": "Surgicon (Zeiss), Katena, Ambler, DORC",
+   "repere": "GMDN 46741 ; code FDA HNN",
+   "figs": [
+    "co1"
+   ],
+   "related": [
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "Les incisions de 1,8 à 2,2 mm que ces lames réalisent."
+    },
+    {
+     "to": "champ-operatoire-oculaire",
+     "section": null,
+     "text": "Les autres petits DM du bloc d’ophtalmologie."
+    },
+    {
+     "to": "ophtalmo-dmi",
+     "section": null,
+     "text": "Vue d’ensemble des DMI en ophtalmologie."
+    }
+   ],
+   "maj": "16 décembre 2026",
+   "doc": null,
+   "grille": true
+  },
+  {
+   "id": "colorants-irrigation-intraoculaire",
+   "short": "Colorants et irrigation",
+   "title": "Colorants et solutions d’irrigation intraoculaires : bleu trypan et BSS",
+   "track": "ophta",
+   "summary": "VisionBlue, MembraneBlue, BSS et BSS Plus : rôles, conditionnement et statut.",
+   "statut": "Liquides intraoculaires à usage unique",
+   "fabricant": "Alcon, DORC, Zeiss",
+   "repere": "NDA 21-670 (FDA) ; statut CE n.d.",
+   "figs": [
+    "ci1"
+   ],
+   "related": [
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "Le BSS comme irrigant de la phacoémulsification."
+    },
+    {
+     "to": "macula",
+     "section": null,
+     "text": "Les colorants de la membrane limitante interne."
+    },
+    {
+     "to": "surface-oculaire",
+     "section": null,
+     "text": "Autre liquide au contact de l’œil."
+    }
+   ],
+   "maj": "16 décembre 2026",
+   "doc": null,
+   "grille": true
+  },
+  {
    "id": "macula",
    "short": "Trou maculaire",
    "title": "Trou maculaire : vitrectomie, pelage, colorants et gaz",
-   "track": "ophta",
+   "track": "retine",
    "summary": "L’ouverture de la rétine au centre de la macula et sa chirurgie : vitrectomie à trois voies, pelage de la limitante interne, colorants et tamponnement par gaz.",
    "statut": "Consommables non implantables",
    "fabricant": "Bausch + Lomb, DORC, Alcon, Alchimia",
@@ -3254,7 +3192,7 @@
    "id": "injection-intravitreenne",
    "short": "Injection intravitréenne",
    "title": "L’injection intravitréenne : aiguille, seringue et prévention de l’infection",
-   "track": "ophta",
+   "track": "retine",
    "summary": "Calibre d’aiguille, seringue vide ou préremplie, silicone, antisepsie et risque d’endophtalmie.",
    "statut": "DM stériles à usage unique, non implantables",
    "fabricant": "BD, Terumo, Rocamed et autres (n.d.)",
@@ -3289,43 +3227,10 @@
    "grille": true
   },
   {
-   "id": "couteaux-ophtalmiques",
-   "short": "Couteaux ophtalmiques",
-   "title": "Les couteaux ophtalmiques à usage unique : crescent, couteau de ponction, lancette",
-   "track": "ophta",
-   "summary": "Les lames qui font les incisions de l’œil : formes, rôles, fabricants et critères d’achat.",
-   "statut": "Instruments chirurgicaux à usage unique",
-   "fabricant": "Surgicon (Zeiss), Katena, Ambler, DORC",
-   "repere": "GMDN 46741 ; code FDA HNN",
-   "figs": [
-    "co1"
-   ],
-   "related": [
-    {
-     "to": "phaco",
-     "section": null,
-     "text": "Les incisions de 1,8 à 2,2 mm que ces lames réalisent."
-    },
-    {
-     "to": "champ-operatoire-oculaire",
-     "section": null,
-     "text": "Les autres petits DM du bloc d’ophtalmologie."
-    },
-    {
-     "to": "ophtalmo-dmi",
-     "section": null,
-     "text": "Vue d’ensemble des DMI en ophtalmologie."
-    }
-   ],
-   "maj": "16 décembre 2026",
-   "doc": null,
-   "grille": true
-  },
-  {
    "id": "champ-operatoire-oculaire",
    "short": "Champ opératoire oculaire",
    "title": "Le champ opératoire oculaire : blépharostat, cautère, bâtonnets et coque",
-   "track": "ophta",
+   "track": "oculaire",
    "summary": "Écarter, éponger, coaguler, protéger : les quatre petits DM du bloc ophtalmologique.",
    "statut": "Consommables et instruments du bloc",
    "fabricant": "Beaver-Visitec, BVI, DeRoyal, FCI",
@@ -3355,43 +3260,10 @@
    "grille": true
   },
   {
-   "id": "colorants-irrigation-intraoculaire",
-   "short": "Colorants et irrigation",
-   "title": "Colorants et solutions d’irrigation intraoculaires : bleu trypan et BSS",
-   "track": "ophta",
-   "summary": "VisionBlue, MembraneBlue, BSS et BSS Plus : rôles, conditionnement et statut.",
-   "statut": "Liquides intraoculaires à usage unique",
-   "fabricant": "Alcon, DORC, Zeiss",
-   "repere": "NDA 21-670 (FDA) ; statut CE n.d.",
-   "figs": [
-    "ci1"
-   ],
-   "related": [
-    {
-     "to": "phaco",
-     "section": null,
-     "text": "Le BSS comme irrigant de la phacoémulsification."
-    },
-    {
-     "to": "macula",
-     "section": null,
-     "text": "Les colorants de la membrane limitante interne."
-    },
-    {
-     "to": "surface-oculaire",
-     "section": null,
-     "text": "Autre liquide au contact de l’œil."
-    }
-   ],
-   "maj": "16 décembre 2026",
-   "doc": null,
-   "grille": true
-  },
-  {
    "id": "surface-oculaire",
    "short": "Surface oculaire",
    "title": "La surface oculaire : lentille thérapeutique et lavage oculaire à la diphotérine",
-   "track": "ophta",
+   "track": "oculaire",
    "summary": "Lentille de contact pansement et lavage d’urgence après projection chimique.",
    "statut": "DM à statut n.d.",
    "fabricant": "Prevor (diphotérine) ; fabricants de lentilles (n.d.)",
@@ -3416,10 +3288,168 @@
    "grille": true
   },
   {
+   "id": "otologie",
+   "short": "DMI en otologie",
+   "title": "Les DMI en otologie : implants d’oreille moyenne, d’oreille interne et transducteurs",
+   "track": "orl",
+   "summary": "Du bilan audiométrique au DMI : implants à ancrage osseux, implant d’oreille moyenne, implants cochléaires et du tronc cérébral, prothèses ossiculaires, avec indications, classes MDR et avis HAS à jour.",
+   "statut": "Cours du DU DMI, otologie",
+   "fabricant": "DU DMI, Université de Lille",
+   "repere": "MDR : implants actifs de classe III (avis HAS) ; n.d. dans le support",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "ot1",
+    "ot2",
+    "ot3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Autre implant actif avec électrode et boîtier."
+    },
+    {
+     "to": "iud-tracabilite",
+     "section": null,
+     "text": "Carte d’implant et traçabilité des implants cochléaires."
+    },
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Rappels de lots d’implants cochléaires."
+    },
+    {
+     "to": "has-cnedimts",
+     "section": null,
+     "text": "Avis CNEDiMTS par produit."
+    },
+    {
+     "to": "financement",
+     "section": "^la lpp",
+     "text": "Inscription LPPR sous nom de marque."
+    },
+    {
+     "to": "epistaxis",
+     "section": null,
+     "text": "Autre DM de l’ORL : la sonde à ballonnet nasale."
+    }
+   ]
+  },
+  {
+   "id": "epistaxis",
+   "short": "Épistaxis",
+   "title": "L’épistaxis : sondes à ballonnet (PVC, double ballonnet en silicone)",
+   "track": "orl",
+   "summary": "Tamponnement par ballonnet : un ou deux ballonnets, indications SFORL, contre-indications et complications.",
+   "statut": "DM stériles à usage unique, non implantables",
+   "fabricant": "n.d.",
+   "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; SFORL",
+   "figs": [
+    "epx1"
+   ],
+   "related": [
+    {
+     "to": "hemostatiques",
+     "section": null,
+     "text": "Autre façon d’arrêter un saignement."
+    },
+    {
+     "to": "maxillo-facial",
+     "section": null,
+     "text": "Autre chirurgie de la face."
+    },
+    {
+     "to": "otologie",
+     "section": null,
+     "text": "Autre DM de l’ORL."
+    }
+   ],
+   "maj": "16 décembre 2026",
+   "doc": null,
+   "grille": true
+  },
+  {
+   "id": "neurostimulation",
+   "short": "Neurostimulation : TENS, SCS",
+   "title": "Douleurs neuropathiques et neurostimulation : TENS et stimulation médullaire",
+   "track": "neuro",
+   "summary": "De la douleur neuropathique à la neurostimulation : théorie du portillon, TENS, stimulation médullaire en deux temps (test de 7 à 15 jours, implantation si la douleur baisse d’au moins 50 %), remboursement, classe MDR et alertes.",
+   "statut": "Cours du DU DMI, douleur et neurostimulation",
+   "fabricant": "Service de neurochirurgie, CHU de Lille",
+   "repere": "MDR : classe III (neurostimulateur implantable actif) ; LPP, avis CNEDiMTS",
+   "maj": "27 novembre 2026",
+   "doc": null,
+   "figs": [
+    "ns1",
+    "ns2",
+    "ns3"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Origine du cours",
+    "repere": "Texte de référence"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "iud-tracabilite",
+     "section": "^la carte",
+     "text": "Un DMI actif : carte d’implant et compatibilité IRM du système complet."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "exemples",
+     "text": "Défaillances d’électrodes et de générateurs : alertes FDA et ANSM."
+    },
+    {
+     "to": "financement",
+     "section": "^la lpp",
+     "text": "LPP sous nom de marque et tarifs du TENS."
+    },
+    {
+     "to": "has-cnedimts",
+     "section": null,
+     "text": "Avis CNEDiMTS sur les systèmes de stimulation médullaire."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "Autre DMI actif implantable."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Autre grande famille de DMI actifs."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "Neuromodulation sacrée."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "Les électrodes profondes qui enregistrent, dans le bilan d’épilepsie."
+    },
+    {
+     "to": "epilepsie",
+     "section": "^le dm : la stimulation",
+     "text": "La stimulation du nerf vague dans l’épilepsie."
+    }
+   ]
+  },
+  {
    "id": "epilepsie",
    "short": "Épilepsie et ses DM",
    "title": "L’épilepsie et ses dispositifs médicaux : du diagnostic à la neurostimulation",
-   "track": "neurochir",
+   "track": "neuro",
    "summary": "Comprendre les crises et leur classification 2025, réagir à une crise, choisir entre médicament, chirurgie, laser et neurostimulation : EEG, VNS SenTiva, stimulation profonde, détecteurs, IRM, alertes et prise en charge.",
    "statut": "Cours issu d’une recherche documentaire",
    "fabricant": "LivaNova, Medtronic, Precisis, NeuroPace, UNEEG, NightWatch",
@@ -3459,7 +3489,7 @@
    "id": "electrodes-seeg",
    "short": "Électrodes SEEG",
    "title": "Les électrodes intracérébrales de SEEG : MICRODEEP et équivalents",
-   "track": "neurochir",
+   "track": "neuro",
    "summary": "Localiser le foyer d’une épilepsie résistante aux médicaments : principe de la SEEG, pose pas à pas, références MICRODEEP, gammes équivalentes, IRM, classe III et rappel de décembre 2026.",
    "statut": "Cours issu d’une recherche documentaire",
    "fabricant": "DIXI Medical, Alcis, Ad-Tech, PMT, NeuroOne, Sensomedical",

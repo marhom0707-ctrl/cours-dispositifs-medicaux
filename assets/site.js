@@ -67,7 +67,8 @@
     coreLoading = true;
     loadScript('assets/search-core.js', function () {
       var d = window.__SEARCH__;
-      d.courses.forEach(function (c) { c.ft = fold(c.t + ' ' + c.s); c.f = fold(c.t + ' ' + c.s + ' ' + c.m + ' ' + c.gn); });
+      d.courses.forEach(function (c) { c.ft = fold(c.t + ' ' + c.s); c.f = fold(c.t + ' ' + c.s + ' ' + c.m + ' ' + c.gn + ' ' + c.tn); });
+      d.cats.forEach(function (t) { t.f = fold(t.name + ' ' + t.sub); });
       var per = {};
       d.sections = d.sections.map(function (r) {
         var c = d.courses[r[0]], k = per[c.g] = (per[c.g] || 0) + 1;
@@ -224,7 +225,13 @@
     });
     core.gl.forEach(function (e) { var best = 0; vs.forEach(function (v) { var s = scoreGl(e, v, tokensOf(v)); if (s > best) best = s; }); if (best) gs.push({ e: e, s: best }); });
     cs.sort(function (a, b) { return b.s - a.s; }); ss.sort(function (a, b) { return b.s - a.s; }); gs.sort(function (a, b) { return b.s - a.s; });
-    return { cs: cs, ss: ss, gs: gs };
+    var ts = [];
+    core.cats.forEach(function (t) {
+      if (gfilter !== 'all' && t.g !== gfilter) return;
+      var best = 0; vs.forEach(function (v) { var tk = tokensOf(v); if (tk.every(function (x) { return wordStart(t.f, x); })) best = 1; });
+      if (best) ts.push(t);
+    });
+    return { cs: cs, ss: ss, gs: gs, ts: ts };
   }
   function renderGl(gs) {
     return '<h3>Glossaire</h3><ul>' + gs.slice(0, 3).map(function (r) {
@@ -244,7 +251,7 @@
     }
     wantedGroups().forEach(ensureText);
     var r = search(qf), note = '';
-    if (!r.cs.length && !r.ss.length && !r.gs.length) {
+    if (!r.cs.length && !r.ss.length && !r.gs.length && !r.ts.length) {
       var fixed = correct(qf);
       if (fixed) { r = search(fixed); qf = fixed; if (r.cs.length || r.ss.length || r.gs.length) note = '<p class="note">Résultats pour « <b>' + esc(fixed) + '</b> » (orthographe corrigée).</p>'; }
     }
@@ -252,6 +259,11 @@
     if (pending) note += '<p class="note">Chargement du texte intégral… les résultats se complètent.</p>';
     html = note;
     if (r.gs.length && r.gs[0].s >= 60) html += renderGl(r.gs);
+    if (r.ts.length) {
+      html += '<h3>Catégories</h3><ul>' + r.ts.slice(0, 4).map(function (t) {
+        return '<li><a class="g-' + t.g + '" href="' + t.href + '"><b><i></i>' + esc(t.name) + ' <small>' + t.n + ' cours</small></b><span>' + esc(t.gn) + ' · ' + esc(t.sub) + '</span></a></li>';
+      }).join('') + '</ul>';
+    }
     if (r.cs.length) {
       html += '<h3>Cours</h3><ul>' + r.cs.slice(0, 6).map(function (x) {
         return '<li><a class="g-' + x.c.g + '" href="' + x.c.p + '.html"><b><i></i>' + esc(x.c.t) + '</b><span>' + esc(x.c.gn) + ' · ' + esc(x.c.s) + '</span></a></li>';
@@ -263,7 +275,7 @@
         return '<li><a class="g-' + x.x.g + '" href="' + x.x.p + '.html#' + x.x.id + '"><b><i></i>' + esc(x.x.c.s) + ' › ' + esc(x.x.t) + '</b><span>' + (x.x.x ? snippet(x.x, x.t) : '') + '</span></a></li>';
       }).join('') + '</ul>';
     }
-    if (!r.cs.length && !r.ss.length && !r.gs.length) {
+    if (!r.cs.length && !r.ss.length && !r.gs.length && !r.ts.length) {
       if (!pending) html += '<p class="empty">Aucun résultat pour « ' + esc(raw) + ' »' + (gfilter !== 'all' ? ' dans ce domaine. Essaie « Tout »' : '') + '.</p>';
     }
     res.innerHTML = html;

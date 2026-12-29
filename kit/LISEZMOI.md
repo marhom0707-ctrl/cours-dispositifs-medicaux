@@ -4,7 +4,7 @@ Le site est une seule page `index.html`, fabriquée par `build.py` à partir de 
 Tout ce qu'il faut pour le reconstruire est ici ; rien d'autre n'est nécessaire.
 
 ## Contenu
-- `courses.json` : la configuration. `groups` (grands domaines, dans l'ordre d'affichage, avec leur couleur pastel `pastel`, encre `ink` et teinte sombre `dark`), `tracks` (parcours, chacun rattaché à un domaine par `group`), `courses` (fiche de chaque cours : id, titres, résumé, statut, fabricant, repère, date, `doc` éventuel, `figs`, `related`), `xref` (termes qui renvoient automatiquement vers un autre cours).
+- `courses.json` : la configuration. `groups` (grands domaines, dans l'ordre d'affichage, avec leur couleur pastel `pastel`, encre `ink` et teinte sombre `dark`), `tracks` (parcours = « catégories » du site, chacune rattachée à un domaine par `group` ; champs `name`, `sub`, `why`, et `icon` : nom d'une icône de `CAT_ICONS` dans `build_site.py`, par défaut une icône générique), `courses` (fiche de chaque cours : id, titres, résumé, statut, fabricant, repère, date, `doc` éventuel, `figs`, `related`), `xref` (termes qui renvoient automatiquement vers un autre cours).
 - `src/<id>.html` : le texte d'un cours. Un `<h1>`, puis une suite de `<h2>` (une section chacun) avec paragraphes, listes, tableaux `<table>` et liens `<a href>`. Un schéma se place par `<figure data-embed="node/<fig>"><figcaption>légende</figcaption></figure>`.
 - `svg/<id>_w<k>.json` (par défaut, voir `SCHEMAGEN.md`) ou `svg/<id>_w<k>.svg` (à la main, pour les schémas anatomiques ou illustratifs) : le k-ième schéma du cours, dans l'ordre de `figs`. Pour un `.svg` à la main : SVG statique, `viewBox="0 0 760 H"`, avec `role="img"` et `aria-label` (le titre du schéma, repris dans la galerie). Couleurs uniquement par variables : `var(--cds-text-primary)`, `var(--cds-text-secondary)`, `var(--cds-chart-axis)`, `var(--cds-chart-grid)`, `var(--cds-chart-reference-tint)`, `var(--cds-chart-categorical-1)` (accent). Si le schéma a des `id` (marqueurs de flèche), les préfixer par `<id>_w<k>-`.
 - `site.css`, `site.js`, `build.py.txt`, `schemagen.py.txt`, `check.py.txt` (scripts Python : retirer le `.txt` avant de les lancer). `SCHEMAGEN.md` décrit le format des schémas JSON.
@@ -12,7 +12,7 @@ Tout ce qu'il faut pour le reconstruire est ici ; rien d'autre n'est nécessaire
 
 ## Ajouter un cours
 1. Écrire `src/<id>.html` et ses schémas (`svg/<id>_w<k>.json`, ou `.svg` à la main).
-2. Ajouter la fiche du cours dans `courses.json` (et un parcours dans `tracks`, avec son `group`, si la spécialité est nouvelle). L'ordre des cours dans un parcours est celui du fichier.
+2. Ajouter la fiche du cours dans `courses.json` (et une catégorie dans `tracks`, avec son `group` et son `icon`, si la spécialité est nouvelle ; viser 2 à 5 cours par catégorie, plutôt que d'agrandir une catégorie existante). L'ordre des cours dans un parcours est celui du fichier.
 3. Garder les titres de section de la trame (L'essentiel en bref, Rappels…, Indications…, … pas à pas, Ce que dit la littérature, … DM et DMI du circuit, Réglementation…, Complications…, Tableau comparatif…, Points à retenir…, Sources…) : la grille « même rubrique dans chaque cours » s'appuie dessus.
 4. `related` : 2 à 4 liens vers d'autres cours, chacun `{to, section, text}` où `section` est un motif cherché dans le titre de section (sans accents, minuscules) ou `null` pour le haut du cours. Ajouter aussi le lien retour dans les cours concernés.
 5. Construire : `python3 build.py <dossier kit> <index.html>` (Python 3 et `beautifulsoup4`).
