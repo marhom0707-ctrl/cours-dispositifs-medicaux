@@ -327,7 +327,6 @@
    "group": "med-bases",
    "icon": "syringe",
    "planned": [
-    "Formes orales : ce qui s’écrase et ce qui ne s’écrase pas",
     "Voies injectables : débits, dilutions, incompatibilités"
    ],
    "links": [
@@ -340,11 +339,6 @@
      "to": "oxygenotherapie",
      "section": "nebulisation",
      "text": "Déposer un médicament dans les bronches : la nébulisation."
-    },
-    {
-     "to": "nutrition-enterale",
-     "section": "^administrer",
-     "text": "Administrer par une sonde de nutrition."
     }
    ]
   },
@@ -379,13 +373,6 @@
     "Hypnotiques et gaz halogénés",
     "Curares et antagonistes",
     "Anesthésiques locaux"
-   ],
-   "links": [
-    {
-     "to": "anesthesie-reanimation",
-     "section": "hypnose",
-     "text": "Mesurer l’effet : hypnose, nociception, curarisation."
-    }
    ]
   },
   {
@@ -397,15 +384,7 @@
    "icon": "pulse",
    "planned": [
     "Antalgiques non opioïdes et AINS",
-    "Opioïdes",
-    "Médicaments de la douleur neuropathique"
-   ],
-   "links": [
-    {
-     "to": "neurostimulation",
-     "section": "^les traitements",
-     "text": "Douleur neuropathique : de la pharmacologie à la neuromodulation."
-    }
+    "Opioïdes"
    ]
   },
   {
@@ -414,17 +393,7 @@
    "sub": "Choix, interactions, grossesse",
    "why": "",
    "group": "med-neuro",
-   "icon": "brain",
-   "planned": [
-    "Antiépileptiques : classes et choix selon la crise"
-   ],
-   "links": [
-    {
-     "to": "epilepsie",
-     "section": "^les medicaments",
-     "text": "Les médicaments de l’épilepsie : ce que la pharmacie doit savoir."
-    }
-   ]
+   "icon": "brain"
   },
   {
    "id": "med-psychotropes",
@@ -466,11 +435,6 @@
    ],
    "links": [
     {
-     "to": "hemostatiques",
-     "section": "action specifique",
-     "text": "Colles de fibrine et TachoSil : les hémostatiques à statut de médicament."
-    },
-    {
      "to": "assistances-circulatoires",
      "section": "^anticoagulation",
      "text": "Anticoaguler sous assistance circulatoire : le dilemme."
@@ -485,15 +449,7 @@
    "group": "med-respi",
    "icon": "lungs",
    "planned": [
-    "Bronchodilatateurs et corticoïdes inhalés",
-    "Oxygène médicinal"
-   ],
-   "links": [
-    {
-     "to": "oxygenotherapie",
-     "section": "^indications",
-     "text": "Quand donner de l’oxygène, et avec quel objectif."
-    }
+    "Bronchodilatateurs et corticoïdes inhalés"
    ]
   },
   {
@@ -604,13 +560,6 @@
     "Collyres du glaucome",
     "Anti-VEGF intravitréens",
     "Collyres anti-infectieux et anti-inflammatoires"
-   ],
-   "links": [
-    {
-     "to": "injection-intravitreenne",
-     "section": "^indications",
-     "text": "L’injection intravitréenne : dans quels cas."
-    }
    ]
   },
   {
@@ -619,22 +568,7 @@
    "sub": "Vue d’ensemble, structure de l’os",
    "why": "",
    "group": "ana-bases",
-   "icon": "bone",
-   "planned": [
-    "Vocabulaire et plans de coupe",
-    "Structure de l’os et de l’articulation"
-   ],
-   "links": [
-    {
-     "to": "ortho-implants",
-     "section": "^pathologies",
-     "text": "Des articulations aux stratégies thérapeutiques."
-    }
-   ],
-   "plates": [
-    "ortho-implants:1",
-    "osteo-enclouage:1"
-   ]
+   "icon": "bone"
   },
   {
    "id": "ana-peau",
@@ -642,24 +576,7 @@
    "sub": "Couches de la peau, muscles de la paroi",
    "why": "",
    "group": "ana-bases",
-   "icon": "suture",
-   "planned": [
-    "La peau et la cicatrisation",
-    "La paroi abdominale"
-   ],
-   "links": [
-    {
-     "to": "sutures",
-     "section": "^rappels",
-     "text": "Cicatrisation : ce que le fil doit accompagner."
-    }
-   ],
-   "plates": [
-    "pansements:1",
-    "abord-chirurgical:1",
-    "abord-chirurgical:2",
-    "sutures:1"
-   ]
+   "icon": "suture"
   },
   {
    "id": "ana-nerveux",
@@ -669,15 +586,7 @@
    "group": "ana-tete",
    "icon": "brain",
    "planned": [
-    "Le cerveau : lobes et fonctions",
-    "La moelle épinière et ses enveloppes",
     "Les nerfs crâniens"
-   ],
-   "plates": [
-    "epilepsie:1",
-    "electrodes-seeg:1",
-    "neurostimulation:1",
-    "anesthesie-reanimation:1"
    ]
   },
   {
@@ -686,23 +595,7 @@
    "sub": "Cornée, cristallin, rétine, larmes",
    "why": "",
    "group": "ana-tete",
-   "icon": "eye",
-   "planned": [
-    "L’œil : segments antérieur et postérieur"
-   ],
-   "links": [
-    {
-     "to": "ophtalmo-dmi",
-     "section": "^rappels",
-     "text": "L’anatomie de l’œil en rappel."
-    }
-   ],
-   "plates": [
-    "ophtalmo-dmi:1",
-    "phaco:1",
-    "macula:1",
-    "surface-oculaire:1"
-   ]
+   "icon": "eye"
   },
   {
    "id": "ana-oreille",
@@ -712,19 +605,7 @@
    "group": "ana-tete",
    "icon": "ear",
    "planned": [
-    "L’oreille : externe, moyenne, interne",
-    "Les fosses nasales et les sinus"
-   ],
-   "links": [
-    {
-     "to": "otologie",
-     "section": "^rappels",
-     "text": "L’oreille et l’audiométrie en rappel."
-    }
-   ],
-   "plates": [
-    "otologie:1",
-    "epistaxis:1"
+    "Les sinus de la face"
    ]
   },
   {
@@ -733,16 +614,7 @@
    "sub": "Os de la face, mandibule, nerf alvéolaire",
    "why": "",
    "group": "ana-tete",
-   "icon": "tooth",
-   "planned": [
-    "Le massif facial",
-    "La mandibule et les dents"
-   ],
-   "plates": [
-    "maxillo-facial:1",
-    "maxillo-facial:2",
-    "irrigation-dentaire:1"
-   ]
+   "icon": "tooth"
   },
   {
    "id": "ana-gorge",
@@ -750,16 +622,7 @@
    "sub": "Le carrefour air et aliments",
    "why": "",
    "group": "ana-tete",
-   "icon": "wind",
-   "planned": [
-    "Pharynx et larynx",
-    "La trachée cervicale et la thyroïde"
-   ],
-   "plates": [
-    "voies-aeriennes:1",
-    "sondes-intubation:1",
-    "canules-tracheotomie:1"
-   ]
+   "icon": "wind"
   },
   {
    "id": "ana-coeur",
@@ -767,28 +630,7 @@
    "sub": "Cavités, valves, artères coronaires, veines",
    "why": "",
    "group": "ana-thorax",
-   "icon": "heart",
-   "planned": [
-    "Le cœur : cavités et valves",
-    "Les artères coronaires",
-    "Le tissu de conduction"
-   ],
-   "links": [
-    {
-     "to": "rythmologie-implantable",
-     "section": "^rappels",
-     "text": "L’influx cardiaque et l’ECG en rappel."
-    }
-   ],
-   "plates": [
-    "chirurgie-cardiaque:1",
-    "chirurgie-cardiaque:2",
-    "chirurgie-cardiaque:3",
-    "flexability:1",
-    "sphere9:1",
-    "rythmologie-implantable:1",
-    "asahi:1"
-   ]
+   "icon": "heart"
   },
   {
    "id": "ana-poumons",
@@ -796,16 +638,7 @@
    "sub": "Lobes, bronches, espace intercostal",
    "why": "",
    "group": "ana-thorax",
-   "icon": "lungs",
-   "planned": [
-    "Poumons et arbre bronchique",
-    "La plèvre et la paroi thoracique"
-   ],
-   "plates": [
-    "ventilation:1",
-    "oxygenotherapie:1",
-    "drainage:1"
-   ]
+   "icon": "lungs"
   },
   {
    "id": "ana-vaisseaux",
@@ -813,15 +646,7 @@
    "sub": "Branches de l’aorte, jugulaire, sous-clavière",
    "why": "",
    "group": "ana-thorax",
-   "icon": "vessels",
-   "planned": [
-    "L’aorte et ses branches",
-    "Les veines centrales"
-   ],
-   "plates": [
-    "vasculaire:1",
-    "abord-parenteral:1"
-   ]
+   "icon": "vessels"
   },
   {
    "id": "ana-sein",
@@ -829,13 +654,7 @@
    "sub": "Glande, muscle grand pectoral",
    "why": "",
    "group": "ana-thorax",
-   "icon": "venus",
-   "planned": [
-    "Le sein et la région axillaire"
-   ],
-   "plates": [
-    "mammaires:1"
-   ]
+   "icon": "venus"
   },
   {
    "id": "ana-digestif",
@@ -845,21 +664,7 @@
    "group": "ana-abdomen",
    "icon": "intestine",
    "planned": [
-    "L’estomac et l’œsophage",
-    "L’intestin grêle et le côlon",
-    "Foie, voies biliaires et pancréas"
-   ],
-   "links": [
-    {
-     "to": "nutrition-enterale",
-     "section": "^rappels",
-     "text": "Le tube digestif vu par la nutrition."
-    }
-   ],
-   "plates": [
-    "abord-digestif:1",
-    "obesite:1",
-    "endoscopie-digestive:1"
+    "Le foie"
    ]
   },
   {
@@ -870,12 +675,7 @@
    "group": "ana-abdomen",
    "icon": "kidney",
    "planned": [
-    "Le rein et le néphron",
-    "L’uretère"
-   ],
-   "plates": [
-    "acces-ureteral:1",
-    "endoprotheses-ureterales:1"
+    "Le néphron et la filtration"
    ]
   },
   {
@@ -884,18 +684,7 @@
    "sub": "Urètre, prostate, utérus, plancher pelvien",
    "why": "",
    "group": "ana-bassin",
-   "icon": "venus",
-   "planned": [
-    "La vessie et l’urètre",
-    "L’appareil génital féminin",
-    "L’appareil génital masculin",
-    "Le plancher pelvien"
-   ],
-   "plates": [
-    "urologie:1",
-    "sondes-urinaires:1",
-    "gynecologie:1"
-   ]
+   "icon": "venus"
   },
   {
    "id": "ana-os-bassin",
@@ -903,14 +692,7 @@
    "sub": "Anneau pelvien, acétabulum",
    "why": "",
    "group": "ana-bassin",
-   "icon": "bone",
-   "planned": [
-    "L’anneau pelvien"
-   ],
-   "plates": [
-    "osteo-plaques-inf:1",
-    "reprise-hanche:1"
-   ]
+   "icon": "bone"
   },
   {
    "id": "ana-epaule",
@@ -918,25 +700,7 @@
    "sub": "Coiffe, labrum, clavicule",
    "why": "",
    "group": "ana-msup",
-   "icon": "bone",
-   "planned": [
-    "L’articulation de l’épaule",
-    "La coiffe des rotateurs"
-   ],
-   "links": [
-    {
-     "to": "ancres",
-     "section": "^rappels",
-     "text": "La coiffe et ses lésions en rappel."
-    }
-   ],
-   "plates": [
-    "protheses-epaule-coude:1",
-    "ancres:1",
-    "ancres:2",
-    "epaule-instabilite-ac:1",
-    "epaule-instabilite-ac:2"
-   ]
+   "icon": "bone"
   },
   {
    "id": "ana-bras",
@@ -944,17 +708,7 @@
    "sub": "Os, nerfs et veines du bras",
    "why": "",
    "group": "ana-msup",
-   "icon": "vessels",
-   "planned": [
-    "Le coude",
-    "Nerfs et vaisseaux du bras"
-   ],
-   "plates": [
-    "osteo-plaques-sup:1",
-    "protheses-epaule-coude:2",
-    "osteo-broches-cerclage:1",
-    "picc-midline:1"
-   ]
+   "icon": "vessels"
   },
   {
    "id": "ana-main",
@@ -962,23 +716,7 @@
    "sub": "Carpe, canal carpien, tendons",
    "why": "",
    "group": "ana-msup",
-   "icon": "body",
-   "planned": [
-    "Le poignet et le carpe",
-    "Tendons et nerfs de la main"
-   ],
-   "links": [
-    {
-     "to": "main",
-     "section": "^rappels",
-     "text": "La main utile au chirurgien."
-    }
-   ],
-   "plates": [
-    "main:1",
-    "main:2",
-    "instruments-coupe:1"
-   ]
+   "icon": "body"
   },
   {
    "id": "ana-hanche",
@@ -986,16 +724,7 @@
    "sub": "Tête du fémur, nerf sciatique",
    "why": "",
    "group": "ana-minf",
-   "icon": "bone",
-   "planned": [
-    "L’articulation de la hanche",
-    "La vascularisation de la tête fémorale"
-   ],
-   "plates": [
-    "ortho-mise-en-oeuvre:1",
-    "ortho-mise-en-oeuvre:2",
-    "osteo-vis-canulees:1"
-   ]
+   "icon": "bone"
   },
   {
    "id": "ana-genou",
@@ -1003,23 +732,7 @@
    "sub": "Ligaments, ménisques, tendons",
    "why": "",
    "group": "ana-minf",
-   "icon": "bone",
-   "planned": [
-    "Le genou : ligaments et ménisques"
-   ],
-   "links": [
-    {
-     "to": "protheses-genou",
-     "section": "^rappels",
-     "text": "Des ligaments à la contrainte."
-    }
-   ],
-   "plates": [
-    "ligamentoplastie-genou:1",
-    "ligamentoplastie-genou:2",
-    "menisque:1",
-    "protheses-genou:1"
-   ]
+   "icon": "bone"
   },
   {
    "id": "ana-jambe",
@@ -1027,19 +740,7 @@
    "sub": "Tibia, artères de jambe, voûte plantaire",
    "why": "",
    "group": "ana-minf",
-   "icon": "body",
-   "planned": [
-    "La jambe et ses loges",
-    "La cheville et le pied",
-    "Les artères du membre inférieur"
-   ],
-   "plates": [
-    "osteo-fixateurs:1",
-    "vasculaire:2",
-    "radifocus:1",
-    "pied-cheville:1",
-    "pied-cheville:2"
-   ]
+   "icon": "body"
   },
   {
    "id": "pat-epilepsie",
@@ -1062,22 +763,7 @@
    "sub": "Douleur aiguë, chronique, neuropathique",
    "why": "",
    "group": "pat-neuro",
-   "icon": "bolt",
-   "planned": [
-    "Douleur chronique et neuropathique"
-   ],
-   "links": [
-    {
-     "to": "neurostimulation",
-     "section": "^rappels",
-     "text": "La douleur neuropathique et la théorie du portillon."
-    },
-    {
-     "to": "neurostimulation",
-     "section": "^indications",
-     "text": "Reconnaître une douleur neuropathique."
-    }
-   ]
+   "icon": "bolt"
   },
   {
    "id": "pat-neurodeg",
@@ -1101,21 +787,10 @@
    "group": "pat-ophta",
    "icon": "eye",
    "planned": [
-    "Cataracte",
     "Glaucome",
     "DMLA"
    ],
    "links": [
-    {
-     "to": "phaco",
-     "section": "^rappels",
-     "text": "La cataracte et sa classification."
-    },
-    {
-     "to": "macula",
-     "section": "^rappels",
-     "text": "Le trou maculaire et sa classification."
-    },
     {
      "to": "ophtalmo-dmi",
      "section": "glaucome",
@@ -1136,15 +811,9 @@
    "group": "pat-orl",
    "icon": "ear",
    "planned": [
-    "Surdités",
     "Épistaxis"
    ],
    "links": [
-    {
-     "to": "otologie",
-     "section": "^rappels",
-     "text": "Le degré de surdité et l’audiométrie."
-    },
     {
      "to": "epistaxis",
      "section": "^indications",
@@ -1163,28 +832,7 @@
    "sub": "Bradycardies, fibrillation atriale",
    "why": "",
    "group": "pat-cardio",
-   "icon": "heart-pulse",
-   "planned": [
-    "Fibrillation atriale",
-    "Bradycardies et blocs"
-   ],
-   "links": [
-    {
-     "to": "rythmologie-implantable",
-     "section": "^rappels",
-     "text": "L’ECG et les bradycardies."
-    },
-    {
-     "to": "sphere9",
-     "section": "^rappels",
-     "text": "La fibrillation atriale en rappel."
-    },
-    {
-     "to": "flexability",
-     "section": "^rappels",
-     "text": "Les arythmies traitées par ablation."
-    }
-   ]
+   "icon": "heart-pulse"
   },
   {
    "id": "pat-coeur",
@@ -1194,16 +842,10 @@
    "group": "pat-cardio",
    "icon": "heart",
    "planned": [
-    "Valvulopathies",
     "Syndrome coronarien et infarctus",
     "Insuffisance cardiaque"
    ],
    "links": [
-    {
-     "to": "chirurgie-cardiaque",
-     "section": "^indications",
-     "text": "De la lésion du cœur à l’implant."
-    },
     {
      "to": "assistances-circulatoires",
      "section": "willebrand acquis",
@@ -1220,15 +862,7 @@
    "icon": "vessels",
    "planned": [
     "Artériopathie des membres inférieurs",
-    "Anévrisme de l’aorte",
     "Thrombose veineuse"
-   ],
-   "links": [
-    {
-     "to": "vasculaire",
-     "section": "^rappels",
-     "text": "L’athérome, l’aorte et ses maladies."
-    }
    ]
   },
   {
@@ -1242,23 +876,6 @@
     "BPCO",
     "Asthme",
     "Pneumothorax et épanchement pleural"
-   ],
-   "links": [
-    {
-     "to": "oxygenotherapie",
-     "section": "^rappels",
-     "text": "Hypoxémie et hypercapnie."
-    },
-    {
-     "to": "ventilation",
-     "section": "^rappels",
-     "text": "Pourquoi ventiler."
-    },
-    {
-     "to": "drainage",
-     "section": "^indications",
-     "text": "Quel drainage pour quelle situation."
-    }
    ]
   },
   {
@@ -1267,17 +884,7 @@
    "sub": "Obésité sévère, dénutrition",
    "why": "L’obésité comme maladie chronique, puis la dénutrition.",
    "group": "pat-digestif",
-   "icon": "scale",
-   "planned": [
-    "Dénutrition"
-   ],
-   "links": [
-    {
-     "to": "nutrition-enterale",
-     "section": "^rappels",
-     "text": "La dénutrition en rappel."
-    }
-   ]
+   "icon": "scale"
   },
   {
    "id": "pat-tube",
@@ -1312,16 +919,10 @@
    "group": "pat-uro",
    "icon": "kidney",
    "planned": [
-    "Incontinence urinaire",
     "Calculs urinaires",
     "Hypertrophie de la prostate"
    ],
    "links": [
-    {
-     "to": "urologie",
-     "section": "^indications",
-     "text": "Quel trouble, quel dispositif."
-    },
     {
      "to": "endoprotheses-ureterales",
      "section": "^indications",
@@ -1337,19 +938,18 @@
    "group": "pat-uro",
    "icon": "venus",
    "planned": [
-    "Prolapsus génital",
     "Cancer du sein"
    ],
    "links": [
     {
-     "to": "gynecologie",
-     "section": "^indications",
-     "text": "Incontinence d’effort et prolapsus."
-    },
-    {
      "to": "mammaires",
      "section": "^indications",
      "text": "La reconstruction du sein."
+    },
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": "^le prolapsus",
+     "text": "Le prolapsus génital."
     }
    ]
   },
@@ -1361,26 +961,8 @@
    "group": "pat-ortho",
    "icon": "bone",
    "planned": [
-    "Consolidation osseuse et pseudarthrose",
     "Fracture de l’extrémité supérieure du fémur",
     "Fracture du poignet"
-   ],
-   "links": [
-    {
-     "to": "ortho-implants",
-     "section": "^la fracture",
-     "text": "La fracture de près : de l’ostéosynthèse à la prothèse."
-    },
-    {
-     "to": "osteo-plaques-inf",
-     "section": "^rappels",
-     "text": "Quelle fracture, quel implant."
-    },
-    {
-     "to": "osteo-fixateurs",
-     "section": "^indications",
-     "text": "Fractures ouvertes : quand fixer de l’extérieur."
-    }
    ]
   },
   {
@@ -1389,38 +971,7 @@
    "sub": "Genou, épaule, main, pied",
    "why": "",
    "group": "pat-ortho",
-   "icon": "body",
-   "planned": [
-    "Arthrose de la hanche et du genou",
-    "Rupture du ligament croisé antérieur"
-   ],
-   "links": [
-    {
-     "to": "ortho-implants",
-     "section": "^pathologies",
-     "text": "Les pathologies de l’articulation et leurs stratégies."
-    },
-    {
-     "to": "menisque",
-     "section": "^rappels",
-     "text": "Le ménisque et ses lésions."
-    },
-    {
-     "to": "ancres",
-     "section": "^rappels",
-     "text": "La coiffe des rotateurs et ses lésions."
-    },
-    {
-     "to": "epaule-instabilite-ac",
-     "section": "^rappels",
-     "text": "L’épaule instable et la disjonction acromio-claviculaire."
-    },
-    {
-     "to": "main",
-     "section": "^pathologies",
-     "text": "La main : de la lésion à l’implant."
-    }
-   ]
+   "icon": "body"
   },
   {
    "id": "pat-plaies",
@@ -1433,13 +984,6 @@
     "Escarre",
     "Ulcère de jambe",
     "Pied diabétique"
-   ],
-   "links": [
-    {
-     "to": "pansements",
-     "section": "^rappels",
-     "text": "Les phases et les types de plaies."
-    }
    ]
   },
   {
@@ -2707,6 +2251,11 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-peau",
+     "section": null,
+     "text": "Épiderme, derme, hypoderme, puis les muscles larges, le droit de l’abdomen et la ligne blanche : ce que traverse une plaie, une suture ou un trocart."
+    },
+    {
      "to": "sutures",
      "section": null,
      "text": "Fermer ce qui a été ouvert."
@@ -2751,6 +2300,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-peau",
+     "section": null,
+     "text": "Épiderme, derme, hypoderme, puis les muscles larges, le droit de l’abdomen et la ligne blanche : ce que traverse une plaie, une suture ou un trocart."
+    },
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "Du noir au rose : lire la couleur d’une plaie pour connaître sa phase et l’objectif du soin."
+    },
+    {
      "to": "hemostatiques",
      "section": null,
      "text": "Cellulose oxydée et collagène : arrêter un saignement."
@@ -2785,6 +2344,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-peau",
+     "section": null,
+     "text": "Épiderme, derme, hypoderme, puis les muscles larges, le droit de l’abdomen et la ligne blanche : ce que traverse une plaie, une suture ou un trocart."
+    },
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "Du noir au rose : lire la couleur d’une plaie pour connaître sa phase et l’objectif du soin."
+    },
     {
      "to": "ancres",
      "section": "autres dm et dmi",
@@ -2906,6 +2475,11 @@
    "grille": true,
    "related": [
     {
+     "to": "med-colles-fibrine",
+     "section": null,
+     "text": "Trois étapes pour arrêter un saignement, et quatre médicaments dérivés du sang qui rejouent la dernière."
+    },
+    {
      "to": "sutures",
      "section": null,
      "text": "Ligatures et sutures : l’autre moyen d’hémostase, avec la même logique de rationalisation d’un livret."
@@ -2967,6 +2541,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Trois lobes à droite, deux à gauche, un arbre de bronches jusqu’aux alvéoles, et la plèvre que l’on draine entre deux côtes."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Quand le poumon n’apporte plus assez d’oxygène ou n’élimine plus le gaz carbonique : mécanismes et conséquences."
+    },
+    {
      "to": "hemostatiques",
      "section": null,
      "text": "Moins de saignement, la question du drain se pose autrement."
@@ -3022,6 +2606,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Les quatre lobes et leurs fonctions, l’hippocampe et l’amygdale, puis la moelle, la dure-mère et l’espace péridural."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "Hypnotique, antalgique, curare d’un côté ; anesthésique local de l’autre."
+    },
     {
      "to": "materiovigilance",
      "section": null,
@@ -3083,6 +2677,11 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "Les branches de l’aorte de la crosse aux iliaques, puis les jugulaires et les sous-clavières qui mènent à la veine cave supérieure."
+    },
+    {
      "to": "abord-digestif",
      "section": null,
      "text": "L’autre voie : nutrition entérale et ENFit."
@@ -3136,6 +2735,11 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC."
+    },
     {
      "to": "abord-parenteral",
      "section": null,
@@ -3215,6 +2819,11 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Du nez aux cordes vocales, puis la trachée devant l’œsophage : les repères de l’intubation et de la trachéotomie."
+    },
+    {
      "to": "oxygenotherapie",
      "section": null,
      "text": "Oxygéner et aspirer ensuite."
@@ -3264,6 +2873,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Du nez aux cordes vocales, puis la trachée devant l’œsophage : les repères de l’intubation et de la trachéotomie."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "Hypnotique, antalgique, curare d’un côté ; anesthésique local de l’autre."
+    },
+    {
      "to": "voies-aeriennes",
      "section": null,
      "text": "La stratégie complète et l’intubation difficile."
@@ -3295,6 +2914,11 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Du nez aux cordes vocales, puis la trachée devant l’œsophage : les repères de l’intubation et de la trachéotomie."
+    },
     {
      "to": "voies-aeriennes",
      "section": null,
@@ -3344,6 +2968,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Trois lobes à droite, deux à gauche, un arbre de bronches jusqu’aux alvéoles, et la plèvre que l’on draine entre deux côtes."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Quand le poumon n’apporte plus assez d’oxygène ou n’élimine plus le gaz carbonique : mécanismes et conséquences."
+    },
+    {
+     "to": "med-oxygene",
+     "section": null,
+     "text": "L’oxygène se prescrit avec une cible, comme une dose. Sources, indications en aigu et au long cours, précautions."
+    },
+    {
      "to": "voies-aeriennes",
      "section": null,
      "text": "Sondes et canules à aspirer."
@@ -3384,6 +3023,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Trois lobes à droite, deux à gauche, un arbre de bronches jusqu’aux alvéoles, et la plèvre que l’on draine entre deux côtes."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Quand le poumon n’apporte plus assez d’oxygène ou n’élimine plus le gaz carbonique : mécanismes et conséquences."
+    },
+    {
+     "to": "med-oxygene",
+     "section": null,
+     "text": "L’oxygène se prescrit avec une cible, comme une dose. Sources, indications en aigu et au long cours, précautions."
+    },
+    {
      "to": "voies-aeriennes",
      "section": null,
      "text": "Interfaces invasives."
@@ -3420,6 +3074,11 @@
    ],
    "related": [
     {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Les quatre lobes et leurs fonctions, l’hippocampe et l’amygdale, puis la moelle, la dure-mère et l’espace péridural."
+    },
+    {
      "to": "electrodes-seeg",
      "section": null,
      "text": "La suite du bilan : localiser le foyer en profondeur avant la chirurgie."
@@ -3438,6 +3097,11 @@
      "to": "materiovigilance",
      "section": "exemples",
      "text": "Que faire à la réception d’un rappel comme celui de SenTiva."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Molécules courantes, arrêt brutal interdit et règles de prescription en cas de grossesse possible."
     }
    ],
    "labels": {
@@ -3465,6 +3129,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Les quatre lobes et leurs fonctions, l’hippocampe et l’amygdale, puis la moelle, la dure-mère et l’espace péridural."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Molécules courantes, arrêt brutal interdit et règles de prescription en cas de grossesse possible."
+    },
     {
      "to": "epilepsie",
      "section": null,
@@ -3511,6 +3185,21 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Les quatre lobes et leurs fonctions, l’hippocampe et l’amygdale, puis la moelle, la dure-mère et l’espace péridural."
+    },
+    {
+     "to": "patho-douleur-neuropathique",
+     "section": null,
+     "text": "Une douleur qui vient du système nerveux lui-même : signes, questionnaire DN4, bilan et différences avec une douleur mécanique."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "Lidocaïne, duloxétine, gabapentine, capsaïcine : l’ordre des traitements selon les recommandations françaises de 2020."
+    },
     {
      "to": "iud-tracabilite",
      "section": "^la carte",
@@ -3584,6 +3273,11 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
      "to": "phaco",
      "section": null,
      "text": "Le détail de la chirurgie de la cataracte, des consoles et de l’implant intraoculaire."
@@ -3648,6 +3342,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
+     "to": "patho-cataracte",
+     "section": null,
+     "text": "Définition, causes, signes et classement de la cataracte, avant la phacoémulsification et l’implant."
+    },
+    {
      "to": "ophtalmo-dmi",
      "section": null,
      "text": "Tous les DMI de l’œil et la position de la HAS."
@@ -3682,6 +3386,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
+     "to": "patho-cataracte",
+     "section": null,
+     "text": "Définition, causes, signes et classement de la cataracte, avant la phacoémulsification et l’implant."
+    },
     {
      "to": "smartablate",
      "section": "^reglementation",
@@ -3824,6 +3538,21 @@
    ],
    "related": [
     {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
+     "to": "patho-trou-maculaire",
+     "section": null,
+     "text": "Pourquoi la fovéa s’ouvre, comment le voir à l’OCT et comment le classer : stades de Gass et classification internationale."
+    },
+    {
+     "to": "med-ocriplasmine",
+     "section": null,
+     "text": "Une injection qui vise la traction du vitré sur la macula : indication et avis de la HAS."
+    },
+    {
      "to": "phaco",
      "section": null,
      "text": "La chirurgie du segment antérieur, souvent combinée : mêmes consoles, et le seul implant du circuit."
@@ -3863,6 +3592,21 @@
     "iv1"
    ],
    "related": [
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
+     "to": "patho-trou-maculaire",
+     "section": null,
+     "text": "Pourquoi la fovéa s’ouvre, comment le voir à l’OCT et comment le classer : stades de Gass et classification internationale."
+    },
+    {
+     "to": "med-ocriplasmine",
+     "section": null,
+     "text": "Une injection qui vise la traction du vitré sur la macula : indication et avis de la HAS."
+    },
     {
      "to": "macula",
      "section": null,
@@ -3936,6 +3680,11 @@
    ],
    "related": [
     {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil."
+    },
+    {
      "to": "colorants-irrigation-intraoculaire",
      "section": null,
      "text": "Les liquides de la chirurgie intraoculaire."
@@ -3974,6 +3723,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Le trajet du son, du tympan au nerf, puis la paroi du nez et ses artères : deux régions voisines que l’ORL opère."
+    },
+    {
+     "to": "patho-surdites",
+     "section": null,
+     "text": "Transmission ou perception, légère ou profonde : ce que montre l’audiométrie avant de choisir un appareil ou un implant."
+    },
     {
      "to": "neurostimulation",
      "section": null,
@@ -4021,6 +3780,11 @@
    ],
    "related": [
     {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Le trajet du son, du tympan au nerf, puis la paroi du nez et ses artères : deux régions voisines que l’ORL opère."
+    },
+    {
      "to": "hemostatiques",
      "section": null,
      "text": "Autre façon d’arrêter un saignement."
@@ -4065,6 +3829,11 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-face",
+     "section": null,
+     "text": "Maxillaire, zygomatique, mandibule et articulation temporo-mandibulaire, avec le trajet des nerfs alvéolaire inférieur et facial."
+    },
     {
      "to": "mdr",
      "section": "^evaluation de la conformite",
@@ -4112,6 +3881,11 @@
    ],
    "related": [
     {
+     "to": "anat-face",
+     "section": null,
+     "text": "Maxillaire, zygomatique, mandibule et articulation temporo-mandibulaire, avec le trajet des nerfs alvéolaire inférieur et facial."
+    },
+    {
      "to": "maxillo-facial",
      "section": null,
      "text": "Les implants dentaires et la reconstruction."
@@ -4151,6 +3925,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Dysfonction sinusale, bloc auriculo-ventriculaire, flutter, fibrillation atriale et tachycardie ventriculaire, avec les repères de l’ECG."
+    },
     {
      "to": "flexability",
      "section": null,
@@ -4201,6 +3985,16 @@
    ],
    "related": [
     {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Dysfonction sinusale, bloc auriculo-ventriculaire, flutter, fibrillation atriale et tachycardie ventriculaire, avec les repères de l’ECG."
+    },
+    {
      "to": "smartablate",
      "section": null,
      "text": "Même geste, l’autre moitié du circuit : le générateur et la pompe, vus chez le concurrent Biosense Webster."
@@ -4248,6 +4042,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Dysfonction sinusale, bloc auriculo-ventriculaire, flutter, fibrillation atriale et tachycardie ventriculaire, avec les repères de l’ECG."
+    },
     {
      "to": "flexability",
      "section": null,
@@ -4355,6 +4159,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx."
+    },
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Rétrécissement, fuite, endocardite et ischémie : ce qui mène à la chirurgie du cœur ou à l’angioplastie."
+    },
     {
      "to": "vasculaire",
      "section": null,
@@ -4468,6 +4282,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "Les branches de l’aorte de la crosse aux iliaques, puis les jugulaires et les sous-clavières qui mènent à la veine cave supérieure."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied."
+    },
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "L’athérome, l’anévrisme et son risque de rupture selon le diamètre, la dissection et l’artère bouchée."
+    },
+    {
      "to": "assistances-circulatoires",
      "section": null,
      "text": "Même parcours : les pompes qui assistent le cœur et leur hémocompatibilité."
@@ -4533,6 +4362,21 @@
    ],
    "related": [
     {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "Les branches de l’aorte de la crosse aux iliaques, puis les jugulaires et les sous-clavières qui mènent à la veine cave supérieure."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied."
+    },
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "L’athérome, l’anévrisme et son risque de rupture selon le diamètre, la dissection et l’artère bouchée."
+    },
+    {
      "to": "vasculaire",
      "section": null,
      "text": "Les DMI posés sur guide : stents, endoprothèses, filtres."
@@ -4577,6 +4421,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx."
+    },
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Rétrécissement, fuite, endocardite et ischémie : ce qui mène à la chirurgie du cœur ou à l’angioplastie."
+    },
     {
      "to": "radifocus",
      "section": "gammes",
@@ -4623,6 +4477,11 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "De l’œsophage au rectum, les parties de l’estomac, puis le trajet de la bile et du suc pancréatique jusqu’au duodénum."
+    },
     {
      "to": "obesite",
      "section": "^les techniques endoscopiques",
@@ -4690,6 +4549,11 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "De l’œsophage au rectum, les parties de l’estomac, puis le trajet de la bile et du suc pancréatique jusqu’au duodénum."
+    },
+    {
      "to": "endoscopie-digestive",
      "section": "^fermer un trou",
      "text": "Les DMI endoscopiques : prothèses, clips, drainage."
@@ -4745,6 +4609,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "De l’œsophage au rectum, les parties de l’estomac, puis le trajet de la bile et du suc pancréatique jusqu’au duodénum."
+    },
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Un critère de poids ou de muscle, plus une cause : les seuils de la HAS avant et après 70 ans."
+    },
+    {
+     "to": "med-sonde",
+     "section": null,
+     "text": "Peut-on éviter la sonde, écraser la forme, et le médicament agit-il encore là où elle arrive ?"
+    },
+    {
      "to": "nutrition-enterale",
      "section": null,
      "text": "Le cours complet sur la nutrition par sonde."
@@ -4791,6 +4670,21 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "De l’œsophage au rectum, les parties de l’estomac, puis le trajet de la bile et du suc pancréatique jusqu’au duodénum."
+    },
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Un critère de poids ou de muscle, plus une cause : les seuils de la HAS avant et après 70 ans."
+    },
+    {
+     "to": "med-sonde",
+     "section": null,
+     "text": "Peut-on éviter la sonde, écraser la forme, et le médicament agit-il encore là où elle arrive ?"
+    },
     {
      "to": "abord-digestif",
      "section": null,
@@ -4842,6 +4736,21 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Des pyramides au bassinet, puis l’uretère et ses trois rétrécissements, là où se bloquent les calculs."
+    },
+    {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "Le bassin en coupe chez l’homme et chez la femme, le plancher pelvien et les deux phases de la miction."
+    },
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": null,
+     "text": "Fuite à l’effort, urgence, rétention et descente d’organes : définitions, mécanismes et examen."
+    },
     {
      "to": "neurostimulation",
      "section": null,
@@ -4905,6 +4814,16 @@
    ],
    "related": [
     {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "Le bassin en coupe chez l’homme et chez la femme, le plancher pelvien et les deux phases de la miction."
+    },
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": null,
+     "text": "Fuite à l’effort, urgence, rétention et descente d’organes : définitions, mécanismes et examen."
+    },
+    {
      "to": "urologie",
      "section": null,
      "text": "Vue d’ensemble des DMI et du drainage en urologie."
@@ -4945,6 +4864,11 @@
    ],
    "related": [
     {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Des pyramides au bassinet, puis l’uretère et ses trois rétrécissements, là où se bloquent les calculs."
+    },
+    {
      "to": "urologie",
      "section": "^le drainage",
      "text": "La section « sondes JJ » du cours d’urologie, dont celui-ci détaille les matériaux."
@@ -4984,6 +4908,11 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Des pyramides au bassinet, puis l’uretère et ses trois rétrécissements, là où se bloquent les calculs."
+    },
     {
      "to": "endoprotheses-ureterales",
      "section": null,
@@ -5029,6 +4958,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "Le bassin en coupe chez l’homme et chez la femme, le plancher pelvien et les deux phases de la miction."
+    },
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": null,
+     "text": "Fuite à l’effort, urgence, rétention et descente d’organes : définitions, mécanismes et examen."
+    },
     {
      "to": "urologie",
      "section": null,
@@ -5080,6 +5019,11 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-sein",
+     "section": null,
+     "text": "Les couches du sein, de la peau aux côtes, et les deux plans où peut se loger un implant."
+    },
     {
      "to": "iud-tracabilite",
      "section": "^la carte",
@@ -5138,6 +5082,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-squelette",
+     "section": null,
+     "text": "Se repérer dans le corps, reconnaître les parties d’un os long et les types d’articulation, avec les planches du squelette."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse."
+    },
+    {
      "to": "ortho-mise-en-oeuvre",
      "section": "^les protheses de hanche",
      "text": "La suite : composants d’une prothèse de hanche, complications et critères de jugement."
@@ -5190,6 +5149,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse."
+    },
     {
      "to": "ortho-implants",
      "section": "^materiaux",
@@ -5245,6 +5214,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "osteo-enclouage",
      "section": null,
      "text": "L'autre implant intramédullaire : le clou verrouillé de l'adulte."
@@ -5284,6 +5263,21 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-squelette",
+     "section": null,
+     "text": "Se repérer dans le corps, reconnaître les parties d’un os long et les types d’articulation, avec les planches du squelette."
+    },
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "osteo-broches-cerclage",
      "section": "^rappels",
      "text": "Chez l'enfant : les clous élastiques."
@@ -5322,6 +5316,16 @@
    },
    "grille": true,
    "related": [
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
     {
      "to": "osteo-plaques-inf",
      "section": null,
@@ -5367,6 +5371,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-bassin",
+     "section": null,
+     "text": "Sacrum et os coxaux forment un anneau solide ; l’acétabulum y accueille la tête du fémur."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "osteo-plaques-sup",
      "section": "rappels",
      "text": "Principe des plaques verrouillées."
@@ -5406,6 +5420,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "osteo-enclouage",
      "section": null,
      "text": "Le clou, souvent posé après le fixateur temporaire."
@@ -5440,6 +5464,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "main",
      "section": "osteosynthese",
      "text": "Vis compressives en chirurgie de la main (scaphoïde)."
@@ -5471,6 +5505,11 @@
     "arw1"
    ],
    "related": [
+    {
+     "to": "patho-genou",
+     "section": null,
+     "text": "Déchirure du ménisque, rupture du croisé antérieur, entorse : les types à connaître avant l’arthroscopie."
+    },
     {
      "to": "ancres",
      "section": "^les autres dm",
@@ -5504,6 +5543,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Trois compartiments, quatre ligaments principaux, deux ménisques et les tendons voisins qui servent de greffe."
+    },
+    {
+     "to": "patho-genou",
+     "section": null,
+     "text": "Déchirure du ménisque, rupture du croisé antérieur, entorse : les types à connaître avant l’arthroscopie."
+    },
     {
      "to": "ligamentoplastie-genou",
      "section": null,
@@ -5540,6 +5589,16 @@
    ],
    "related": [
     {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Trois compartiments, quatre ligaments principaux, deux ménisques et les tendons voisins qui servent de greffe."
+    },
+    {
+     "to": "patho-genou",
+     "section": null,
+     "text": "Déchirure du ménisque, rupture du croisé antérieur, entorse : les types à connaître avant l’arthroscopie."
+    },
+    {
      "to": "menisque",
      "section": "^indications",
      "text": "Les lésions méniscales associées à la rupture du LCA."
@@ -5574,6 +5633,16 @@
     "anat2"
    ],
    "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "L’articulation la plus mobile du corps : une grosse tête sur une petite glène, tenue par quatre muscles, un labrum et des ligaments."
+    },
+    {
+     "to": "patho-epaule-instable",
+     "section": null,
+     "text": "La tête sort de la glène ou la clavicule remonte : lésions en cause et classification de Rockwood."
+    },
     {
      "to": "ancres",
      "section": "^reglementation",
@@ -5615,6 +5684,11 @@
    ],
    "related": [
     {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied."
+    },
+    {
      "to": "osteo-vis-canulees",
      "section": "^le dm",
      "text": "Vis compressives : l'autre façon de comprimer un foyer d'arthrodèse."
@@ -5653,6 +5727,11 @@
    ],
    "related": [
     {
+     "to": "anat-main",
+     "section": null,
+     "text": "Vingt-sept os, neuf tendons fléchisseurs dans un tunnel étroit et trois nerfs : la carte pour lire une chirurgie de la main."
+    },
+    {
      "to": "main",
      "section": "^ligaments",
      "text": "La main : nerfs, tendons et ligaments, dont le canal carpien."
@@ -5686,6 +5765,16 @@
     "anat1"
    ],
    "related": [
+    {
+     "to": "anat-bassin",
+     "section": null,
+     "text": "Sacrum et os coxaux forment un anneau solide ; l’acétabulum y accueille la tête du fémur."
+    },
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière."
+    },
     {
      "to": "ortho-mise-en-oeuvre",
      "section": "protheses de hanche",
@@ -5726,6 +5815,16 @@
    ],
    "related": [
     {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Trois compartiments, quatre ligaments principaux, deux ménisques et les tendons voisins qui servent de greffe."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse."
+    },
+    {
      "to": "ortho-mise-en-oeuvre",
      "section": "genou, epaule, cheville",
      "text": "Les repères du cours de Lille et les robots orthopédiques."
@@ -5760,6 +5859,26 @@
     "anat2"
    ],
    "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "L’articulation la plus mobile du corps : une grosse tête sur une petite glène, tenue par quatre muscles, un labrum et des ligaments."
+    },
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC."
+    },
+    {
+     "to": "patho-coiffe",
+     "section": null,
+     "text": "Chute ou usure, partielle ou complète, réparable ou non : les critères qui décident de la suite."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse."
+    },
     {
      "to": "main",
      "section": "protheses articulaires",
@@ -5832,6 +5951,11 @@
    ],
    "related": [
     {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse."
+    },
+    {
      "to": "ciments-osseux",
      "section": null,
      "text": "Le PMMA, non résorbable, à ne pas confondre avec les ciments phosphocalciques."
@@ -5872,6 +5996,16 @@
     "anat2"
    ],
    "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "L’articulation la plus mobile du corps : une grosse tête sur une petite glène, tenue par quatre muscles, un labrum et des ligaments."
+    },
+    {
+     "to": "patho-coiffe",
+     "section": null,
+     "text": "Chute ou usure, partielle ou complète, réparable ou non : les critères qui décident de la suite."
+    },
     {
      "to": "sutures",
      "section": "le fil",
@@ -5935,6 +6069,16 @@
    "grille": true,
    "related": [
     {
+     "to": "anat-main",
+     "section": null,
+     "text": "Vingt-sept os, neuf tendons fléchisseurs dans un tunnel étroit et trois nerfs : la carte pour lire une chirurgie de la main."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse."
+    },
+    {
      "to": "ancres",
      "section": "^reglementation",
      "text": "Les ancres décrites en détail, y compris leur usage au poignet."
@@ -5963,6 +6107,1920 @@
      "to": "osteo-plaques-sup",
      "section": "^rappels",
      "text": "Principes des plaques verrouillées et autres sites du membre supérieur."
+    }
+   ]
+  },
+  {
+   "id": "anat-squelette",
+   "short": "Squelette et articulations",
+   "title": "Le squelette : os longs, articulations et vocabulaire pour se repérer",
+   "track": "ana-squelette",
+   "summary": "Se repérer dans le corps, reconnaître les parties d’un os long et les types d’articulation, avec les planches du squelette.",
+   "statut": "Corps entier",
+   "fabricant": "Diaphyse, épiphyse, cartilage, ligament",
+   "repere": "Prothèses et ostéosynthèse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Ce qui casse, comment, et en combien de temps cela consolide."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Ce qui use ou détruit une articulation."
+    },
+    {
+     "to": "ortho-implants",
+     "section": null,
+     "text": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "Clous verrouillés de l'adulte, clou trochantérien court ou long, revêtements antibiotique et galvanique, montages types, preuves et points d'achat."
+    }
+   ]
+  },
+  {
+   "id": "anat-peau",
+   "short": "Peau et paroi abdominale",
+   "title": "La peau et la paroi de l’abdomen, couche par couche",
+   "track": "ana-peau",
+   "summary": "Épiderme, derme, hypoderme, puis les muscles larges, le droit de l’abdomen et la ligne blanche : ce que traverse une plaie, une suture ou un trocart.",
+   "statut": "Revêtement et paroi",
+   "fabricant": "Derme, fascia, ligne blanche, artère épigastrique inférieure",
+   "repere": "Plaies, sutures, cœlioscopie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "Reconnaître la plaie et ses phases."
+    },
+    {
+     "to": "pansements",
+     "section": null,
+     "text": "Reconnaître la plaie, choisir parmi douze familles, poser et arrêter la pression négative."
+    },
+    {
+     "to": "sutures",
+     "section": null,
+     "text": "Le fil serti qui tient les tissus le temps de la cicatrisation."
+    },
+    {
+     "to": "abord-chirurgical",
+     "section": null,
+     "text": "Lames, bistouri électrique et plaque neutre, trocarts, pneumopéritoine, écarteurs et sacs d’extraction."
+    }
+   ]
+  },
+  {
+   "id": "anat-nerveux",
+   "short": "Cerveau et moelle épinière",
+   "title": "Le cerveau et la moelle épinière : lobes, structures profondes et enveloppes",
+   "track": "ana-nerveux",
+   "summary": "Les quatre lobes et leurs fonctions, l’hippocampe et l’amygdale, puis la moelle, la dure-mère et l’espace péridural.",
+   "statut": "Tête et rachis",
+   "fabricant": "Lobes, hippocampe, dure-mère, espace péridural",
+   "repere": "Épilepsie, douleur, anesthésie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-douleur-neuropathique",
+     "section": null,
+     "text": "Quand le système nerveux lui-même fait mal."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "Endormir tout le corps ou une seule région."
+    },
+    {
+     "to": "epilepsie",
+     "section": null,
+     "text": "Comprendre les crises et leur classification 2025, réagir à une crise, choisir entre médicament, chirurgie, laser et neurostimulation."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "Localiser le foyer d’une épilepsie résistante aux médicaments."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "De la douleur neuropathique à la neurostimulation."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026."
+    }
+   ]
+  },
+  {
+   "id": "anat-oeil",
+   "short": "Œil et voies lacrymales",
+   "title": "L’œil : segment antérieur, segment postérieur et larmes",
+   "track": "ana-oeil",
+   "summary": "Cornée, iris, cristallin, vitré, rétine et macula, puis le trajet des larmes : les repères pour comprendre la chirurgie de l’œil.",
+   "statut": "Tête, orbite",
+   "fabricant": "Cornée, cristallin, macula, canal lacrymo-nasal",
+   "repere": "Cataracte, rétine, glaucome",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-cataracte",
+     "section": null,
+     "text": "Quand le cristallin s’opacifie."
+    },
+    {
+     "to": "patho-trou-maculaire",
+     "section": null,
+     "text": "Quand la fovéa s’ouvre."
+    },
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "La console qui fragmente le cristallin opacifié par ultrasons et l’aspire par une micro-incision, avec ses consommables captifs et l’implant intraoculaire."
+    },
+    {
+     "to": "implants-intraoculaires",
+     "section": null,
+     "text": "Matériau, forme, optique (monofocal, EDOF, multifocal, torique) et implant de secours sans sac capsulaire."
+    },
+    {
+     "to": "macula",
+     "section": null,
+     "text": "L’ouverture de la rétine au centre de la macula et sa chirurgie."
+    },
+    {
+     "to": "ophtalmo-dmi",
+     "section": null,
+     "text": "Vue d’ensemble des implants de l’œil."
+    },
+    {
+     "to": "injection-intravitreenne",
+     "section": null,
+     "text": "Calibre d’aiguille, seringue vide ou préremplie, silicone, antisepsie et risque d’endophtalmie."
+    },
+    {
+     "to": "surface-oculaire",
+     "section": null,
+     "text": "Lentille de contact pansement et lavage d’urgence après projection chimique."
+    }
+   ]
+  },
+  {
+   "id": "anat-oreille-nez",
+   "short": "Oreille et fosses nasales",
+   "title": "L’oreille et les fosses nasales : osselets, cochlée et artères du nez",
+   "track": "ana-oreille",
+   "summary": "Le trajet du son, du tympan au nerf, puis la paroi du nez et ses artères : deux régions voisines que l’ORL opère.",
+   "statut": "Tête, ORL",
+   "fabricant": "Osselets, cochlée, cornets, artère sphéno-palatine",
+   "repere": "Surdité, épistaxis",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-surdites",
+     "section": null,
+     "text": "Où le son se perd, et comment le mesurer."
+    },
+    {
+     "to": "anat-face",
+     "section": null,
+     "text": "Maxillaire, zygomatique, mandibule et articulation temporo-mandibulaire, avec le trajet des nerfs alvéolaire inférieur et facial."
+    },
+    {
+     "to": "otologie",
+     "section": null,
+     "text": "Du bilan audiométrique au DMI."
+    },
+    {
+     "to": "epistaxis",
+     "section": null,
+     "text": "Tamponnement par ballonnet."
+    }
+   ]
+  },
+  {
+   "id": "anat-face",
+   "short": "Face, mâchoires et dents",
+   "title": "Le massif facial et la mandibule : os, articulation et nerfs à éviter",
+   "track": "ana-face",
+   "summary": "Maxillaire, zygomatique, mandibule et articulation temporo-mandibulaire, avec le trajet des nerfs alvéolaire inférieur et facial.",
+   "statut": "Tête",
+   "fabricant": "Maxillaire, zygomatique, mandibule, nerf alvéolaire inférieur",
+   "repere": "Fractures, implants dentaires",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Les régions voisines."
+    },
+    {
+     "to": "maxillo-facial",
+     "section": null,
+     "text": "Ostéosynthèse en titane, chirurgie orthognathique, plancher d’orbite, reconstruction mandibulaire et implants dentaires, DM sur mesure et impression 3D (MDR), prothèses d’ATM évaluées par la HAS, remboursement et alertes jusqu’en 2026."
+    },
+    {
+     "to": "irrigation-dentaire",
+     "section": null,
+     "text": "Pompe péristaltique, tubulure à usage unique et échauffement de l’os lors du forage."
+    }
+   ]
+  },
+  {
+   "id": "anat-gorge",
+   "short": "Gorge, larynx et trachée",
+   "title": "La gorge : pharynx, larynx et trachée, le carrefour de l’air et des aliments",
+   "track": "ana-gorge",
+   "summary": "Du nez aux cordes vocales, puis la trachée devant l’œsophage : les repères de l’intubation et de la trachéotomie.",
+   "statut": "Cou",
+   "fabricant": "Épiglotte, cartilage cricoïde, membrane crico-thyroïdienne",
+   "repere": "Intubation, trachéotomie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "La suite du trajet de l’air."
+    },
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Du moins au plus invasif."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "Standard, armée, préformée, laser, double lumière ; vidéolaryngoscopes, mandrins et accessoires."
+    },
+    {
+     "to": "canules-tracheotomie",
+     "section": null,
+     "text": "PVC, armée ou souple, chemise interne, valve de phonation (jamais ballonnet gonflé) et pince de Laborde."
+    }
+   ]
+  },
+  {
+   "id": "anat-coeur",
+   "short": "Cœur et coronaires",
+   "title": "Le cœur : cavités, valves, coronaires et veines pulmonaires",
+   "track": "ana-coeur",
+   "summary": "Le trajet du sang dans les quatre cavités, les quatre valves, les trois axes coronaires et le tissu qui conduit l’influx.",
+   "statut": "Thorax, médiastin",
+   "fabricant": "Oreillettes, ventricules, valves, coronaires",
+   "repere": "Chirurgie, rythmologie, angioplastie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Rétrécissement, fuite, infection et ischémie."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Quand l’influx est trop lent, trop rapide ou désordonné."
+    },
+    {
+     "to": "chirurgie-cardiaque",
+     "section": null,
+     "text": "Du circuit de CEC à la valve."
+    },
+    {
+     "to": "asahi",
+     "section": null,
+     "text": "Les familles de guides Asahi."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Le tour des DMI actifs du cœur."
+    },
+    {
+     "to": "flexability",
+     "section": null,
+     "text": "Cathéter d’ablation par radiofréquence irrigué, à pointe flexible et capteur magnétique."
+    },
+    {
+     "to": "sphere9",
+     "section": null,
+     "text": "Le cathéter tout-en-un du système Affera."
+    }
+   ]
+  },
+  {
+   "id": "anat-poumons",
+   "short": "Poumons et plèvre",
+   "title": "Les poumons, les bronches et la plèvre",
+   "track": "ana-poumons",
+   "summary": "Trois lobes à droite, deux à gauche, un arbre de bronches jusqu’aux alvéoles, et la plèvre que l’on draine entre deux côtes.",
+   "statut": "Thorax",
+   "fabricant": "Lobes, bronches souches, alvéoles, plèvre",
+   "repere": "Ventilation, oxygène, drainage",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Quand l’échange des gaz ne suffit plus."
+    },
+    {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Le début du trajet de l’air."
+    },
+    {
+     "to": "anat-sein",
+     "section": null,
+     "text": "Les couches du sein, de la peau aux côtes, et les deux plans où peut se loger un implant."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Indications de la VNI, interfaces, filtres et humidification, ventilation protectrice."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration."
+    },
+    {
+     "to": "drainage",
+     "section": null,
+     "text": "Gravité, capillarité et aspiration."
+    }
+   ]
+  },
+  {
+   "id": "anat-vaisseaux",
+   "short": "Aorte et veines centrales",
+   "title": "L’aorte, ses branches et les grosses veines du cou et du thorax",
+   "track": "ana-vaisseaux",
+   "summary": "Les branches de l’aorte de la crosse aux iliaques, puis les jugulaires et les sous-clavières qui mènent à la veine cave supérieure.",
+   "statut": "Thorax et abdomen",
+   "fabricant": "Crosse, artères rénales, iliaques, jugulaire interne",
+   "repere": "Endoprothèses, cathéters centraux",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "Anévrisme, dissection, occlusion."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "La suite vers le membre inférieur."
+    },
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Restaurer le flux ou remplacer l’artère."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Choisir entre cathéter court, midline, PICC, central et chambre ; administrer avec la bonne précision ; connecteurs, DEHP, complications."
+    },
+    {
+     "to": "radifocus",
+     "section": null,
+     "text": "Le guide hydrophile Radifocus Guide Wire M et la famille autour."
+    }
+   ]
+  },
+  {
+   "id": "anat-sein",
+   "short": "Sein",
+   "title": "Le sein : glande, graisse et muscle grand pectoral",
+   "track": "ana-sein",
+   "summary": "Les couches du sein, de la peau aux côtes, et les deux plans où peut se loger un implant.",
+   "statut": "Paroi du thorax",
+   "fabricant": "Lobules, canaux galactophores, grand pectoral",
+   "repere": "Reconstruction, implants",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "La paroi du thorax, juste derrière."
+    },
+    {
+     "to": "mammaires",
+     "section": null,
+     "text": "Choix d’un procédé de reconstruction, implant mammaire (nature, paroi, forme), expandeur, complications, retrait des macrotexturés de 2019, traçabilité, registre obligatoire de 2024 et état au 27 novembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "anat-digestif",
+   "short": "Tube digestif et voies biliaires",
+   "title": "Le tube digestif, les voies biliaires et le pancréas",
+   "track": "ana-digestif",
+   "summary": "De l’œsophage au rectum, les parties de l’estomac, puis le trajet de la bile et du suc pancréatique jusqu’au duodénum.",
+   "statut": "Abdomen",
+   "fabricant": "Estomac, duodénum, papille, côlon",
+   "repere": "Sondes, endoscopie, chirurgie de l’obésité",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Quand les apports ou l’absorption ne suffisent plus."
+    },
+    {
+     "to": "med-sonde",
+     "section": null,
+     "text": "Peut-on éviter la sonde, écraser la forme, et le médicament agit-il encore là où elle arrive ?"
+    },
+    {
+     "to": "abord-digestif",
+     "section": null,
+     "text": "Nutrition entérale, aspiration, tamponnement et appareillage des stomies."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile."
+    },
+    {
+     "to": "endoscopie-digestive",
+     "section": null,
+     "text": "Prothèses œsophagiennes, coliques, duodénales, biliaires et pancréatiques, drainage interne des collections, clip OTSC."
+    },
+    {
+     "to": "obesite",
+     "section": null,
+     "text": "Indications, preuves (SOS, mortalité, diabète), parcours et RCP, anneau, sleeve, bypass, dérivation, nouvelles techniques et dispositifs endoscopiques ; HAS 2024, remboursement de Wegovy et Mounjaro et ballon Allurion au 27 novembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "anat-rein",
+   "short": "Reins et uretères",
+   "title": "Les reins et les uretères : le trajet de l’urine avant la vessie",
+   "track": "ana-rein",
+   "summary": "Des pyramides au bassinet, puis l’uretère et ses trois rétrécissements, là où se bloquent les calculs.",
+   "statut": "Abdomen, rétropéritoine",
+   "fabricant": "Calices, bassinet, jonction pyélo-urétérale",
+   "repere": "Calculs, sondes JJ, urétéroscopie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "La suite : vessie et urètre."
+    },
+    {
+     "to": "acces-ureteral",
+     "section": null,
+     "text": "Guide, gaine d’accès et adaptateur."
+    },
+    {
+     "to": "endoprotheses-ureterales",
+     "section": null,
+     "text": "Silicone ou polyuréthane, double ou simple crosse, sonde à fil ou magnétique et extracteur."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "Incontinence (bandelettes, sphincter artificiel, ballons, neuromodulation sacrée), rétention (endoprothèses urétrales) et drainage urétéral (sondes JJ), avec les repères HAS, ANSM et FDA sur les mailles."
+    }
+   ]
+  },
+  {
+   "id": "anat-pelvis",
+   "short": "Vessie et organes génitaux",
+   "title": "La vessie, l’urètre et les organes génitaux, chez l’homme et chez la femme",
+   "track": "ana-pelvis",
+   "summary": "Le bassin en coupe chez l’homme et chez la femme, le plancher pelvien et les deux phases de la miction.",
+   "statut": "Bassin",
+   "fabricant": "Vessie, prostate, utérus, plancher pelvien",
+   "repere": "Sondes, incontinence, prolapsus",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": null,
+     "text": "Quand le soutien ou la fermeture lâchent."
+    },
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Le trajet de l’urine avant la vessie."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "Incontinence (bandelettes, sphincter artificiel, ballons, neuromodulation sacrée), rétention (endoprothèses urétrales) et drainage urétéral (sondes JJ), avec les repères HAS, ANSM et FDA sur les mailles."
+    },
+    {
+     "to": "sondes-urinaires",
+     "section": null,
+     "text": "Tailles en Charrière, ballonnet, silicone ou latex, drainage de l’uretère dérivé."
+    },
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "anat-bassin",
+   "short": "Os du bassin",
+   "title": "Le bassin osseux : un anneau, deux acétabulums",
+   "track": "ana-os-bassin",
+   "summary": "Sacrum et os coxaux forment un anneau solide ; l’acétabulum y accueille la tête du fémur.",
+   "statut": "Bassin",
+   "fabricant": "Os coxal, sacro-iliaque, symphyse, acétabulum",
+   "repere": "Fractures, prothèse de hanche",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "L’articulation avec le fémur."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Consolidation et complications."
+    },
+    {
+     "to": "osteo-plaques-inf",
+     "section": null,
+     "text": "Genou, cheville, pied, DHS et FNS, plaques de bassin, plaques périprothétiques avec câbles et classification de Vancouver."
+    },
+    {
+     "to": "reprise-hanche",
+     "section": null,
+     "text": "Classification de Paprosky, anneaux de Müller, croix de Kerboull et cage de Burch-Schneider, cotyles monoblocs cimentés, tiges de reprise monobloc et modulaires, greffe impactée, données de registre."
+    }
+   ]
+  },
+  {
+   "id": "anat-epaule",
+   "short": "Épaule",
+   "title": "L’épaule : os, coiffe des rotateurs, labrum et ligaments de la clavicule",
+   "track": "ana-epaule",
+   "summary": "L’articulation la plus mobile du corps : une grosse tête sur une petite glène, tenue par quatre muscles, un labrum et des ligaments.",
+   "statut": "Membre supérieur",
+   "fabricant": "Glène, coiffe des rotateurs, labrum, coracoïde",
+   "repere": "Ancres, prothèses, instabilité",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-coiffe",
+     "section": null,
+     "text": "Les ruptures de la coiffe et leur classement."
+    },
+    {
+     "to": "patho-epaule-instable",
+     "section": null,
+     "text": "Luxation, lésion de Bankart, disjonction."
+    },
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC."
+    },
+    {
+     "to": "ancres",
+     "section": null,
+     "text": "Une vis implantée dans la grosse tubérosité de l’humérus, qui porte les fils replaquant le tendon rompu sur son empreinte osseuse."
+    },
+    {
+     "to": "epaule-instabilite-ac",
+     "section": null,
+     "text": "Ancres de labrum tout-suture ou à corps rigide pour le Bankart, butée de Latarjet, et implants à boutons avec ou sans nœud pour la disjonction acromio-claviculaire, avec la classification de Rockwood."
+    },
+    {
+     "to": "protheses-epaule-coude",
+     "section": null,
+     "text": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone."
+    }
+   ]
+  },
+  {
+   "id": "anat-bras",
+   "short": "Bras et coude",
+   "title": "Le bras et le coude : os, nerfs et veines",
+   "track": "ana-bras",
+   "summary": "Trois os et trois articulations au coude, trois nerfs à ne pas léser et les veines où se pose un PICC.",
+   "statut": "Membre supérieur",
+   "fabricant": "Olécrâne, nerf ulnaire, nerf radial, veine basilique",
+   "repere": "Plaques, haubans, PICC",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "Au-dessus."
+    },
+    {
+     "to": "anat-main",
+     "section": null,
+     "text": "En dessous."
+    },
+    {
+     "to": "protheses-epaule-coude",
+     "section": null,
+     "text": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": null,
+     "text": "Principe de la plaque verrouillée, vis fixes et polyaxiales, montages types de l'humérus à la main, kits stériles à usage unique, risques tendineux au poignet et gêne à la clavicule."
+    },
+    {
+     "to": "osteo-broches-cerclage",
+     "section": null,
+     "text": "Broches de Kirschner, clous de Steinmann, clous élastiques de l'enfant, capuchons, fils et câbles de cerclage."
+    },
+    {
+     "to": "picc-midline",
+     "section": null,
+     "text": "Central ou périphérique, quel produit, combien de temps, valves et bouchons, rinçage pulsé."
+    }
+   ]
+  },
+  {
+   "id": "anat-main",
+   "short": "Poignet et main",
+   "title": "Le poignet et la main : carpe, canal carpien, tendons et nerfs",
+   "track": "ana-main",
+   "summary": "Vingt-sept os, neuf tendons fléchisseurs dans un tunnel étroit et trois nerfs : la carte pour lire une chirurgie de la main.",
+   "statut": "Membre supérieur",
+   "fabricant": "Scaphoïde, trapèze, canal carpien, nerf médian",
+   "repere": "Vis, prothèses, libération du canal",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-bras",
+     "section": null,
+     "text": "Au-dessus."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "L’arthrose, fréquente à la base du pouce."
+    },
+    {
+     "to": "main",
+     "section": null,
+     "text": "Vis, plaques, prothèses de la base du pouce et du poignet, pyrocarbone, ancres, sutures et conduits nerveux."
+    },
+    {
+     "to": "instruments-coupe",
+     "section": null,
+     "text": "Lames de scie oscillantes et réciproques, fraises boule, compatibilité avec le moteur, et couteaux endoscopiques ou mini-invasifs de libération du canal carpien."
+    }
+   ]
+  },
+  {
+   "id": "anat-hanche",
+   "short": "Hanche et fémur",
+   "title": "La hanche : tête du fémur, muscles et nerf sciatique",
+   "track": "ana-hanche",
+   "summary": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière.",
+   "statut": "Membre inférieur",
+   "fabricant": "Tête et col du fémur, grand trochanter, nerf sciatique",
+   "repere": "Prothèses, fractures du col",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-bassin",
+     "section": null,
+     "text": "Le bassin et l’acétabulum."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "Arthrose et nécrose de la hanche."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Les fractures et leur consolidation."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "Clous verrouillés de l'adulte, clou trochantérien court ou long, revêtements antibiotique et galvanique, montages types, preuves et points d'achat."
+    },
+    {
+     "to": "reprise-hanche",
+     "section": null,
+     "text": "Classification de Paprosky, anneaux de Müller, croix de Kerboull et cage de Burch-Schneider, cotyles monoblocs cimentés, tiges de reprise monobloc et modulaires, greffe impactée, données de registre."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": null,
+     "text": "Comment on pose et on choisit une prothèse (surtout de hanche."
+    },
+    {
+     "to": "osteo-vis-canulees",
+     "section": null,
+     "text": "Vis canulées standards et sans tête, mécanismes de compression, gammes, ablation du matériel et kit universel, alertes ANSM 2026."
+    }
+   ]
+  },
+  {
+   "id": "anat-genou",
+   "short": "Genou",
+   "title": "Le genou : ligaments croisés, ménisques et tendons",
+   "track": "ana-genou",
+   "summary": "Trois compartiments, quatre ligaments principaux, deux ménisques et les tendons voisins qui servent de greffe.",
+   "statut": "Membre inférieur",
+   "fabricant": "LCA, LCP, ménisques, patella",
+   "repere": "Ligamentoplastie, suture, prothèse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-genou",
+     "section": null,
+     "text": "Lésions du ménisque et des ligaments."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "L’arthrose du genou."
+    },
+    {
+     "to": "ligamentoplastie-genou",
+     "section": null,
+     "text": "Greffes DT4, os-tendon-os et quadricipitale ; vis d'interférence métal, PEEK, résorbables et biocomposites ; suspensions corticales fixes ou ajustables ; agrafes, ancres, ligaments synthétiques LARS et renforts ; preuves comparatives et réglementation."
+    },
+    {
+     "to": "menisque",
+     "section": null,
+     "text": "Indications HAS de la suture méniscale, kits all-inside (FAST-FIX, TrueSpan, AIR+, JuggerStitch, FiberStitch), suture circonférentielle, in-out, réinsertion de racine et lésions ramp ; taux d'échec et inscription LPP sous nom de marque."
+    },
+    {
+     "to": "protheses-genou",
+     "section": null,
+     "text": "PTG à conservation du LCP, postéro-stabilisée ou ultracongruente, plateau fixe ou mobile, prothèse unicompartimentale, prothèses contraintes et à charnière rotatoire, pièces de reprise, registres et rappel Exactech."
+    }
+   ]
+  },
+  {
+   "id": "anat-jambe",
+   "short": "Jambe, cheville et pied",
+   "title": "La jambe, la cheville et le pied : loges, artères et os",
+   "track": "ana-jambe",
+   "summary": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied.",
+   "statut": "Membre inférieur",
+   "fabricant": "Tibia, artère poplitée, talus, tendon d’Achille",
+   "repere": "Fixateurs, stents, chirurgie du pied",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Région",
+    "fabricant": "Structures clés",
+    "repere": "Intérêt pratique"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "L’occlusion des artères."
+    },
+    {
+     "to": "patho-fractures",
+     "section": null,
+     "text": "Les fractures et leur consolidation."
+    },
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "Les branches de l’aorte de la crosse aux iliaques, puis les jugulaires et les sous-clavières qui mènent à la veine cave supérieure."
+    },
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Restaurer le flux ou remplacer l’artère."
+    },
+    {
+     "to": "radifocus",
+     "section": null,
+     "text": "Le guide hydrophile Radifocus Guide Wire M et la famille autour."
+    },
+    {
+     "to": "osteo-fixateurs",
+     "section": null,
+     "text": "Principes mécaniques, fiches et broches tendues, kits stériles et éléments restérilisables, damage control et délai de conversion, preuves sur les fiches revêtues."
+    },
+    {
+     "to": "pied-cheville",
+     "section": null,
+     "text": "Agrafes en nitinol, implants d'arthroérèse sous-talienne de l'enfant, dispositifs de réparation du tendon d'Achille (TENOLIG, PARS) et fraises de chirurgie percutanée de l'avant-pied."
+    }
+   ]
+  },
+  {
+   "id": "patho-douleur-neuropathique",
+   "short": "Douleur neuropathique",
+   "title": "La douleur neuropathique : la reconnaître, la dépister, faire le bilan",
+   "track": "pat-douleur",
+   "summary": "Une douleur qui vient du système nerveux lui-même : signes, questionnaire DN4, bilan et différences avec une douleur mécanique.",
+   "statut": "Neurologie, douleur",
+   "fabricant": "Périphérique ou centrale",
+   "repere": "DN4 positif à partir de 4/10",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "La moelle et ses enveloppes."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "Les médicaments, ligne par ligne."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "De la douleur neuropathique à la neurostimulation."
+    }
+   ]
+  },
+  {
+   "id": "med-douleur-neuropathique",
+   "short": "Médicaments de la douleur neuropathique",
+   "title": "Les médicaments de la douleur neuropathique, ligne par ligne",
+   "track": "med-antalgiques",
+   "summary": "Lidocaïne, duloxétine, gabapentine, capsaïcine : l’ordre des traitements selon les recommandations françaises de 2020.",
+   "statut": "Antidépresseurs, gabapentinoïdes, topiques",
+   "fabricant": "Duloxétine, gabapentine, lidocaïne",
+   "repere": "Trois lignes de traitement",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-douleur-neuropathique",
+     "section": null,
+     "text": "Reconnaître la maladie d’abord."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Des molécules voisines, une autre indication."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "De la douleur neuropathique à la neurostimulation."
+    }
+   ]
+  },
+  {
+   "id": "patho-cataracte",
+   "short": "Cataracte",
+   "title": "La cataracte : quand le cristallin s’opacifie",
+   "track": "pat-oeil",
+   "summary": "Définition, causes, signes et classement de la cataracte, avant la phacoémulsification et l’implant.",
+   "statut": "Ophtalmologie",
+   "fabricant": "Nucléaire, corticale, sous-capsulaire",
+   "repere": "Traitement uniquement chirurgical",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Où se trouve le cristallin."
+    },
+    {
+     "to": "phaco",
+     "section": null,
+     "text": "La console qui fragmente le cristallin opacifié par ultrasons et l’aspire par une micro-incision, avec ses consommables captifs et l’implant intraoculaire."
+    },
+    {
+     "to": "implants-intraoculaires",
+     "section": null,
+     "text": "Matériau, forme, optique (monofocal, EDOF, multifocal, torique) et implant de secours sans sac capsulaire."
+    }
+   ]
+  },
+  {
+   "id": "patho-trou-maculaire",
+   "short": "Trou maculaire, la maladie",
+   "title": "Le trou maculaire : mécanisme, signes et stades",
+   "track": "pat-oeil",
+   "summary": "Pourquoi la fovéa s’ouvre, comment le voir à l’OCT et comment le classer : stades de Gass et classification internationale.",
+   "statut": "Ophtalmologie",
+   "fabricant": "Petit, moyen, grand ; avec ou sans traction",
+   "repere": "OCT",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "La macula et le vitré."
+    },
+    {
+     "to": "med-ocriplasmine",
+     "section": null,
+     "text": "Un médicament contre la traction du vitré."
+    },
+    {
+     "to": "macula",
+     "section": null,
+     "text": "L’ouverture de la rétine au centre de la macula et sa chirurgie."
+    },
+    {
+     "to": "injection-intravitreenne",
+     "section": null,
+     "text": "Calibre d’aiguille, seringue vide ou préremplie, silicone, antisepsie et risque d’endophtalmie."
+    }
+   ]
+  },
+  {
+   "id": "med-ocriplasmine",
+   "short": "Ocriplasmine (Jetrea)",
+   "title": "L’ocriplasmine : un médicament injecté dans le vitré",
+   "track": "med-oeil",
+   "summary": "Une injection qui vise la traction du vitré sur la macula : indication et avis de la HAS.",
+   "statut": "Médicament intravitréen",
+   "fabricant": "Ocriplasmine (Jetrea)",
+   "repere": "Disponibilité en France à vérifier",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-trou-maculaire",
+     "section": null,
+     "text": "La maladie traitée."
+    },
+    {
+     "to": "macula",
+     "section": null,
+     "text": "L’ouverture de la rétine au centre de la macula et sa chirurgie."
+    },
+    {
+     "to": "injection-intravitreenne",
+     "section": null,
+     "text": "Calibre d’aiguille, seringue vide ou préremplie, silicone, antisepsie et risque d’endophtalmie."
+    }
+   ]
+  },
+  {
+   "id": "patho-surdites",
+   "short": "Surdités",
+   "title": "Les surdités : types, degrés et lecture d’un audiogramme",
+   "track": "pat-orl-face",
+   "summary": "Transmission ou perception, légère ou profonde : ce que montre l’audiométrie avant de choisir un appareil ou un implant.",
+   "statut": "ORL",
+   "fabricant": "Transmission, perception",
+   "repere": "Audiométrie tonale",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Le trajet du son."
+    },
+    {
+     "to": "otologie",
+     "section": null,
+     "text": "Du bilan audiométrique au DMI."
+    }
+   ]
+  },
+  {
+   "id": "patho-rythme",
+   "short": "Troubles du rythme",
+   "title": "Les troubles du rythme : trop lent, trop rapide, désordonné",
+   "track": "pat-rythme",
+   "summary": "Dysfonction sinusale, bloc auriculo-ventriculaire, flutter, fibrillation atriale et tachycardie ventriculaire, avec les repères de l’ECG.",
+   "statut": "Cardiologie",
+   "fabricant": "Bradycardies, flutter, fibrillation, TV",
+   "repere": "ECG",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le tissu de conduction et les veines pulmonaires."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Le tour des DMI actifs du cœur."
+    },
+    {
+     "to": "flexability",
+     "section": null,
+     "text": "Cathéter d’ablation par radiofréquence irrigué, à pointe flexible et capteur magnétique."
+    },
+    {
+     "to": "sphere9",
+     "section": null,
+     "text": "Le cathéter tout-en-un du système Affera."
+    }
+   ]
+  },
+  {
+   "id": "patho-valves-coronaires",
+   "short": "Maladies des valves et des coronaires",
+   "title": "Les maladies des valves et des coronaires",
+   "track": "pat-coeur",
+   "summary": "Rétrécissement, fuite, endocardite et ischémie : ce qui mène à la chirurgie du cœur ou à l’angioplastie.",
+   "statut": "Cardiologie, chirurgie cardiaque",
+   "fabricant": "Rétrécissement, insuffisance, endocardite, ischémie",
+   "repere": "Échographie, coronarographie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Les valves et les coronaires."
+    },
+    {
+     "to": "chirurgie-cardiaque",
+     "section": null,
+     "text": "Du circuit de CEC à la valve."
+    },
+    {
+     "to": "asahi",
+     "section": null,
+     "text": "Les familles de guides Asahi."
+    }
+   ]
+  },
+  {
+   "id": "patho-aorte-arteres",
+   "short": "Maladies de l’aorte et des artères",
+   "title": "Anévrisme, dissection et occlusion : les maladies de l’aorte et des artères",
+   "track": "pat-arteres",
+   "summary": "L’athérome, l’anévrisme et son risque de rupture selon le diamètre, la dissection et l’artère bouchée.",
+   "statut": "Chirurgie vasculaire",
+   "fabricant": "Anévrisme, dissection, occlusion",
+   "repere": "Diamètre de l’aorte",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "L’aorte et ses branches."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Les artères du membre inférieur."
+    },
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Restaurer le flux ou remplacer l’artère."
+    },
+    {
+     "to": "radifocus",
+     "section": null,
+     "text": "Le guide hydrophile Radifocus Guide Wire M et la famille autour."
+    }
+   ]
+  },
+  {
+   "id": "patho-insuffisance-respiratoire",
+   "short": "Insuffisance respiratoire",
+   "title": "L’insuffisance respiratoire : hypoxémie et hypercapnie",
+   "track": "pat-poumons",
+   "summary": "Quand le poumon n’apporte plus assez d’oxygène ou n’élimine plus le gaz carbonique : mécanismes et conséquences.",
+   "statut": "Pneumologie, réanimation",
+   "fabricant": "Hypoxémique, hypercapnique",
+   "repere": "Gaz du sang, SpO2",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Bronches, alvéoles et plèvre."
+    },
+    {
+     "to": "med-oxygene",
+     "section": null,
+     "text": "L’oxygène est un médicament."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Indications de la VNI, interfaces, filtres et humidification, ventilation protectrice."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration."
+    },
+    {
+     "to": "drainage",
+     "section": null,
+     "text": "Gravité, capillarité et aspiration."
+    }
+   ]
+  },
+  {
+   "id": "med-oxygene",
+   "short": "Oxygène médicinal",
+   "title": "L’oxygène médicinal : un médicament, trois sources",
+   "track": "med-inhales",
+   "summary": "L’oxygène se prescrit avec une cible, comme une dose. Sources, indications en aigu et au long cours, précautions.",
+   "statut": "Gaz à usage médical",
+   "fabricant": "Oxygène (O2)",
+   "repere": "Débit et cible de saturation",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "La maladie traitée."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Indications de la VNI, interfaces, filtres et humidification, ventilation protectrice."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration."
+    }
+   ]
+  },
+  {
+   "id": "patho-denutrition",
+   "short": "Dénutrition",
+   "title": "La dénutrition : la reconnaître selon l’âge",
+   "track": "pat-obesite",
+   "summary": "Un critère de poids ou de muscle, plus une cause : les seuils de la HAS avant et après 70 ans.",
+   "statut": "Nutrition",
+   "fabricant": "Modérée, sévère",
+   "repere": "Perte de poids, IMC",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "Où se fait l’absorption."
+    },
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "Une cause de retard de cicatrisation."
+    },
+    {
+     "to": "med-sonde",
+     "section": null,
+     "text": "Peut-on éviter la sonde, écraser la forme, et le médicament agit-il encore là où elle arrive ?"
+    },
+    {
+     "to": "abord-digestif",
+     "section": null,
+     "text": "Nutrition entérale, aspiration, tamponnement et appareillage des stomies."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile."
+    }
+   ]
+  },
+  {
+   "id": "med-sonde",
+   "short": "Médicaments par sonde",
+   "title": "Donner un médicament par une sonde d’alimentation",
+   "track": "med-voies",
+   "summary": "Peut-on éviter la sonde, écraser la forme, et le médicament agit-il encore là où elle arrive ?",
+   "statut": "Voie d’administration",
+   "fabricant": "Formes liquides ou écrasables",
+   "repere": "Vérifier la forme avant d’écraser",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "Estomac, duodénum, jéjunum."
+    },
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Pourquoi la sonde est posée."
+    },
+    {
+     "to": "abord-digestif",
+     "section": null,
+     "text": "Nutrition entérale, aspiration, tamponnement et appareillage des stomies."
+    },
+    {
+     "to": "nutrition-enterale",
+     "section": null,
+     "text": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile."
+    }
+   ]
+  },
+  {
+   "id": "patho-incontinence-prolapsus",
+   "short": "Incontinence et prolapsus",
+   "title": "Incontinence, rétention et prolapsus : quand le bassin ne retient plus",
+   "track": "pat-urinaire",
+   "summary": "Fuite à l’effort, urgence, rétention et descente d’organes : définitions, mécanismes et examen.",
+   "statut": "Urologie, gynécologie",
+   "fabricant": "Effort, urgenturie, rétention, prolapsus",
+   "repere": "Test de toux, POP-Q",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "La vessie, l’urètre et le plancher pelvien."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "Incontinence (bandelettes, sphincter artificiel, ballons, neuromodulation sacrée), rétention (endoprothèses urétrales) et drainage urétéral (sondes JJ), avec les repères HAS, ANSM et FDA sur les mailles."
+    },
+    {
+     "to": "sondes-urinaires",
+     "section": null,
+     "text": "Tailles en Charrière, ballonnet, silicone ou latex, drainage de l’uretère dérivé."
+    },
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "patho-coiffe",
+   "short": "Rupture de la coiffe",
+   "title": "La rupture de la coiffe des rotateurs : origine et classement",
+   "track": "pat-articulations",
+   "summary": "Chute ou usure, partielle ou complète, réparable ou non : les critères qui décident de la suite.",
+   "statut": "Orthopédie",
+   "fabricant": "Partielle, transfixiante, massive",
+   "repere": "Taille et réparabilité",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "Les quatre muscles de la coiffe."
+    },
+    {
+     "to": "ancres",
+     "section": null,
+     "text": "Une vis implantée dans la grosse tubérosité de l’humérus, qui porte les fils replaquant le tendon rompu sur son empreinte osseuse."
+    },
+    {
+     "to": "protheses-epaule-coude",
+     "section": null,
+     "text": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone."
+    }
+   ]
+  },
+  {
+   "id": "patho-epaule-instable",
+   "short": "Épaule instable",
+   "title": "L’épaule instable : luxation, Bankart et disjonction acromio-claviculaire",
+   "track": "pat-articulations",
+   "summary": "La tête sort de la glène ou la clavicule remonte : lésions en cause et classification de Rockwood.",
+   "statut": "Orthopédie",
+   "fabricant": "Luxation, Bankart, disjonction",
+   "repere": "Rockwood I à VI",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-epaule",
+     "section": null,
+     "text": "Le labrum et les ligaments de la clavicule."
+    },
+    {
+     "to": "epaule-instabilite-ac",
+     "section": null,
+     "text": "Ancres de labrum tout-suture ou à corps rigide pour le Bankart, butée de Latarjet, et implants à boutons avec ou sans nœud pour la disjonction acromio-claviculaire, avec la classification de Rockwood."
+    }
+   ]
+  },
+  {
+   "id": "patho-genou",
+   "short": "Lésions du genou",
+   "title": "Les lésions du ménisque et des ligaments du genou",
+   "track": "pat-articulations",
+   "summary": "Déchirure du ménisque, rupture du croisé antérieur, entorse : les types à connaître avant l’arthroscopie.",
+   "statut": "Orthopédie, sport",
+   "fabricant": "Ménisque, LCA, ligaments collatéraux",
+   "repere": "IRM",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Les ligaments et les ménisques."
+    },
+    {
+     "to": "ligamentoplastie-genou",
+     "section": null,
+     "text": "Greffes DT4, os-tendon-os et quadricipitale ; vis d'interférence métal, PEEK, résorbables et biocomposites ; suspensions corticales fixes ou ajustables ; agrafes, ancres, ligaments synthétiques LARS et renforts ; preuves comparatives et réglementation."
+    },
+    {
+     "to": "menisque",
+     "section": null,
+     "text": "Indications HAS de la suture méniscale, kits all-inside (FAST-FIX, TrueSpan, AIR+, JuggerStitch, FiberStitch), suture circonférentielle, in-out, réinsertion de racine et lésions ramp ; taux d'échec et inscription LPP sous nom de marque."
+    },
+    {
+     "to": "arthro-instrumentation",
+     "section": null,
+     "text": "Les cinq familles de consommables stériles de l'arthroscopie."
+    }
+   ]
+  },
+  {
+   "id": "patho-fractures",
+   "short": "Fractures et consolidation",
+   "title": "Les fractures : décrire, classer, consolider",
+   "track": "pat-fractures",
+   "summary": "Trait, ouverture de la peau, délais de consolidation, pseudarthrose et cal vicieux : le vocabulaire commun à toute l’ostéosynthèse.",
+   "statut": "Traumatologie",
+   "fabricant": "Fermée, ouverte, pathologique",
+   "repere": "Consolidation en 6 semaines à 3 mois",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-squelette",
+     "section": null,
+     "text": "Les parties d’un os long."
+    },
+    {
+     "to": "anat-bassin",
+     "section": null,
+     "text": "Sacrum et os coxaux forment un anneau solide ; l’acétabulum y accueille la tête du fémur."
+    },
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "Une boule dans une cavité profonde, des muscles puissants, une artère dont dépend la tête et le nerf sciatique juste derrière."
+    },
+    {
+     "to": "anat-jambe",
+     "section": null,
+     "text": "Le tibia sous la peau, les loges musculaires, les artères de l’aine au pied et les os du pied."
+    },
+    {
+     "to": "ortho-implants",
+     "section": null,
+     "text": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "Clous verrouillés de l'adulte, clou trochantérien court ou long, revêtements antibiotique et galvanique, montages types, preuves et points d'achat."
+    },
+    {
+     "to": "osteo-plaques-inf",
+     "section": null,
+     "text": "Genou, cheville, pied, DHS et FNS, plaques de bassin, plaques périprothétiques avec câbles et classification de Vancouver."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": null,
+     "text": "Principe de la plaque verrouillée, vis fixes et polyaxiales, montages types de l'humérus à la main, kits stériles à usage unique, risques tendineux au poignet et gêne à la clavicule."
+    },
+    {
+     "to": "osteo-broches-cerclage",
+     "section": null,
+     "text": "Broches de Kirschner, clous de Steinmann, clous élastiques de l'enfant, capuchons, fils et câbles de cerclage."
+    },
+    {
+     "to": "osteo-vis-canulees",
+     "section": null,
+     "text": "Vis canulées standards et sans tête, mécanismes de compression, gammes, ablation du matériel et kit universel, alertes ANSM 2026."
+    },
+    {
+     "to": "osteo-fixateurs",
+     "section": null,
+     "text": "Principes mécaniques, fiches et broches tendues, kits stériles et éléments restérilisables, damage control et délai de conversion, preuves sur les fiches revêtues."
+    },
+    {
+     "to": "substituts-osseux",
+     "section": null,
+     "text": "Ostéogenèse, ostéoinduction et ostéoconduction ; allogreffes viro-inactivées (tissu humain autorisé par l'ANSM), os déminéralisé, hydroxyapatite, phosphate tricalcique, sulfate de calcium, verres bioactifs et ciments phosphocalciques ; classes MDR, LPP et biovigilance."
+    }
+   ]
+  },
+  {
+   "id": "patho-arthrose",
+   "short": "Arthrose, nécrose, polyarthrite, tumeurs",
+   "title": "Arthrose, nécrose, polyarthrite et tumeurs : ce qui détruit une articulation",
+   "track": "pat-articulations",
+   "summary": "Quatre causes, quatre parcours, un même aboutissement possible : la prothèse.",
+   "statut": "Orthopédie, rhumatologie",
+   "fabricant": "Arthrose, nécrose, inflammation, tumeur",
+   "repere": "Radiographie, IRM",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-hanche",
+     "section": null,
+     "text": "La hanche."
+    },
+    {
+     "to": "anat-genou",
+     "section": null,
+     "text": "Le genou."
+    },
+    {
+     "to": "anat-squelette",
+     "section": null,
+     "text": "Se repérer dans le corps, reconnaître les parties d’un os long et les types d’articulation, avec les planches du squelette."
+    },
+    {
+     "to": "anat-main",
+     "section": null,
+     "text": "Vingt-sept os, neuf tendons fléchisseurs dans un tunnel étroit et trois nerfs : la carte pour lire une chirurgie de la main."
+    },
+    {
+     "to": "ortho-implants",
+     "section": null,
+     "text": "Prothèses, ostéosynthèse, ligaments artificiels et substituts osseux."
+    },
+    {
+     "to": "protheses-epaule-coude",
+     "section": null,
+     "text": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone."
+    },
+    {
+     "to": "main",
+     "section": null,
+     "text": "Vis, plaques, prothèses de la base du pouce et du poignet, pyrocarbone, ancres, sutures et conduits nerveux."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": null,
+     "text": "Comment on pose et on choisit une prothèse (surtout de hanche."
+    },
+    {
+     "to": "protheses-genou",
+     "section": null,
+     "text": "PTG à conservation du LCP, postéro-stabilisée ou ultracongruente, plateau fixe ou mobile, prothèse unicompartimentale, prothèses contraintes et à charnière rotatoire, pièces de reprise, registres et rappel Exactech."
+    }
+   ]
+  },
+  {
+   "id": "patho-plaies",
+   "short": "Plaies et cicatrisation",
+   "title": "Les plaies : phases de la cicatrisation et aspects à reconnaître",
+   "track": "pat-plaies",
+   "summary": "Du noir au rose : lire la couleur d’une plaie pour connaître sa phase et l’objectif du soin.",
+   "statut": "Dermatologie, chirurgie",
+   "fabricant": "Aiguë, chronique",
+   "repere": "Couleur, exsudat, profondeur",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Formes principales",
+    "repere": "Repères"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-peau",
+     "section": null,
+     "text": "Les couches de la peau."
+    },
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Un frein à la cicatrisation."
+    },
+    {
+     "to": "pansements",
+     "section": null,
+     "text": "Reconnaître la plaie, choisir parmi douze familles, poser et arrêter la pression négative."
+    },
+    {
+     "to": "sutures",
+     "section": null,
+     "text": "Le fil serti qui tient les tissus le temps de la cicatrisation."
+    }
+   ]
+  },
+  {
+   "id": "med-antiepileptiques",
+   "short": "Antiépileptiques",
+   "title": "Les antiépileptiques : ce que la pharmacie doit savoir",
+   "track": "med-antiepileptiques",
+   "summary": "Molécules courantes, arrêt brutal interdit et règles de prescription en cas de grossesse possible.",
+   "statut": "Antiépileptiques (anticrises)",
+   "fabricant": "Lévétiracétam, lamotrigine, valproate",
+   "repere": "Attestation annuelle pour trois molécules",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "epilepsie",
+     "section": null,
+     "text": "La maladie et ses dispositifs."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "Des molécules voisines contre la douleur."
+    },
+    {
+     "to": "electrodes-seeg",
+     "section": null,
+     "text": "Localiser le foyer d’une épilepsie résistante aux médicaments."
+    }
+   ]
+  },
+  {
+   "id": "med-colles-fibrine",
+   "short": "Colles de fibrine",
+   "title": "L’hémostase et les colles de fibrine : Tisseel, Artiss, Evicel, TachoSil",
+   "track": "med-hemostase",
+   "summary": "Trois étapes pour arrêter un saignement, et quatre médicaments dérivés du sang qui rejouent la dernière.",
+   "statut": "Médicaments dérivés du sang",
+   "fabricant": "Fibrinogène et thrombine humains",
+   "repere": "Traçabilité obligatoire",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "hemostatiques",
+     "section": null,
+     "text": "Colles de fibrine, TachoSil, collagène, gélatine, cellulose oxydée, scellants synthétiques."
+    }
+   ]
+  },
+  {
+   "id": "anesthesie-types",
+   "short": "Anesthésie générale et locorégionale",
+   "title": "Anesthésie générale ou locorégionale : quels médicaments, quel principe",
+   "track": "med-anesthesiques",
+   "summary": "Hypnotique, antalgique, curare d’un côté ; anesthésique local de l’autre.",
+   "statut": "Anesthésiques",
+   "fabricant": "Hypnotiques, morphiniques, curares, anesthésiques locaux",
+   "repere": "Usage hospitalier spécialisé",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "L’espace péridural et la dure-mère."
+    },
+    {
+     "to": "anesthesie-reanimation",
+     "section": null,
+     "text": "Les DM du circuit d’anesthésie (monitorage, cathéters, régulateurs de débit, voies aériennes, ventilation), la chambre implantable seul vrai DMI du circuit, avec infections liées aux cathéters, classes MDR, avis HAS de perfusion et alertes ANSM jusqu’en 2026."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "Standard, armée, préformée, laser, double lumière ; vidéolaryngoscopes, mandrins et accessoires."
     }
    ]
   }
@@ -6170,13 +8228,13 @@
   ],
   [
    "Cauchoix",
-   "ortho-implants",
-   "^la fracture"
+   "patho-fractures",
+   "^fracture ouverte"
   ],
   [
    "pseudarthrose",
-   "ortho-implants",
-   "^la fracture"
+   "patho-fractures",
+   "^consolidation"
   ],
   [
    "PMMA",
@@ -6300,23 +8358,23 @@
   ],
   [
    "TachoSil",
-   "hemostatiques",
-   "action specifique"
+   "med-colles-fibrine",
+   "^les quatre"
   ],
   [
    "Tisseel",
-   "hemostatiques",
-   "action specifique"
+   "med-colles-fibrine",
+   "^les quatre"
   ],
   [
    "Evicel",
-   "hemostatiques",
-   "action specifique"
+   "med-colles-fibrine",
+   "^les quatre"
   ],
   [
    "colle de fibrine",
-   "hemostatiques",
-   "action specifique"
+   "med-colles-fibrine",
+   "^les quatre"
   ],
   [
    "Vivostat",
@@ -7087,6 +9145,226 @@
    "VNS",
    "epilepsie",
    "^le dm : la stimulation"
+  ],
+  [
+   "coiffe des rotateurs",
+   "anat-epaule",
+   "coiffe"
+  ],
+  [
+   "canal carpien",
+   "anat-main",
+   "canal carpien"
+  ],
+  [
+   "nerf sciatique",
+   "anat-hanche",
+   "de dos"
+  ],
+  [
+   "acétabulum",
+   "anat-bassin",
+   "acetabulum"
+  ],
+  [
+   "cristallin",
+   "anat-oeil",
+   "anterieur"
+  ],
+  [
+   "cochlée",
+   "anat-oreille-nez",
+   "^loreille"
+  ],
+  [
+   "trachée",
+   "anat-gorge",
+   null
+  ],
+  [
+   "plèvre",
+   "anat-poumons",
+   "plevre"
+  ],
+  [
+   "espace péridural",
+   "anat-nerveux",
+   "moelle"
+  ],
+  [
+   "hippocampe",
+   "anat-nerveux",
+   "profondes"
+  ],
+  [
+   "duodénum",
+   "anat-digestif",
+   null
+  ],
+  [
+   "uretère",
+   "anat-rein",
+   "uretere"
+  ],
+  [
+   "plancher pelvien",
+   "anat-pelvis",
+   null
+  ],
+  [
+   "croisé antérieur",
+   "anat-genou",
+   "ligaments"
+  ],
+  [
+   "tendon d’Achille",
+   "anat-jambe",
+   "pied"
+  ],
+  [
+   "olécrâne",
+   "anat-bras",
+   "de dos"
+  ],
+  [
+   "ligne blanche",
+   "anat-peau",
+   "muscles"
+  ],
+  [
+   "mandibule",
+   "anat-face",
+   null
+  ],
+  [
+   "oreillette droite",
+   "anat-coeur",
+   "oreillette droite"
+  ],
+  [
+   "veines pulmonaires",
+   "anat-coeur",
+   "de dos"
+  ],
+  [
+   "artères coronaires",
+   "anat-coeur",
+   "coronaires"
+  ],
+  [
+   "jugulaire interne",
+   "anat-vaisseaux",
+   "veines"
+  ],
+  [
+   "douleur neuropathique",
+   "patho-douleur-neuropathique",
+   null
+  ],
+  [
+   "cataracte",
+   "patho-cataracte",
+   null
+  ],
+  [
+   "trou maculaire",
+   "patho-trou-maculaire",
+   null
+  ],
+  [
+   "surdité",
+   "patho-surdites",
+   null
+  ],
+  [
+   "fibrillation atriale",
+   "patho-rythme",
+   "fibrillation"
+  ],
+  [
+   "flutter",
+   "patho-rythme",
+   "flutter"
+  ],
+  [
+   "endocardite",
+   "patho-valves-coronaires",
+   "valves"
+  ],
+  [
+   "anévrisme",
+   "patho-aorte-arteres",
+   "anevrisme"
+  ],
+  [
+   "BPCO",
+   "patho-insuffisance-respiratoire",
+   "trois maladies"
+  ],
+  [
+   "SDRA",
+   "patho-insuffisance-respiratoire",
+   "trois maladies"
+  ],
+  [
+   "hypercapnie",
+   "patho-insuffisance-respiratoire",
+   null
+  ],
+  [
+   "dénutrition",
+   "patho-denutrition",
+   null
+  ],
+  [
+   "prolapsus",
+   "patho-incontinence-prolapsus",
+   "prolapsus"
+  ],
+  [
+   "Bankart",
+   "patho-epaule-instable",
+   "bankart"
+  ],
+  [
+   "l’arthrose",
+   "patho-arthrose",
+   "arthrose"
+  ],
+  [
+   "polyarthrite",
+   "patho-arthrose",
+   "inflammatoires"
+  ],
+  [
+   "escarre",
+   "patho-plaies",
+   "chronique"
+  ],
+  [
+   "valproate",
+   "med-antiepileptiques",
+   null
+  ],
+  [
+   "Jetrea",
+   "med-ocriplasmine",
+   null
+  ],
+  [
+   "curare",
+   "anesthesie-types",
+   "familles"
+  ],
+  [
+   "locorégionale",
+   "anesthesie-types",
+   "deux grands"
+  ],
+  [
+   "gabapentine",
+   "med-douleur-neuropathique",
+   null
   ]
  ],
  "groups": [

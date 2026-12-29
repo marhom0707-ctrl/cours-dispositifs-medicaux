@@ -81,8 +81,15 @@ for c in COURSES:
             cur["nodes"].append(el)
     c["sections"] = sections
     c["figures"] = []
+    c["linked"] = set()
 
 by_id = {c["id"]: c for c in COURSES}
+
+
+def subject_of(c):
+    return GROUPS[TRACKS[c["track"]]["group"]].get("subject")
+
+
 FACTORY = BeautifulSoup("", "html.parser")
 
 
@@ -105,6 +112,9 @@ def crosslink(course, sec_soup):
         if target == course["id"] or term.lower() in done:
             continue
         tc = by_id[target]
+        other = subject_of(tc) != subject_of(course)   # vers une autre matière : un seul lien par cours et par cible
+        if other and target in course["linked"]:
+            continue
         ts = find_section(tc, pat) if pat else None
         href = "#" + (sec_hash(tc, ts) if ts else tc["id"])
         for t in sec_soup.find_all(string=re.compile(re.escape(term))):
@@ -116,6 +126,8 @@ def crosslink(course, sec_soup):
             before, after = t[:i], t[i + len(term):]
             t.replace_with(NavigableString(before), a, NavigableString(after))
             done.add(term.lower())
+            if other:
+                course["linked"].add(target)
             break
 
 
@@ -132,16 +144,19 @@ def render_section(course, s, fig_counter):
         t.wrap(d)
     for f in wrap.find_all("figure"):
         node = f.get("data-embed", "").split("/")[-1]
-        svg = svg_files.get((course['id'], node))
+        owner, _, name = node.rpartition(":")   # « cours:figure » = schéma emprunté à un autre cours
+        svg = svg_files.get((owner or course['id'], name))
         if not svg:
+            if owner:
+                raise SystemExit(f"schéma emprunté introuvable : {course['id']} -> {node}")
             continue
         fig_counter[0] += 1
         fid = f"{course['id']}-schema-{fig_counter[0]}"
         cap = f.figcaption.get_text() if f.figcaption else ""
         label = re.search(r'aria-label="([^"]*)"', svg).group(1)
-        course["figures"].append(dict(id=fid, svg=svg, cap=cap, label=html.unescape(label), sec=s))
+        course["figures"].append(dict(id=fid, svg=svg, cap=cap, label=html.unescape(label), sec=s, ref=(owner or course["id"], name), shared=bool(owner)))
         new = BeautifulSoup(
-            f'<figure class="schema" id="{fid}"><div class="schema-scroll">{svg}</div>'
+            f'<figure class="schema{' shared' if owner else ''}" id="{fid}"><div class="schema-scroll">{svg}</div>'
             f'<figcaption><span class="fig-no">Schéma {fig_counter[0]}</span> {esc(cap)}</figcaption></figure>', "html.parser")
         f.replace_with(new)
     crosslink(course, wrap)
@@ -216,7 +231,7 @@ def home():
   <div class="tracks">{''.join(tracks)}</div>
 </section>''')
     total_src = sum(c["n_sources"] for c in COURSES)
-    n_fig = sum(len(c["figures"]) for c in COURSES)
+    n_fig = sum(not f["shared"] for c in COURSES for f in c["figures"])
     return f'''<section id="view-accueil" class="view">
   <header class="hero">
     <p class="eyebrow">{esc(CFG["site"]["eyebrow"])}</p>
@@ -272,11 +287,16 @@ def compare():
 
 
 def planches():
-    parts, k = "", 0
+    """Chaque schéma une seule fois. Une planche d'anatomie reprise par un cours d'anatomie est rangée dans ce cours."""
+    moved = {f["ref"] for c in COURSES if subject_of(c) == "anatomie" for f in c["figures"] if f["shared"] and f["ref"][1].startswith("anat")}
+    parts, k, seen = "", 0, set()
     for g in used_groups():
         thumbs, n = "", 0
         for c in group_courses(g["id"]):
             for f in c["figures"]:
+                if (subject_of(c) != "anatomie" if f["ref"] in moved else f["shared"]) or f["ref"] in seen:
+                    continue
+                seen.add(f["ref"])
                 k += 1
                 n += 1
                 svg = f["svg"].replace('id="', f'id="t{k}-').replace("url(#", f"url(#t{k}-")

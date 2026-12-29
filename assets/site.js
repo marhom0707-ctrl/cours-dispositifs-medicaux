@@ -60,6 +60,8 @@
   function loadScript(src, ok, ko) {
     var el = doc.createElement('script'); el.src = src; el.onload = ok; el.onerror = ko; doc.head.appendChild(el);
   }
+  // ancre d'une section, déduite de son titre (même règle que slug() dans build_site.py)
+  function secId(p, t) { return p + '-' + t.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   function loadCore(cb) {
     if (core) return cb();
     waiting.push(cb);
@@ -72,7 +74,7 @@
       var per = {};
       d.sections = d.sections.map(function (r) {
         var c = d.courses[r[0]], k = per[c.g] = (per[c.g] || 0) + 1;
-        return { c: c, p: c.p, id: r[1], t: r[2], g: c.g, k: k - 1, ft: fold(r[2]), f: '', x: '' };
+        return { c: c, p: c.p, id: r[2] || secId(c.p, r[1]), t: r[1], g: c.g, k: k - 1, ft: fold(r[1]), f: '', x: '' };
       });
       d.bySecGroup = {}; d.sections.forEach(function (x) { (d.bySecGroup[x.g] = d.bySecGroup[x.g] || []).push(x); });
       d.gl.forEach(function (e) { e.f = fold(e.a + ' ' + e.l); e.fa = fold(e.a).split(' · '); });

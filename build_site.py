@@ -74,11 +74,10 @@ BY_ID = {c["id"]: c for c in COURSES}
 for _t in TRACKS.values():
     _t["page"] = "categorie-" + _t["id"]
     _t["courses"] = [c for c in COURSES if c["track"] == _t["id"]]
-    _t.setdefault("links", []); _t.setdefault("plates", []); _t.setdefault("planned", [])
-# catégories affichées : celles qui ont un cours, ou une trame (renvois, planches d'anatomie, sujets à venir)
-CATS = [t for t in TRACKS.values() if t["courses"] or t["links"] or t["plates"] or t["planned"]]
+    _t.setdefault("links", []); _t.setdefault("planned", [])
+# catégories affichées : celles qui ont un cours, ou une trame (renvois, sujets à venir)
+CATS = [t for t in TRACKS.values() if t["courses"] or t["links"] or t["planned"]]
 TRAMES = json.load(open(os.path.join(ROOT, "data", "trames.json"), encoding="utf-8"))
-BY_ID_FIGS = {c["id"]: list(c["figs"]) for c in COURSES}
 for c in COURSES:
     c["group"] = TRACKS[c["track"]]["group"]
 
@@ -216,6 +215,7 @@ for c in COURSES:
     v = VIEWS[c["id"]]
     c["secs"] = v.find_all("section", class_="sec")
     c["figs"] = len(v.select("figure.schema"))
+    c["own"] = c["figs"] - len(v.select("figure.shared"))   # sans les schémas empruntés à un autre cours
     c["srcs"] = len(set(re.findall(r'href="(https?://[^"]+)"', str(v))))
     c["words"] = len(re.sub(r"\s+", " ", v.get_text(" ")).split())
     c["minutes"] = max(1, math.ceil(c["words"] / 230))
@@ -233,21 +233,9 @@ def ncours(n):
     return plural(n, "cours") if n else "à venir"
 
 
-# ---------- 3 bis. renvois et planches d'anatomie des catégories ----------
+# ---------- 3 bis. renvois des catégories ----------
 def _norm(t):
     return slug(t).replace("-", " ")
-
-
-def _plate(ref):
-    """« cours:n » -> vignette (lien, titre, image) de la n-ième planche d'anatomie du cours, reprise de la galerie."""
-    cid, n = ref.split(":")
-    k = BY_ID_FIGS[cid].index(f"anat{n}") + 1
-    svg = open(os.path.join(KIT, "svg", f"{cid}_w{k}.svg"), encoding="utf-8").read()
-    label = html.unescape(re.search(r'aria-label="([^"]*)"', svg).group(1))
-    for a in VIEWS["planches"].select("a.thumb"):
-        if a["href"].startswith(f"#{cid}-schema-") and a.find("b").get_text() == label:
-            return dict(href=f'{cid}.html{a["href"]}', label=label, img=str(a.find("span", class_="thumb-svg")), course=BY_ID[cid])
-    sys.exit(f"planche introuvable : {ref}")
 
 
 for t in CATS:
@@ -259,16 +247,11 @@ for t in CATS:
             sys.exit(f"renvoi sans cible : {t['id']} -> {l['to']} / {l['section']}")
         out.append(dict(href=c["id"] + ".html" + (f'#{sec["id"]}' if sec else ""), course=c, text=l["text"]))
     t["links"] = out
-    t["plates"] = [_plate(p) for p in t["plates"]]
 
 
 def extras(t, h="h2"):
-    """Ce qu'une catégorie montre en plus de ses cours : planches, renvois vers d'autres matières, sujets à venir."""
+    """Ce qu'une catégorie montre en plus de ses cours : renvois vers d'autres matières, sujets à venir."""
     o = ""
-    if t["plates"]:
-        o += f'<section class="extra"><{h}>Planches déjà en ligne</{h}><ul class="thumbs">' + "".join(
-            f'<li><a class="thumb" href="{p["href"]}">{p["img"]}<span class="thumb-cap"><b>{esc(p["label"])}</b><span>Dans le cours : {esc(p["course"]["short"])}</span></span></a></li>' for p in t["plates"]) + ('</ul><p class="credit">Planches 3D adaptées de <a href="https://www.z-anatomy.com/" rel="noopener">Z-Anatomy</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a> ; crédit complet sous chaque planche, dans son cours.</p></section>'
-                                                                 if any("<img" in p["img"] for p in t["plates"]) else "</ul></section>")
     if t["links"]:
         o += f'<section class="extra related"><{h}>À lire dans une autre matière</{h}><ul>' + "".join(
             f'<li><a class="g-{l["course"]["group"]}" href="{l["href"]}"><small>{esc(SUBJ[l["course"]["subject"]]["short"])}</small><b>{esc(l["course"]["short"])} {ico("i-arrow")}</b><span>{esc(l["text"])}</span></a></li>' for l in t["links"]) + "</ul></section>"
@@ -348,7 +331,7 @@ def cat_tile(t, with_group=False):
     n = len(t["courses"])
     tag = f'<em>{esc(GROUPS[gid]["short"])}</em>' if with_group else ""
     return (f'<li><a class="ctile g-{gid}" href="{t["page"]}.html"><span class="gi">{cicon(t)}</span>'
-            f'<span class="ct"><b>{esc(t["name"])}</b><small>{esc(t.get("sub", ""))}</small></span>{f'<span class="cn">{n}<i>cours</i></span>' if n else f'<span class="soon">{plural(len(t["plates"]), "planche") if t["plates"] else "À venir"}</span>'}{tag}</a></li>')
+            f'<span class="ct"><b>{esc(t["name"])}</b><small>{esc(t.get("sub", ""))}</small></span>{f'<span class="cn">{n}<i>cours</i></span>' if n else f'<span class="soon">À venir</span>'}{tag}</a></li>')
 
 
 def subj_switch(cls):
@@ -555,7 +538,7 @@ def build_home():
     FRESH_DATA = ('<script type="application/json" id="fresh-data">' + json.dumps(
         [[c["id"], c["short"], c["iso"], c["maj"], c["group"], GROUPS[c["group"]]["short"]] for c in COURSES if c["iso"]],
         ensure_ascii=False, separators=(",", ":")) + "</script>")
-    n_fig = sum(c["figs"] for c in COURSES)
+    n_fig = sum(c["own"] for c in COURSES)
     n_src = sum(c["srcs"] for c in COURSES)
     scards = ""
     for x in SUBJECTS:
@@ -564,9 +547,8 @@ def build_home():
         nav = [g for g in NAV_GROUPS if g["subject"] == sid]
         ncat = len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid])
         ng = len(nav)
-        npl = sum(len(t["plates"]) for t in CATS if GROUPS[t["group"]]["subject"] == sid)
         stat = (f'<span class="cn">{len(cs)}<i>cours</i></span>' if cs else '<span class="soon">À venir</span>')
-        sub = f'{plural(ng, "domaine")} · {plural(ncat, "catégorie")}' + (f' · {plural(npl, "planche")}' if npl else "")
+        sub = f'{plural(ng, "domaine")} · {plural(ncat, "catégorie")}'
         scards += (f'<li><a class="scard s-{sid}{"" if cs else " empty"}" href="{SPAGE[sid]}.html"><span class="gi">{ico("c-" + x["icon"] if x["icon"] in CAT_ICONS else "c-default")}</span>'
                    f'<span class="sb"><b>{esc(x["name"])}</b><span>{esc(x.get("desc", ""))}</span><small>{sub}</small></span>{stat}</a></li>')
     recent = sorted(COURSES, key=lambda c: maj_key(c), reverse=True)[:6]
@@ -620,10 +602,8 @@ def build_subject(x):
                       f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
     jump = "".join(f'<a class="pill g-{g["id"]}" href="#d-{g["id"]}"><i></i>{esc(g["short"])}</a>' for g in gs)
     n_fig = sum(c["figs"] for c in cs)
-    npl = sum(len(t["plates"]) for t in CATS if GROUPS[t["group"]]["subject"] == sid)
-    pl_stat = f'<span class="pill stat">{plural(npl, "planche")}</span>' if npl else ""
     stats = (f'<div class="pills"><span class="pill stat">{plural(len(cs), "cours") if cs else "cours à venir"}</span><span class="pill stat">{plural(len(gs), "domaine")}</span>'
-             f'<span class="pill stat">{plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}</span>' + (f'<span class="pill stat">{plural(n_fig, "schéma")}</span>' if n_fig else "") + pl_stat + "</div>")
+             f'<span class="pill stat">{plural(len([t for t in CATS if GROUPS[t["group"]]["subject"] == sid]), "catégorie")}</span>' + (f'<span class="pill stat">{plural(n_fig, "schéma")}</span>' if n_fig else "") + "</div>")
     tr = TRAMES[sid]
     trame = (f'<a class="trame-link" href="trame-{sid}.html">{ico("i-doc")}<span><b>{esc(tr["titre"])}</b><span>{plural(len(tr["sections"]), "section")} à remplir, avec ce qu’il faut écrire dans chacune.</span></span>{ico("i-arrow")}</a>')
     content = f'{trame}<nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}'
@@ -843,7 +823,7 @@ def build_planches():
         d.summary.b.string = GROUPS[d["data-group"]]["name"] + matter(d["data-group"])
         pls.append(d)
     unknown_links["planches"] = fix_links(v, "planches")
-    n = sum(c["figs"] for c in COURSES)
+    n = sum(c["own"] for c in COURSES)
     layout = f'''<div class="shell"><div class="layout">
 {tree(cur_page="planches")}
 <main id="main">
@@ -926,7 +906,9 @@ for c in COURSES:
     for sec in c["secs"]:
         text = re.sub(r"\s+", " ", sec.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
         text = re.sub(r"^#\s*", "", text)
-        core_secs.append([cidx[c["id"]], sec["id"], sec["data-title"]])
+        # l'ancre se déduit du titre (site.js, secId) : on ne l'écrit que si elle diffère, pour alléger l'index
+        auto = sec["id"] == f'{c["id"]}-{slug(sec["data-title"])}'
+        core_secs.append([cidx[c["id"]], sec["data-title"]] if auto else [cidx[c["id"]], sec["data-title"], sec["id"]])
         texts[c["group"]].append(text)
 courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"] + matter(c["group"]), "tn": TRACKS[c["track"]]["name"]} for c in COURSES]
 cats_idx = [{"id": t["id"], "name": t["name"], "sub": t.get("sub", ""), "g": t["group"], "gn": GROUPS[t["group"]]["label"], "href": t["page"] + ".html", "n": len(t["courses"])} for t in CATS]

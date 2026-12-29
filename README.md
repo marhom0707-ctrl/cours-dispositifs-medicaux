@@ -1,6 +1,6 @@
 # Cours de santé
 
-Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies). 94 cours et 315 schémas : 92 cours en « Dispositifs médicaux », 2 en « Pathologies » (épilepsie, obésité). « Médicaments » et « Anatomie » ont leurs domaines et leurs catégories, sans cours pour l'instant : chaque catégorie montre les planches d'anatomie déjà en ligne, des renvois vers les cours existants et la liste des cours à écrire.
+Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies). 138 cours et 315 schémas : 92 cours en « Dispositifs médicaux », 21 en « Anatomie », 18 en « Pathologies », 7 en « Médicaments ». Les rappels d'anatomie, de maladies et de médicaments des cours de DM ont leur propre cours ; le cours de DM garde ce qui sert au dispositif et commence par un renvoi « À revoir d'abord ». Les catégories sans cours montrent des renvois et la liste des cours à écrire.
 
 **Où ranger un cours ?** Son sujet principal décide : un produit va en Dispositifs médicaux ou en Médicaments, une maladie en Pathologies, une partie du corps en Anatomie. Un cours n'est rangé qu'à un endroit ; les autres matières y renvoient (`links`).
 

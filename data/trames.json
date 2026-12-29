@@ -185,7 +185,8 @@
     "titre": "Sources et liens",
     "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
    }
-  ]
+  ],
+  "exemple": "med-oxygene"
  },
  "anatomie": {
   "titre": "La trame d’un cours d’anatomie",
@@ -282,7 +283,8 @@
     "titre": "Sources et liens",
     "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
    }
-  ]
+  ],
+  "exemple": "anat-epaule"
  },
  "pathologies": {
   "titre": "La trame d’un cours sur une pathologie",

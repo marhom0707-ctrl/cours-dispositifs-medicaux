@@ -12,7 +12,9 @@ Tout ce qu'il faut pour le reconstruire est ici ; rien d'autre n'est nécessaire
 
 ## Matières, renvois et trames
 - Choisir la matière selon le sujet principal du cours, puis suivre la trame de cette matière (`data/trames.json` à la racine du dépôt). Reprendre ses intitulés de fiche dans `labels` (hors dispositifs médicaux).
-- Champs facultatifs d'une catégorie (`tracks`), lus par `build_site.py` : `planned` (titres des cours à écrire ; retirer le titre une fois le cours en ligne), `links` (renvois vers des cours d'autres matières : `{to, section, text}`, comme `related`), `plates` (planches d'anatomie, `"<cours>:<n>"` pour la figure `anat<n>` du cours). Une catégorie sans cours s'affiche si elle a au moins un de ces champs. Un renvoi ou une planche introuvable arrête la construction.
+- Champs facultatifs d'une catégorie (`tracks`), lus par `build_site.py` : `planned` (titres des cours à écrire ; retirer le titre une fois le cours en ligne), `links` (renvois vers des cours d'autres matières : `{to, section, text}`, comme `related`). Une catégorie sans cours s'affiche si elle a au moins un de ces champs. Un renvoi introuvable arrête la construction.
+- Reprendre un schéma d'un autre cours : `<figure data-embed="node/<cours>:<figure>">` (exemple : `node/ancres:anat1`), sans l'ajouter à `figs`. Il n'est compté qu'une fois ; une planche d'anatomie reprise par un cours d'anatomie est rangée dans ce cours dans la galerie.
+- Liens entre matières : le cours de DM porte une ligne « À revoir d'abord » dans ses rappels, et chaque cours lié a un `related` vers l'autre. Un terme de `xref` qui mène à une autre matière n'est lié qu'une fois par cours.
 
 ## Ajouter un cours
 1. Écrire `src/<id>.html` et ses schémas (`svg/<id>_w<k>.json`, ou `.svg` à la main).
