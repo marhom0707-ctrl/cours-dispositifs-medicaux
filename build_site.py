@@ -78,24 +78,31 @@ for c in COURSES:
     c["group"] = TRACKS[c["track"]]["group"]
 
 # couleurs par domaine : (clair, sombre). Les domaines inconnus reprennent la couleur de la marque.
-GROUP_COLORS = {
-    "reg": ("#4452c6", "#9ba7ff"),
-    "hop": ("#0b7a6b", "#4fcfba"),
-    "coeur": ("#b42a44", "#ff8fa4"),
-    "loco": ("#2562b8", "#75b3ff"),
-    "visc": ("#b45f0e", "#ffae5e"),
-    "tete": ("#6d3fb0", "#bd9fff"),
-}
+GROUP_COLORS = {g["id"]: (g.get("color", g.get("ink", "#0a6c8f")), g.get("color_dark", g.get("dark", "#55c0e2"))) for g in CFG["groups"]}
 DEFAULT_COLORS = ("#0a6c8f", "#55c0e2")
-ICON_OF = {"reg": "g-reg", "hop": "g-hop", "coeur": "g-coeur", "loco": "g-loco", "visc": "g-visc", "tete": "g-tete"}
+PARTS = CFG.get("parts") or [dict(id="all", name="Domaines", desc="")]
+for _g in CFG["groups"]:
+    _g.setdefault("part", PARTS[0]["id"])
 
 
 def icon_of(gid):
-    return ICON_OF.get(gid, "g-autres")
+    name = GROUPS[gid].get("icon") if gid in GROUPS else None
+    return f"c-{name}" if name in CAT_ICONS else "c-default"
 
 
 # icônes des catégories (champ « icon » d'un parcours dans kit/courses.json) : tracés 24 x 24, trait seul
 CAT_ICONS = {
+    "shield-check": '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/>',
+    "pill": '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.2 7.2l5.6 9.6"/>',
+    "scissors": '<circle cx="6" cy="7" r="2.6"/><circle cx="6" cy="17" r="2.6"/><path d="M8 8.6L20 18M8 15.4L20 6"/>',
+    "monitor": '<rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/><path d="M5.5 11h3l1.5-3 2.5 6 1.5-3h4"/>',
+    "brain": '<path d="M9.5 4.5a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 2.5V4.5z"/><path d="M14.5 4.5a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 2.5V4.5z"/><path d="M9.5 9.5h-1.5M14.5 9.5H16M9.5 14.5H8M14.5 14.5H16"/>',
+    "eye": '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    "heart": '<path d="M12 20.5S4 15.8 4 9.8A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 8 2.2c0 6-8 10.7-8 10.7z"/>',
+    "heart-pulse": '<path d="M12 20.5S4 15.8 4 9.8A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 8 2.2c0 6-8 10.7-8 10.7z"/><path d="M7 12h2.5l1.5-2.5 2 5 1.5-2.5H17"/>',
+    "intestine": '<path d="M5 5h9a4.5 4.5 0 0 1 0 9H9.5a3 3 0 0 0 0 6H19"/>',
+    "wind": '<path d="M3 8h10a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/>',
+    "tube": '<path d="M5 19l4-1 10-10a2.5 2.5 0 0 0-3.5-3.5L5.5 14.5 5 19z"/><path d="M13 7l4 4"/>',
     "scale": '<path d="M12 4v16M7 20h10M5 7.5h14"/><path d="M5 7.5l-2.5 6a3 3 0 0 0 5 0z"/><path d="M19 7.5l-2.5 6a3 3 0 0 0 5 0z"/>',
     "badge": '<circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/>',
     "barcode": '<path d="M4 6v12M7 6v12M11 6v12M14 6v12M17 6v12M20 6v12"/><path d="M5.5 6v12M12.5 6v12" stroke-width="2.6"/>',
@@ -269,12 +276,14 @@ def cat_tile(t, with_group=False):
 def header(current):
     def cur(k):
         return ' aria-current="page"' if current == k else ""
+    def mcol(g):
+        return (f'<div class="mcol g-{g["id"]}"><a class="mhead" href="{GPAGE[g["id"]]}.html">{gicon(g["id"])}<span><b>{esc(g["name"])}</b>'
+                f'<small>{plural(len(GROUP_COURSES[g["id"]]), "cours")}</small></span></a><ul>' +
+                "".join(f'<li><a href="{t["page"]}.html">{cicon(t)}<span>{esc(t["name"])}</span><em>{len(t["courses"])}</em></a></li>' for t in CATS if t["group"] == g["id"]) +
+                '</ul></div>')
     mega = "".join(
-        f'<div class="mcol g-{g["id"]}"><a class="mhead" href="{GPAGE[g["id"]]}.html">{gicon(g["id"])}<span><b>{esc(g["name"])}</b>'
-        f'<small>{plural(len(GROUP_COURSES[g["id"]]), "cours")}</small></span></a><ul>' +
-        "".join(f'<li><a href="{t["page"]}.html">{cicon(t)}<span>{esc(t["name"])}</span><em>{len(t["courses"])}</em></a></li>' for t in CATS if t["group"] == g["id"]) +
-        '</ul></div>'
-        for g in USED_GROUPS)
+        f'<section class="mpart"><h2>{esc(pt["name"])}</h2><div class="mgrid">{"".join(mcol(g) for g in USED_GROUPS if g["part"] == pt["id"])}</div></section>'
+        for pt in PARTS if any(g["part"] == pt["id"] for g in USED_GROUPS))
     return f'''<header class="hdr">
   <div class="hdr-in">
     <button class="hbtn only-narrow" type="button" data-open-tree aria-label="Ouvrir la liste des cours">{ico("i-menu")}</button>
@@ -299,8 +308,12 @@ def tree(cur_course=None, cur_group=None, cur_page=None):
     def cur(p):
         return ' aria-current="page"' if cur_page == p else ""
     groups = []
+    last_part = None
     for g in USED_GROUPS:
         gid = g["id"]
+        if g["part"] != last_part:
+            last_part = g["part"]
+            groups.append(f'<p class="tpart">{esc(next(x["name"] for x in PARTS if x["id"] == last_part))}</p>')
         tracks = ""
         for tid, t in TRACKS.items():
             cs = [c for c in COURSES if c["track"] == tid]
@@ -451,12 +464,17 @@ def build_home():
     n_fig = sum(c["figs"] for c in COURSES)
     n_src = sum(c["srcs"] for c in COURSES)
     bands = ""
-    for g in USED_GROUPS:
-        gid = g["id"]
-        cats = [t for t in CATS if t["group"] == gid]
-        bands += (f'<section class="dband g-{gid}" id="d-{gid}" aria-labelledby="h-d-{gid}"><header>{gicon(gid)}<div><h3 id="h-d-{gid}"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a></h3>'
-                  f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{plural(len(GROUP_COURSES[gid]), "cours")} {ico("i-arrow")}</a></header>'
-                  f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
+    for pt in PARTS:
+        gs = [g for g in USED_GROUPS if g["part"] == pt["id"]]
+        if not gs:
+            continue
+        bands += f'<div class="part"><h3>{esc(pt["name"])}</h3><p>{esc(pt.get("desc", ""))}</p></div>'
+        for g in gs:
+            gid = g["id"]
+            cats = [t for t in CATS if t["group"] == gid]
+            bands += (f'<section class="dband g-{gid}" id="d-{gid}" aria-labelledby="h-d-{gid}"><header>{gicon(gid)}<div><h4 id="h-d-{gid}"><a href="{GPAGE[gid]}.html">{esc(g["name"])}</a></h4>'
+                      f'<p>{esc(g.get("desc", ""))}</p></div><a class="dall" href="{GPAGE[gid]}.html">{plural(len(GROUP_COURSES[gid]), "cours")} {ico("i-arrow")}</a></header>'
+                      f'<ul class="ctiles">{"".join(cat_tile(t) for t in cats)}</ul></section>')
     jump = "".join(f'<a class="pill g-{g["id"]}" href="#d-{g["id"]}"><i></i>{esc(g["short"])}</a>' for g in USED_GROUPS)
     recent = sorted(COURSES, key=lambda c: maj_key(c), reverse=True)[:6]
     rcards = "".join(course_card(c, tag=GROUPS[c["group"]]["short"], when=True) for c in recent)
@@ -479,7 +497,7 @@ def build_home():
     layout = f'''<main id="main">
 {hero}
 <div class="shell">
-  <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Parcourir par catégorie</h2><p>{len(CATS)} catégories de cours, regroupées en {len(USED_GROUPS)} domaines.</p></div>
+  <section class="section" aria-labelledby="h-dom"><div class="section-head"><h2 id="h-dom">Parcourir par spécialité</h2><p>{len(CATS)} catégories de cours, regroupées en {len(USED_GROUPS)} domaines.</p></div>
     <nav class="jump" aria-label="Aller à un domaine">{jump}</nav>{bands}</section>
   <section class="section" aria-labelledby="h-rec"><div class="section-head"><h2 id="h-rec">Mis à jour récemment</h2><p>Les derniers cours vérifiés sur le web.</p></div><ul class="cards">{rcards}</ul></section>
   <section class="section" id="stale" aria-labelledby="h-stale" hidden><div class="section-head"><h2 id="h-stale">À revérifier</h2><p>Cours mis à jour il y a plus de six mois : la réglementation et les gammes évoluent.</p></div><ul class="cards" id="stale-list"></ul></section>
