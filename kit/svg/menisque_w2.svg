@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 464" role="img" aria-label="Les ménisques vus d’en haut, fémur retiré : le médial en C ouvert, le latéral presque fermé" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les ménisques vus d’en haut, fémur retiré : le médial en C ouvert, le latéral presque fermé</text>
+<image href="assets/anatomie/menisque_w2.webp" x="165" y="52" width="430" height="360"/>
+<line x1="154.8" y1="144.0" x2="336.0" y2="159.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="336.0" cy="159.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="148.0" font-weight="600" fill="var(--cds-text-primary)">Racine postérieure</text>
+<text x="24.0" y="164.0" font-weight="600" fill="var(--cds-text-primary)">du ménisque</text>
+<text x="24.0" y="180.0" font-weight="600" fill="var(--cds-text-primary)">médial</text>
+<line x1="142.0" y1="206.2" x2="243.5" y2="212.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="243.5" cy="212.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="210.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Ménisque médial</text>
+<text x="24.0" y="224.8" font-size="11.5" fill="var(--cds-text-secondary)">en C, peu mobile</text>
+<line x1="109.5" y1="256.0" x2="361.0" y2="255.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="361.0" cy="255.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="260.0" font-weight="600" fill="var(--cds-text-primary)">LCA (coupé)</text>
+<line x1="91.8" y1="279.0" x2="189.5" y2="280.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="189.5" cy="280.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="283.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="299.0" font-weight="600" fill="var(--cds-text-primary)">collatéral médial</text>
+<line x1="91.8" y1="318.0" x2="359.0" y2="324.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="359.0" cy="324.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="322.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="338.0" font-weight="600" fill="var(--cds-text-primary)">transverse du</text>
+<text x="24.0" y="354.0" font-weight="600" fill="var(--cds-text-primary)">genou</text>
+<text x="24.0" y="368.5" font-size="11.5" fill="var(--cds-text-secondary)">relie les cornes</text>
+<text x="24.0" y="383.0" font-size="11.5" fill="var(--cds-text-secondary)">antérieures</text>
+<line x1="603.0" y1="176.0" x2="392.0" y2="175.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="392.0" cy="175.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="180.0" font-weight="600" fill="var(--cds-text-primary)">LCP (coupé)</text>
+<line x1="603.0" y1="199.5" x2="585.5" y2="206.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="585.5" cy="206.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="203.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="609.0" y="219.5" font-weight="600" fill="var(--cds-text-primary)">collatéral latéral</text>
+<line x1="603.0" y1="238.5" x2="414.0" y2="215.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="414.0" cy="215.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="242.5" font-weight="600" fill="var(--cds-text-primary)">Racine postérieure</text>
+<text x="609.0" y="258.5" font-weight="600" fill="var(--cds-text-primary)">du ménisque</text>
+<text x="609.0" y="274.5" font-weight="600" fill="var(--cds-text-primary)">latéral</text>
+<line x1="603.0" y1="293.5" x2="505.5" y2="267.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="505.5" cy="267.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="297.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Ménisque latéral</text>
+<text x="609.0" y="312.0" font-size="11.5" fill="var(--cds-text-secondary)">presque circulaire, plus</text>
+<text x="609.0" y="326.5" font-size="11.5" fill="var(--cds-text-secondary)">mobile</text>
+<text x="24" y="432" font-size="11.5" fill="var(--cds-text-secondary)">Genou gauche, avant en bas de l’image.</text>
+<text x="24" y="450" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 504" role="img" aria-label="En profondeur : l’hippocampe et l’amygdale, cibles fréquentes des électrodes" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">En profondeur : l’hippocampe et l’amygdale, cibles fréquentes des électrodes</text>
+<image href="assets/anatomie/electrodes-seeg_w5.webp" x="165" y="52" width="430" height="400"/>
+<line x1="118.5" y1="188.0" x2="369.5" y2="187.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="369.5" cy="187.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="192.0" font-weight="600" fill="var(--cds-text-primary)">Corps calleux</text>
+<line x1="115.2" y1="211.0" x2="339.0" y2="199.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="339.0" cy="199.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="215.0" font-weight="600" fill="var(--cds-text-primary)">Noyau caudé</text>
+<line x1="88.8" y1="234.0" x2="348.5" y2="232.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="348.5" cy="232.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="238.0" font-weight="600" fill="var(--cds-text-primary)">Putamen</text>
+<line x1="95.5" y1="261.0" x2="335.5" y2="274.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="335.5" cy="274.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="265.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Amygdale</text>
+<text x="24.0" y="279.5" font-size="11.5" fill="var(--cds-text-secondary)">en avant de</text>
+<text x="24.0" y="294.0" font-size="11.5" fill="var(--cds-text-secondary)">l’hippocampe</text>
+<line x1="111.9" y1="313.0" x2="372.0" y2="279.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="372.0" cy="279.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="317.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Hippocampe</text>
+<text x="24.0" y="331.5" font-size="11.5" fill="var(--cds-text-secondary)">cible majeure en</text>
+<text x="24.0" y="346.0" font-size="11.5" fill="var(--cds-text-secondary)">épilepsie temporale</text>
+<line x1="603.0" y1="224.5" x2="399.0" y2="238.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="399.0" cy="238.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="228.5" font-weight="600" fill="var(--cds-text-primary)">Thalamus</text>
+<text x="609.0" y="243.0" font-size="11.5" fill="var(--cds-text-secondary)">cible de la stimulation</text>
+<text x="609.0" y="257.5" font-size="11.5" fill="var(--cds-text-secondary)">profonde</text>
+<line x1="603.0" y1="276.5" x2="386.5" y2="265.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="386.5" cy="265.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="280.5" font-weight="600" fill="var(--cds-text-primary)">Fornix</text>
+<line x1="603.0" y1="372.0" x2="397.5" y2="371.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="397.5" cy="371.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="376.0" font-weight="600" fill="var(--cds-text-primary)">Tronc cérébral</text>
+<text x="24" y="472" font-size="11.5" fill="var(--cds-text-secondary)">Hémisphère gauche en transparence. L’avant est à gauche.</text>
+<text x="24" y="490" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>

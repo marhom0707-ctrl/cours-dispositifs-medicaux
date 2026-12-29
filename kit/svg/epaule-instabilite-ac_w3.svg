@@ -1,0 +1,41 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="La glène de face, humérus retiré : le labrum et les ligaments à retendre" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La glène de face, humérus retiré : le labrum et les ligaments à retendre</text>
+<image href="assets/anatomie/epaule-instabilite-ac_w3.webp" x="165" y="52" width="430" height="430"/>
+<line x1="91.8" y1="95.5" x2="263.0" y2="102.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="263.0" cy="102.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="99.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="115.5" font-weight="600" fill="var(--cds-text-primary)">coraco-acromial</text>
+<line x1="91.8" y1="142.5" x2="268.5" y2="157.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="268.5" cy="157.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="146.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="162.5" font-weight="600" fill="var(--cds-text-primary)">gléno-huméral</text>
+<text x="24.0" y="178.5" font-weight="600" fill="var(--cds-text-primary)">supérieur</text>
+<line x1="91.8" y1="197.5" x2="271.5" y2="182.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="271.5" cy="182.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="201.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="217.5" font-weight="600" fill="var(--cds-text-primary)">gléno-huméral</text>
+<text x="24.0" y="233.5" font-weight="600" fill="var(--cds-text-primary)">moyen</text>
+<line x1="91.8" y1="252.5" x2="282.0" y2="238.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="282.0" cy="238.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="256.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="272.5" font-weight="600" fill="var(--cds-text-primary)">gléno-huméral</text>
+<text x="24.0" y="288.5" font-weight="600" fill="var(--cds-text-primary)">inférieur</text>
+<text x="24.0" y="303.0" font-size="11.5" fill="var(--cds-text-secondary)">principal frein à la</text>
+<text x="24.0" y="317.5" font-size="11.5" fill="var(--cds-text-secondary)">luxation antérieure</text>
+<line x1="108.9" y1="336.5" x2="318.0" y2="248.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="318.0" cy="248.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="340.5" font-weight="600" fill="var(--cds-text-primary)">Long biceps</text>
+<text x="24.0" y="355.0" font-size="11.5" fill="var(--cds-text-secondary)">s’ancre en haut du</text>
+<text x="24.0" y="369.5" font-size="11.5" fill="var(--cds-text-secondary)">labrum : lésion SLAP</text>
+<line x1="603.0" y1="128.0" x2="425.0" y2="127.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="425.0" cy="127.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="132.0" font-weight="600" fill="var(--cds-text-primary)">Acromion</text>
+<line x1="603.0" y1="204.5" x2="406.5" y2="218.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="406.5" cy="218.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="208.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Labrum glénoïdien</text>
+<text x="609.0" y="223.0" font-size="11.5" fill="var(--cds-text-secondary)">arraché en avant et en</text>
+<text x="609.0" y="237.5" font-size="11.5" fill="var(--cds-text-secondary)">bas : lésion de Bankart</text>
+<line x1="603.0" y1="256.5" x2="360.0" y2="232.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="360.0" cy="232.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="260.5" font-weight="600" fill="var(--cds-text-primary)">Glène</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Épaule gauche vue de côté. L’avant est à gauche.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

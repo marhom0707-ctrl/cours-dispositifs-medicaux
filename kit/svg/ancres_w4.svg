@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 504" role="img" aria-label="La coiffe de face : le subscapulaire devant, le supra-épineux au-dessus" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La coiffe de face : le subscapulaire devant, le supra-épineux au-dessus</text>
+<image href="assets/anatomie/ancres_w4.webp" x="165" y="52" width="430" height="400"/>
+<line x1="89.3" y1="130.0" x2="294.0" y2="129.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="294.0" cy="129.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="134.0" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<line x1="123.3" y1="262.5" x2="338.0" y2="276.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="338.0" cy="276.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="266.5" font-weight="600" fill="var(--cds-text-primary)">Subscapulaire</text>
+<text x="24.0" y="281.0" font-size="11.5" fill="var(--cds-text-secondary)">sur le trochin (petit</text>
+<text x="24.0" y="295.5" font-size="11.5" fill="var(--cds-text-secondary)">tubercule)</text>
+<line x1="603.0" y1="124.5" x2="490.5" y2="138.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="490.5" cy="138.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="128.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Supra-épineux</text>
+<text x="609.0" y="143.0" font-size="11.5" fill="var(--cds-text-secondary)">le tendon le plus</text>
+<text x="609.0" y="157.5" font-size="11.5" fill="var(--cds-text-secondary)">souvent rompu</text>
+<line x1="603.0" y1="176.5" x2="419.5" y2="144.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="419.5" cy="144.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="180.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="609.0" y="196.5" font-weight="600" fill="var(--cds-text-primary)">coraco-acromial</text>
+<line x1="603.0" y1="215.5" x2="415.0" y2="163.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="415.0" cy="163.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="219.5" font-weight="600" fill="var(--cds-text-primary)">Acromion</text>
+<line x1="603.0" y1="355.0" x2="503.0" y2="354.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="503.0" cy="354.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="359.0" font-weight="600" fill="var(--cds-text-primary)">Humérus</text>
+<line x1="603.0" y1="378.0" x2="525.0" y2="370.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="525.0" cy="370.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="382.0" font-weight="600" fill="var(--cds-text-primary)">Long biceps</text>
+<text x="609.0" y="396.5" font-size="11.5" fill="var(--cds-text-secondary)">dans sa gouttière</text>
+<text x="24" y="472" font-size="11.5" fill="var(--cds-text-secondary)">Épaule gauche de face, deltoïde retiré.</text>
+<text x="24" y="490" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

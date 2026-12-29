@@ -1,0 +1,24 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="La coiffe de dos : infra-épineux et petit rond s’insèrent sur le trochiter" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La coiffe de dos : infra-épineux et petit rond s’insèrent sur le trochiter</text>
+<image href="assets/anatomie/ancres_w5.webp" x="165" y="52" width="430" height="430"/>
+<line x1="96.3" y1="237.5" x2="290.0" y2="236.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="290.0" cy="236.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="241.5" font-weight="600" fill="var(--cds-text-primary)">Petit rond</text>
+<line x1="104.6" y1="341.8" x2="335.0" y2="348.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="335.0" cy="348.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="345.8" font-weight="600" fill="var(--cds-text-primary)">Grand rond</text>
+<text x="24.0" y="360.2" font-size="11.5" fill="var(--cds-text-secondary)">hors coiffe</text>
+<line x1="89.3" y1="379.2" x2="210.0" y2="352.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="210.0" cy="352.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="383.2" font-weight="600" fill="var(--cds-text-primary)">Humérus</text>
+<line x1="603.0" y1="156.0" x2="409.5" y2="155.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="409.5" cy="155.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="160.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Supra-épineux</text>
+<line x1="603.0" y1="179.0" x2="408.5" y2="173.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="408.5" cy="173.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="183.0" font-weight="600" fill="var(--cds-text-primary)">Épine de la</text>
+<text x="609.0" y="199.0" font-weight="600" fill="var(--cds-text-primary)">scapula</text>
+<line x1="603.0" y1="256.5" x2="399.5" y2="255.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="399.5" cy="255.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="260.5" font-weight="600" fill="var(--cds-text-primary)">Infra-épineux</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Épaule gauche vue de dos, deltoïde retiré.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

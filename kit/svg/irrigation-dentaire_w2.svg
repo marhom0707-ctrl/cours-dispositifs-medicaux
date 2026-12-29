@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 474" role="img" aria-label="La mandibule en transparence : le nerf alvéolaire inférieur court sous les racines" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La mandibule en transparence : le nerf alvéolaire inférieur court sous les racines</text>
+<image href="assets/anatomie/irrigation-dentaire_w2.webp" x="165" y="52" width="430" height="370"/>
+<line x1="144.1" y1="288.5" x2="367.5" y2="287.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="367.5" cy="287.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="292.5" font-weight="600" fill="var(--cds-text-primary)">Première molaire</text>
+<line x1="95.6" y1="311.5" x2="337.0" y2="301.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="337.0" cy="301.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="315.5" font-weight="600" fill="var(--cds-text-primary)">Deuxième</text>
+<text x="24.0" y="331.5" font-weight="600" fill="var(--cds-text-primary)">prémolaire</text>
+<line x1="75.1" y1="350.5" x2="284.0" y2="308.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="284.0" cy="308.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="354.5" font-weight="600" fill="var(--cds-text-primary)">Canine</text>
+<line x1="139.1" y1="373.5" x2="328.5" y2="338.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="328.5" cy="338.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="377.5" font-weight="600" fill="var(--cds-text-primary)">Nerf mentonnier</text>
+<line x1="603.0" y1="138.5" x2="509.5" y2="137.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="509.5" cy="137.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="142.5" font-weight="600" fill="var(--cds-text-primary)">Nerf lingual</text>
+<line x1="603.0" y1="161.5" x2="542.0" y2="152.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="542.0" cy="152.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="165.5" font-weight="600" fill="var(--cds-text-primary)">Artère alvéolaire</text>
+<text x="609.0" y="181.5" font-weight="600" fill="var(--cds-text-primary)">inférieure</text>
+<line x1="603.0" y1="229.5" x2="490.0" y2="251.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="490.0" cy="251.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="233.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf alvéolaire</text>
+<text x="609.0" y="249.5" font-weight="600" fill="var(--cds-chart-categorical-1)">inférieur</text>
+<text x="609.0" y="264.0" font-size="11.5" fill="var(--cds-text-secondary)">à éviter lors du forage</text>
+<text x="609.0" y="278.5" font-size="11.5" fill="var(--cds-text-secondary)">implantaire</text>
+<text x="24" y="442" font-size="11.5" fill="var(--cds-text-secondary)">Mandibule vue du côté gauche. L’avant est à gauche.</text>
+<text x="24" y="460" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

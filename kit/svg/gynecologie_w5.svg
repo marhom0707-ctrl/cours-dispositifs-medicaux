@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 524" role="img" aria-label="Le bassin féminin en coupe : vessie, utérus et rectum tiennent sur le même plancher" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le bassin féminin en coupe : vessie, utérus et rectum tiennent sur le même plancher</text>
+<g transform="translate(0 0)"><path d="M 205 60 C 188 140 186 250 192 318 C 200 380 240 428 296 452 L 338 462 L 392 462 L 446 466 C 500 470 560 440 574 380 L 574 60 Z" fill="#f6e3d6" stroke="#3a4152" stroke-width="1" stroke-linejoin="round"/><path d="M 418 60 L 470 60 C 478 72 480 80 478 88 L 424 96 C 416 84 414 72 418 60 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 424 104 L 478 94 C 532 128 558 208 540 296 C 534 330 516 356 492 372 L 482 364 C 498 344 508 322 510 292 C 516 214 480 146 424 104 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 452 166 C 486 204 494 256 484 306 C 476 344 446 352 442 384 C 440 410 446 432 448 458" fill="none" stroke="#3a4152" stroke-width="32.4" stroke-linecap="round"/><path d="M 452 166 C 486 204 494 256 484 306 C 476 344 446 352 442 384 C 440 410 446 432 448 458" fill="none" stroke="#c98a76" stroke-width="30" stroke-linecap="round"/><path d="M 452 166 C 486 204 494 256 484 306 C 476 344 446 352 442 384 C 440 410 446 432 448 458" fill="none" stroke="#8f5548" stroke-width="7" stroke-linecap="round"/><path d="M 412 326 C 404 372 386 420 372 458" fill="none" stroke="#3a4152" stroke-width="17.4" stroke-linecap="round"/><path d="M 412 326 C 404 372 386 420 372 458" fill="none" stroke="#e09aa6" stroke-width="15" stroke-linecap="round"/><path d="M 412 326 C 404 372 386 420 372 458" fill="none" stroke="#a85a6b" stroke-width="3" stroke-linecap="round"/><path d="M 424 330 C 410 342 394 334 388 316 C 356 306 304 306 280 272 C 262 240 288 200 326 206 C 370 212 402 252 410 288 C 424 296 432 316 424 330 Z" fill="#d77f8c" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 410 326 C 398 296 362 268 322 246" fill="none" stroke="#8f3b4b" stroke-width="5" stroke-linecap="round"/><path d="M 318 208 C 326 182 352 172 378 180" fill="none" stroke="#3a4152" stroke-width="8.4" stroke-linecap="round"/><path d="M 318 208 C 326 182 352 172 378 180" fill="none" stroke="#e0a3ab" stroke-width="6" stroke-linecap="round"/><ellipse cx="388" cy="196" rx="17" ry="10" fill="#efd3c0" stroke="#3a4152" stroke-width="1.2" transform="rotate(20 388 196)"/><path d="M 254 322 C 264 296 330 306 372 326 C 372 356 338 384 304 386 C 272 382 248 352 254 322 Z" fill="#e6c35c" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 270 330 C 284 316 330 322 358 336 C 350 354 326 370 306 372 C 286 368 268 350 270 330 Z" fill="#f6e6ae" stroke="#3a4152" stroke-width="0.8" stroke-linejoin="round"/><path d="M 306 384 C 312 410 320 436 324 460" fill="none" stroke="#3a4152" stroke-width="11.4" stroke-linecap="round"/><path d="M 306 384 C 312 410 320 436 324 460" fill="none" stroke="#e0a94a" stroke-width="9" stroke-linecap="round"/><path d="M 306 384 C 312 410 320 436 324 460" fill="none" stroke="#8a6420" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="226" cy="350" rx="17" ry="36" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" transform="rotate(-28 226 350)"/><path d="M 392 462 C 396 440 402 420 416 402 C 424 424 428 444 428 464 Z" fill="#b9564e" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 200 288 C 226 300 250 300 268 304 C 262 262 262 190 326 196 C 380 202 410 244 420 284 C 436 316 446 330 452 326 C 462 316 460 262 440 196" fill="none" stroke="#5f7fc0" stroke-width="1.6" stroke-dasharray="5 4"/><path d="M 304 428 C 312 438 324 436 330 424" fill="none" stroke="#0a6c8f" stroke-width="4" stroke-linecap="round"/></g>
+<line x1="142.8" y1="195.0" x2="386" y2="194" stroke="var(--cds-text-secondary)"/><circle cx="386" cy="194" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="199.0" font-weight="600" fill="var(--cds-text-primary)">Ovaire et trompe</text>
+<line x1="90.2" y1="218.0" x2="270" y2="210" stroke="var(--cds-text-secondary)"/><circle cx="270" cy="210" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="222.0" font-weight="600" fill="var(--cds-text-primary)">Péritoine</text>
+<text x="24" y="236.5" font-size="11.5" fill="var(--cds-text-secondary)">en tirets</text>
+<line x1="74.1" y1="266.5" x2="330" y2="280" stroke="var(--cds-text-secondary)"/><circle cx="330" cy="280" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="270.5" font-weight="600" fill="var(--cds-text-primary)">Utérus</text>
+<text x="24" y="285.0" font-size="11.5" fill="var(--cds-text-secondary)">basculé en avant, sur la</text>
+<text x="24" y="299.5" font-size="11.5" fill="var(--cds-text-secondary)">vessie</text>
+<line x1="163.2" y1="320.0" x2="226" y2="350" stroke="var(--cds-text-secondary)"/><circle cx="226" cy="350" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="324.0" font-weight="600" fill="var(--cds-text-primary)">Symphyse pubienne</text>
+<line x1="72.2" y1="343.0" x2="285" y2="350" stroke="var(--cds-chart-categorical-1)"/><circle cx="285" cy="350" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="24" y="347.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Vessie</text>
+<text x="24" y="361.5" font-size="11.5" fill="var(--cds-text-secondary)">sa descente : cystocèle</text>
+<line x1="72.5" y1="380.5" x2="309" y2="402" stroke="var(--cds-text-secondary)"/><circle cx="309" cy="402" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="384.5" font-weight="600" fill="var(--cds-text-primary)">Urètre</text>
+<text x="24" y="399.0" font-size="11.5" fill="var(--cds-text-secondary)">environ 4 cm</text>
+<line x1="102.5" y1="418.0" x2="308" y2="431" stroke="var(--cds-chart-categorical-1)"/><circle cx="308" cy="431" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="24" y="422.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Bandelette</text>
+<text x="24" y="438.0" font-weight="600" fill="var(--cds-chart-categorical-1)">sous-urétrale</text>
+<text x="24" y="452.5" font-size="11.5" fill="var(--cds-text-secondary)">sous l’urètre moyen, sans</text>
+<text x="24" y="467.0" font-size="11.5" fill="var(--cds-text-secondary)">tension</text>
+<line x1="575.0" y1="86.5" x2="426" y2="100" stroke="var(--cds-chart-categorical-1)"/><circle cx="426" cy="100" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="581" y="90.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Promontoire</text>
+<text x="581" y="105.0" font-size="11.5" fill="var(--cds-text-secondary)">point de fixation de la</text>
+<text x="581" y="119.5" font-size="11.5" fill="var(--cds-text-secondary)">promontofixation</text>
+<line x1="575.0" y1="221.0" x2="530" y2="220" stroke="var(--cds-text-secondary)"/><circle cx="530" cy="220" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="225.0" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="575.0" y1="248.5" x2="488" y2="262" stroke="var(--cds-text-secondary)"/><circle cx="488" cy="262" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="252.5" font-weight="600" fill="var(--cds-text-primary)">Rectum</text>
+<text x="581" y="267.0" font-size="11.5" fill="var(--cds-text-secondary)">sa poussée vers l’avant :</text>
+<text x="581" y="281.5" font-size="11.5" fill="var(--cds-text-secondary)">rectocèle</text>
+<line x1="575.0" y1="323.0" x2="418" y2="322" stroke="var(--cds-text-secondary)"/><circle cx="418" cy="322" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="327.0" font-weight="600" fill="var(--cds-text-primary)">Col de l’utérus</text>
+<line x1="575.0" y1="346.0" x2="452" y2="324" stroke="var(--cds-text-secondary)"/><circle cx="452" cy="324" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="350.0" font-weight="600" fill="var(--cds-text-primary)">Cul-de-sac de Douglas</text>
+<text x="581" y="364.5" font-size="11.5" fill="var(--cds-text-secondary)">point le plus bas du péritoine</text>
+<line x1="575.0" y1="383.8" x2="398" y2="390" stroke="var(--cds-chart-categorical-1)"/><circle cx="398" cy="390" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="581" y="387.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Vagin</text>
+<text x="581" y="402.2" font-size="11.5" fill="var(--cds-text-secondary)">loge le pessaire</text>
+<line x1="575.0" y1="433.8" x2="414" y2="440" stroke="var(--cds-text-secondary)"/><circle cx="414" cy="440" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="437.8" font-weight="600" fill="var(--cds-text-primary)">Périnée</text>
+<text x="581" y="452.2" font-size="11.5" fill="var(--cds-text-secondary)">plancher pelvien</text>
+<text x="24" y="492" font-size="11.5" fill="var(--cds-text-secondary)">Coupe sagittale, le ventre est à gauche.</text>
+<text x="24" y="510" font-size="10.5" fill="var(--cds-text-secondary)">Dessin original, schématique et sans échelle.</text></svg>

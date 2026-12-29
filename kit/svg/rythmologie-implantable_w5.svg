@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Le trajet des sondes : la veine sous-clavière, la cave supérieure, puis les cavités droites" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le trajet des sondes : la veine sous-clavière, la cave supérieure, puis les cavités droites</text>
+<image href="assets/anatomie/rythmologie-implantable_w5.webp" x="165" y="52" width="430" height="430"/>
+<line x1="121.6" y1="167.0" x2="298.5" y2="182.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="298.5" cy="182.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="171.0" font-weight="600" fill="var(--cds-text-primary)">Tronc veineux</text>
+<text x="24.0" y="187.0" font-weight="600" fill="var(--cds-text-primary)">brachio-céphalique</text>
+<text x="24.0" y="203.0" font-weight="600" fill="var(--cds-text-primary)">gauche</text>
+<line x1="101.1" y1="231.5" x2="274.5" y2="238.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="274.5" cy="238.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="235.5" font-weight="600" fill="var(--cds-text-primary)">Veine cave</text>
+<text x="24.0" y="251.5" font-weight="600" fill="var(--cds-text-primary)">supérieure</text>
+<line x1="136.5" y1="329.2" x2="269.0" y2="335.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="269.0" cy="335.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="333.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Oreillette droite</text>
+<text x="24.0" y="347.8" font-size="11.5" fill="var(--cds-text-secondary)">sonde atriale</text>
+<line x1="133.1" y1="370.5" x2="345.0" y2="384.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="345.0" cy="384.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="374.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Ventricule droit</text>
+<text x="24.0" y="389.0" font-size="11.5" fill="var(--cds-text-secondary)">sonde ventriculaire ou</text>
+<text x="24.0" y="403.5" font-size="11.5" fill="var(--cds-text-secondary)">défibrillation</text>
+<line x1="603.0" y1="137.5" x2="442.0" y2="136.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="442.0" cy="136.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="141.5" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<line x1="603.0" y1="160.5" x2="475.5" y2="152.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="475.5" cy="152.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="164.5" font-weight="600" fill="var(--cds-text-primary)">Veine</text>
+<text x="609.0" y="180.5" font-weight="600" fill="var(--cds-text-primary)">sous-clavière</text>
+<text x="609.0" y="196.5" font-weight="600" fill="var(--cds-text-primary)">gauche</text>
+<text x="609.0" y="211.0" font-size="11.5" fill="var(--cds-text-secondary)">ponction</text>
+<line x1="603.0" y1="230.0" x2="542.5" y2="184.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="542.5" cy="184.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="234.0" font-weight="600" fill="var(--cds-text-primary)">Veine céphalique</text>
+<text x="609.0" y="248.5" font-size="11.5" fill="var(--cds-text-secondary)">abord par dénudation</text>
+<line x1="603.0" y1="296.8" x2="396.0" y2="303.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.0" cy="303.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="300.8" font-weight="600" fill="var(--cds-text-primary)">Auricule gauche</text>
+<text x="609.0" y="315.2" font-size="11.5" fill="var(--cds-text-secondary)">cible de l’occlusion</text>
+<line x1="603.0" y1="373.5" x2="437.0" y2="387.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="437.0" cy="387.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="377.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Ventricule gauche</text>
+<text x="609.0" y="392.0" font-size="11.5" fill="var(--cds-text-secondary)">atteint par une veine du</text>
+<text x="609.0" y="406.5" font-size="11.5" fill="var(--cds-text-secondary)">sinus coronaire</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">La droite du patient est à gauche. Aorte en transparence.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

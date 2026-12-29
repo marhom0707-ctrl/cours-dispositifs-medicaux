@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Le genou de face, patella retirée : LCA et LCP se croisent entre les deux condyles" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le genou de face, patella retirée : LCA et LCP se croisent entre les deux condyles</text>
+<image href="assets/anatomie/ligamentoplastie-genou_w3.webp" x="165" y="52" width="430" height="430"/>
+<line x1="71.7" y1="145.0" x2="369.5" y2="144.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="369.5" cy="144.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="149.0" font-weight="600" fill="var(--cds-text-primary)">Fémur</text>
+<line x1="142.0" y1="246.0" x2="304.0" y2="245.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="304.0" cy="245.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="250.0" font-weight="600" fill="var(--cds-text-primary)">Ménisque médial</text>
+<line x1="91.8" y1="324.5" x2="274.0" y2="331.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="274.0" cy="331.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="328.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="344.5" font-weight="600" fill="var(--cds-text-primary)">collatéral médial</text>
+<line x1="603.0" y1="210.5" x2="387.0" y2="224.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="387.0" cy="224.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="214.5" font-weight="600" fill="var(--cds-chart-categorical-1)">LCA</text>
+<text x="609.0" y="229.0" font-size="11.5" fill="var(--cds-text-secondary)">ligament croisé</text>
+<text x="609.0" y="243.5" font-size="11.5" fill="var(--cds-text-secondary)">antérieur</text>
+<line x1="603.0" y1="262.5" x2="377.0" y2="231.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="377.0" cy="231.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="266.5" font-weight="600" fill="var(--cds-text-primary)">LCP</text>
+<text x="609.0" y="281.0" font-size="11.5" fill="var(--cds-text-secondary)">ligament croisé</text>
+<text x="609.0" y="295.5" font-size="11.5" fill="var(--cds-text-secondary)">postérieur</text>
+<line x1="603.0" y1="314.5" x2="451.5" y2="234.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="451.5" cy="234.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="318.5" font-weight="600" fill="var(--cds-text-primary)">Ménisque latéral</text>
+<line x1="603.0" y1="337.5" x2="530.0" y2="238.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="530.0" cy="238.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="341.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="609.0" y="357.5" font-weight="600" fill="var(--cds-text-primary)">collatéral latéral</text>
+<line x1="603.0" y1="376.5" x2="389.0" y2="352.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="389.0" cy="352.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="380.5" font-weight="600" fill="var(--cds-text-primary)">Tibia</text>
+<line x1="603.0" y1="407.0" x2="513.0" y2="406.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="513.0" cy="406.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="411.0" font-weight="600" fill="var(--cds-text-primary)">Fibula</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Genou gauche. Le milieu du corps est à gauche de l’image.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

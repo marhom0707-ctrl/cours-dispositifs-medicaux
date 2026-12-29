@@ -1,0 +1,58 @@
+<svg viewBox="0 0 760 724" role="img" aria-label="L’aorte et ses branches : les zones de pose d’une endoprothèse se lisent entre les artères" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’aorte et ses branches : les zones de pose d’une endoprothèse se lisent entre les artères</text>
+<image href="assets/anatomie/vasculaire_w4.webp" x="200" y="52" width="360" height="620"/>
+<line x1="65.8" y1="94.0" x2="378.0" y2="101.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="378.0" cy="101.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="98.0" font-weight="600" fill="var(--cds-text-primary)">Tronc</text>
+<text x="24.0" y="114.0" font-weight="600" fill="var(--cds-text-primary)">brachio-céphalique</text>
+<line x1="161.8" y1="408.0" x2="365.0" y2="407.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="365.0" cy="407.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="412.0" font-weight="600" fill="var(--cds-text-primary)">Artère rénale droite</text>
+<line x1="120.8" y1="431.0" x2="375.0" y2="410.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="375.0" cy="410.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="435.0" font-weight="600" fill="var(--cds-text-primary)">Mésentérique</text>
+<text x="24.0" y="451.0" font-weight="600" fill="var(--cds-text-primary)">supérieure</text>
+<line x1="147.5" y1="470.0" x2="390.0" y2="447.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="390.0" cy="447.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="474.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Aorte abdominale</text>
+<text x="24.0" y="490.0" font-weight="600" fill="var(--cds-chart-categorical-1)">sous-rénale</text>
+<text x="24.0" y="504.5" font-size="11.5" fill="var(--cds-text-secondary)">siège habituel de l’anévrisme</text>
+<line x1="130.0" y1="590.0" x2="329.5" y2="589.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="329.5" cy="589.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="594.0" font-weight="600" fill="var(--cds-text-primary)">Iliaque externe</text>
+<line x1="568.0" y1="72.5" x2="396.5" y2="79.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.5" cy="79.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="76.5" font-weight="600" fill="var(--cds-text-primary)">Carotide commune</text>
+<text x="574.0" y="92.5" font-weight="600" fill="var(--cds-text-primary)">gauche</text>
+<line x1="568.0" y1="111.5" x2="407.0" y2="89.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="407.0" cy="89.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="115.5" font-weight="600" fill="var(--cds-text-primary)">Sous-clavière gauche</text>
+<line x1="568.0" y1="134.5" x2="394.5" y2="128.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="394.5" cy="128.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="138.5" font-weight="600" fill="var(--cds-text-primary)">Crosse</text>
+<line x1="568.0" y1="170.5" x2="384.5" y2="169.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="384.5" cy="169.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="174.5" font-weight="600" fill="var(--cds-text-primary)">Aorte ascendante</text>
+<line x1="568.0" y1="233.0" x2="396.0" y2="240.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.0" cy="240.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="237.0" font-weight="600" fill="var(--cds-text-primary)">Aorte thoracique</text>
+<text x="574.0" y="253.0" font-weight="600" fill="var(--cds-text-primary)">descendante</text>
+<line x1="568.0" y1="373.5" x2="387.5" y2="372.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="387.5" cy="372.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="377.5" font-weight="600" fill="var(--cds-text-primary)">Tronc cœliaque</text>
+<line x1="568.0" y1="396.5" x2="402.5" y2="402.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="402.5" cy="402.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="400.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère rénale gauche</text>
+<text x="574.0" y="415.0" font-size="11.5" fill="var(--cds-text-secondary)">limite haute d’une</text>
+<text x="574.0" y="429.5" font-size="11.5" fill="var(--cds-text-secondary)">endoprothèse standard</text>
+<line x1="568.0" y1="480.5" x2="393.0" y2="479.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="393.0" cy="479.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="484.5" font-weight="600" fill="var(--cds-text-primary)">Mésentérique inférieure</text>
+<line x1="568.0" y1="524.2" x2="400.5" y2="530.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="400.5" cy="530.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="528.2" font-weight="600" fill="var(--cds-text-primary)">Iliaque commune</text>
+<text x="574.0" y="542.8" font-size="11.5" fill="var(--cds-text-secondary)">ancrage bas</text>
+<line x1="568.0" y1="578.5" x2="413.0" y2="577.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="413.0" cy="577.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="582.5" font-weight="600" fill="var(--cds-text-primary)">Iliaque interne</text>
+<text x="24" y="692" font-size="11.5" fill="var(--cds-text-secondary)">Aorte de face, rachis et reins en transparence.</text>
+<text x="24" y="710" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D ; reins et uretères : Human Reference Atlas (CC BY 4.0), adaptés. CC BY-SA 4.0.</text></svg>

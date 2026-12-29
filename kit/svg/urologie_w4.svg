@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="La prostate et le sphincter : tout se joue sous la vessie" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La prostate et le sphincter : tout se joue sous la vessie</text>
+<image href="assets/anatomie/urologie_w4.webp" x="165" y="52" width="430" height="460"/>
+<line x1="140.1" y1="331.0" x2="337.0" y2="344.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="337.0" cy="344.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="335.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Corps caverneux</text>
+<text x="24.0" y="349.5" font-size="11.5" fill="var(--cds-text-secondary)">cylindres de la prothèse</text>
+<text x="24.0" y="364.0" font-size="11.5" fill="var(--cds-text-secondary)">pénienne</text>
+<line x1="603.0" y1="82.5" x2="471.5" y2="81.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="471.5" cy="81.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="86.5" font-weight="600" fill="var(--cds-text-primary)">Uretère</text>
+<line x1="603.0" y1="177.5" x2="436.0" y2="176.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="436.0" cy="176.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="181.5" font-weight="600" fill="var(--cds-text-primary)">Canal déférent</text>
+<line x1="603.0" y1="224.5" x2="398.0" y2="223.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="398.0" cy="223.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="228.5" font-weight="600" fill="var(--cds-text-primary)">Vessie</text>
+<line x1="603.0" y1="253.0" x2="412.5" y2="274.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="412.5" cy="274.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="257.0" font-weight="600" fill="var(--cds-text-primary)">Muscles élévateurs</text>
+<text x="609.0" y="273.0" font-weight="600" fill="var(--cds-text-primary)">de l’anus</text>
+<text x="609.0" y="287.5" font-size="11.5" fill="var(--cds-text-secondary)">plancher pelvien,</text>
+<text x="609.0" y="302.0" font-size="11.5" fill="var(--cds-text-secondary)">travaillé en rééducation</text>
+<line x1="603.0" y1="321.0" x2="400.5" y2="309.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="400.5" cy="309.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="325.0" font-weight="600" fill="var(--cds-text-primary)">Prostate</text>
+<text x="609.0" y="339.5" font-size="11.5" fill="var(--cds-text-secondary)">entoure l’urètre</text>
+<line x1="603.0" y1="358.5" x2="370.0" y2="342.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="370.0" cy="342.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="362.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Corps spongieux</text>
+<text x="609.0" y="377.0" font-size="11.5" fill="var(--cds-text-secondary)">manchette du sphincter</text>
+<text x="609.0" y="391.5" font-size="11.5" fill="var(--cds-text-secondary)">artificiel autour du</text>
+<text x="609.0" y="406.0" font-size="11.5" fill="var(--cds-text-secondary)">bulbe</text>
+<line x1="603.0" y1="465.5" x2="381.5" y2="464.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="381.5" cy="464.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="469.5" font-weight="600" fill="var(--cds-text-primary)">Testicule</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Bassin masculin, os en transparence.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D ; reins et uretères : Human Reference Atlas (CC BY 4.0), adaptés. CC BY-SA 4.0.</text></svg>

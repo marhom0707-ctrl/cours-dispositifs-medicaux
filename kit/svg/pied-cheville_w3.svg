@@ -1,0 +1,40 @@
+<svg viewBox="0 0 760 604" role="img" aria-label="Le pied vu de dessus : l’avant-pied et ses cinq rayons, là où se font les ostéotomies" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le pied vu de dessus : l’avant-pied et ses cinq rayons, là où se font les ostéotomies</text>
+<image href="assets/anatomie/pied-cheville_w3.webp" x="230" y="52" width="300" height="500"/>
+<line x1="183.9" y1="277.0" x2="333.0" y2="276.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="333.0" cy="276.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="281.0" font-weight="600" fill="var(--cds-text-primary)">Cinquième métatarsien</text>
+<line x1="83.6" y1="369.5" x2="376.5" y2="368.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="376.5" cy="368.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="373.5" font-weight="600" fill="var(--cds-text-primary)">Cuboïde</text>
+<line x1="538.0" y1="129.8" x2="432.5" y2="144.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="432.5" cy="144.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="133.8" font-weight="600" fill="var(--cds-text-primary)">Phalange proximale de</text>
+<text x="544.0" y="149.8" font-weight="600" fill="var(--cds-text-primary)">l’hallux</text>
+<text x="544.0" y="164.2" font-size="11.5" fill="var(--cds-text-secondary)">ostéotomie d’Akin</text>
+<line x1="538.0" y1="223.8" x2="440.0" y2="230.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="440.0" cy="230.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="227.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Premier métatarsien</text>
+<text x="544.0" y="242.2" font-size="11.5" fill="var(--cds-text-secondary)">ostéotomie de l’hallux valgus</text>
+<line x1="538.0" y1="261.2" x2="399.5" y2="247.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="399.5" cy="247.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="265.2" font-weight="600" fill="var(--cds-text-primary)">Deuxième métatarsien</text>
+<line x1="538.0" y1="313.0" x2="440.5" y2="312.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="440.5" cy="312.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="317.0" font-weight="600" fill="var(--cds-text-primary)">Cunéiforme médial</text>
+<line x1="538.0" y1="336.0" x2="411.5" y2="328.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="411.5" cy="328.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="340.0" font-weight="600" fill="var(--cds-text-primary)">Cunéiforme intermédiaire</text>
+<line x1="538.0" y1="359.0" x2="386.0" y2="336.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="386.0" cy="336.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="363.0" font-weight="600" fill="var(--cds-text-primary)">Cunéiforme latéral</text>
+<line x1="538.0" y1="382.0" x2="437.0" y2="357.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="437.0" cy="357.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="386.0" font-weight="600" fill="var(--cds-text-primary)">Naviculaire</text>
+<line x1="538.0" y1="405.0" x2="438.5" y2="386.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="438.5" cy="386.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="409.0" font-weight="600" fill="var(--cds-text-primary)">Talus</text>
+<line x1="538.0" y1="497.0" x2="436.0" y2="496.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="436.0" cy="496.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="544.0" y="501.0" font-weight="600" fill="var(--cds-text-primary)">Calcanéum</text>
+<text x="24" y="572" font-size="11.5" fill="var(--cds-text-secondary)">Pied gauche.</text>
+<text x="24" y="590" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

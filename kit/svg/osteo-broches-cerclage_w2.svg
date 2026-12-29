@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 544" role="img" aria-label="L’olécrâne de dos : le triceps tire sur le fragment, le hauban retourne cette force" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’olécrâne de dos : le triceps tire sur le fragment, le hauban retourne cette force</text>
+<image href="assets/anatomie/osteo-broches-cerclage_w2.webp" x="165" y="52" width="430" height="440"/>
+<line x1="74.6" y1="397.5" x2="336.0" y2="396.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="336.0" cy="396.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="401.5" font-weight="600" fill="var(--cds-text-primary)">Radius</text>
+<line x1="603.0" y1="105.2" x2="396.0" y2="111.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.0" cy="111.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="109.2" font-weight="600" fill="var(--cds-text-primary)">Triceps</text>
+<text x="609.0" y="123.8" font-size="11.5" fill="var(--cds-text-secondary)">chef latéral</text>
+<line x1="603.0" y1="142.8" x2="449.5" y2="145.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="449.5" cy="145.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="146.8" font-weight="600" fill="var(--cds-text-primary)">Triceps</text>
+<text x="609.0" y="161.2" font-size="11.5" fill="var(--cds-text-secondary)">chef long</text>
+<line x1="603.0" y1="267.0" x2="455.0" y2="266.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="455.0" cy="266.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="271.0" font-weight="600" fill="var(--cds-text-primary)">Épicondyle médial</text>
+<line x1="603.0" y1="290.0" x2="411.5" y2="288.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="411.5" cy="288.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="294.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Olécrâne</text>
+<text x="609.0" y="308.5" font-size="11.5" fill="var(--cds-text-secondary)">broches et cerclage en</text>
+<text x="609.0" y="323.0" font-size="11.5" fill="var(--cds-text-secondary)">hauban</text>
+<line x1="603.0" y1="342.0" x2="381.5" y2="324.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="381.5" cy="324.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="346.0" font-weight="600" fill="var(--cds-text-primary)">Anconé</text>
+<line x1="603.0" y1="365.0" x2="479.5" y2="349.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="479.5" cy="349.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="369.0" font-weight="600" fill="var(--cds-text-primary)">Nerf ulnaire</text>
+<text x="24" y="512" font-size="11.5" fill="var(--cds-text-secondary)">Coude gauche de dos.</text>
+<text x="24" y="530" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

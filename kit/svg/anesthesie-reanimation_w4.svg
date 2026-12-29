@@ -1,0 +1,42 @@
+<svg viewBox="0 0 760 664" role="img" aria-label="La péridurale s’arrête avant la dure-mère, la rachianesthésie la traverse" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La péridurale s’arrête avant la dure-mère, la rachianesthésie la traverse</text>
+<image href="assets/anatomie/anesthesie-reanimation_w4.webp" x="165" y="52" width="430" height="560"/>
+<line x1="91.8" y1="122.5" x2="311.5" y2="129.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="311.5" cy="129.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="126.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="142.5" font-weight="600" fill="var(--cds-text-primary)">supra-épineux</text>
+<line x1="91.8" y1="228.0" x2="353.5" y2="235.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="353.5" cy="235.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="232.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="248.0" font-weight="600" fill="var(--cds-text-primary)">interépineux</text>
+<line x1="132.4" y1="285.2" x2="409.5" y2="306.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="409.5" cy="306.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="289.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Ligament jaune</text>
+<text x="24.0" y="303.8" font-size="11.5" fill="var(--cds-text-secondary)">perte de résistance :</text>
+<text x="24.0" y="318.2" font-size="11.5" fill="var(--cds-text-secondary)">espace péridural juste</text>
+<text x="24.0" y="332.8" font-size="11.5" fill="var(--cds-text-secondary)">après</text>
+<line x1="79.5" y1="536.5" x2="375.0" y2="535.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="375.0" cy="535.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="540.5" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="603.0" y1="93.0" x2="408.0" y2="108.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="408.0" cy="108.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="97.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="609.0" y="113.0" font-weight="600" fill="var(--cds-text-primary)">longitudinal</text>
+<text x="609.0" y="129.0" font-weight="600" fill="var(--cds-text-primary)">postérieur</text>
+<line x1="603.0" y1="148.0" x2="394.0" y2="109.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="394.0" cy="109.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="152.0" font-weight="600" fill="var(--cds-text-primary)">Moelle épinière</text>
+<text x="609.0" y="166.5" font-size="11.5" fill="var(--cds-text-secondary)">s’arrête vers L1-L2</text>
+<line x1="603.0" y1="294.5" x2="445.5" y2="301.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="445.5" cy="301.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="298.5" font-weight="600" fill="var(--cds-text-primary)">Corps de la</text>
+<text x="609.0" y="314.5" font-weight="600" fill="var(--cds-text-primary)">vertèbre L3</text>
+<line x1="603.0" y1="410.0" x2="482.0" y2="409.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="482.0" cy="409.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="414.0" font-weight="600" fill="var(--cds-text-primary)">Disque L4-L5</text>
+<line x1="603.0" y1="433.0" x2="405.0" y2="435.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="405.0" cy="435.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="437.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Queue de cheval</text>
+<text x="609.0" y="451.5" font-size="11.5" fill="var(--cds-text-secondary)">sous L2 : zone de la</text>
+<text x="609.0" y="466.0" font-size="11.5" fill="var(--cds-text-secondary)">rachianesthésie</text>
+<text x="24" y="632" font-size="11.5" fill="var(--cds-text-secondary)">Rachis lombaire coupé en son milieu. Le ventre est à droite, le dos à gauche.</text>
+<text x="24" y="650" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="L’acétabulum réunit trois os : le toit porte la charge, les deux colonnes portent le cotyle" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’acétabulum réunit trois os : le toit porte la charge, les deux colonnes portent le cotyle</text>
+<image href="assets/anatomie/reprise-hanche_w3.webp" x="165" y="52" width="430" height="430"/>
+<line x1="156.8" y1="284.0" x2="325.5" y2="295.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="325.5" cy="295.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="288.0" font-weight="600" fill="var(--cds-text-primary)">Colonne antérieure</text>
+<text x="24.0" y="302.5" font-size="11.5" fill="var(--cds-text-secondary)">vers le pubis</text>
+<line x1="80.0" y1="321.5" x2="360.5" y2="305.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="360.5" cy="305.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="325.5" font-weight="600" fill="var(--cds-text-primary)">Labrum</text>
+<text x="24.0" y="341.5" font-weight="600" fill="var(--cds-text-primary)">acétabulaire</text>
+<line x1="91.8" y1="360.5" x2="352.5" y2="364.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="352.5" cy="364.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="364.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="380.5" font-weight="600" fill="var(--cds-text-primary)">transverse de</text>
+<text x="24.0" y="396.5" font-weight="600" fill="var(--cds-text-primary)">l’acétabulum</text>
+<text x="24.0" y="411.0" font-size="11.5" fill="var(--cds-text-secondary)">repère de l’implantation</text>
+<line x1="100.1" y1="430.0" x2="339.0" y2="400.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="339.0" cy="400.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="434.0" font-weight="600" fill="var(--cds-text-primary)">Membrane</text>
+<text x="24.0" y="450.0" font-weight="600" fill="var(--cds-text-primary)">obturatrice</text>
+<text x="24.0" y="464.5" font-size="11.5" fill="var(--cds-text-secondary)">ferme le foramen</text>
+<text x="24.0" y="479.0" font-size="11.5" fill="var(--cds-text-secondary)">obturé</text>
+<line x1="603.0" y1="128.5" x2="415.0" y2="142.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="415.0" cy="142.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="132.5" font-weight="600" fill="var(--cds-text-primary)">Aile iliaque</text>
+<text x="609.0" y="147.0" font-size="11.5" fill="var(--cds-text-secondary)">os spongieux, siège de</text>
+<text x="609.0" y="161.5" font-size="11.5" fill="var(--cds-text-secondary)">greffes</text>
+<line x1="603.0" y1="266.5" x2="416.5" y2="265.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="416.5" cy="265.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="270.5" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="603.0" y1="289.5" x2="400.0" y2="274.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="400.0" cy="274.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="293.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Toit de</text>
+<text x="609.0" y="309.5" font-weight="600" fill="var(--cds-chart-categorical-1)">l’acétabulum</text>
+<text x="609.0" y="324.0" font-size="11.5" fill="var(--cds-text-secondary)">zone portante</text>
+<line x1="603.0" y1="343.0" x2="422.5" y2="314.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="422.5" cy="314.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="347.0" font-weight="600" fill="var(--cds-text-primary)">Colonne</text>
+<text x="609.0" y="363.0" font-weight="600" fill="var(--cds-text-primary)">postérieure</text>
+<text x="609.0" y="377.5" font-size="11.5" fill="var(--cds-text-secondary)">vers l’ischion</text>
+<line x1="603.0" y1="396.5" x2="440.5" y2="319.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="440.5" cy="319.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="400.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="609.0" y="416.5" font-weight="600" fill="var(--cds-text-primary)">sacro-tubéral</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Os coxal gauche, fémur retiré.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

@@ -1514,7 +1514,9 @@
    "figs": [
     "ab1",
     "ab2",
-    "ab3"
+    "ab3",
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Nature",
@@ -1557,7 +1559,8 @@
    "doc": null,
    "figs": [
     "pa1",
-    "pa2"
+    "pa2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -1596,7 +1599,8 @@
    "figs": [
     "sut1",
     "sut2",
-    "sut3"
+    "sut3",
+    "anat1"
    ],
    "related": [
     {
@@ -1775,7 +1779,8 @@
    "figs": [
     "drg1",
     "drg2",
-    "drg3"
+    "drg3",
+    "anat1"
    ],
    "grille": true,
    "related": [
@@ -1825,7 +1830,8 @@
    "figs": [
     "an1",
     "an2",
-    "an3"
+    "an3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -1884,7 +1890,8 @@
    "doc": null,
    "figs": [
     "pp1",
-    "pp2"
+    "pp2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -1938,7 +1945,8 @@
    "doc": null,
    "figs": [
     "pm1",
-    "pm2"
+    "pm2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2014,7 +2022,8 @@
    "doc": null,
    "figs": [
     "vo1",
-    "vo2"
+    "vo2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2063,7 +2072,8 @@
    "doc": null,
    "figs": [
     "si1",
-    "si2"
+    "si2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2099,7 +2109,8 @@
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; HAS flash sécurité 2024",
    "figs": [
     "ct1",
-    "ct2"
+    "ct2",
+    "anat1"
    ],
    "related": [
     {
@@ -2140,7 +2151,8 @@
    "doc": null,
    "figs": [
     "ox1",
-    "ox2"
+    "ox2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2179,7 +2191,8 @@
    "doc": null,
    "figs": [
     "ve1",
-    "ve2"
+    "ve2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2220,7 +2233,8 @@
     "ep1",
     "ep2",
     "ep3",
-    "ep4"
+    "ep4",
+    "anat1"
    ],
    "related": [
     {
@@ -2260,7 +2274,8 @@
     "seeg1",
     "seeg2",
     "seeg3",
-    "seeg4"
+    "seeg4",
+    "anat1"
    ],
    "related": [
     {
@@ -2299,7 +2314,8 @@
    "figs": [
     "ns1",
     "ns2",
-    "ns3"
+    "ns3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2370,7 +2386,8 @@
     "od1",
     "od2",
     "od3",
-    "od4"
+    "od4",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2474,7 +2491,8 @@
    "figs": [
     "7b5cc4da-2760",
     "61574b20-2b5e",
-    "7a8bb83d-6967"
+    "7a8bb83d-6967",
+    "anat1"
    ],
    "related": [
     {
@@ -2614,7 +2632,8 @@
    "figs": [
     "mac1",
     "mac2",
-    "mac3"
+    "mac3",
+    "anat1"
    ],
    "related": [
     {
@@ -2725,7 +2744,8 @@
    "fabricant": "Prevor (diphotérine) ; fabricants de lentilles (n.d.)",
    "repere": "Rapport CLEAR ; protocole fabricant",
    "figs": [
-    "so1"
+    "so1",
+    "anat1"
    ],
    "related": [
     {
@@ -2757,7 +2777,8 @@
    "figs": [
     "ot1",
     "ot2",
-    "ot3"
+    "ot3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2808,7 +2829,8 @@
    "fabricant": "n.d.",
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; SFORL",
    "figs": [
-    "epx1"
+    "epx1",
+    "anat1"
    ],
    "related": [
     {
@@ -2845,7 +2867,9 @@
    "figs": [
     "mx1",
     "mx2",
-    "mx3"
+    "mx3",
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Nature",
@@ -2896,7 +2920,8 @@
    "fabricant": "NSK, Hygitech, VIDU, Omnia",
    "repere": "Classe n.d.",
    "figs": [
-    "id1"
+    "id1",
+    "anat1"
    ],
    "related": [
     {
@@ -2929,7 +2954,8 @@
     "ri1",
     "ri2",
     "ri3",
-    "ri4"
+    "ri4",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -2983,7 +3009,8 @@
    "doc": "https://claude.ai/artifact/LZJvLGAt7t8ZdBj5TVYF8N",
    "figs": [
     "a7d4e251-b5a9",
-    "3f63fffa-09c5"
+    "3f63fffa-09c5",
+    "anat1"
    ],
    "related": [
     {
@@ -3030,7 +3057,8 @@
     "sph3",
     "sph4",
     "sph5",
-    "sph6"
+    "sph6",
+    "anat1"
    ],
    "related": [
     {
@@ -3128,7 +3156,10 @@
     "cc1",
     "cc2",
     "cc3",
-    "cc4"
+    "cc4",
+    "anat1",
+    "anat2",
+    "anat3"
    ],
    "labels": {
     "statut": "Nature",
@@ -3238,7 +3269,9 @@
    "figs": [
     "va1",
     "va2",
-    "va3"
+    "va3",
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Nature",
@@ -3308,7 +3341,8 @@
    "figs": [
     "rf1",
     "rf2",
-    "rf3"
+    "rf3",
+    "anat1"
    ],
    "related": [
     {
@@ -3352,7 +3386,8 @@
    "figs": [
     "as1",
     "as2",
-    "as3"
+    "as3",
+    "anat1"
    ],
    "related": [
     {
@@ -3391,7 +3426,8 @@
    "figs": [
     "ed1",
     "ed2",
-    "ed3"
+    "ed3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3456,7 +3492,8 @@
    "figs": [
     "ob1",
     "ob2",
-    "ob3"
+    "ob3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3510,7 +3547,8 @@
    "doc": null,
    "figs": [
     "ad1",
-    "ad2"
+    "ad2",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3607,7 +3645,8 @@
    "figs": [
     "ur1",
     "ur2",
-    "ur3"
+    "ur3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3674,7 +3713,8 @@
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5)",
    "figs": [
     "su1",
-    "su2"
+    "su2",
+    "anat1"
    ],
    "related": [
     {
@@ -3713,7 +3753,8 @@
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5) ; recommandations AFU/CIAFU 2020",
    "figs": [
     "ep1",
-    "ep2"
+    "ep2",
+    "anat1"
    ],
    "related": [
     {
@@ -3752,7 +3793,8 @@
    "repere": "Règlement (UE) 2017/745, annexe VIII (règle 5)",
    "figs": [
     "au1",
-    "au2"
+    "au2",
+    "anat1"
    ],
    "related": [
     {
@@ -3790,7 +3832,8 @@
     "gy1",
     "gy2",
     "gy3",
-    "gy4"
+    "gy4",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3840,7 +3883,8 @@
    "figs": [
     "mm1",
     "mm2",
-    "mm3"
+    "mm3",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3896,7 +3940,8 @@
     "oi1",
     "oi2",
     "oi3",
-    "oi4"
+    "oi4",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -3947,7 +3992,9 @@
     "om1",
     "om2",
     "om3",
-    "om4"
+    "om4",
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Nature",
@@ -4000,7 +4047,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "obc1"
+    "obc1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4038,7 +4086,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "oen1"
+    "oen1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4076,7 +4125,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "ops1"
+    "ops1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4119,7 +4169,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "opi1"
+    "opi1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4157,7 +4208,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "ofx1"
+    "ofx1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4190,7 +4242,8 @@
    "maj": "21 décembre 2026",
    "doc": null,
    "figs": [
-    "ovc1"
+    "ovc1",
+    "anat1"
    ],
    "labels": {
     "statut": "Nature",
@@ -4260,7 +4313,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "mnq1"
+    "mnq1",
+    "anat1"
    ],
    "related": [
     {
@@ -4293,7 +4347,9 @@
    "doc": null,
    "figs": [
     "lig1",
-    "lig2"
+    "lig2",
+    "anat1",
+    "anat2"
    ],
    "related": [
     {
@@ -4326,7 +4382,9 @@
    "doc": null,
    "figs": [
     "epi1",
-    "epi2"
+    "epi2",
+    "anat1",
+    "anat2"
    ],
    "related": [
     {
@@ -4364,7 +4422,9 @@
    "doc": null,
    "figs": [
     "pdc1",
-    "pdc2"
+    "pdc2",
+    "anat1",
+    "anat2"
    ],
    "related": [
     {
@@ -4401,7 +4461,8 @@
    "maj": "29 décembre 2026",
    "doc": null,
    "figs": [
-    "icp1"
+    "icp1",
+    "anat1"
    ],
    "related": [
     {
@@ -4434,7 +4495,8 @@
    "doc": null,
    "figs": [
     "rph1",
-    "rph2"
+    "rph2",
+    "anat1"
    ],
    "related": [
     {
@@ -4472,7 +4534,8 @@
    "doc": null,
    "figs": [
     "pgn1",
-    "pgn2"
+    "pgn2",
+    "anat1"
    ],
    "related": [
     {
@@ -4505,7 +4568,9 @@
    "doc": null,
    "figs": [
     "pec1",
-    "pec2"
+    "pec2",
+    "anat1",
+    "anat2"
    ],
    "related": [
     {
@@ -4615,7 +4680,9 @@
    "figs": [
     "c90c1b5c-df1e",
     "def913d2-4a81",
-    "a20e1518-9d4b"
+    "a20e1518-9d4b",
+    "anat1",
+    "anat2"
    ],
    "related": [
     {
@@ -4669,7 +4736,9 @@
    "figs": [
     "ma1",
     "ma2",
-    "ma3"
+    "ma3",
+    "anat1",
+    "anat2"
    ],
    "labels": {
     "statut": "Nature",

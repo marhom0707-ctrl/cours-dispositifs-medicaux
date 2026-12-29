@@ -280,6 +280,13 @@ def planches():
                 k += 1
                 n += 1
                 svg = f["svg"].replace('id="', f'id="t{k}-').replace("url(#", f"url(#t{k}-")
+                svg = re.sub(r' (?:role="img"|aria-label="[^"]*")', "", svg, count=2)   # vignette masquée aux lecteurs d'écran, titre répété dessous
+                svg = re.sub(r"(</?(?:text|g|rect|path|line|circle|svg)\b[^>]*>)\s+(?=<)", r"\1", svg)
+                if "Dessin original" in svg:   # dessin d'anatomie à la main : même traitement, sans ses légendes
+                    svg = re.sub(r"<text\b.*?</text>", "", svg, flags=re.S)
+                photo = re.search(r'<image [^>]*href="(assets/anatomie/[^"]+)"', svg)
+                if photo:   # planche d'anatomie : l'image seule, chargée à l'affichage (légendes illisibles en vignette)
+                    svg = f'<img src="{photo.group(1)}" alt="" loading="lazy" decoding="async">'
                 thumbs += f'''<li data-track="{c['track']}"><a class="thumb" href="#{f['id']}"><span class="thumb-svg" aria-hidden="true">{svg}</span>
   <span class="thumb-cap"><b>{esc(f['label'])}</b><span>{esc(c['short'])} · {esc(f['sec']['title'])}</span></span></a></li>'''
         if n:

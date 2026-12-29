@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 684" role="img" aria-label="Les os du membre supérieur et les nerfs à éviter en posant une plaque" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les os du membre supérieur et les nerfs à éviter en posant une plaque</text>
+<image href="assets/anatomie/osteo-plaques-sup_w2.webp" x="190" y="52" width="380" height="580"/>
+<line x1="89.3" y1="82.0" x2="266.5" y2="81.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="266.5" cy="81.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="86.0" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<line x1="115.7" y1="105.0" x2="315.0" y2="90.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="315.0" cy="90.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="109.0" font-weight="600" fill="var(--cds-text-primary)">Nerf axillaire</text>
+<line x1="108.9" y1="299.8" x2="378.5" y2="306.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="378.5" cy="306.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="303.8" font-weight="600" fill="var(--cds-text-primary)">Nerf ulnaire</text>
+<text x="24.0" y="318.2" font-size="11.5" fill="var(--cds-text-secondary)">derrière l’épicondyle médial</text>
+<line x1="143.7" y1="352.5" x2="417.0" y2="366.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="417.0" cy="366.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="356.5" font-weight="600" fill="var(--cds-text-primary)">Palette humérale</text>
+<text x="24.0" y="371.0" font-size="11.5" fill="var(--cds-text-secondary)">deux plaques en cas de</text>
+<text x="24.0" y="385.5" font-size="11.5" fill="var(--cds-text-secondary)">fracture complexe</text>
+<line x1="59.7" y1="404.5" x2="424.0" y2="392.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="424.0" cy="392.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="408.5" font-weight="600" fill="var(--cds-text-primary)">Ulna</text>
+<line x1="578.0" y1="120.8" x2="375.0" y2="127.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="375.0" cy="127.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="124.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Humérus proximal</text>
+<text x="584.0" y="139.2" font-size="11.5" fill="var(--cds-text-secondary)">plaque sous le trochiter</text>
+<line x1="578.0" y1="267.0" x2="423.0" y2="280.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="423.0" cy="280.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="271.0" font-weight="600" fill="var(--cds-text-primary)">Nerf radial</text>
+<text x="584.0" y="285.5" font-size="11.5" fill="var(--cds-text-secondary)">contourne la diaphyse :</text>
+<text x="584.0" y="300.0" font-size="11.5" fill="var(--cds-text-secondary)">plaques de l’humérus</text>
+<line x1="578.0" y1="412.5" x2="423.0" y2="411.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="423.0" cy="411.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="416.5" font-weight="600" fill="var(--cds-text-primary)">Nerf médian</text>
+<line x1="578.0" y1="580.8" x2="475.0" y2="587.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="475.0" cy="587.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="584.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Radius distal</text>
+<text x="584.0" y="599.2" font-size="11.5" fill="var(--cds-text-secondary)">plaque palmaire verrouillée</text>
+<text x="24" y="652" font-size="11.5" fill="var(--cds-text-secondary)">Membre supérieur gauche de face.</text>
+<text x="24" y="670" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

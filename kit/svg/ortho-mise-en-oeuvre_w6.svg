@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="Vue de dos : le nerf sciatique passe juste derrière la hanche, à protéger en voie postérieure" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Vue de dos : le nerf sciatique passe juste derrière la hanche, à protéger en voie postérieure</text>
+<image href="assets/anatomie/ortho-mise-en-oeuvre_w6.webp" x="165" y="52" width="430" height="460"/>
+<line x1="110.4" y1="227.0" x2="342.5" y2="226.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="342.5" cy="226.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="231.0" font-weight="600" fill="var(--cds-text-primary)">Petit fessier</text>
+<line x1="144.2" y1="335.5" x2="300.5" y2="334.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="300.5" cy="334.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="339.5" font-weight="600" fill="var(--cds-text-primary)">Grand trochanter</text>
+<line x1="121.0" y1="407.5" x2="371.5" y2="406.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="371.5" cy="406.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="411.5" font-weight="600" fill="var(--cds-text-primary)">Carré fémoral</text>
+<line x1="603.0" y1="214.0" x2="534.0" y2="213.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="534.0" cy="213.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="218.0" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<line x1="603.0" y1="265.5" x2="409.5" y2="279.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="409.5" cy="279.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="269.5" font-weight="600" fill="var(--cds-text-primary)">Piriforme</text>
+<text x="609.0" y="284.0" font-size="11.5" fill="var(--cds-text-secondary)">détaché en voie</text>
+<text x="609.0" y="298.5" font-size="11.5" fill="var(--cds-text-secondary)">postérieure</text>
+<line x1="603.0" y1="323.0" x2="405.5" y2="322.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="405.5" cy="322.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="327.0" font-weight="600" fill="var(--cds-text-primary)">Jumeau supérieur</text>
+<line x1="603.0" y1="355.0" x2="395.5" y2="354.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.5" cy="354.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="359.0" font-weight="600" fill="var(--cds-text-primary)">Jumeau inférieur</text>
+<line x1="603.0" y1="380.0" x2="478.5" y2="379.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="478.5" cy="379.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="384.0" font-weight="600" fill="var(--cds-text-primary)">Obturateur interne</text>
+<line x1="603.0" y1="403.0" x2="440.0" y2="381.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="440.0" cy="381.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="407.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf sciatique</text>
+<text x="609.0" y="421.5" font-size="11.5" fill="var(--cds-text-secondary)">le gros risque de la voie</text>
+<text x="609.0" y="436.0" font-size="11.5" fill="var(--cds-text-secondary)">postérieure</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Hanche gauche vue de dos, grand et moyen fessiers retirés.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

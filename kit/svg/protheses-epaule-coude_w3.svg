@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="L’épaule osseuse : une grosse tête sur une petite glène, d’où l’instabilité" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’épaule osseuse : une grosse tête sur une petite glène, d’où l’instabilité</text>
+<image href="assets/anatomie/protheses-epaule-coude_w3.webp" x="165" y="52" width="430" height="460"/>
+<line x1="89.3" y1="97.5" x2="292.0" y2="96.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="292.0" cy="96.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="101.5" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<line x1="115.7" y1="120.5" x2="324.5" y2="134.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="324.5" cy="134.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="124.5" font-weight="600" fill="var(--cds-text-primary)">Nerf axillaire</text>
+<text x="24.0" y="139.0" font-size="11.5" fill="var(--cds-text-secondary)">commande le deltoïde,</text>
+<text x="24.0" y="153.5" font-size="11.5" fill="var(--cds-text-secondary)">indispensable à la</text>
+<text x="24.0" y="168.0" font-size="11.5" fill="var(--cds-text-secondary)">prothèse inversée</text>
+<line x1="129.2" y1="187.0" x2="328.5" y2="155.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="328.5" cy="155.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="191.0" font-weight="600" fill="var(--cds-text-primary)">Artère axillaire</text>
+<line x1="81.9" y1="333.0" x2="275.0" y2="332.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="275.0" cy="332.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="337.0" font-weight="600" fill="var(--cds-text-primary)">Scapula</text>
+<line x1="603.0" y1="118.2" x2="401.5" y2="147.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="401.5" cy="147.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="122.2" font-weight="600" fill="var(--cds-text-primary)">Glène et son</text>
+<text x="609.0" y="138.2" font-weight="600" fill="var(--cds-text-primary)">labrum</text>
+<text x="609.0" y="152.8" font-size="11.5" fill="var(--cds-text-secondary)">reçoit l’implant</text>
+<text x="609.0" y="167.2" font-size="11.5" fill="var(--cds-text-secondary)">glénoïdien ou la</text>
+<text x="609.0" y="181.8" font-size="11.5" fill="var(--cds-text-secondary)">glénosphère</text>
+<line x1="603.0" y1="200.8" x2="465.0" y2="164.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="465.0" cy="164.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="204.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Tête de l’humérus</text>
+<text x="609.0" y="219.2" font-size="11.5" fill="var(--cds-text-secondary)">remplacée par la calotte</text>
+<text x="609.0" y="233.8" font-size="11.5" fill="var(--cds-text-secondary)">ou la cupule</text>
+<line x1="603.0" y1="252.8" x2="404.0" y2="211.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="404.0" cy="211.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="256.8" font-weight="600" fill="var(--cds-text-primary)">Artère circonflexe</text>
+<text x="609.0" y="272.8" font-weight="600" fill="var(--cds-text-primary)">postérieure</text>
+<line x1="603.0" y1="423.2" x2="508.5" y2="429.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="508.5" cy="429.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="427.2" font-weight="600" fill="var(--cds-text-primary)">Diaphyse</text>
+<text x="609.0" y="441.8" font-size="11.5" fill="var(--cds-text-secondary)">reçoit la tige</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">Épaule gauche de face.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

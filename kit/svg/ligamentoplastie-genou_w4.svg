@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 593" role="img" aria-label="Les greffes viennent des tendons voisins : patte d’oie, tendon patellaire, tendon quadricipital" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les greffes viennent des tendons voisins : patte d’oie, tendon patellaire, tendon</text>
+<text x="24" y="53" font-size="15" font-weight="600" fill="var(--cds-text-primary)">quadricipital</text>
+<image href="assets/anatomie/ligamentoplastie-genou_w4.webp" x="165" y="71" width="430" height="470"/>
+<line x1="76.2" y1="196.8" x2="279.5" y2="203.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="279.5" cy="203.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="200.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Gracile</text>
+<text x="24.0" y="215.2" font-size="11.5" fill="var(--cds-text-secondary)">ou droit interne : DIDT</text>
+<line x1="90.8" y1="251.0" x2="315.5" y2="250.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="315.5" cy="250.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="255.0" font-weight="600" fill="var(--cds-text-primary)">Sartorius</text>
+<line x1="133.8" y1="333.0" x2="282.0" y2="346.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="282.0" cy="346.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="337.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Semi-tendineux</text>
+<text x="24.0" y="351.5" font-size="11.5" fill="var(--cds-text-secondary)">ST : prélevé pour DT4</text>
+<text x="24.0" y="366.0" font-size="11.5" fill="var(--cds-text-secondary)">ou DIDT</text>
+<line x1="603.0" y1="169.0" x2="492.5" y2="168.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="492.5" cy="168.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="173.0" font-weight="600" fill="var(--cds-text-primary)">Vaste latéral</text>
+<line x1="603.0" y1="192.0" x2="387.0" y2="179.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="387.0" cy="179.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="196.0" font-weight="600" fill="var(--cds-text-primary)">Vaste médial</text>
+<line x1="603.0" y1="215.0" x2="449.0" y2="221.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="449.0" cy="221.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="219.0" font-weight="600" fill="var(--cds-text-primary)">Droit fémoral</text>
+<text x="609.0" y="233.5" font-size="11.5" fill="var(--cds-text-secondary)">tendon quadricipital</text>
+<line x1="603.0" y1="322.0" x2="423.5" y2="321.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="423.5" cy="321.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="326.0" font-weight="600" fill="var(--cds-text-primary)">Patella</text>
+<line x1="603.0" y1="455.5" x2="393.5" y2="454.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="393.5" cy="454.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="459.5" font-weight="600" fill="var(--cds-text-primary)">Tibia</text>
+<text x="24" y="561" font-size="11.5" fill="var(--cds-text-secondary)">Genou gauche, vu de face et du côté médial.</text>
+<text x="24" y="579" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

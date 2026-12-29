@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="La vertèbre en coupe : l’électrode se glisse dans l’espace péridural, derrière la dure-mère" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La vertèbre en coupe : l’électrode se glisse dans l’espace péridural, derrière la dure-mère</text>
+<image href="assets/anatomie/neurostimulation_w4.webp" x="165" y="52" width="430" height="430"/>
+<line x1="91.8" y1="263.5" x2="378.0" y2="278.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="378.0" cy="278.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="267.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="283.5" font-weight="600" fill="var(--cds-text-primary)">longitudinal</text>
+<text x="24.0" y="299.5" font-weight="600" fill="var(--cds-text-primary)">postérieur</text>
+<line x1="603.0" y1="143.0" x2="380.0" y2="142.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="142.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="147.0" font-weight="600" fill="var(--cds-text-primary)">Corps vertébral</text>
+<line x1="603.0" y1="323.0" x2="380.5" y2="336.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="380.5" cy="336.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="327.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Moelle épinière</text>
+<text x="609.0" y="341.5" font-size="11.5" fill="var(--cds-text-secondary)">cordons postérieurs :</text>
+<text x="609.0" y="356.0" font-size="11.5" fill="var(--cds-text-secondary)">cible du courant</text>
+<line x1="603.0" y1="375.0" x2="380.0" y2="365.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="380.0" cy="365.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="379.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Dure-mère</text>
+<text x="609.0" y="393.5" font-size="11.5" fill="var(--cds-text-secondary)">l’électrode reste</text>
+<text x="609.0" y="408.0" font-size="11.5" fill="var(--cds-text-secondary)">derrière elle, sans la</text>
+<text x="609.0" y="422.5" font-size="11.5" fill="var(--cds-text-secondary)">percer</text>
+<line x1="603.0" y1="441.5" x2="382.0" y2="374.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="382.0" cy="374.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="445.5" font-weight="600" fill="var(--cds-text-primary)">Ligament jaune</text>
+<line x1="603.0" y1="464.5" x2="380.0" y2="412.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="412.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="468.5" font-weight="600" fill="var(--cds-text-primary)">Processus épineux</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Coupe horizontale au niveau de T10, vue d’en haut. Le ventre est en haut.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

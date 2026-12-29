@@ -1,0 +1,6 @@
+SQ = "/^skeletal/"
+P("ortho-implants_w5", "Le squelette et ses articulations : chaque grande articulation a sa prothèse", FACE,
+  [(SQ, OS), ("/skeletal.(femur|humerus)_[lr]$/", O4), ("/skeletal.hip_bone_[lr]$/", O1), ("/skeletal.(tibia)_[lr]$/", O3), ("/skeletal.scapula_[lr]$/", O2), ("/joints.intervertebral_disc/", CART)],
+  [("scapula","Épaule",L("anatomique ou inversée",at=[242,122],side="r",hot=1)),("humerus","Humérus"),("ulna","Coude",L("radius et ulna",side="r",at=[262,210])),("hip_bone","Bassin"),("femur","Hanche",L("PTH, prothèse intermédiaire",at=[222,300],side="r",hot=1)),("femur","Fémur",dict(at=[212,370],side="r")),("patella","Genou",L("totale ou unicompartimentale",side="r",hot=1)),("tibia","Tibia"),("talus","Cheville",dict(side="r")),
+   ("frontal_bone","Crâne",dict(side="l")),("clavicle_r","Clavicule",dict(side="l")),("body_of_sternum","Sternum",dict(side="l")),("vertebra_l3","Rachis lombaire",L("cages, vis, tiges",side="l")),("radius_r","Radius",dict(side="l")),("sacrum","Sacrum",dict(side="l")),("/skeletal.*metacarpal_bone_r$/","Main",dict(side="l")),("fibula_r","Fibula",dict(side="l")),("/skeletal.*metatarsal_bone_r$/","Pied",dict(side="l"))],
+  box=[[-300,0,-50],[300,1720,100]], w=360, h=680, note="Squelette de face. La droite du patient est à gauche.")

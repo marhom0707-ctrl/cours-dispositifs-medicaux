@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 494" role="img" aria-label="Quatre lobes, quatre types de crises : le temporal est le foyer le plus fréquent" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Quatre lobes, quatre types de crises : le temporal est le foyer le plus fréquent</text>
+<image href="assets/anatomie/epilepsie_w5.webp" x="165" y="52" width="430" height="390"/>
+<line x1="110.6" y1="84.0" x2="281.0" y2="97.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="281.0" cy="97.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="88.0" font-weight="600" fill="var(--cds-text-primary)">Lobe frontal</text>
+<text x="24.0" y="102.5" font-size="11.5" fill="var(--cds-text-secondary)">crises motrices, souvent</text>
+<text x="24.0" y="117.0" font-size="11.5" fill="var(--cds-text-secondary)">nocturnes</text>
+<line x1="140.9" y1="136.0" x2="355.0" y2="133.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="355.0" cy="133.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="140.0" font-weight="600" fill="var(--cds-text-primary)">Gyrus précentral</text>
+<text x="24.0" y="154.5" font-size="11.5" fill="var(--cds-text-secondary)">aire motrice : à</text>
+<text x="24.0" y="169.0" font-size="11.5" fill="var(--cds-text-secondary)">préserver</text>
+<line x1="117.1" y1="188.0" x2="275.5" y2="199.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="275.5" cy="199.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="192.0" font-weight="600" fill="var(--cds-text-primary)">Gyrus frontal</text>
+<text x="24.0" y="208.0" font-weight="600" fill="var(--cds-text-primary)">inférieur</text>
+<text x="24.0" y="222.5" font-size="11.5" fill="var(--cds-text-secondary)">aire du langage de</text>
+<text x="24.0" y="237.0" font-size="11.5" fill="var(--cds-text-secondary)">Broca</text>
+<line x1="603.0" y1="96.8" x2="488.5" y2="103.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="488.5" cy="103.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="100.8" font-weight="600" fill="var(--cds-text-primary)">Lobe pariétal</text>
+<text x="609.0" y="115.2" font-size="11.5" fill="var(--cds-text-secondary)">crises sensitives</text>
+<line x1="603.0" y1="250.0" x2="411.5" y2="263.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="411.5" cy="263.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="254.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Lobe temporal</text>
+<text x="609.0" y="268.5" font-size="11.5" fill="var(--cds-text-secondary)">foyer le plus fréquent</text>
+<text x="609.0" y="283.0" font-size="11.5" fill="var(--cds-text-secondary)">des épilepsies focales</text>
+<line x1="603.0" y1="302.0" x2="573.5" y2="274.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="573.5" cy="274.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="306.0" font-weight="600" fill="var(--cds-text-primary)">Lobe occipital</text>
+<text x="609.0" y="320.5" font-size="11.5" fill="var(--cds-text-secondary)">crises visuelles</text>
+<line x1="603.0" y1="339.5" x2="491.5" y2="322.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="491.5" cy="322.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="343.5" font-weight="600" fill="var(--cds-text-primary)">Cervelet</text>
+<line x1="603.0" y1="389.5" x2="410.5" y2="388.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="410.5" cy="388.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="393.5" font-weight="600" fill="var(--cds-text-primary)">Tronc cérébral</text>
+<text x="24" y="462" font-size="11.5" fill="var(--cds-text-secondary)">Hémisphère gauche, vu de côté. L’avant est à gauche.</text>
+<text x="24" y="480" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>
