@@ -1,0 +1,54 @@
+{
+ "type": "tree",
+ "title": "Deux voies d’abord, deux familles de dispositifs",
+ "widths": [
+  150,
+  190
+ ],
+ "root": {
+  "label": "Abord",
+  "children": [
+   {
+    "label": "Chirurgie ouverte",
+    "sub": "Incision large",
+    "children": [
+     {
+      "label": "Bistouri à lame",
+      "sub": "Lame et manche assortis"
+     },
+     {
+      "label": "Bistouri électrique",
+      "sub": "Générateur, électrode, plaque"
+     },
+     {
+      "label": "Accessoires",
+      "sub": "Grattoir, crayon, règle"
+     }
+    ]
+   },
+   {
+    "label": "Cœlioscopie",
+    "sub": "CO₂ et petites incisions",
+    "accent": true,
+    "children": [
+     {
+      "label": "Créer l’espace",
+      "sub": "Aiguille, insufflateur, filtre"
+     },
+     {
+      "label": "Entrer",
+      "sub": "Trocarts, écarteur à capuchon"
+     },
+     {
+      "label": "Agir",
+      "sub": "Endo-instruments, aspiration"
+     },
+     {
+      "label": "Extraire",
+      "sub": "Sacs, écarteur-protecteur"
+     }
+    ]
+   }
+  ]
+ }
+}

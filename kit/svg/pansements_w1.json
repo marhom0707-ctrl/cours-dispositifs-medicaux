@@ -1,0 +1,43 @@
+{
+ "type": "table",
+ "title": "L’exsudat donne la famille, la couleur affine",
+ "columns": [
+  "Exsudat",
+  "Familles possibles",
+  "Penser à"
+ ],
+ "first_w": 130,
+ "rows": [
+  [
+   "Nul, plaie sèche",
+   "Hydrogel",
+   "Humidifier la nécrose ou la fibrine"
+  ],
+  [
+   "Faible",
+   "Hydrocolloïde, interface, gras",
+   "Protéger le tissu rouge ou rose"
+  ],
+  [
+   "Moyen",
+   "Hydrocellulaire",
+   "Zones de frottement"
+  ],
+  [
+   "Fort",
+   "Alginate, fibres de CMC",
+   "Alginate si petit saignement"
+  ],
+  [
+   "Très fort",
+   "Superabsorbant",
+   "Chercher la cause, protéger les bords"
+  ],
+  [
+   "Odeur ou infection",
+   "Charbon, DACC, argent sur prescription",
+   "Avis médical"
+  ]
+ ],
+ "note": "D’après le support de cours et la LPP."
+}

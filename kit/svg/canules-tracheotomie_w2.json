@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Ventiler demande un ballonnet, parler demande une fenêtre",
+ "columns": [
+  "Situation",
+  "Ballonnet",
+  "Fenêtre"
+ ],
+ "first_w": 330,
+ "rows": [
+  [
+   "Réanimation, ventilation continue",
+   "Oui, basse pression",
+   "Non"
+  ],
+  [
+   "Réanimation, sevrage alterné",
+   "Oui, basse pression",
+   "Oui"
+  ],
+  [
+   "Laryngectomie partielle",
+   "Non",
+   "Oui"
+  ],
+  [
+   "Laryngectomie totale",
+   "Non",
+   "Non : le larynx est retiré"
+  ]
+ ],
+ "accent": [
+  1,
+  2
+ ],
+ "note": "Source : support de cours. Valve de phonation : ballonnet toujours dégonflé."
+}

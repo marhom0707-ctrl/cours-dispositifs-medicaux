@@ -1,0 +1,38 @@
+{
+ "type": "table",
+ "title": "Deux tests, deux questions différentes",
+ "columns": [
+  "",
+  "Test de vide",
+  "Test de Bowie-Dick"
+ ],
+ "first_w": 130,
+ "rows": [
+  [
+   "Question",
+   "L’enceinte fuit-elle ?",
+   "La vapeur atteint-elle le cœur ?"
+  ],
+  [
+   "Quand",
+   "Au moins une fois par semaine",
+   "Au moins une fois par 24 h"
+  ],
+  [
+   "Comment",
+   "Vide tenu 10 minutes",
+   "134 °C pendant 3 min 30"
+  ],
+  [
+   "Conforme si",
+   "13 mbar de remontée au plus",
+   "Virage uniforme"
+  ],
+  [
+   "Sinon",
+   "Appareil arrêté",
+   "Appareil arrêté"
+  ]
+ ],
+ "note": "Fréquences : SF2S. Seuil du test de vide : support de cours."
+}

@@ -1,0 +1,29 @@
+{
+ "type": "ladder",
+ "title": "Moins il reste de support, plus l’implant est particulier",
+ "between_label": "non",
+ "steps": [
+  {
+   "q": "Le sac capsulaire est-il intact ?",
+   "out": "Monobloc dans le sac",
+   "side_label": "oui"
+  },
+  {
+   "q": "Reste-t-il un appui devant le sac ?",
+   "out": "Trois pièces dans le sulcus",
+   "side_label": "oui"
+  },
+  {
+   "q": "L’iris est-il utilisable ?",
+   "out": "Artisan, pincé sur l’iris",
+   "out_sub": "ou Carlevale selon le chirurgien",
+   "side_label": "oui"
+  }
+ ],
+ "final_label_text": "non",
+ "final": {
+  "title": "Carlevale, ancré dans la sclère",
+  "text": "Fixation sans suture"
+ },
+ "note": "Logique simplifiée pour apprendre ; le choix revient au chirurgien."
+}
