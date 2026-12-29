@@ -1,0 +1,41 @@
+<svg viewBox="0 0 760 744" role="img" aria-label="Trois courbures mobiles et un socle : le rachis est un ressort, pas une colonne droite" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Trois courbures mobiles et un socle : le rachis est un ressort, pas une colonne droite</text>
+<image href="assets/anatomie/anat-rachis_w1.webp" x="255" y="52" width="250" height="640"/>
+<line x1="128.3" y1="116.8" x2="355.0" y2="123.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="355.0" cy="123.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="120.8" font-weight="600" fill="var(--cds-text-primary)">Rachis cervical</text>
+<text x="24.0" y="135.2" font-size="11.5" fill="var(--cds-text-secondary)">7 vertèbres, lordose</text>
+<line x1="171.9" y1="481.0" x2="346.0" y2="480.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="346.0" cy="480.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="485.0" font-weight="600" fill="var(--cds-text-primary)">Disque intervertébral</text>
+<line x1="135.4" y1="504.0" x2="353.5" y2="495.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="353.5" cy="495.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="508.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Rachis lombaire</text>
+<text x="24.0" y="522.5" font-size="11.5" fill="var(--cds-text-secondary)">5 vertèbres, lordose</text>
+<line x1="513.0" y1="71.0" x2="355.0" y2="70.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="355.0" cy="70.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="75.0" font-weight="600" fill="var(--cds-text-primary)">Atlas (C1)</text>
+<line x1="513.0" y1="94.0" x2="361.0" y2="83.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="361.0" cy="83.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="98.0" font-weight="600" fill="var(--cds-text-primary)">Axis (C2)</text>
+<line x1="513.0" y1="140.8" x2="382.5" y2="147.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="382.5" cy="147.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="144.8" font-weight="600" fill="var(--cds-text-primary)">C7</text>
+<text x="519.0" y="159.2" font-size="11.5" fill="var(--cds-text-secondary)">épineuse saillante sous la peau</text>
+<line x1="513.0" y1="276.8" x2="391.5" y2="283.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="391.5" cy="283.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="280.8" font-weight="600" fill="var(--cds-text-primary)">Rachis thoracique</text>
+<text x="519.0" y="295.2" font-size="11.5" fill="var(--cds-text-secondary)">12 vertèbres, cyphose</text>
+<line x1="513.0" y1="511.5" x2="354.0" y2="525.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="354.0" cy="525.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="515.5" font-weight="600" fill="var(--cds-chart-categorical-1)">L4</text>
+<text x="519.0" y="530.0" font-size="11.5" fill="var(--cds-text-secondary)">au niveau des crêtes iliaques : repère de</text>
+<text x="519.0" y="544.5" font-size="11.5" fill="var(--cds-text-secondary)">la ponction lombaire</text>
+<line x1="513.0" y1="587.8" x2="386.5" y2="594.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="386.5" cy="594.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="591.8" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<text x="519.0" y="606.2" font-size="11.5" fill="var(--cds-text-secondary)">5 vertèbres soudées</text>
+<line x1="513.0" y1="669.5" x2="411.5" y2="668.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="411.5" cy="668.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="519.0" y="673.5" font-weight="600" fill="var(--cds-text-primary)">Coccyx</text>
+<text x="24" y="712" font-size="11.5" fill="var(--cds-text-secondary)">Vu du côté gauche. L’avant est à gauche.</text>
+<text x="24" y="730" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

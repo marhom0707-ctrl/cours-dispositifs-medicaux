@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 554" role="img" aria-label="Le pharynx de dos : trois muscles en gouttière poussent les aliments vers l’œsophage" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le pharynx de dos : trois muscles en gouttière poussent les aliments vers l’œsophage</text>
+<image href="assets/anatomie/anat-gorge_w1.webp" x="165" y="52" width="430" height="450"/>
+<line x1="111.9" y1="148.0" x2="339.0" y2="155.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="339.0" cy="155.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="152.0" font-weight="600" fill="var(--cds-text-primary)">Constricteur</text>
+<text x="24.0" y="168.0" font-weight="600" fill="var(--cds-text-primary)">supérieur</text>
+<line x1="111.9" y1="271.8" x2="354.0" y2="300.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="354.0" cy="300.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="275.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Constricteur</text>
+<text x="24.0" y="291.8" font-weight="600" fill="var(--cds-chart-categorical-1)">inférieur</text>
+<text x="24.0" y="306.2" font-size="11.5" fill="var(--cds-text-secondary)">son faisceau du bas est</text>
+<text x="24.0" y="320.8" font-size="11.5" fill="var(--cds-text-secondary)">le sphincter supérieur</text>
+<text x="24.0" y="335.2" font-size="11.5" fill="var(--cds-text-secondary)">de l’œsophage</text>
+<line x1="88.1" y1="360.0" x2="346.5" y2="359.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="346.5" cy="359.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="364.0" font-weight="600" fill="var(--cds-text-primary)">Thyroïde</text>
+<line x1="99.6" y1="442.5" x2="377.5" y2="441.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="377.5" cy="441.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="446.5" font-weight="600" fill="var(--cds-text-primary)">Œsophage</text>
+<line x1="603.0" y1="173.0" x2="456.5" y2="172.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="456.5" cy="172.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="177.0" font-weight="600" fill="var(--cds-text-primary)">Stylo-pharyngien</text>
+<line x1="603.0" y1="204.0" x2="406.5" y2="211.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="406.5" cy="211.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="208.0" font-weight="600" fill="var(--cds-text-primary)">Constricteur</text>
+<text x="609.0" y="224.0" font-weight="600" fill="var(--cds-text-primary)">moyen</text>
+<line x1="603.0" y1="243.0" x2="435.5" y2="213.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="435.5" cy="213.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="247.0" font-weight="600" fill="var(--cds-text-primary)">Mandibule</text>
+<text x="24" y="522" font-size="11.5" fill="var(--cds-text-secondary)">Vu de dos, rachis et arrière du crâne coupés. La gauche du patient est à gauche.</text>
+<text x="24" y="540" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

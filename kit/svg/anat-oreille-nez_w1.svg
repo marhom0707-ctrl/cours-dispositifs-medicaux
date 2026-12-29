@@ -1,0 +1,20 @@
+<svg viewBox="0 0 760 554" role="img" aria-label="Les sinus : des cavités d’air autour du nez et de l’orbite" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les sinus : des cavités d’air autour du nez et de l’orbite</text>
+<image href="assets/anatomie/anat-oreille-nez_w1.webp" x="165" y="52" width="430" height="450"/>
+<line x1="114.9" y1="241.0" x2="287.0" y2="240.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="287.0" cy="240.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="245.0" font-weight="600" fill="var(--cds-text-primary)">Sinus frontal</text>
+<line x1="142.4" y1="271.5" x2="347.5" y2="285.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="347.5" cy="285.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="275.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Sinus sphénoïdal</text>
+<text x="24.0" y="290.0" font-size="11.5" fill="var(--cds-text-secondary)">voie d’accès à</text>
+<text x="24.0" y="304.5" font-size="11.5" fill="var(--cds-text-secondary)">l’hypophyse</text>
+<line x1="92.5" y1="323.5" x2="318.5" y2="294.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="318.5" cy="294.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="327.5" font-weight="600" fill="var(--cds-text-primary)">Ethmoïde</text>
+<text x="24.0" y="342.0" font-size="11.5" fill="var(--cds-text-secondary)">une dizaine de petites</text>
+<text x="24.0" y="356.5" font-size="11.5" fill="var(--cds-text-secondary)">cellules</text>
+<line x1="135.5" y1="375.5" x2="319.5" y2="341.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="319.5" cy="341.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="379.5" font-weight="600" fill="var(--cds-text-primary)">Cornet inférieur</text>
+<text x="24" y="522" font-size="11.5" fill="var(--cds-text-secondary)">Crâne en transparence, vu de trois quarts, côté gauche. Le sinus maxillaire, le plus grand, manque dans ce modèle.</text>
+<text x="24" y="540" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

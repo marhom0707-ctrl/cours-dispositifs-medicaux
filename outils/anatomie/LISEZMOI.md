@@ -20,8 +20,10 @@ python3 dessins.py                                       # les 5 dessins faits �
 ```
 
 - Une planche se décrit par `P(...)` dans un fichier `planches_*.py` (voir `specs.py`) : structures à montrer et couleurs, légendes, cadrage, coupe éventuelle.
+- Une liste de structures s'écrit en texte, en liste ou en listes imbriquées ; une expression régulière s'écrit entre barres (`/…$/`). L'option `gros` d'une partie (en mm) épaissit les nerfs, canaux et ganglions trop fins pour être lus.
 - L'ancre de chaque légende est calculée sur les pixels visibles de la structure. « CACHÉ » signale une légende dont la structure ne se voit pas : la retirer ou changer l'angle.
 - Repère du modèle : x vers la gauche du patient, y vers le haut, z vers l'avant.
+- Les sinus maxillaires manquent dans le modèle. Les faisceaux du trapèze y sont nommés à l'envers : `ascending_part…` est la partie haute.
 - Dans le cours : ajouter un nom à la fin de `figs` (`kit/courses.json`), puis `<figure data-embed="node/<nom>">` et une phrase de lecture dans `kit/src/<cours>.html`.
 
 ## Limites

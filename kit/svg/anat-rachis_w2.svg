@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 494" role="img" aria-label="Une vertèbre type : le corps porte, l’arc protège la moelle" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Une vertèbre type : le corps porte, l’arc protège la moelle</text>
+<image href="assets/anatomie/anat-rachis_w2.webp" x="165" y="52" width="430" height="390"/>
+<line x1="132.7" y1="125.8" x2="380.0" y2="132.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="132.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="129.8" font-weight="600" fill="var(--cds-text-primary)">Corps vertébral</text>
+<text x="24.0" y="144.2" font-size="11.5" fill="var(--cds-text-secondary)">porte la charge</text>
+<line x1="96.5" y1="252.8" x2="225.0" y2="267.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="225.0" cy="267.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="256.8" font-weight="600" fill="var(--cds-text-primary)">Processus</text>
+<text x="24.0" y="272.8" font-weight="600" fill="var(--cds-text-primary)">transverse</text>
+<text x="24.0" y="287.2" font-size="11.5" fill="var(--cds-text-secondary)">ou costiforme</text>
+<line x1="65.5" y1="323.5" x2="345.0" y2="337.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="345.0" cy="337.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="327.5" font-weight="600" fill="var(--cds-text-primary)">Lame</text>
+<text x="24.0" y="342.0" font-size="11.5" fill="var(--cds-text-secondary)">retirée dans la</text>
+<text x="24.0" y="356.5" font-size="11.5" fill="var(--cds-text-secondary)">laminectomie</text>
+<line x1="603.0" y1="228.5" x2="450.0" y2="242.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="450.0" cy="242.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="232.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Pédicule</text>
+<text x="609.0" y="247.0" font-size="11.5" fill="var(--cds-text-secondary)">trajet de la vis</text>
+<text x="609.0" y="261.5" font-size="11.5" fill="var(--cds-text-secondary)">pédiculaire</text>
+<line x1="603.0" y1="290.0" x2="455.0" y2="297.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="455.0" cy="297.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="294.0" font-weight="600" fill="var(--cds-text-primary)">Processus</text>
+<text x="609.0" y="310.0" font-weight="600" fill="var(--cds-text-primary)">articulaire</text>
+<line x1="603.0" y1="393.0" x2="380.0" y2="392.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="392.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="397.0" font-weight="600" fill="var(--cds-text-primary)">Processus épineux</text>
+<text x="24" y="462" font-size="11.5" fill="var(--cds-text-secondary)">Vertèbre L3 vue d’en haut et de l’arrière. Le trou central est le foramen vertébral. Le ventre est en haut.</text>
+<text x="24" y="480" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

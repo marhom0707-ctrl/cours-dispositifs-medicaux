@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 574" role="img" aria-label="Les muscles entre les côtes et ceux qui les aident à respirer" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les muscles entre les côtes et ceux qui les aident à respirer</text>
+<image href="assets/anatomie/anat-paroi-thorax_w3.webp" x="165" y="52" width="430" height="470"/>
+<line x1="88.4" y1="61.0" x2="321.0" y2="54.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="321.0" cy="54.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="65.0" font-weight="600" fill="var(--cds-text-primary)">Scalènes</text>
+<text x="24.0" y="79.5" font-size="11.5" fill="var(--cds-text-secondary)">tirent les deux</text>
+<text x="24.0" y="94.0" font-size="11.5" fill="var(--cds-text-secondary)">premières côtes vers le</text>
+<text x="24.0" y="108.5" font-size="11.5" fill="var(--cds-text-secondary)">haut</text>
+<line x1="86.6" y1="199.0" x2="205.5" y2="198.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="205.5" cy="198.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="203.0" font-weight="600" fill="var(--cds-text-primary)">Sternum</text>
+<line x1="113.3" y1="222.0" x2="347.5" y2="209.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="347.5" cy="209.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="226.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Intercostaux</text>
+<text x="24.0" y="242.0" font-weight="600" fill="var(--cds-chart-categorical-1)">externes</text>
+<text x="24.0" y="256.5" font-size="11.5" fill="var(--cds-text-secondary)">élèvent les côtes :</text>
+<text x="24.0" y="271.0" font-size="11.5" fill="var(--cds-text-secondary)">inspiration</text>
+<line x1="113.3" y1="290.0" x2="296.0" y2="311.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="296.0" cy="311.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="294.0" font-weight="600" fill="var(--cds-text-primary)">Intercostaux</text>
+<text x="24.0" y="310.0" font-weight="600" fill="var(--cds-text-primary)">internes</text>
+<text x="24.0" y="324.5" font-size="11.5" fill="var(--cds-text-secondary)">abaissent les côtes :</text>
+<text x="24.0" y="339.0" font-size="11.5" fill="var(--cds-text-secondary)">expiration forcée</text>
+<line x1="603.0" y1="438.5" x2="380.5" y2="437.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.5" cy="437.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="442.5" font-weight="600" fill="var(--cds-text-primary)">10e côte</text>
+<text x="24" y="542" font-size="11.5" fill="var(--cds-text-secondary)">Hémithorax gauche, vu de face et de côté.</text>
+<text x="24" y="560" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

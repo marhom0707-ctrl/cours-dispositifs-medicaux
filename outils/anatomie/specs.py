@@ -12,7 +12,8 @@ def P(id, title, dir, parts, labels, w=430, h=430, **k):
     if "box" in k: k["box"] = [m(k["box"][0]), m(k["box"][1])]
     if "clip" in k: k["clip"] = [dict(n=n, p=m(p)) for n, p in k["clip"]]
     if "shift" in k: k["shift"] = m(k["shift"])
-    sp = lambda i: i.split() if isinstance(i, str) else i
+    sp = lambda i: i.split() if isinstance(i, str) else [y for x in i for y in sp(x)]   # texte, liste ou listes imbriquées
+    if "fit" in k: k["fit"] = sp(k["fit"])
     PLANCHES.append(dict(id=id, title=title, dir=dir, w=w, h=h, parts=[dict(ids=sp(i), color=c, **(x[0] if x else {})) for i, c, *x in parts],
         labels=[dict(ids=sp(i), t=t, **(x[0] if x else {})) for i, t, *x in labels], **k))
 def L(s="", **k): return dict(s=s, **k) if s else k

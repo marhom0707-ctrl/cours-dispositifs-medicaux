@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 524" role="img" aria-label="Le cerveau coupé en son milieu : les deux hémisphères se parlent par le corps calleux" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le cerveau coupé en son milieu : les deux hémisphères se parlent par le corps calleux</text>
+<image href="assets/anatomie/anat-nerveux_w1.webp" x="165" y="52" width="430" height="420"/>
+<line x1="117.4" y1="175.0" x2="255.0" y2="174.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="255.0" cy="174.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="179.0" font-weight="600" fill="var(--cds-text-primary)">Lobe pariétal</text>
+<line x1="118.5" y1="198.0" x2="364.5" y2="208.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="364.5" cy="208.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="202.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Corps calleux</text>
+<text x="24.0" y="216.5" font-size="11.5" fill="var(--cds-text-secondary)">relie les deux</text>
+<text x="24.0" y="231.0" font-size="11.5" fill="var(--cds-text-secondary)">hémisphères</text>
+<line x1="121.7" y1="250.0" x2="209.0" y2="234.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="209.0" cy="234.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="254.0" font-weight="600" fill="var(--cds-text-primary)">Lobe occipital</text>
+<text x="24.0" y="268.5" font-size="11.5" fill="var(--cds-text-secondary)">vision</text>
+<line x1="85.4" y1="294.2" x2="310.0" y2="300.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="310.0" cy="300.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="298.2" font-weight="600" fill="var(--cds-text-primary)">Cervelet</text>
+<text x="24.0" y="312.8" font-size="11.5" fill="var(--cds-text-secondary)">équilibre et coordination</text>
+<line x1="60.5" y1="331.8" x2="378.5" y2="329.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="378.5" cy="329.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="335.8" font-weight="600" fill="var(--cds-text-primary)">Pont</text>
+<line x1="67.6" y1="392.2" x2="351.0" y2="398.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="351.0" cy="398.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="396.2" font-weight="600" fill="var(--cds-text-primary)">Bulbe</text>
+<text x="24.0" y="410.8" font-size="11.5" fill="var(--cds-text-secondary)">respiration, cœur</text>
+<line x1="603.0" y1="140.5" x2="459.0" y2="139.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="459.0" cy="139.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="144.5" font-weight="600" fill="var(--cds-text-primary)">Lobe frontal</text>
+<line x1="603.0" y1="242.8" x2="384.5" y2="249.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="384.5" cy="249.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="246.8" font-weight="600" fill="var(--cds-text-primary)">Thalamus</text>
+<text x="609.0" y="261.2" font-size="11.5" fill="var(--cds-text-secondary)">relais des sensations</text>
+<line x1="603.0" y1="280.2" x2="428.5" y2="270.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="428.5" cy="270.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="284.2" font-weight="600" fill="var(--cds-text-primary)">Hypothalamus</text>
+<line x1="603.0" y1="303.2" x2="382.5" y2="285.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="382.5" cy="285.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="307.2" font-weight="600" fill="var(--cds-text-primary)">Mésencéphale</text>
+<line x1="603.0" y1="326.2" x2="443.5" y2="305.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="443.5" cy="305.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="330.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Hypophyse</text>
+<text x="609.0" y="344.8" font-size="11.5" fill="var(--cds-text-secondary)">chef d’orchestre</text>
+<text x="609.0" y="359.2" font-size="11.5" fill="var(--cds-text-secondary)">hormonal</text>
+<text x="24" y="492" font-size="11.5" fill="var(--cds-text-secondary)">Hémisphère gauche, vu par sa face interne. L’avant est à droite.</text>
+<text x="24" y="510" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>

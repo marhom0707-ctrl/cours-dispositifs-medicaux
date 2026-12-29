@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 624" role="img" aria-label="Le dos de la main : la tabatière anatomique se creuse entre les tendons du pouce" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le dos de la main : la tabatière anatomique se creuse entre les tendons du pouce</text>
+<image href="assets/anatomie/anat-main_w1.webp" x="165" y="52" width="430" height="520"/>
+<line x1="153.4" y1="199.5" x2="312.5" y2="206.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="312.5" cy="206.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="203.5" font-weight="600" fill="var(--cds-text-primary)">Long extenseur du</text>
+<text x="24.0" y="219.5" font-weight="600" fill="var(--cds-text-primary)">pouce</text>
+<line x1="603.0" y1="61.0" x2="417.5" y2="72.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="417.5" cy="72.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="65.0" font-weight="600" fill="var(--cds-text-primary)">Long abducteur du</text>
+<text x="609.0" y="81.0" font-weight="600" fill="var(--cds-text-primary)">pouce</text>
+<text x="609.0" y="95.5" font-size="11.5" fill="var(--cds-text-secondary)">coincé dans la</text>
+<text x="609.0" y="110.0" font-size="11.5" fill="var(--cds-text-secondary)">ténosynovite de De</text>
+<text x="609.0" y="124.5" font-size="11.5" fill="var(--cds-text-secondary)">Quervain</text>
+<line x1="603.0" y1="143.5" x2="486.5" y2="89.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="486.5" cy="89.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="147.5" font-weight="600" fill="var(--cds-text-primary)">Rétinaculum des</text>
+<text x="609.0" y="163.5" font-weight="600" fill="var(--cds-text-primary)">extenseurs</text>
+<text x="609.0" y="178.0" font-size="11.5" fill="var(--cds-text-secondary)">six coulisses au poignet</text>
+<line x1="603.0" y1="197.0" x2="466.5" y2="98.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="466.5" cy="98.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="201.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Scaphoïde</text>
+<text x="609.0" y="215.5" font-size="11.5" fill="var(--cds-text-secondary)">douleur ici : penser à la</text>
+<text x="609.0" y="230.0" font-size="11.5" fill="var(--cds-text-secondary)">fracture</text>
+<line x1="603.0" y1="249.0" x2="418.0" y2="112.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="418.0" cy="112.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="253.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère radiale</text>
+<text x="609.0" y="267.5" font-size="11.5" fill="var(--cds-text-secondary)">au fond de la tabatière</text>
+<line x1="603.0" y1="286.5" x2="387.0" y2="125.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="387.0" cy="125.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="290.5" font-weight="600" fill="var(--cds-text-primary)">Court extenseur</text>
+<text x="609.0" y="306.5" font-weight="600" fill="var(--cds-text-primary)">du pouce</text>
+<line x1="603.0" y1="325.5" x2="487.0" y2="133.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="487.0" cy="133.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="329.5" font-weight="600" fill="var(--cds-text-primary)">Extenseurs des</text>
+<text x="609.0" y="345.5" font-weight="600" fill="var(--cds-text-primary)">doigts</text>
+<line x1="603.0" y1="364.5" x2="395.5" y2="246.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.5" cy="246.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="368.5" font-weight="600" fill="var(--cds-text-primary)">Interosseux</text>
+<text x="609.0" y="384.5" font-weight="600" fill="var(--cds-text-primary)">dorsaux</text>
+<text x="609.0" y="399.0" font-size="11.5" fill="var(--cds-text-secondary)">écartent les doigts, nerf</text>
+<text x="609.0" y="413.5" font-size="11.5" fill="var(--cds-text-secondary)">ulnaire</text>
+<text x="24" y="592" font-size="11.5" fill="var(--cds-text-secondary)">Main gauche, vue de dos et du côté du pouce.</text>
+<text x="24" y="610" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

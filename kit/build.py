@@ -117,10 +117,11 @@ def crosslink(course, sec_soup):
             continue
         ts = find_section(tc, pat) if pat else None
         href = "#" + (sec_hash(tc, ts) if ts else tc["id"])
-        for t in sec_soup.find_all(string=re.compile(re.escape(term))):
+        rx = re.compile(r"(?<![^\W\d_])" + re.escape(term) + r"(?![^\W\d_](?<![sx])|[sx][^\W\d_])")   # mot entier, pluriel admis (« fibula » mais pas « fibulaire »)
+        for t in sec_soup.find_all(string=rx):
             if t.find_parent(["a", "h3", "figure", "th"]):
                 continue
-            i = t.index(term)
+            i = rx.search(t).start()
             a = FACTORY.new_tag("a", href=href, **{"class": "xref", "title": f"Voir le cours {tc['short']}"})
             a.string = term
             before, after = t[:i], t[i + len(term):]

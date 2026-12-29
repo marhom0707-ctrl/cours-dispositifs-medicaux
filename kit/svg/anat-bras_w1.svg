@@ -1,0 +1,42 @@
+<svg viewBox="0 0 760 604" role="img" aria-label="Le pli du coude : l’artère et le nerf médian passent juste en dedans du tendon du biceps" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le pli du coude : l’artère et le nerf médian passent juste en dedans du tendon du biceps</text>
+<image href="assets/anatomie/anat-bras_w1.webp" x="165" y="52" width="430" height="500"/>
+<line x1="83.8" y1="231.0" x2="323.5" y2="230.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="323.5" cy="230.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="235.0" font-weight="600" fill="var(--cds-text-primary)">Brachial</text>
+<line x1="137.3" y1="282.0" x2="296.0" y2="295.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="296.0" cy="295.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="286.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère brachiale</text>
+<text x="24.0" y="300.5" font-size="11.5" fill="var(--cds-text-secondary)">pouls du coude, prise</text>
+<text x="24.0" y="315.0" font-size="11.5" fill="var(--cds-text-secondary)">de tension</text>
+<line x1="148.1" y1="334.0" x2="280.0" y2="298.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="280.0" cy="298.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="338.0" font-weight="600" fill="var(--cds-text-primary)">Veine médiane du</text>
+<text x="24.0" y="354.0" font-weight="600" fill="var(--cds-text-primary)">coude</text>
+<text x="24.0" y="368.5" font-size="11.5" fill="var(--cds-text-secondary)">prise de sang</text>
+<line x1="111.4" y1="387.5" x2="253.5" y2="299.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="253.5" cy="299.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="391.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf médian</text>
+<text x="24.0" y="406.0" font-size="11.5" fill="var(--cds-text-secondary)">juste en dedans de</text>
+<text x="24.0" y="420.5" font-size="11.5" fill="var(--cds-text-secondary)">l’artère</text>
+<line x1="108.9" y1="439.5" x2="202.0" y2="433.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="202.0" cy="433.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="443.5" font-weight="600" fill="var(--cds-text-primary)">Nerf ulnaire</text>
+<text x="24.0" y="458.0" font-size="11.5" fill="var(--cds-text-secondary)">derrière l’épicondyle</text>
+<text x="24.0" y="472.5" font-size="11.5" fill="var(--cds-text-secondary)">médial</text>
+<line x1="122.0" y1="491.5" x2="339.5" y2="446.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="339.5" cy="446.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="495.5" font-weight="600" fill="var(--cds-text-primary)">Artère radiale</text>
+<line x1="100.6" y1="514.5" x2="351.5" y2="474.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="351.5" cy="474.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="518.5" font-weight="600" fill="var(--cds-text-primary)">Nerf radial</text>
+<text x="24.0" y="533.0" font-size="11.5" fill="var(--cds-text-secondary)">en dehors, sous le</text>
+<text x="24.0" y="547.5" font-size="11.5" fill="var(--cds-text-secondary)">brachio-radial</text>
+<line x1="603.0" y1="130.0" x2="301.0" y2="137.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="301.0" cy="137.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="134.0" font-weight="600" fill="var(--cds-text-primary)">Biceps et son</text>
+<text x="609.0" y="150.0" font-weight="600" fill="var(--cds-text-primary)">tendon</text>
+<line x1="603.0" y1="378.5" x2="392.0" y2="377.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="392.0" cy="377.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="382.5" font-weight="600" fill="var(--cds-text-primary)">Brachio-radial</text>
+<text x="24" y="572" font-size="11.5" fill="var(--cds-text-secondary)">Coude gauche, vu de face. Le milieu du corps est à gauche.</text>
+<text x="24" y="590" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

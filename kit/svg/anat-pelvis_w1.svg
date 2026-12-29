@@ -1,0 +1,27 @@
+<svg viewBox="0 0 760 550" role="img" aria-label="Le plancher pelvien vu d’en haut : un hamac qui porte les organes" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le plancher pelvien vu d’en haut : un hamac qui porte les organes</text>
+<image href="assets/anatomie/anat-pelvis_w1.webp" x="165" y="52" width="430" height="430"/>
+<line x1="97.5" y1="72.0" x2="379.5" y2="79.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="379.5" cy="79.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="76.0" font-weight="600" fill="var(--cds-text-primary)">Symphyse</text>
+<text x="24.0" y="92.0" font-weight="600" fill="var(--cds-text-primary)">pubienne</text>
+<line x1="155.5" y1="175.0" x2="297.0" y2="174.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="297.0" cy="174.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="179.0" font-weight="600" fill="var(--cds-text-primary)">Obturateur interne</text>
+<line x1="133.3" y1="198.0" x2="340.5" y2="183.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="340.5" cy="183.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="202.0" font-weight="600" fill="var(--cds-text-primary)">Pubo-coccygien</text>
+<line x1="120.4" y1="221.0" x2="310.5" y2="234.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="310.5" cy="234.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="225.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Ilio-coccygien</text>
+<text x="24.0" y="239.5" font-size="11.5" fill="var(--cds-text-secondary)">ces deux faisceaux</text>
+<text x="24.0" y="254.0" font-size="11.5" fill="var(--cds-text-secondary)">forment l’élévateur de</text>
+<text x="24.0" y="268.5" font-size="11.5" fill="var(--cds-text-secondary)">l’anus</text>
+<line x1="603.0" y1="130.0" x2="393.0" y2="129.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="393.0" cy="129.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="134.0" font-weight="600" fill="var(--cds-text-primary)">Pubo-anal</text>
+<line x1="603.0" y1="293.5" x2="380.0" y2="292.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="292.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="297.5" font-weight="600" fill="var(--cds-text-primary)">Sacrum</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Bassin d’homme vu d’en haut, organes retirés. L’avant est en haut, la gauche du patient est à gauche. Chez la femme, la fente du</text>
+<text x="24" y="518" font-size="11.5" fill="var(--cds-text-secondary)">milieu laisse aussi passer le vagin.</text>
+<text x="24" y="536" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

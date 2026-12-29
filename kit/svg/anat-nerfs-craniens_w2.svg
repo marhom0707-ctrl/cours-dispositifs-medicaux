@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 544" role="img" aria-label="Le trijumeau : trois branches, trois territoires du visage" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le trijumeau : trois branches, trois territoires du visage</text>
+<image href="assets/anatomie/anat-nerfs-craniens_w2.webp" x="165" y="52" width="430" height="440"/>
+<line x1="134.4" y1="228.0" x2="205.5" y2="240.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="205.5" cy="240.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="232.0" font-weight="600" fill="var(--cds-text-primary)">V1 ophtalmique</text>
+<text x="24.0" y="246.5" font-size="11.5" fill="var(--cds-text-secondary)">front, œil, dos du nez</text>
+<line x1="144.8" y1="265.5" x2="359.0" y2="287.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="359.0" cy="287.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="269.5" font-weight="600" fill="var(--cds-text-primary)">Tronc et ganglion</text>
+<text x="24.0" y="285.5" font-weight="600" fill="var(--cds-text-primary)">du trijumeau</text>
+<line x1="138.4" y1="304.5" x2="338.5" y2="356.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="338.5" cy="356.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="308.5" font-weight="600" fill="var(--cds-text-primary)">V3 mandibulaire</text>
+<text x="24.0" y="323.0" font-size="11.5" fill="var(--cds-text-secondary)">mastication, menton,</text>
+<text x="24.0" y="337.5" font-size="11.5" fill="var(--cds-text-secondary)">dents du bas</text>
+<line x1="107.6" y1="356.5" x2="344.0" y2="356.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="344.0" cy="356.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="360.5" font-weight="600" fill="var(--cds-text-primary)">Nerf lingual</text>
+<line x1="116.5" y1="379.5" x2="228.5" y2="356.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="228.5" cy="356.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="383.5" font-weight="600" fill="var(--cds-text-primary)">V2 maxillaire</text>
+<text x="24.0" y="398.0" font-size="11.5" fill="var(--cds-text-secondary)">joue, dents du haut</text>
+<line x1="127.8" y1="417.0" x2="223.0" y2="457.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="223.0" cy="457.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="421.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf alvéolaire</text>
+<text x="24.0" y="437.0" font-weight="600" fill="var(--cds-chart-categorical-1)">inférieur</text>
+<text x="24.0" y="451.5" font-size="11.5" fill="var(--cds-text-secondary)">cible de l’anesthésie</text>
+<text x="24.0" y="466.0" font-size="11.5" fill="var(--cds-text-secondary)">dentaire</text>
+<line x1="139.1" y1="485.0" x2="236.0" y2="457.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="236.0" cy="457.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="489.0" font-weight="600" fill="var(--cds-text-primary)">Nerf mentonnier</text>
+<text x="24" y="512" font-size="11.5" fill="var(--cds-text-secondary)">Crâne en transparence, côté gauche. L’avant est à gauche.</text>
+<text x="24" y="530" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

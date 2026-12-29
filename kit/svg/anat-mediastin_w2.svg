@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 584" role="img" aria-label="Le médiastin de dos, rachis retiré : l’œsophage entre l’aorte et la veine azygos" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le médiastin de dos, rachis retiré : l’œsophage entre l’aorte et la veine azygos</text>
+<image href="assets/anatomie/anat-mediastin_w2.webp" x="165" y="52" width="430" height="480"/>
+<line x1="99.6" y1="168.0" x2="379.0" y2="196.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="379.0" cy="196.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="172.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Œsophage</text>
+<text x="24.0" y="186.5" font-size="11.5" fill="var(--cds-text-secondary)">contre l’oreillette</text>
+<text x="24.0" y="201.0" font-size="11.5" fill="var(--cds-text-secondary)">gauche : fenêtre de</text>
+<text x="24.0" y="215.5" font-size="11.5" fill="var(--cds-text-secondary)">l’échographie</text>
+<text x="24.0" y="230.0" font-size="11.5" fill="var(--cds-text-secondary)">trans-œsophagienne</text>
+<line x1="136.1" y1="284.5" x2="311.0" y2="283.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="311.0" cy="283.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="288.5" font-weight="600" fill="var(--cds-text-primary)">Bronche gauche</text>
+<line x1="144.6" y1="340.0" x2="320.5" y2="339.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="320.5" cy="339.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="344.0" font-weight="600" fill="var(--cds-text-primary)">Oreillette gauche</text>
+<line x1="141.7" y1="363.0" x2="343.5" y2="364.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="343.5" cy="364.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="367.0" font-weight="600" fill="var(--cds-text-primary)">Aorte thoracique</text>
+<text x="24.0" y="381.5" font-size="11.5" fill="var(--cds-text-secondary)">à gauche du rachis, puis</text>
+<text x="24.0" y="396.0" font-size="11.5" fill="var(--cds-text-secondary)">devant lui</text>
+<line x1="153.7" y1="472.0" x2="345.0" y2="471.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="345.0" cy="471.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="476.0" font-weight="600" fill="var(--cds-text-primary)">Veine hémi-azygos</text>
+<line x1="603.0" y1="207.0" x2="399.0" y2="206.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="399.0" cy="206.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="211.0" font-weight="600" fill="var(--cds-text-primary)">Trachée</text>
+<line x1="603.0" y1="236.0" x2="410.5" y2="235.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="410.5" cy="235.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="240.0" font-weight="600" fill="var(--cds-text-primary)">Bronche droite</text>
+<line x1="603.0" y1="366.5" x2="402.0" y2="380.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="402.0" cy="380.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="370.5" font-weight="600" fill="var(--cds-text-primary)">Veine azygos</text>
+<text x="609.0" y="385.0" font-size="11.5" fill="var(--cds-text-secondary)">se jette dans la cave</text>
+<text x="609.0" y="399.5" font-size="11.5" fill="var(--cds-text-secondary)">supérieure</text>
+<text x="24" y="552" font-size="11.5" fill="var(--cds-text-secondary)">Vu de dos, vertèbres et côtes retirées. La gauche du patient est à gauche.</text>
+<text x="24" y="570" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

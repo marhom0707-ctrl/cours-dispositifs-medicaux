@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 554" role="img" aria-label="Trois ligaments vissent la tête du fémur dans l’acétabulum" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Trois ligaments vissent la tête du fémur dans l’acétabulum</text>
+<image href="assets/anatomie/anat-hanche_w1.webp" x="165" y="52" width="430" height="450"/>
+<line x1="149.1" y1="216.5" x2="261.5" y2="215.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="261.5" cy="215.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="220.5" font-weight="600" fill="var(--cds-text-primary)">Ligament inguinal</text>
+<line x1="85.4" y1="239.5" x2="283.5" y2="233.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="283.5" cy="233.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="243.5" font-weight="600" fill="var(--cds-text-primary)">Os coxal</text>
+<line x1="91.8" y1="262.5" x2="333.0" y2="284.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="333.0" cy="284.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="266.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Ligament</text>
+<text x="24.0" y="282.5" font-weight="600" fill="var(--cds-chart-categorical-1)">ilio-fémoral</text>
+<text x="24.0" y="297.0" font-size="11.5" fill="var(--cds-text-secondary)">en Y renversé, le plus</text>
+<text x="24.0" y="311.5" font-size="11.5" fill="var(--cds-text-secondary)">solide : freine</text>
+<text x="24.0" y="326.0" font-size="11.5" fill="var(--cds-text-secondary)">l’extension</text>
+<line x1="82.1" y1="345.0" x2="308.5" y2="299.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="308.5" cy="299.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="349.0" font-weight="600" fill="var(--cds-text-primary)">Capsule</text>
+<line x1="91.8" y1="368.0" x2="276.0" y2="301.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="276.0" cy="301.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="372.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="24.0" y="388.0" font-weight="600" fill="var(--cds-text-primary)">pubo-fémoral</text>
+<text x="24.0" y="402.5" font-size="11.5" fill="var(--cds-text-secondary)">freine l’abduction</text>
+<line x1="100.1" y1="421.5" x2="235.0" y2="328.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="235.0" cy="328.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="425.5" font-weight="600" fill="var(--cds-text-primary)">Membrane</text>
+<text x="24.0" y="441.5" font-weight="600" fill="var(--cds-text-primary)">obturatrice</text>
+<line x1="603.0" y1="451.5" x2="408.0" y2="450.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="408.0" cy="450.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="455.5" font-weight="600" fill="var(--cds-text-primary)">Fémur</text>
+<text x="24" y="522" font-size="11.5" fill="var(--cds-text-secondary)">Hanche gauche, vue de face. Le ligament ischio-fémoral est en arrière, caché.</text>
+<text x="24" y="540" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>
