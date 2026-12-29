@@ -1,0 +1,119 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+const M = await (await fetch('/data/manifest.json')).json();
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
+const chunkCache = {};
+// index de maillage -> structure
+const byMesh = {}; for (const s of M.structures) for (const m of (s.meshes||[])) byMesh[m] = s;
+async function chunk(c) {
+  return chunkCache[c.id] ??= loader.loadAsync('/data/' + c.files.standard.path).then(g => g.scene);
+}
+window.meta = M;
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true, stencil:true, preserveDrawingBuffer:true});
+document.body.append(renderer.domElement);
+// Chaque fichier est un seul maillage fusionné : l'attribut _ID donne la structure de chaque sommet. On le redécoupe.
+const parts = {};
+async function split(c) {
+  if (parts[c.id]) return parts[c.id];
+  const scene = await chunk(c), res = {}; scene.updateMatrixWorld(true);
+  scene.traverse(o => { if (!o.isMesh) return;
+    const g = o.geometry, id = g.getAttribute('_id'), ix = g.index.array, lists = {};
+    for (let i = 0; i < ix.length; i += 3) (lists[Math.round(id.getX(ix[i]))] ??= []).push(ix[i], ix[i+1], ix[i+2]);
+    for (const k in lists) { // géométrie compacte (sinon la boîte englobante serait celle de tout le fichier)
+      const map = new Map(), idx = [], pos = [], nor = [], P = g.getAttribute('position'), N = g.getAttribute('normal');
+      for (const v of lists[k]) { let j = map.get(v); if (j === undefined) { j = map.size; map.set(v, j); pos.push(P.getX(v),P.getY(v),P.getZ(v)); nor.push(N.getX(v),N.getY(v),N.getZ(v)); } idx.push(j); }
+      const q = new THREE.BufferGeometry(); q.setAttribute('position', new THREE.Float32BufferAttribute(pos,3)); q.setAttribute('normal', new THREE.Float32BufferAttribute(nor,3)); q.setIndex(idx);
+      q.applyMatrix4(o.matrixWorld); (res[k] ??= []).push(q);
+    } });
+  window.idRange = Object.keys(res).slice(0,3).concat([c.meshStart]);
+  return parts[c.id] = res;
+}
+async function geom(sid) {
+  const s = M.structures.find(x => x.id === sid); if (!s || !s.meshes) throw new Error('inconnu : ' + sid);
+  const out = [];
+  for (const m of s.meshes) { const c = M.chunks.find(c => m >= c.meshStart && m < c.meshStart + c.meshCount), r = await split(c);
+    const l = r[m]; if (!l) throw new Error('maillage absent : ' + sid + ' ' + m + ' / ' + window.idRange); out.push(...l); }
+  return out;
+}
+// Coupe franche : bouchon plein dessiné dans le plan de coupe là où le rayon entre dans le solide (comptage au pochoir).
+function capper(scene, geos, plane, center, order, material) {
+  const base = {depthWrite:false, depthTest:false, colorWrite:false, stencilWrite:true, stencilFunc:THREE.AlwaysStencilFunc, clippingPlanes:[plane]};
+  const mk = (side, op) => new THREE.MeshBasicMaterial({...base, side, stencilFail:op, stencilZFail:op, stencilZPass:op});
+  const back = mk(THREE.BackSide, THREE.IncrementWrapStencilOp), front = mk(THREE.FrontSide, THREE.DecrementWrapStencilOp);
+  for (const g of geos) for (const m of [back, front]) { const o = new THREE.Mesh(g, m); o.renderOrder = order; scene.add(o); }
+  Object.assign(material, {stencilWrite:true, stencilRef:0, stencilFunc:THREE.NotEqualStencilFunc, stencilFail:THREE.ReplaceStencilOp, stencilZFail:THREE.ReplaceStencilOp, stencilZPass:THREE.ReplaceStencilOp, side:THREE.DoubleSide});
+  const q = new THREE.Mesh(new THREE.PlaneGeometry(3,3), material); q.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1), plane.normal);
+  plane.projectPoint(center, q.position); q.position.addScaledVector(plane.normal, -4e-6*(order-9)); // les bouchons se superposent sans scintiller
+  q.renderOrder = order + .1; q.onAfterRender = r => r.clearStencil(); scene.add(q);
+}
+const IDV = '#include <clipping_planes_pars_vertex>\nvoid main(){ vec4 mvPosition=modelViewMatrix*vec4(position,1.); gl_Position=projectionMatrix*mvPosition;\n#include <clipping_planes_vertex>\n}';
+const IDF = '#include <clipping_planes_pars_fragment>\nuniform vec3 c; void main(){\n#include <clipping_planes_fragment>\n gl_FragColor=vec4(c,1.); }';
+function mat(color, opacity, planes) {
+  const m = new THREE.MeshStandardMaterial({color, roughness:.62, metalness:0, side:THREE.DoubleSide, transparent:opacity<1, opacity, depthWrite:opacity>=1, clippingPlanes:planes});
+  return m;
+}
+window.render = async spec => {
+  const {w, h} = spec; const S = new THREE.Scene(), I = new THREE.Scene(), I2 = new THREE.Scene();
+  const planes = (spec.clip||[]).map(c => new THREE.Plane(new THREE.Vector3(...c.n).normalize(), 0).translate(new THREE.Vector3(...c.p)));
+  const box = new THREE.Box3(), all = new THREE.Box3(), boxes = {};
+  let k = 0; const ids = {}, caps = [];
+  for (const p of spec.parts) for (const sid of p.ids) {
+    k++; ids[k] = sid;
+    const pl = p.noclip ? [] : planes;
+    const m = mat(p.color, p.opacity ?? 1, pl, p.cap ?? new THREE.Color(p.color).lerp(new THREE.Color('#fff'), .25).getStyle());
+    const im = new THREE.ShaderMaterial({clipping:true, clippingPlanes:pl, side:THREE.DoubleSide, uniforms:{c:{value:new THREE.Vector3((k&255)/255,((k>>8)&255)/255,1)}},
+      vertexShader:IDV, fragmentShader:IDF});
+    const b = new THREE.Box3();
+    for (const o of await geom(sid)) {
+      const a = new THREE.Mesh(o, m);
+      S.add(a);
+      ((p.opacity ?? 1) >= 1 ? I : I2).add(new THREE.Mesh(o, im));
+      b.union(new THREE.Box3().setFromObject(a, true)); 
+    }
+    if (pl.length && (p.opacity ?? 1) >= 1 && !p.open) { const z = b.getSize(new THREE.Vector3()); caps.push({geos:await geom(sid), b, vol:p.rank ?? z.x*z.y*z.z, c:im.uniforms.c.value, cap:p.cap ?? new THREE.Color(p.color).lerp(new THREE.Color('#fff'), .22)}); }
+    all.union(b); boxes[sid] = [b.min.toArray(), b.max.toArray()];
+    if (!spec.fit || spec.fit.includes(sid)) box.union(b);
+  }
+  if (spec.box) box.set(new THREE.Vector3(...spec.box[0]), new THREE.Vector3(...spec.box[1]));
+  const dir = new THREE.Vector3(...spec.dir).normalize(), up = new THREE.Vector3(...(spec.up||[0,1,0]));
+  const c = box.getCenter(new THREE.Vector3()); if (spec.shift) c.add(new THREE.Vector3(...spec.shift));
+  const cam = new THREE.OrthographicCamera(-1,1,1,-1,.001,10); cam.up.copy(up); cam.position.copy(c).addScaledVector(dir, 3); cam.lookAt(c); cam.updateMatrixWorld();
+  if (spec.roll) { cam.rotateZ(spec.roll*Math.PI/180); cam.updateMatrixWorld(); }
+  // cadrage : projection des coins de la boîte
+  let X=0, Y=0; const inv = cam.matrixWorldInverse;
+  for (let i=0;i<8;i++){ const v = new THREE.Vector3(i&1?box.max.x:box.min.x, i&2?box.max.y:box.min.y, i&4?box.max.z:box.min.z).applyMatrix4(inv); X=Math.max(X,Math.abs(v.x)); Y=Math.max(Y,Math.abs(v.y)); }
+  const half = Math.max(X, Y*w/h) * 1.03 / (spec.zoom||1);
+  cam.left=-half; cam.right=half; cam.top=half*h/w; cam.bottom=-half*h/w; cam.near=.01; cam.far=8; cam.updateProjectionMatrix();
+  // bouchons, des plus gros solides aux plus petits (un vaisseau dans un muscle reste visible)
+  const F = new THREE.Vector3(); cam.getWorldDirection(F); caps.sort((a,b) => b.vol - a.vol); let ord = 10;
+  for (const c of caps) for (const pl of planes) { if (pl.normal.dot(F) < .2 || !c.b.intersectsPlane(pl)) continue;
+    const others = planes.filter(p => p !== pl), cc = c.b.getCenter(new THREE.Vector3());
+    capper(S, c.geos, pl, cc, ord, new THREE.MeshBasicMaterial({color:c.cap, clippingPlanes:others}));
+    capper(I, c.geos, pl, cc, ord, new THREE.ShaderMaterial({clipping:others.length>0, clippingPlanes:others, uniforms:{c:{value:c.c}}, vertexShader:IDV, fragmentShader:IDF})); ord++; }
+  S.add(new THREE.HemisphereLight('#ffffff','#8d8f9c',1.75));
+  const L = new THREE.DirectionalLight('#fffaf0',2.1); L.position.copy(new THREE.Vector3(-.6,.8,1).applyQuaternion(cam.quaternion)); S.add(L);
+  const L2 = new THREE.DirectionalLight('#dfe9ff',.55); L2.position.copy(new THREE.Vector3(1,-.3,.6).applyQuaternion(cam.quaternion)); S.add(L2);
+  renderer.localClippingEnabled = true; renderer.setPixelRatio(1); renderer.setSize(w,h); renderer.setClearColor(0,0);
+  const grab = (scene, enc) => { renderer.outputColorSpace = enc; renderer.render(scene, cam); return renderer.domElement.toDataURL('image/png'); };
+  const color = grab(S, THREE.SRGBColorSpace);
+  // identifiants : sans anticrénelage, dans une cible hors écran
+  const rt = new THREE.WebGLRenderTarget(w,h,{minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter,depthTexture:(() => { const t = new THREE.DepthTexture(w,h,THREE.UnsignedInt248Type); t.format = THREE.DepthStencilFormat; return t; })(), stencilBuffer:true});
+  renderer.setRenderTarget(rt); renderer.clear(); renderer.render(I, cam);
+  const px = new Uint8Array(w*h*4); renderer.readRenderTargetPixels(rt,0,0,w,h,px);
+  const rt3 = new THREE.WebGLRenderTarget(w,h,{minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter}), px2 = new Uint8Array(w*h*4);
+  renderer.setRenderTarget(rt3); renderer.clear(); renderer.render(I2, cam); renderer.readRenderTargetPixels(rt3,0,0,w,h,px2); rt3.dispose();
+  // profondeur
+  const q = new THREE.Mesh(new THREE.PlaneGeometry(2,2), new THREE.ShaderMaterial({uniforms:{d:{value:rt.depthTexture}}, vertexShader:'varying vec2 u; void main(){u=uv; gl_Position=vec4(position.xy,0.,1.);}', fragmentShader:'varying vec2 u; uniform sampler2D d; void main(){ float z=texture2D(d,u).r; gl_FragColor=vec4(z,0.,0.,1.);}'}));
+  const rt2 = new THREE.WebGLRenderTarget(w,h,{type:THREE.FloatType}); const Q = new THREE.Scene(); Q.add(q); renderer.setRenderTarget(rt2); renderer.render(Q, new THREE.Camera());
+  const zf = new Float32Array(w*h*4); renderer.readRenderTargetPixels(rt2,0,0,w,h,zf); renderer.setRenderTarget(null);
+  const z = new Float32Array(w*h); for (let i=0;i<w*h;i++) z[i]=zf[i*4];
+  rt.dispose(); rt2.dispose();
+  const b64 = u8 => { let s=''; for (let i=0;i<u8.length;i+=32768) s+=String.fromCharCode.apply(null,u8.subarray(i,i+32768)); return btoa(s); };
+  const idb = new Uint8Array(w*h*4); for (let i=0;i<w*h;i++){ idb[4*i]=px[4*i]; idb[4*i+1]=px[4*i+1]; idb[4*i+2]=px2[4*i]; idb[4*i+3]=px2[4*i+1]; }
+  return {color, id:b64(idb), depth:b64(new Uint8Array(z.buffer)), ids, boxes, mm:2*half*1000/w, box:[all.min.toArray(),all.max.toArray()]};
+};
+window.ready = true;
+</script>

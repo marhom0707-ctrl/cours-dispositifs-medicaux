@@ -1,0 +1,49 @@
+<svg viewBox="0 0 760 664" role="img" aria-label="Les veines du bras : la basilique est la voie royale du PICC et du midline" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les veines du bras : la basilique est la voie royale du PICC et du midline</text>
+<image href="assets/anatomie/picc-midline_w3.webp" x="165" y="52" width="430" height="560"/>
+<line x1="66.6" y1="110.0" x2="294.5" y2="117.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="294.5" cy="117.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="114.0" font-weight="600" fill="var(--cds-text-primary)">Veine</text>
+<text x="24.0" y="130.0" font-weight="600" fill="var(--cds-text-primary)">sous-clavière</text>
+<line x1="121.6" y1="149.0" x2="224.5" y2="144.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="224.5" cy="144.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="153.0" font-weight="600" fill="var(--cds-text-primary)">Tronc veineux</text>
+<text x="24.0" y="169.0" font-weight="600" fill="var(--cds-text-primary)">brachio-céphalique</text>
+<line x1="101.1" y1="188.0" x2="201.5" y2="190.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="201.5" cy="190.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="192.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Veine cave</text>
+<text x="24.0" y="208.0" font-weight="600" fill="var(--cds-chart-categorical-1)">supérieure</text>
+<text x="24.0" y="222.5" font-size="11.5" fill="var(--cds-text-secondary)">extrémité du PICC, à la</text>
+<text x="24.0" y="237.0" font-size="11.5" fill="var(--cds-text-secondary)">jonction avec l’oreillette</text>
+<line x1="136.5" y1="269.0" x2="203.0" y2="268.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="203.0" cy="268.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="273.0" font-weight="600" fill="var(--cds-text-primary)">Oreillette droite</text>
+<line x1="603.0" y1="173.8" x2="393.5" y2="180.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="393.5" cy="180.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="177.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Veine axillaire</text>
+<text x="609.0" y="192.2" font-size="11.5" fill="var(--cds-text-secondary)">extrémité du midline</text>
+<line x1="603.0" y1="274.8" x2="489.5" y2="281.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="489.5" cy="281.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="278.8" font-weight="600" fill="var(--cds-text-primary)">Veine céphalique</text>
+<text x="609.0" y="293.2" font-size="11.5" fill="var(--cds-text-secondary)">fine, angle à l’épaule</text>
+<line x1="603.0" y1="312.5" x2="436.0" y2="326.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="436.0" cy="326.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="316.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Veine basilique</text>
+<text x="609.0" y="331.0" font-size="11.5" fill="var(--cds-text-secondary)">large, droite, loin de</text>
+<text x="609.0" y="345.5" font-size="11.5" fill="var(--cds-text-secondary)">l’artère : premier choix</text>
+<line x1="603.0" y1="364.5" x2="461.0" y2="342.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="461.0" cy="342.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="368.5" font-weight="600" fill="var(--cds-text-primary)">Veines brachiales</text>
+<text x="609.0" y="383.0" font-size="11.5" fill="var(--cds-text-secondary)">au contact de l’artère et</text>
+<text x="609.0" y="397.5" font-size="11.5" fill="var(--cds-text-secondary)">du nerf</text>
+<line x1="603.0" y1="416.5" x2="458.0" y2="359.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="458.0" cy="359.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="420.5" font-weight="600" fill="var(--cds-text-primary)">Nerf médian</text>
+<line x1="603.0" y1="439.5" x2="451.5" y2="369.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="451.5" cy="369.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="443.5" font-weight="600" fill="var(--cds-text-primary)">Artère brachiale</text>
+<line x1="603.0" y1="497.5" x2="500.0" y2="504.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="500.0" cy="504.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="501.5" font-weight="600" fill="var(--cds-text-primary)">Veine médiane du</text>
+<text x="609.0" y="517.5" font-weight="600" fill="var(--cds-text-primary)">coude</text>
+<text x="24" y="632" font-size="11.5" fill="var(--cds-text-secondary)">Bras gauche, de face.</text>
+<text x="24" y="650" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

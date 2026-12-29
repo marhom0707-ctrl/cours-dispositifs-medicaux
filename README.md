@@ -1,6 +1,6 @@
 # Cours Dispositifs Médicaux
 
-Site de cours sur les dispositifs médicaux (DM) : 77 cours, 221 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
+Site de cours sur les dispositifs médicaux (DM) : 94 cours, 315 schémas, un cours par famille de dispositifs, de la réglementation à la pharmacie hospitalière. Navigation par domaine (menu, arbre latéral, fil d'Ariane, sommaire de page), recherche plein texte (touche `/`), tableaux comparatifs, galerie de schémas filtrable, thème clair et sombre.
 
 Le site est **statique** : une vraie page HTML par cours (`sutures.html`, `mdr.html`…), par catégorie (`categorie-<id>.html`) et par domaine (`domaine-<id>.html`), sans serveur ni base de données.
 
@@ -41,6 +41,7 @@ recherche (synonymes, fautes de frappe, filtre par domaine), bandeau « à revé
 | `kit/` | Le contenu des cours : `src/<id>.html` (texte), `svg/` (schémas), `courses.json` (fiches, parcours, renvois), `site.css`, scripts de fabrication. C'est le kit de l'artefact « Cours Dispositifs Médicaux », à l'identique. |
 | `build_site.py` | Fabrique le site multi-pages : appelle `kit/build.py` puis découpe en une page par cours. |
 | `assets/site.css`, `assets/site.js` | Charte graphique (thème clair/sombre, couleurs par domaine) et script (navigation, menu des domaines, recherche ⌘K, sommaire de page). |
+| `assets/anatomie/`, `outils/anatomie/` | Images des planches d’anatomie (CC BY-SA 4.0) et scripts qui les fabriquent : voir `outils/anatomie/LISEZMOI.md`. |
 | `assets/fonts/` | Polices IBM Plex Sans et Mono, hébergées localement (licence SIL OFL, voir `OFL.txt`) : aucune requête vers un service tiers. |
 | `data/glossaire.json` | Glossaire (voir ci-dessus). |
 | `check_site.py` | Contrôles automatiques du site construit. |

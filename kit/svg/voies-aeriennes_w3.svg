@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 664" role="img" aria-label="La tête en coupe : deux entrées, un carrefour, puis la trachée devant l’œsophage" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La tête en coupe : deux entrées, un carrefour, puis la trachée devant l’œsophage</text>
+<image href="assets/anatomie/voies-aeriennes_w3.webp" x="165" y="52" width="430" height="560"/>
+<line x1="137.4" y1="432.0" x2="375.5" y2="431.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="375.5" cy="431.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="436.0" font-weight="600" fill="var(--cds-text-primary)">Laryngopharynx</text>
+<line x1="146.2" y1="501.0" x2="374.0" y2="500.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="374.0" cy="500.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="505.0" font-weight="600" fill="var(--cds-text-primary)">Cartilage cricoïde</text>
+<line x1="99.6" y1="538.5" x2="329.0" y2="555.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="329.0" cy="555.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="542.5" font-weight="600" fill="var(--cds-text-primary)">Œsophage</text>
+<text x="24.0" y="557.0" font-size="11.5" fill="var(--cds-text-secondary)">en arrière : l’erreur à ne</text>
+<text x="24.0" y="571.5" font-size="11.5" fill="var(--cds-text-secondary)">pas faire</text>
+<line x1="81.5" y1="590.5" x2="357.0" y2="561.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="357.0" cy="561.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="594.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Trachée</text>
+<text x="24.0" y="609.0" font-size="11.5" fill="var(--cds-text-secondary)">arrivée de la sonde</text>
+<line x1="603.0" y1="247.0" x2="392.5" y2="246.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="392.5" cy="246.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="251.0" font-weight="600" fill="var(--cds-text-primary)">Rhinopharynx</text>
+<line x1="603.0" y1="278.0" x2="419.0" y2="277.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="419.0" cy="277.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="282.0" font-weight="600" fill="var(--cds-text-primary)">Voile du palais</text>
+<line x1="603.0" y1="328.5" x2="395.0" y2="327.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="395.0" cy="327.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="332.5" font-weight="600" fill="var(--cds-text-primary)">Oropharynx</text>
+<line x1="603.0" y1="351.5" x2="458.5" y2="350.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="458.5" cy="350.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="355.5" font-weight="600" fill="var(--cds-text-primary)">Langue</text>
+<text x="609.0" y="370.0" font-size="11.5" fill="var(--cds-text-secondary)">abaissée par la lame du</text>
+<text x="609.0" y="384.5" font-size="11.5" fill="var(--cds-text-secondary)">laryngoscope</text>
+<line x1="603.0" y1="403.5" x2="519.0" y2="377.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="519.0" cy="377.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="407.5" font-weight="600" fill="var(--cds-text-primary)">Mandibule</text>
+<line x1="603.0" y1="426.5" x2="393.5" y2="411.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="393.5" cy="411.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="430.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Épiglotte</text>
+<text x="609.0" y="445.0" font-size="11.5" fill="var(--cds-text-secondary)">chargée par la lame</text>
+<line x1="603.0" y1="464.0" x2="424.5" y2="415.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="424.5" cy="415.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="468.0" font-weight="600" fill="var(--cds-text-primary)">Os hyoïde</text>
+<line x1="603.0" y1="487.0" x2="399.0" y2="473.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="399.0" cy="473.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="491.0" font-weight="600" fill="var(--cds-text-primary)">Cartilage thyroïde</text>
+<text x="24" y="632" font-size="11.5" fill="var(--cds-text-secondary)">Moitié gauche de la tête. L’avant est à droite.</text>
+<text x="24" y="650" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

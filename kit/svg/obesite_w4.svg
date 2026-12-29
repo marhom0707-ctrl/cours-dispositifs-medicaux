@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="L’estomac et ses vaisseaux : ce que la chirurgie bariatrique coupe, garde ou contourne" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’estomac et ses vaisseaux : ce que la chirurgie bariatrique coupe, garde ou contourne</text>
+<image href="assets/anatomie/obesite_w4.webp" x="165" y="52" width="430" height="430"/>
+<line x1="99.6" y1="93.5" x2="348.5" y2="92.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="348.5" cy="92.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="97.5" font-weight="600" fill="var(--cds-text-primary)">Œsophage</text>
+<line x1="133.2" y1="205.8" x2="386.0" y2="212.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="386.0" cy="212.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="209.8" font-weight="600" fill="var(--cds-text-primary)">Petite courbure</text>
+<text x="24.0" y="224.2" font-size="11.5" fill="var(--cds-text-secondary)">conservée</text>
+<line x1="66.7" y1="303.0" x2="315.0" y2="302.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="315.0" cy="302.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="307.0" font-weight="600" fill="var(--cds-text-primary)">Antre</text>
+<line x1="90.0" y1="347.5" x2="281.5" y2="346.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="281.5" cy="346.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="351.5" font-weight="600" fill="var(--cds-text-primary)">Pancréas</text>
+<line x1="101.2" y1="396.5" x2="288.5" y2="410.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="288.5" cy="410.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="400.5" font-weight="600" fill="var(--cds-text-primary)">Duodénum</text>
+<text x="24.0" y="415.0" font-size="11.5" fill="var(--cds-text-secondary)">court-circuité dans le</text>
+<text x="24.0" y="429.5" font-size="11.5" fill="var(--cds-text-secondary)">bypass</text>
+<line x1="603.0" y1="105.8" x2="430.0" y2="112.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="430.0" cy="112.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="109.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Fundus</text>
+<text x="609.0" y="124.2" font-size="11.5" fill="var(--cds-text-secondary)">retiré dans la sleeve</text>
+<line x1="603.0" y1="235.8" x2="470.0" y2="242.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="470.0" cy="242.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="239.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Grande courbure</text>
+<text x="609.0" y="254.2" font-size="11.5" fill="var(--cds-text-secondary)">retirée dans la sleeve</text>
+<line x1="603.0" y1="273.2" x2="554.5" y2="252.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="554.5" cy="252.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="277.2" font-weight="600" fill="var(--cds-text-primary)">Rate</text>
+<line x1="603.0" y1="420.2" x2="388.0" y2="441.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="388.0" cy="441.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="424.2" font-weight="600" fill="var(--cds-text-primary)">Jéjunum</text>
+<text x="609.0" y="438.8" font-size="11.5" fill="var(--cds-text-secondary)">monté vers la poche</text>
+<text x="609.0" y="453.2" font-size="11.5" fill="var(--cds-text-secondary)">gastrique dans le</text>
+<text x="609.0" y="467.8" font-size="11.5" fill="var(--cds-text-secondary)">bypass</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Vu de face, foie retiré.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D ; reins et uretères : Human Reference Atlas (CC BY 4.0), adaptés. CC BY-SA 4.0.</text></svg>

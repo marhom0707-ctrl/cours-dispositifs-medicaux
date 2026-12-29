@@ -668,7 +668,7 @@ def build_planches():
 {tree(cur_page="planches")}
 <main id="main">
 {crumbs([("Accueil", "index.html"), ("Schémas", None)])}
-<header class="phead"><p class="eyebrow">{n} schémas</p><h1>Galerie de schémas</h1><p>Tous les schémas des cours, classés par domaine. Ouvre un domaine, puis clique sur un schéma pour le retrouver dans son cours.</p></header>
+<header class="phead"><p class="eyebrow">{n} schémas</p><h1>Galerie de schémas</h1><p>Tous les schémas des cours, classés par domaine. Ouvre un domaine, puis clique sur un schéma pour le retrouver dans son cours.</p><p>Les planches d’anatomie en 3D sont adaptées de <a href="https://www.z-anatomy.com/" rel="noopener">Z-Anatomy</a>, d’après BodyParts3D (DBCLS), sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a> ; les images dérivées gardent cette licence (reins, oreille et cerveau : sources précisées sous la planche). Le modèle est un homme adulte : la taille et la position des organes varient d’une personne à l’autre.</p></header>
 {chips("details.pl")}
 {"".join(str(d) for d in pls)}
 </main>
@@ -783,6 +783,7 @@ if os.path.exists(OUT):
 os.makedirs(os.path.join(OUT, "assets"))
 open(os.path.join(OUT, "assets", "site.css"), "w", encoding="utf-8").write(css)
 shutil.copy(os.path.join(ASSETS, "site.js"), os.path.join(OUT, "assets", "site.js"))
+shutil.copytree(os.path.join(ASSETS, "anatomie"), os.path.join(OUT, "assets", "anatomie"))   # images des planches d'anatomie
 shutil.copytree(os.path.join(ASSETS, "fonts"), os.path.join(OUT, "assets", "fonts"), ignore=shutil.ignore_patterns("fonts.css"))
 open(os.path.join(OUT, "assets", "search-core.js"), "w", encoding="utf-8").write(core_js)
 open(os.path.join(OUT, "assets", "glossaire.js"), "w", encoding="utf-8").write(

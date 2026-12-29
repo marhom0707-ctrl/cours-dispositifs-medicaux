@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 584" role="img" aria-label="La trachée cervicale : la canule entre sous le cricoïde, au contact de la thyroïde" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">La trachée cervicale : la canule entre sous le cricoïde, au contact de la thyroïde</text>
+<image href="assets/anatomie/canules-tracheotomie_w3.webp" x="165" y="52" width="430" height="480"/>
+<line x1="146.2" y1="240.5" x2="373.0" y2="239.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="373.0" cy="239.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="244.5" font-weight="600" fill="var(--cds-text-primary)">Cartilage cricoïde</text>
+<line x1="81.5" y1="315.5" x2="379.0" y2="329.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="379.0" cy="329.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="319.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Trachée</text>
+<text x="24.0" y="334.0" font-size="11.5" fill="var(--cds-text-secondary)">ouverte entre deux</text>
+<text x="24.0" y="348.5" font-size="11.5" fill="var(--cds-text-secondary)">anneaux</text>
+<line x1="129.4" y1="367.5" x2="292.0" y2="366.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="292.0" cy="366.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="371.5" font-weight="600" fill="var(--cds-text-primary)">Veine jugulaire</text>
+<text x="24.0" y="387.5" font-weight="600" fill="var(--cds-text-primary)">antérieure</text>
+<line x1="65.8" y1="406.5" x2="354.5" y2="403.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="354.5" cy="403.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="410.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Tronc</text>
+<text x="24.0" y="426.5" font-weight="600" fill="var(--cds-chart-categorical-1)">brachio-céphalique</text>
+<text x="24.0" y="441.0" font-size="11.5" fill="var(--cds-text-secondary)">risque de fistule si</text>
+<text x="24.0" y="455.5" font-size="11.5" fill="var(--cds-text-secondary)">canule trop basse</text>
+<line x1="104.9" y1="479.0" x2="365.5" y2="478.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="365.5" cy="478.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="483.0" font-weight="600" fill="var(--cds-text-primary)">Manubrium</text>
+<line x1="603.0" y1="167.5" x2="382.0" y2="166.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="382.0" cy="166.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="171.5" font-weight="600" fill="var(--cds-text-primary)">Cartilage thyroïde</text>
+<line x1="603.0" y1="197.5" x2="380.5" y2="211.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.5" cy="211.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="201.5" font-weight="600" fill="var(--cds-text-primary)">Glande thyroïde</text>
+<text x="609.0" y="216.0" font-size="11.5" fill="var(--cds-text-secondary)">isthme récliné ou</text>
+<text x="609.0" y="230.5" font-size="11.5" fill="var(--cds-text-secondary)">sectionné</text>
+<line x1="603.0" y1="249.5" x2="466.0" y2="224.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="466.0" cy="224.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="253.5" font-weight="600" fill="var(--cds-text-primary)">Veine jugulaire</text>
+<text x="609.0" y="269.5" font-weight="600" fill="var(--cds-text-primary)">interne</text>
+<line x1="603.0" y1="289.0" x2="438.0" y2="288.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="438.0" cy="288.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="293.0" font-weight="600" fill="var(--cds-text-primary)">Carotide commune</text>
+<line x1="603.0" y1="405.0" x2="501.0" y2="404.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="501.0" cy="404.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="409.0" font-weight="600" fill="var(--cds-text-primary)">Clavicule</text>
+<text x="24" y="552" font-size="11.5" fill="var(--cds-text-secondary)">Cou de face, muscles en transparence.</text>
+<text x="24" y="570" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

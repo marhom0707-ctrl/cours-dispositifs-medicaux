@@ -1,0 +1,50 @@
+<svg viewBox="0 0 760 470.5" role="img" aria-label="Le pied de profil : sinus du tarse, tendon d’Achille et aponévrose plantaire" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le pied de profil : sinus du tarse, tendon d’Achille et aponévrose plantaire</text>
+<image href="assets/anatomie/pied-cheville_w4.webp" x="160" y="52" width="440" height="340"/>
+<line x1="150.4" y1="81.5" x2="497.0" y2="80.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="497.0" cy="80.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="85.5" font-weight="600" fill="var(--cds-text-primary)">Tendons fibulaires</text>
+<line x1="99.7" y1="326.5" x2="373.5" y2="333.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="373.5" cy="333.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="330.5" font-weight="600" fill="var(--cds-text-primary)">Cinquième</text>
+<text x="24.0" y="346.5" font-weight="600" fill="var(--cds-text-primary)">métatarsien</text>
+<line x1="608.0" y1="68.0" x2="522.5" y2="134.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="522.5" cy="134.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="72.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Tendon d’Achille</text>
+<text x="614.0" y="86.5" font-size="11.5" fill="var(--cds-text-secondary)">tendon calcanéen</text>
+<line x1="608.0" y1="105.5" x2="448.5" y2="140.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="448.5" cy="140.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="109.5" font-weight="600" fill="var(--cds-text-primary)">Tibia</text>
+<line x1="608.0" y1="128.5" x2="481.0" y2="231.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="481.0" cy="231.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="132.5" font-weight="600" fill="var(--cds-text-primary)">Fibula</text>
+<text x="614.0" y="147.0" font-size="11.5" fill="var(--cds-text-secondary)">malléole latérale</text>
+<line x1="608.0" y1="166.0" x2="440.0" y2="254.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="440.0" cy="254.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="170.0" font-weight="600" fill="var(--cds-text-primary)">Talus</text>
+<line x1="608.0" y1="189.0" x2="462.0" y2="265.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="462.0" cy="265.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="193.0" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="614.0" y="209.0" font-weight="600" fill="var(--cds-text-primary)">talo-fibulaire</text>
+<text x="614.0" y="225.0" font-weight="600" fill="var(--cds-text-primary)">antérieur</text>
+<line x1="608.0" y1="244.0" x2="456.0" y2="276.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="456.0" cy="276.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="248.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Sinus du tarse</text>
+<text x="614.0" y="262.5" font-size="11.5" fill="var(--cds-text-secondary)">entre talus et</text>
+<text x="614.0" y="277.0" font-size="11.5" fill="var(--cds-text-secondary)">calcanéum : loge de</text>
+<text x="614.0" y="291.5" font-size="11.5" fill="var(--cds-text-secondary)">l’implant sous-talien</text>
+<line x1="608.0" y1="310.5" x2="498.0" y2="279.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="498.0" cy="279.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="314.5" font-weight="600" fill="var(--cds-text-primary)">Ligament</text>
+<text x="614.0" y="330.5" font-weight="600" fill="var(--cds-text-primary)">calcanéo-fibulaire</text>
+<line x1="608.0" y1="349.5" x2="419.0" y2="297.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="419.0" cy="297.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="353.5" font-weight="600" fill="var(--cds-text-primary)">Cuboïde</text>
+<line x1="608.0" y1="372.5" x2="508.0" y2="313.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="508.0" cy="313.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="376.5" font-weight="600" fill="var(--cds-text-primary)">Calcanéum</text>
+<line x1="608.0" y1="395.5" x2="437.5" y2="341.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="437.5" cy="341.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="614.0" y="399.5" font-weight="600" fill="var(--cds-text-primary)">Aponévrose</text>
+<text x="614.0" y="415.5" font-weight="600" fill="var(--cds-text-primary)">plantaire</text>
+<text x="24" y="438.5" font-size="11.5" fill="var(--cds-text-secondary)">Pied gauche vu par sa face latérale. L’avant est à gauche.</text>
+<text x="24" y="456.5" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

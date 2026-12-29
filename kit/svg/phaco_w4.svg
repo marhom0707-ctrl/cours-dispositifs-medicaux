@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 524" role="img" aria-label="Le segment antérieur : la cornée, l’iris, puis le cristallin dans son sac" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le segment antérieur : la cornée, l’iris, puis le cristallin dans son sac</text>
+<image href="assets/anatomie/phaco_w4.webp" x="165" y="52" width="430" height="420"/>
+<line x1="102.7" y1="272.5" x2="281.0" y2="271.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="281.0" cy="271.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="276.5" font-weight="600" fill="var(--cds-text-primary)">Corps vitré</text>
+<line x1="72.8" y1="413.0" x2="171.0" y2="412.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="171.0" cy="412.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="417.0" font-weight="600" fill="var(--cds-text-primary)">Rétine</text>
+<line x1="603.0" y1="241.5" x2="522.0" y2="255.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="522.0" cy="255.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="245.5" font-weight="600" fill="var(--cds-text-primary)">Cornée</text>
+<text x="609.0" y="260.0" font-size="11.5" fill="var(--cds-text-secondary)">incision tunnellisée au</text>
+<text x="609.0" y="274.5" font-size="11.5" fill="var(--cds-text-secondary)">bord</text>
+<line x1="603.0" y1="293.5" x2="489.0" y2="257.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="489.0" cy="257.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="297.5" font-weight="600" fill="var(--cds-text-primary)">Chambre</text>
+<text x="609.0" y="313.5" font-weight="600" fill="var(--cds-text-primary)">antérieure</text>
+<text x="609.0" y="328.0" font-size="11.5" fill="var(--cds-text-secondary)">remplie de</text>
+<text x="609.0" y="342.5" font-size="11.5" fill="var(--cds-text-secondary)">viscoélastique</text>
+<line x1="603.0" y1="361.5" x2="416.0" y2="261.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="416.0" cy="261.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="365.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Cristallin</text>
+<text x="609.0" y="380.0" font-size="11.5" fill="var(--cds-text-secondary)">le noyau est émulsifié,</text>
+<text x="609.0" y="394.5" font-size="11.5" fill="var(--cds-text-secondary)">le sac est gardé</text>
+<line x1="603.0" y1="413.5" x2="462.0" y2="292.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="462.0" cy="292.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="417.5" font-weight="600" fill="var(--cds-text-primary)">Iris</text>
+<text x="609.0" y="432.0" font-size="11.5" fill="var(--cds-text-secondary)">dilaté pour l’opération</text>
+<line x1="603.0" y1="454.0" x2="424.5" y2="453.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="424.5" cy="453.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="458.0" font-weight="600" fill="var(--cds-text-primary)">Sclère</text>
+<text x="24" y="492" font-size="11.5" fill="var(--cds-text-secondary)">Œil gauche coupé en son milieu. L’avant est à droite.</text>
+<text x="24" y="510" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

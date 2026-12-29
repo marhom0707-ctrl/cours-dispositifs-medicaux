@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 416" role="img" aria-label="Le canal carpien en coupe : des os sur trois côtés, un ligament pour toit" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le canal carpien en coupe : des os sur trois côtés, un ligament pour toit</text>
+<g transform="translate(0 -62)"><path d="M 200 250 C 196 160 280 122 380 124 C 490 124 566 170 564 256 C 566 350 510 420 380 420 C 250 420 200 350 200 250 Z" fill="#f3d9c8" stroke="#3a4152" stroke-width="1.4" stroke-linejoin="round"/><ellipse cx="268" cy="176" rx="48" ry="26" fill="#c0665c" stroke="#3a4152" stroke-width="1.2" transform="rotate(-22 268 176)"/><ellipse cx="492" cy="182" rx="46" ry="24" fill="#c0665c" stroke="#3a4152" stroke-width="1.2" transform="rotate(22 492 182)"/><path d="M 246 236 C 232 262 236 316 264 326 C 292 330 306 308 300 284 C 292 262 272 250 264 234 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 296 316 C 304 298 334 302 340 320 C 344 350 330 366 312 362 C 294 356 288 336 296 316 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 346 322 C 362 306 402 308 412 326 C 418 360 404 384 378 384 C 352 382 338 352 346 322 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 420 322 C 440 306 466 300 474 280 C 476 262 472 246 478 236 C 494 232 502 250 500 270 C 506 310 498 352 470 362 C 440 368 416 350 420 322 Z" fill="#efe6cf" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><path d="M 298 268 C 306 244 440 238 466 256 C 474 280 462 298 440 304 C 400 316 330 312 306 300 C 296 292 294 280 298 268 Z" fill="#d6e7ef" stroke="#3a4152" stroke-width="0.9" stroke-linejoin="round"/><path d="M 246 238 C 300 212 420 206 482 236 L 480 250 C 420 224 306 228 262 250 Z" fill="#d9772b" stroke="#3a4152" stroke-width="1.2" stroke-linejoin="round"/><ellipse cx="266" cy="262" rx="9" ry="8" fill="#c9a227" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 266 262)"/><ellipse cx="330" cy="251" rx="17" ry="8" fill="#f0c23b" stroke="#3a4152" stroke-width="1.2" transform="rotate(-6 330 251)"/><ellipse cx="312" cy="281" rx="10" ry="9" fill="#7fc0a2" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 312 281)"/><ellipse cx="372" cy="256" rx="10" ry="8" fill="#e9dcc0" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 372 256)"/><ellipse cx="398" cy="256" rx="10" ry="8" fill="#e9dcc0" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 398 256)"/><ellipse cx="358" cy="274" rx="10" ry="8" fill="#e9dcc0" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 358 274)"/><ellipse cx="420" cy="270" rx="10" ry="8" fill="#e9dcc0" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 420 270)"/><ellipse cx="348" cy="295" rx="11" ry="8" fill="#d5c39a" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 348 295)"/><ellipse cx="374" cy="296" rx="11" ry="8" fill="#d5c39a" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 374 296)"/><ellipse cx="400" cy="295" rx="11" ry="8" fill="#d5c39a" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 400 295)"/><ellipse cx="427" cy="291" rx="11" ry="8" fill="#d5c39a" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 427 291)"/><ellipse cx="444" cy="214" rx="8" ry="8" fill="#d2302c" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 444 214)"/><ellipse cx="464" cy="219" rx="9" ry="7" fill="#f0c23b" stroke="#3a4152" stroke-width="1.2" transform="rotate(0 464 219)"/></g>
+<line x1="147.2" y1="82.0" x2="268" y2="110" stroke="var(--cds-text-secondary)"/><circle cx="268" cy="110" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="86.0" font-weight="600" fill="var(--cds-text-primary)">Muscles du pouce</text>
+<text x="24" y="100.5" font-size="11.5" fill="var(--cds-text-secondary)">éminence thénar</text>
+<line x1="139.9" y1="119.5" x2="330" y2="164" stroke="var(--cds-chart-categorical-1)"/><circle cx="330" cy="164" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="24" y="123.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Rétinaculum des</text>
+<text x="24" y="139.5" font-weight="600" fill="var(--cds-chart-categorical-1)">fléchisseurs</text>
+<text x="24" y="154.0" font-size="11.5" fill="var(--cds-text-secondary)">le ligament que coupe le</text>
+<text x="24" y="168.5" font-size="11.5" fill="var(--cds-text-secondary)">couteau</text>
+<line x1="111.4" y1="187.5" x2="328" y2="189" stroke="var(--cds-chart-categorical-1)"/><circle cx="328" cy="189" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)"/>
+<text x="24" y="191.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Nerf médian</text>
+<text x="24" y="206.0" font-size="11.5" fill="var(--cds-text-secondary)">juste sous le ligament : à</text>
+<text x="24" y="220.5" font-size="11.5" fill="var(--cds-text-secondary)">protéger</text>
+<line x1="168.0" y1="239.5" x2="266" y2="200" stroke="var(--cds-text-secondary)"/><circle cx="266" cy="200" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="243.5" font-weight="600" fill="var(--cds-text-primary)">Fléchisseur radial du</text>
+<text x="24" y="259.5" font-weight="600" fill="var(--cds-text-primary)">carpe</text>
+<text x="24" y="274.0" font-size="11.5" fill="var(--cds-text-secondary)">dans sa propre gaine</text>
+<line x1="158.9" y1="293.0" x2="312" y2="219" stroke="var(--cds-text-secondary)"/><circle cx="312" cy="219" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="297.0" font-weight="600" fill="var(--cds-text-primary)">Long fléchisseur du</text>
+<text x="24" y="313.0" font-weight="600" fill="var(--cds-text-primary)">pouce</text>
+<line x1="81.4" y1="332.0" x2="258" y2="238" stroke="var(--cds-text-secondary)"/><circle cx="258" cy="238" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="336.0" font-weight="600" fill="var(--cds-text-primary)">Trapèze</text>
+<line x1="101.8" y1="355.0" x2="316" y2="278" stroke="var(--cds-text-secondary)"/><circle cx="316" cy="278" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="24" y="359.0" font-weight="600" fill="var(--cds-text-primary)">Trapézoïde</text>
+<line x1="575.0" y1="153.0" x2="444" y2="152" stroke="var(--cds-text-secondary)"/><circle cx="444" cy="152" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="157.0" font-weight="600" fill="var(--cds-text-primary)">Artère ulnaire</text>
+<line x1="575.0" y1="176.0" x2="464" y2="157" stroke="var(--cds-text-secondary)"/><circle cx="464" cy="157" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="180.0" font-weight="600" fill="var(--cds-text-primary)">Nerf ulnaire</text>
+<text x="581" y="194.5" font-size="11.5" fill="var(--cds-text-secondary)">hors du canal, dans la loge</text>
+<text x="581" y="209.0" font-size="11.5" fill="var(--cds-text-secondary)">de Guyon</text>
+<line x1="575.0" y1="228.0" x2="398" y2="194" stroke="var(--cds-text-secondary)"/><circle cx="398" cy="194" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="232.0" font-weight="600" fill="var(--cds-text-primary)">Quatre fléchisseurs</text>
+<text x="581" y="248.0" font-weight="600" fill="var(--cds-text-primary)">superficiels</text>
+<line x1="575.0" y1="267.0" x2="486" y2="200" stroke="var(--cds-text-secondary)"/><circle cx="486" cy="200" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="271.0" font-weight="600" fill="var(--cds-text-primary)">Crochet de l’hamatum</text>
+<line x1="575.0" y1="290.0" x2="427" y2="229" stroke="var(--cds-text-secondary)"/><circle cx="427" cy="229" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="294.0" font-weight="600" fill="var(--cds-text-primary)">Quatre fléchisseurs</text>
+<text x="581" y="310.0" font-weight="600" fill="var(--cds-text-primary)">profonds</text>
+<line x1="575.0" y1="329.0" x2="380" y2="288" stroke="var(--cds-text-secondary)"/><circle cx="380" cy="288" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)"/>
+<text x="581" y="333.0" font-weight="600" fill="var(--cds-text-primary)">Capitatum</text>
+<text x="24" y="384" font-size="11.5" fill="var(--cds-text-secondary)">Coupe horizontale du poignet, paume en haut, pouce à gauche.</text>
+<text x="24" y="402" font-size="10.5" fill="var(--cds-text-secondary)">Dessin original, schématique et sans échelle.</text></svg>

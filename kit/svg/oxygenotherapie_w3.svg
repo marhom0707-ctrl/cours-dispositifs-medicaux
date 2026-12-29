@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 704" role="img" aria-label="Du nez aux bronches : le trajet de l’oxygène, et celui de la sonde d’aspiration" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Du nez aux bronches : le trajet de l’oxygène, et celui de la sonde d’aspiration</text>
+<image href="assets/anatomie/oxygenotherapie_w3.webp" x="200" y="52" width="360" height="600"/>
+<line x1="128.5" y1="127.5" x2="379.5" y2="141.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="379.5" cy="141.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="131.5" font-weight="600" fill="var(--cds-text-primary)">Fosses nasales</text>
+<text x="24.0" y="146.0" font-size="11.5" fill="var(--cds-text-secondary)">humidifient, réchauffent,</text>
+<text x="24.0" y="160.5" font-size="11.5" fill="var(--cds-text-secondary)">filtrent</text>
+<line x1="84.1" y1="190.0" x2="379.5" y2="189.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="379.5" cy="189.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="194.0" font-weight="600" fill="var(--cds-text-primary)">Pharynx</text>
+<line x1="81.5" y1="324.2" x2="379.5" y2="330.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="379.5" cy="330.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="328.2" font-weight="600" fill="var(--cds-chart-categorical-1)">Trachée</text>
+<text x="24.0" y="342.8" font-size="11.5" fill="var(--cds-text-secondary)">aspiration trachéale</text>
+<line x1="178.7" y1="400.5" x2="367.5" y2="399.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="367.5" cy="399.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="404.5" font-weight="600" fill="var(--cds-text-primary)">Bronche souche droite</text>
+<line x1="568.0" y1="257.5" x2="380.0" y2="256.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="380.0" cy="256.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="261.5" font-weight="600" fill="var(--cds-text-primary)">Larynx</text>
+<line x1="568.0" y1="415.0" x2="405.5" y2="414.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="405.5" cy="414.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="419.0" font-weight="600" fill="var(--cds-text-primary)">Bronche souche gauche</text>
+<line x1="568.0" y1="504.2" x2="482.5" y2="510.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="482.5" cy="510.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="574.0" y="508.2" font-weight="600" fill="var(--cds-text-primary)">Bronches segmentaires</text>
+<text x="574.0" y="522.8" font-size="11.5" fill="var(--cds-text-secondary)">puis bronchioles et alvéoles</text>
+<text x="24" y="672" font-size="11.5" fill="var(--cds-text-secondary)">Poumons, crâne et diaphragme en transparence.</text>
+<text x="24" y="690" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

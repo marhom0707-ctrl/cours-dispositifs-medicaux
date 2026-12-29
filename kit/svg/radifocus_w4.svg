@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 724" role="img" aria-label="Deux portes d’entrée artérielles : la radiale au poignet, la fémorale à l’aine" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Deux portes d’entrée artérielles : la radiale au poignet, la fémorale à l’aine</text>
+<image href="assets/anatomie/radifocus_w4.webp" x="190" y="52" width="380" height="620"/>
+<line x1="142.4" y1="118.5" x2="290.0" y2="117.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="290.0" cy="117.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="122.5" font-weight="600" fill="var(--cds-text-primary)">Crosse de l’aorte</text>
+<line x1="147.5" y1="309.5" x2="286.0" y2="308.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="286.0" cy="308.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="313.5" font-weight="600" fill="var(--cds-text-primary)">Aorte abdominale</text>
+<line x1="120.7" y1="409.5" x2="295.0" y2="416.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="295.0" cy="416.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="413.5" font-weight="600" fill="var(--cds-text-primary)">Artère iliaque</text>
+<text x="24.0" y="429.5" font-weight="600" fill="var(--cds-text-primary)">commune</text>
+<line x1="135.0" y1="476.5" x2="322.5" y2="498.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="322.5" cy="498.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="480.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère fémorale</text>
+<text x="24.0" y="496.5" font-weight="600" fill="var(--cds-chart-categorical-1)">commune</text>
+<text x="24.0" y="511.0" font-size="11.5" fill="var(--cds-text-secondary)">ponction sous le ligament</text>
+<text x="24.0" y="525.5" font-size="11.5" fill="var(--cds-text-secondary)">inguinal</text>
+<line x1="578.0" y1="84.0" x2="307.5" y2="83.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="307.5" cy="83.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="88.0" font-weight="600" fill="var(--cds-text-primary)">Artère sous-clavière</text>
+<line x1="578.0" y1="107.0" x2="365.5" y2="106.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="365.5" cy="106.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="111.0" font-weight="600" fill="var(--cds-text-primary)">Artère axillaire</text>
+<line x1="578.0" y1="196.5" x2="409.0" y2="195.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="409.0" cy="195.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="200.5" font-weight="600" fill="var(--cds-text-primary)">Artère brachiale</text>
+<line x1="578.0" y1="383.0" x2="477.0" y2="396.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="477.0" cy="396.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="387.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Artère radiale</text>
+<text x="584.0" y="401.5" font-size="11.5" fill="var(--cds-text-secondary)">abord de première intention</text>
+<text x="584.0" y="416.0" font-size="11.5" fill="var(--cds-text-secondary)">en coronaire</text>
+<line x1="578.0" y1="435.0" x2="459.5" y2="399.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="459.5" cy="399.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="584.0" y="439.0" font-weight="600" fill="var(--cds-text-primary)">Artère ulnaire</text>
+<text x="24" y="692" font-size="11.5" fill="var(--cds-text-secondary)">Côté gauche, de face, os en transparence.</text>
+<text x="24" y="710" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

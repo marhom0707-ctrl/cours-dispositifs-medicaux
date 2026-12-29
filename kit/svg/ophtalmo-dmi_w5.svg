@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 494" role="img" aria-label="L’œil en coupe dans l’orbite : le cristallin sépare le segment antérieur du postérieur" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">L’œil en coupe dans l’orbite : le cristallin sépare le segment antérieur du postérieur</text>
+<image href="assets/anatomie/ophtalmo-dmi_w5.webp" x="165" y="52" width="430" height="390"/>
+<line x1="72.8" y1="247.5" x2="367.5" y2="246.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="367.5" cy="246.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="251.5" font-weight="600" fill="var(--cds-text-primary)">Rétine</text>
+<line x1="603.0" y1="138.5" x2="463.0" y2="145.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="463.0" cy="145.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="142.5" font-weight="600" fill="var(--cds-text-primary)">Releveur de la</text>
+<text x="609.0" y="158.5" font-weight="600" fill="var(--cds-text-primary)">paupière</text>
+<line x1="603.0" y1="177.5" x2="402.5" y2="162.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="402.5" cy="162.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="181.5" font-weight="600" fill="var(--cds-text-primary)">Muscle droit</text>
+<text x="609.0" y="197.5" font-weight="600" fill="var(--cds-text-primary)">supérieur</text>
+<line x1="603.0" y1="216.5" x2="513.5" y2="188.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="513.5" cy="188.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="220.5" font-weight="600" fill="var(--cds-text-primary)">Tarse supérieur</text>
+<line x1="603.0" y1="242.0" x2="528.5" y2="241.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="528.5" cy="241.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="246.0" font-weight="600" fill="var(--cds-text-primary)">Cornée</text>
+<line x1="603.0" y1="265.0" x2="487.0" y2="243.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="487.0" cy="243.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="269.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Cristallin</text>
+<text x="609.0" y="283.5" font-size="11.5" fill="var(--cds-text-secondary)">remplacé dans la</text>
+<text x="609.0" y="298.0" font-size="11.5" fill="var(--cds-text-secondary)">cataracte</text>
+<line x1="603.0" y1="317.0" x2="429.0" y2="247.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="429.0" cy="247.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="321.0" font-weight="600" fill="var(--cds-text-primary)">Corps vitré</text>
+<line x1="603.0" y1="340.0" x2="506.0" y2="257.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="506.0" cy="257.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="344.0" font-weight="600" fill="var(--cds-text-primary)">Iris</text>
+<line x1="603.0" y1="363.0" x2="386.5" y2="305.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="386.5" cy="305.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="367.0" font-weight="600" fill="var(--cds-text-primary)">Sclère</text>
+<line x1="603.0" y1="386.0" x2="429.0" y2="337.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="429.0" cy="337.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="390.0" font-weight="600" fill="var(--cds-text-primary)">Muscle droit</text>
+<text x="609.0" y="406.0" font-weight="600" fill="var(--cds-text-primary)">inférieur</text>
+<text x="24" y="462" font-size="11.5" fill="var(--cds-text-secondary)">Œil gauche coupé en son milieu. L’avant est à droite.</text>
+<text x="24" y="480" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

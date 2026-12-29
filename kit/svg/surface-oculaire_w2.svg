@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Les larmes : de la glande lacrymale, en haut et en dehors, jusqu’au nez" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les larmes : de la glande lacrymale, en haut et en dehors, jusqu’au nez</text>
+<image href="assets/anatomie/surface-oculaire_w2.webp" x="165" y="52" width="430" height="430"/>
+<line x1="104.9" y1="224.0" x2="265.0" y2="231.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="265.0" cy="231.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="228.0" font-weight="600" fill="var(--cds-text-primary)">Canalicules</text>
+<text x="24.0" y="244.0" font-weight="600" fill="var(--cds-text-primary)">lacrymaux</text>
+<line x1="113.7" y1="270.0" x2="262.5" y2="269.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="262.5" cy="269.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="274.0" font-weight="600" fill="var(--cds-text-primary)">Sac lacrymal</text>
+<line x1="66.7" y1="392.0" x2="260.0" y2="413.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="260.0" cy="413.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="396.0" font-weight="600" fill="var(--cds-text-primary)">Canal</text>
+<text x="24.0" y="412.0" font-weight="600" fill="var(--cds-text-primary)">lacrymo-nasal</text>
+<text x="24.0" y="426.5" font-size="11.5" fill="var(--cds-text-secondary)">s’ouvre sous le cornet</text>
+<text x="24.0" y="441.0" font-size="11.5" fill="var(--cds-text-secondary)">inférieur</text>
+<line x1="603.0" y1="129.5" x2="470.0" y2="128.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="470.0" cy="128.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="133.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Glande lacrymale</text>
+<line x1="603.0" y1="164.0" x2="396.0" y2="163.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.0" cy="163.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="168.0" font-weight="600" fill="var(--cds-text-primary)">Tarse supérieur</text>
+<line x1="603.0" y1="221.8" x2="394.0" y2="228.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="394.0" cy="228.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="225.8" font-weight="600" fill="var(--cds-text-primary)">Iris</text>
+<text x="609.0" y="240.2" font-size="11.5" fill="var(--cds-text-secondary)">derrière la cornée</text>
+<line x1="603.0" y1="259.2" x2="465.0" y2="232.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="465.0" cy="232.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="263.2" font-weight="600" fill="var(--cds-text-primary)">Sclère</text>
+<text x="609.0" y="277.8" font-size="11.5" fill="var(--cds-text-secondary)">recouverte par la</text>
+<text x="609.0" y="292.2" font-size="11.5" fill="var(--cds-text-secondary)">conjonctive</text>
+<line x1="603.0" y1="311.2" x2="392.0" y2="268.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="392.0" cy="268.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="315.2" font-weight="600" fill="var(--cds-text-primary)">Tarse inférieur</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Œil gauche de face, os en transparence. Le nez est à gauche.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

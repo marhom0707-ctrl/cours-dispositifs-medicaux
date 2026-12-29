@@ -353,6 +353,7 @@ tbody th { font-weight: 600; color: var(--ink); background: transparent; }
 .thumb { display: grid; gap: 10px; align-content: start; height: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); text-decoration: none; }
 .thumb:hover { border-color: var(--track); box-shadow: var(--shadow); color: var(--ink); }
 .thumb-svg { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; background: color-mix(in srgb, var(--track) 5%, var(--surface-2)); border: 1px solid var(--line); }
+.thumb-svg img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .thumb-svg svg { display: block; width: 100%; height: 100%; font-family: var(--font); }
 .thumb-cap b { display: block; font-size: .88rem; font-weight: 600; line-height: 1.3; }
 .thumb-cap span { display: block; margin-top: 4px; color: var(--muted); font-size: .76rem; }

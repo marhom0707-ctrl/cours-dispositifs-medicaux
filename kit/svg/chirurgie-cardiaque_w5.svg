@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 564" role="img" aria-label="Le cœur de face : les coronaires courent à la surface, les gros vaisseaux partent du haut" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Le cœur de face : les coronaires courent à la surface, les gros vaisseaux partent du haut</text>
+<image href="assets/anatomie/chirurgie-cardiaque_w5.webp" x="165" y="52" width="430" height="460"/>
+<line x1="142.4" y1="123.0" x2="358.0" y2="122.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="358.0" cy="122.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="127.0" font-weight="600" fill="var(--cds-text-primary)">Crosse de l’aorte</text>
+<line x1="101.1" y1="150.2" x2="273.0" y2="164.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="273.0" cy="164.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="154.2" font-weight="600" fill="var(--cds-text-primary)">Veine cave</text>
+<text x="24.0" y="170.2" font-weight="600" fill="var(--cds-text-primary)">supérieure</text>
+<text x="24.0" y="184.8" font-size="11.5" fill="var(--cds-text-secondary)">canule veineuse</text>
+<line x1="146.7" y1="203.8" x2="327.5" y2="201.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="327.5" cy="201.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="207.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Aorte ascendante</text>
+<text x="24.0" y="222.2" font-size="11.5" fill="var(--cds-text-secondary)">canule artérielle de</text>
+<text x="24.0" y="236.8" font-size="11.5" fill="var(--cds-text-secondary)">CEC, pontages</text>
+<line x1="138.2" y1="308.0" x2="322.5" y2="307.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="322.5" cy="307.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="312.0" font-weight="600" fill="var(--cds-text-primary)">Coronaire droite</text>
+<line x1="136.5" y1="331.0" x2="265.5" y2="317.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="265.5" cy="317.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="335.0" font-weight="600" fill="var(--cds-text-primary)">Oreillette droite</text>
+<line x1="101.1" y1="484.5" x2="280.5" y2="491.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="280.5" cy="491.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="488.5" font-weight="600" fill="var(--cds-text-primary)">Veine cave</text>
+<text x="24.0" y="504.5" font-weight="600" fill="var(--cds-text-primary)">inférieure</text>
+<line x1="603.0" y1="221.5" x2="396.0" y2="220.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="396.0" cy="220.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="225.5" font-weight="600" fill="var(--cds-text-primary)">Tronc pulmonaire</text>
+<line x1="603.0" y1="276.0" x2="462.0" y2="275.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="462.0" cy="275.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="280.0" font-weight="600" fill="var(--cds-text-primary)">Auricule gauche</text>
+<line x1="603.0" y1="315.8" x2="466.5" y2="336.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="466.5" cy="336.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="319.8" font-weight="600" fill="var(--cds-chart-categorical-1)">IVA</text>
+<text x="609.0" y="334.2" font-size="11.5" fill="var(--cds-text-secondary)">interventriculaire</text>
+<text x="609.0" y="348.8" font-size="11.5" fill="var(--cds-text-secondary)">antérieure : pontage</text>
+<text x="609.0" y="363.2" font-size="11.5" fill="var(--cds-text-secondary)">mammaire</text>
+<line x1="603.0" y1="382.2" x2="384.5" y2="378.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="384.5" cy="378.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="386.2" font-weight="600" fill="var(--cds-text-primary)">Ventricule droit</text>
+<line x1="603.0" y1="405.2" x2="505.5" y2="387.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="505.5" cy="387.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="409.2" font-weight="600" fill="var(--cds-text-primary)">Ventricule gauche</text>
+<text x="24" y="532" font-size="11.5" fill="var(--cds-text-secondary)">La droite du patient est à gauche.</text>
+<text x="24" y="550" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>
