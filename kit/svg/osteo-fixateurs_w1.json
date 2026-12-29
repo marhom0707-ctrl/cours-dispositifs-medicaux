@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "cols": 2,
+ "title": "Le fixateur sert souvent de pont vers l'ostéosynthèse",
+ "cards": [
+  {
+   "title": "Monolatéral",
+   "text": "Rapide, d'un seul côté du membre"
+  },
+  {
+   "title": "Modulaire",
+   "text": "Fiches, mâchoires et barres à la demande"
+  },
+  {
+   "title": "Circulaire",
+   "text": "Anneaux et broches tendues : reconstruction, allongement"
+  },
+  {
+   "title": "Damage control",
+   "text": "Temporaire en urgence, conversion idéalement avant 28 jours",
+   "accent": true
+  }
+ ],
+ "note": "HSS Journal 2006 ; J Orthop Surg Res 2021."
+}

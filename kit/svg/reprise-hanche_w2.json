@@ -1,0 +1,16 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "Plus l'os manque, plus l'armature est grande",
+ "subtitle": "Options au cotyle, de la perte limitée à la perte massive",
+ "cards": [
+  {"title": "Cupule hémisphérique vissée", "text": "Environ 95 % des reprises selon le consensus 2021"},
+  {"title": "Augments", "text": "Cales en métal poreux pour un défect segmentaire"},
+  {"title": "Anneau de Müller", "text": "Toit vissé, défect cavitaire, cotyle cimenté dedans"},
+  {"title": "Croix de Kerboull", "text": "Crochet inférieur, palette iliaque, allogreffe et cotyle PE cimenté"},
+  {"title": "Cage de Burch-Schneider", "text": "Aileron iliaque et nez ischiatique : pertes de bord sévères", "accent": true},
+  {"title": "Cup-cage", "text": "Cupule poreuse plus cage : discontinuité pelvienne", "dashed": true}
+ ],
+ "note": "HSS Journal 2021 ; Open Orthop J 2015 ; SICOT-J 2020. Ordre indicatif, pas un algorithme validé."
+}

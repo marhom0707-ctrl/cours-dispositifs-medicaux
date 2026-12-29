@@ -1,0 +1,15 @@
+{
+ "type": "ladder",
+ "title": "La résorption fait passer la plupart des substituts synthétiques en classe III",
+ "between_label": "non",
+ "left_w": 330,
+ "steps": [
+  {"q": "Tissu d'origine humaine ?", "sub": "Tête fémorale, copeaux, DBM", "side_label": "oui", "out": "Tissu, hors MDR", "out_sub": "Autorisation ANSM, biovigilance, LPP titre III"},
+  {"q": "Contient un antibiotique ?", "side_label": "oui", "out": "Classe III", "out_sub": "Règle 14"},
+  {"q": "Contient un tissu animal (collagène) ?", "side_label": "oui", "out": "Classe III", "out_sub": "Règle 18"},
+  {"q": "Résorbé en totalité ou en grande partie ?", "sub": "β-TCP, sulfate de calcium, verre bioactif", "side_label": "oui", "out": "Classe III", "out_sub": "Règle 8", "accent": true},
+  {"q": "Nanomatériau ?", "sub": "Nano-hydroxyapatite", "side_label": "oui", "out": "IIa à III", "out_sub": "Règle 19, selon l'exposition interne"}
+ ],
+ "final": {"title": "Implant de long terme non résorbable", "text": "Classe IIb par la règle 8 (hydroxyapatite massive) : vérifier le certificat"},
+ "note": "Règlement (UE) 2017/745, annexe VIII ; HAS Phoenix 2020 et Ostibone 2022."
+}

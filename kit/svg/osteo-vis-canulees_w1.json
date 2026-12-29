@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "La vis sans tête comprime sans dépasser de l'os",
+ "columns": [
+  "",
+  "Vis canulée standard",
+  "Vis sans tête"
+ ],
+ "rows": [
+  [
+   "Compression",
+   "Tête et filetage partiel",
+   "Différence de pas des deux filetages"
+  ],
+  [
+   "Tête",
+   "Saillante, parfois avec rondelle",
+   "Enfouie dans l'os"
+  ],
+  [
+   "Usage type",
+   "Col du fémur, malléoles",
+   "Scaphoïde, petites articulations"
+  ]
+ ],
+ "first_w": 150,
+ "accent": [
+  1,
+  2
+ ],
+ "note": "Connaissance générale ; Herbert screw (Wikipédia)."
+}

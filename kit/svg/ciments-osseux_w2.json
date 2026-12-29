@@ -1,0 +1,15 @@
+{
+ "type": "table",
+ "title": "Résorbable ou non, l'obturateur n'a pas montré de supériorité clinique",
+ "columns": ["", "Non résorbable", "Résorbable"],
+ "first_w": 170,
+ "rows": [
+  ["Matériau", "Polyéthylène", "Gélatine porcine, glycérol, eau"],
+  ["Devenir", "Reste dans le canal", "Résorbé en deux semaines environ"],
+  ["Exemples", "Cement Restrictor, bouchons PE de 8 à 18 mm", "Biostop G, Air Plug, Cemstop"],
+  ["Preuves", "Comparateur des essais", "Deux petits essais, 266 patients : pas de supériorité"],
+  ["Avis HAS", "Ligne générique LPP", "ASR V pour chaque marque évaluée"]
+ ],
+ "accent": [4, 2],
+ "note": "Avis HAS Air Plug 2017, Cemstop 2018, Biostop G 2020."
+}

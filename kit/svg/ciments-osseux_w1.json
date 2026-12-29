@@ -1,0 +1,14 @@
+{
+ "type": "cards",
+ "cols": 4,
+ "arrows": "h",
+ "title": "On injecte le ciment et on pose l'implant pendant la phase de travail",
+ "subtitle": "Durées variables selon la viscosité et la température",
+ "cards": [
+  {"title": "Mélange", "text": "Poudre et liquide réunis, idéalement sous vide pour chasser les bulles"},
+  {"title": "Attente", "text": "Le ciment colle aux gants ; longue en basse viscosité, courte en haute viscosité"},
+  {"title": "Travail", "text": "Pâte non collante : remplissage rétrograde, pressurisation, insertion de la tige", "accent": true},
+  {"title": "Durcissement", "text": "Polymérisation exothermique : ne plus bouger l'implant"}
+ ],
+ "note": "EFORT Open Reviews 2022 et 2024 ; FAQ Heraeus."
+}

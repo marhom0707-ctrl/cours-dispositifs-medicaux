@@ -1,0 +1,16 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "Plus les parties molles manquent, plus l'implant doit être lié",
+ "subtitle": "Coude (en haut) et doigt (en bas)",
+ "cards": [
+  {"title": "Tête radiale", "text": "Prothèse partielle, traumatologie, stabilise en valgus"},
+  {"title": "Coude total non lié", "text": "Proche de l'anatomie, demande des ligaments intacts"},
+  {"title": "Coude total lié", "text": "Axe semi-contraint, tolère l'absence de ligaments, usure de l'axe", "accent": true},
+  {"title": "Implant de surface", "text": "Deux pièces, métal-PE ou pyrocarbone, ligaments nécessaires"},
+  {"title": "Pyrocarbone", "text": "Élasticité proche de l'os, grincement et reprises rapportés"},
+  {"title": "Silicone de Swanson", "text": "Une seule pièce souple, espaceur encapsulé"}
+ ],
+ "note": "Chou, Bone Joint J 2020 ; Catellani 2018 ; Welford 2021. Ordre pédagogique."
+}

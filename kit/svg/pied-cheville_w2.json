@@ -1,0 +1,13 @@
+{
+ "type": "table",
+ "title": "Tendon d'Achille : le mini-open fait moins de rerupture que le percutané",
+ "columns": ["", "Mini-open", "Percutané", "TENOLIG (étude française)"],
+ "first_w": 150,
+ "rows": [
+  ["Rerupture", "1,48 %", "6,11 %", "27 % à 6 mois (6 sur 22)"],
+  ["Atteinte du nerf sural", "0,57 %", "5,64 %", "n.d."],
+  ["Source", "Méta-analyse de 8 études, 484 patients", "Même méta-analyse", "Avis CNEDiMTS 2024"]
+ ],
+ "accent": [0, 3],
+ "note": "Int Orthop 2024 (PMC11703899) ; HAS, avis TENOLIG du 22 octobre 2024. Populations non comparables entre colonnes."
+}

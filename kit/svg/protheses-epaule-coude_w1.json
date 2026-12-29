@@ -1,0 +1,15 @@
+{
+ "type": "table",
+ "title": "La coiffe des rotateurs décide entre anatomique et inversée",
+ "columns": ["", "Anatomique", "Inversée"],
+ "first_w": 170,
+ "rows": [
+  ["Coiffe des rotateurs", "Doit être fonctionnelle", "Peut être rompue : le deltoïde prend le relais"],
+  ["Côté glène", "Glène en PE cimentée, à quille ou à plots", "Embase vissée et glénosphère métallique"],
+  ["Côté humérus", "Tête sur tige, tige courte ou sans tige", "Cupule en PE sur tige ou sans tige"],
+  ["Indications", "Arthrose, coiffe intacte, glène peu déformée", "Coiffe irréparable, perte osseuse de glène, échec, fracture"],
+  ["Point faible", "Descellement de la glène", "Encoche scapulaire, fracture de l'acromion, reprise difficile"]
+ ],
+ "accent": [0, 2],
+ "note": "D'après Sarangi, EFORT Open Rev 2025, et le cours de Lille. Simplifié."
+}

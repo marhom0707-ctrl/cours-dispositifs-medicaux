@@ -1,0 +1,52 @@
+{
+ "type": "table",
+ "title": "Chaque site a son clou et son verrouillage",
+ "columns": [
+  "Clou",
+  "Entrée",
+  "Verrouillage typique"
+ ],
+ "rows": [
+  [
+   "Humérus",
+   "Tête humérale",
+   "3 vis proximales, 1 distale"
+  ],
+  [
+   "Fémur antérograde",
+   "Hanche",
+   "2 proximales, 2 distales"
+  ],
+  [
+   "Trochantérien",
+   "Grand trochanter",
+   "Vis cervicale, 2 distales, bouchon"
+  ],
+  [
+   "Fémur rétrograde",
+   "Genou",
+   "1 proximale, 2 distales"
+  ],
+  [
+   "Tibia",
+   "Sous la rotule",
+   "2 proximales, 2 distales"
+  ],
+  [
+   "Cheville",
+   "Talon",
+   "2 proximales, 2 distales"
+  ],
+  [
+   "Calcanéum",
+   "Talon",
+   "2 vis canulées"
+  ]
+ ],
+ "first_w": 170,
+ "accent": [
+  2,
+  0
+ ],
+ "note": "Montages types usuels ; connaissance générale."
+}

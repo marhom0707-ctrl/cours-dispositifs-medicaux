@@ -1,0 +1,12 @@
+{
+ "type": "cards",
+ "cols": 2,
+ "title": "Petit diamètre pour le labrum, boutons pour la clavicule",
+ "cards": [
+  {"title": "Ancre tout-suture", "text": "Gaine tressée qui se tasse sous la corticale ; trou de 1,4 à 2,3 mm (Iconix, FiberTak, Q-FIX, JuggerKnot)", "accent": true},
+  {"title": "Ancre sans nœud", "text": "Fil verrouillé dans l'ancre, tension réglée sous contrôle de la vue (Knotless FiberTak, Q-FIX KNOTLESS)"},
+  {"title": "Ancre à corps rigide", "text": "PEEK ou biocomposite (PushLock, SolidPrint) ; grosses ancres de coiffe : voir le cours Ancres"},
+  {"title": "Implant de DAC", "text": "Deux boutons reliés par une boucle, avec ou sans nœud (TightRope, Dog Bone, Twinbridge, VIMS) ou ligament LARS"}
+ ],
+ "note": "Données fabricant (Stryker, Arthrex, Smith+Nephew) ; revue Med Sci Monit 2024."
+}

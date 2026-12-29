@@ -1,0 +1,13 @@
+{
+ "type": "ladder",
+ "title": "Le degré de contrainte suit l'état des ligaments et de l'os",
+ "between_label": "non",
+ "steps": [
+  {"q": "Arthrose limitée à un compartiment, croisés intacts ?", "out": "Unicompartimentale", "side_label": "oui"},
+  {"q": "Croisé postérieur fonctionnel ?", "out": "PTG CR", "out_sub": "ou PS selon l'habitude", "side_label": "oui"},
+  {"q": "Collatéraux suffisants ?", "out": "PTG PS ou ultracongruente", "side_label": "oui"},
+  {"q": "Collatéraux partiels, perte osseuse modérée ?", "out": "Contrainte (CCK) avec tiges", "side_label": "oui"},
+  {"q": "Collatéraux inutilisables, perte osseuse massive ou tumeur", "out": "Charnière rotatoire", "out_sub": "tiges, cônes, reconstruction", "side_label": "alors", "out_accent": true}
+ ],
+ "note": "Schéma pédagogique, pas un arbre de décision validé ; le choix final revient au chirurgien."
+}

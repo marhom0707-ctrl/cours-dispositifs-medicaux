@@ -1,0 +1,15 @@
+{
+ "type": "table",
+ "title": "Chaque fixation tient la greffe à un endroit différent",
+ "columns": ["", "Où elle tient", "Exemples", "Point de vigilance"],
+ "first_w": 150,
+ "rows": [
+  ["Vis d'interférence", "Dans le tunnel, greffe plaquée contre l'os", "MILAGRO ADVANCE, BIOSURE, BioComposite", "Bris des résorbables à la pose"],
+  ["Boucle fixe", "Bouton sur la corticale, boucle de longueur choisie", "EndoButton, RigidLoop", "Choisir la bonne longueur"],
+  ["Boucle ajustable", "Bouton sur la corticale, boucle resserrée", "TightRope, ToggleLoc, ProCinch", "Moins raide et moins résistante en laboratoire"],
+  ["Agrafe, ancre", "En surface de l'os, en appoint", "Agrafe à pointes, ancre PEEK", "Saillie gênante"],
+  ["Ligament synthétique", "Remplace ou protège la greffe", "LARS", "Indication restreinte (NICE)"]
+ ],
+ "accent": [2, 3],
+ "note": "HAS 2008 ; Cochrane 2016 ; J Exp Orthop 2022 ; NICE MIB30."
+}

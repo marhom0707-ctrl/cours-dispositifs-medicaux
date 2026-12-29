@@ -229,6 +229,46 @@
    "icon": "bone"
   },
   {
+   "id": "osteosynthese",
+   "name": "Ostéosynthèse",
+   "sub": "Broches, clous, plaques, fixateurs, vis",
+   "why": "Les implants qui fixent une fracture ou une ostéotomie, du plus simple (broche) au plus élaboré (clou verrouillé, plaque à vis verrouillées), puis le fixateur externe et l’ablation du matériel.",
+   "group": "ortho",
+   "icon": "bone"
+  },
+  {
+   "id": "protheses-articulaires",
+   "name": "Prothèses articulaires",
+   "sub": "Reprise de hanche, genou, épaule, coude, doigt",
+   "why": "Après les bases sur les prothèses : la reprise de hanche, les prothèses de genou de la moins à la plus contrainte, puis le membre supérieur.",
+   "icon": "bone",
+   "group": "ortho"
+  },
+  {
+   "id": "ciment-greffe",
+   "name": "Ciment et greffe osseuse",
+   "sub": "PMMA, obturateurs, allogreffes, substituts",
+   "why": "Ce qui fixe une prothèse cimentée et ce qui comble une perte osseuse : à lire avec les prothèses et la reprise.",
+   "icon": "bone",
+   "group": "ortho"
+  },
+  {
+   "id": "arthroscopie",
+   "name": "Arthroscopie et sport",
+   "sub": "Instrumentation, ménisque, ligaments, épaule",
+   "why": "D’abord l’instrumentation commune à toute arthroscopie, puis le genou (ménisque, ligaments) et l’épaule instable. Les ancres de coiffe ont leur propre cours.",
+   "icon": "scissors",
+   "group": "ortho"
+  },
+  {
+   "id": "pied-instruments",
+   "name": "Pied et instruments de coupe",
+   "sub": "Agrafes, sous-talien, Achille, lames et fraises",
+   "why": "La chirurgie du pied et de la cheville, puis les instruments de coupe à usage unique branchés sur les moteurs.",
+   "icon": "scissors",
+   "group": "ortho"
+  },
+  {
    "id": "epaule-main",
    "name": "Épaule et main",
    "sub": "Ancres, chirurgie de la main",
@@ -3415,6 +3455,11 @@
      "to": "mdr",
      "section": "^la classification",
      "text": "Classe III des prothèses articulaires (règle 8)."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "L'ostéosynthèse en détail : clous, plaques, broches, fixateurs et vis."
     }
    ]
   },
@@ -3466,6 +3511,619 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Un composant fracturé ou un défaut d’implant se déclare."
+    }
+   ]
+  },
+  {
+   "id": "osteo-broches-cerclage",
+   "short": "Broches, clous élastiques, cerclage",
+   "title": "Broches, clous élastiques et cerclage : l'ostéosynthèse par fil et par tige",
+   "track": "osteosynthese",
+   "summary": "Broches de Kirschner, clous de Steinmann, clous élastiques de l'enfant, capuchons, fils et câbles de cerclage : principes, matériaux, preuves (infection, migration, câble contre fil) et points d'achat.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Lépine, DePuy Synthes, Axone, Zimmer Biomet, Arthrex, Stryker",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; dispense de carte d'implant (article 18.3)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "obc1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "L'autre implant intramédullaire : le clou verrouillé de l'adulte."
+    },
+    {
+     "to": "osteo-plaques-inf",
+     "section": "^le dm",
+     "text": "Câbles et plaques des fractures périprothétiques."
+    },
+    {
+     "to": "main",
+     "section": "osteosynthese",
+     "text": "Broches et vis en chirurgie de la main."
+    }
+   ]
+  },
+  {
+   "id": "osteo-enclouage",
+   "short": "Enclouage centromédullaire",
+   "title": "L'enclouage centromédullaire : humérus, fémur, tibia, cheville et calcanéum",
+   "track": "osteosynthese",
+   "summary": "Clous verrouillés de l'adulte, clou trochantérien court ou long, revêtements antibiotique et galvanique, montages types, preuves et points d'achat.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Stryker, Depuy Synthes, Zimmer Biomet, FH Ortho",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; règlement délégué 2026/1359 (clous)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "oen1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "osteo-broches-cerclage",
+     "section": "^rappels",
+     "text": "Chez l'enfant : les clous élastiques."
+    },
+    {
+     "to": "osteo-vis-canulees",
+     "section": null,
+     "text": "Vis canulées utilisées avec le clou calcanéen."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": "litterature",
+     "text": "L'alternative pour l'humérus proximal : la plaque verrouillée."
+    }
+   ]
+  },
+  {
+   "id": "osteo-plaques-sup",
+   "short": "Plaques verrouillées, membre supérieur",
+   "title": "Plaques et vis verrouillées : principes et membre supérieur",
+   "track": "osteosynthese",
+   "summary": "Principe de la plaque verrouillée, vis fixes et polyaxiales, montages types de l'humérus à la main, kits stériles à usage unique, risques tendineux au poignet et gêne à la clavicule.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Depuy Synthes, Stryker, Medartis, Newclip, Zimmer Biomet, Arthrex, Lépine",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; dispense de carte d'implant (article 18.3)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ops1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "osteo-plaques-inf",
+     "section": null,
+     "text": "Les mêmes principes au membre inférieur, au bassin et autour des prothèses."
+    },
+    {
+     "to": "main",
+     "section": "osteosynthese",
+     "text": "La main en détail : vis, plaques et broches."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": "litterature",
+     "text": "Le clou, l'alternative pour l'humérus proximal."
+    },
+    {
+     "to": "ancres",
+     "section": null,
+     "text": "Ancres et sutures autour de l'épaule."
+    }
+   ]
+  },
+  {
+   "id": "osteo-plaques-inf",
+   "short": "Plaques membre inférieur, bassin, périprothétique",
+   "title": "Plaques du membre inférieur, du bassin, du col fémoral et des fractures périprothétiques",
+   "track": "osteosynthese",
+   "summary": "Genou, cheville, pied, DHS et FNS, plaques de bassin, plaques périprothétiques avec câbles et classification de Vancouver : montages types, preuves et vigilance.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Depuy Synthes, Stryker, Medartis, Newclip, Zimmer Biomet, Arthrex",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; dispense de carte d'implant (article 18.3)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "opi1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "osteo-plaques-sup",
+     "section": "rappels",
+     "text": "Principe des plaques verrouillées."
+    },
+    {
+     "to": "osteo-broches-cerclage",
+     "section": "^le dm",
+     "text": "Fils et câbles de cerclage."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "^les protheses de hanche",
+     "text": "La prothèse de hanche autour de laquelle survient la fracture périprothétique."
+    }
+   ]
+  },
+  {
+   "id": "osteo-fixateurs",
+   "short": "Fixateurs externes",
+   "title": "Les fixateurs externes : monolatéral, modulaire, circulaire et damage control",
+   "track": "osteosynthese",
+   "summary": "Principes mécaniques, fiches et broches tendues, kits stériles et éléments restérilisables, damage control et délai de conversion, preuves sur les fiches revêtues.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Orthofix, Stryker",
+   "repere": "MDR, annexe VIII (fiches implantées : classe à vérifier par composant)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ofx1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "Le clou, souvent posé après le fixateur temporaire."
+    },
+    {
+     "to": "osteo-broches-cerclage",
+     "section": null,
+     "text": "Broches et clous de Steinmann, cousins des fiches."
+    }
+   ]
+  },
+  {
+   "id": "osteo-vis-canulees",
+   "short": "Vis canulées et ablation",
+   "title": "Vis canulées, vis compressives sans tête et kit d'ablation du matériel",
+   "track": "osteosynthese",
+   "summary": "Vis canulées standards et sans tête, mécanismes de compression, gammes, ablation du matériel et kit universel, alertes ANSM 2026.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Depuy Synthes, Stryker, Medartis, Newclip, Zimmer Biomet, Axone",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; dispense de carte d'implant (article 18.3)",
+   "maj": "21 décembre 2026",
+   "doc": null,
+   "figs": [
+    "ovc1"
+   ],
+   "labels": {
+    "statut": "Nature",
+    "fabricant": "Fabricants cités",
+    "repere": "Repère réglementaire"
+   },
+   "grille": true,
+   "related": [
+    {
+     "to": "main",
+     "section": "osteosynthese",
+     "text": "Vis compressives en chirurgie de la main (scaphoïde)."
+    },
+    {
+     "to": "osteo-enclouage",
+     "section": null,
+     "text": "Vis canulées du clou calcanéen."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": null,
+     "text": "Vis verrouillées des plaques."
+    }
+   ]
+  },
+  {
+   "id": "arthro-instrumentation",
+   "short": "Instrumentation arthroscopique",
+   "title": "L'instrumentation arthroscopique à usage unique : canules, shaver, pompe, radiofréquence, passe-fils",
+   "track": "arthroscopie",
+   "summary": "Les cinq familles de consommables stériles de l'arthroscopie : canules souples ou filetées, lames et fraises de shaver, tubulures de pompe, électrodes de radiofréquence et coblation, pinces et aiguilles passe-fil ; compatibilité de console, pression de pompe et risque thermique.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Arthrex, DePuy Mitek, Smith+Nephew, Stryker, CONMED",
+   "repere": "MDR, annexe VIII, règles 6 et 9 (DM non implantables)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "arw1"
+   ],
+   "related": [
+    {
+     "to": "ancres",
+     "section": "^les autres dm",
+     "text": "Les instruments du circuit de la réparation de coiffe."
+    },
+    {
+     "to": "menisque",
+     "section": "^le dm",
+     "text": "Les kits de suture méniscale passés par ces canules."
+    },
+    {
+     "to": "ligamentoplastie-genou",
+     "section": "pas a pas",
+     "text": "La ligamentoplastie, autre grand usage de la colonne d'arthroscopie."
+    }
+   ]
+  },
+  {
+   "id": "menisque",
+   "short": "Suture méniscale",
+   "title": "Réparer le ménisque : sutures all-inside, in-out, réinsertion et lésions ramp",
+   "track": "arthroscopie",
+   "summary": "Indications HAS de la suture méniscale, kits all-inside (FAST-FIX, TrueSpan, AIR+, JuggerStitch, FiberStitch), suture circonférentielle, in-out, réinsertion de racine et lésions ramp ; taux d'échec et inscription LPP sous nom de marque.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Smith+Nephew, DePuy Mitek, Stryker, Zimmer Biomet, Arthrex",
+   "repere": "MDR, annexe VIII, règle 8 (classe IIb) ; LPPR sous nom de marque",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "mnq1"
+   ],
+   "related": [
+    {
+     "to": "ligamentoplastie-genou",
+     "section": null,
+     "text": "La suture méniscale se fait souvent pendant la reconstruction du LCA."
+    },
+    {
+     "to": "arthro-instrumentation",
+     "section": "^le dm",
+     "text": "Canules, shaver et passe-fils utilisés pendant la suture."
+    },
+    {
+     "to": "sutures",
+     "section": "^le fil",
+     "text": "Propriétés des fils UHMWPE et polyester des kits."
+    }
+   ]
+  },
+  {
+   "id": "ligamentoplastie-genou",
+   "short": "Ligamentoplastie du genou",
+   "title": "Ligamentoplastie du genou : vis d'interférence, suspensions corticales, agrafes et ligaments artificiels",
+   "track": "arthroscopie",
+   "summary": "Greffes DT4, os-tendon-os et quadricipitale ; vis d'interférence métal, PEEK, résorbables et biocomposites ; suspensions corticales fixes ou ajustables ; agrafes, ancres, ligaments synthétiques LARS et renforts ; preuves comparatives et réglementation.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Arthrex, DePuy Mitek, Smith+Nephew, Stryker, Zimmer Biomet, CONMED",
+   "repere": "MDR, annexe VIII, règle 8 (classe IIb)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "lig1",
+    "lig2"
+   ],
+   "related": [
+    {
+     "to": "menisque",
+     "section": "^indications",
+     "text": "Les lésions méniscales associées à la rupture du LCA."
+    },
+    {
+     "to": "biomateriaux",
+     "section": "^deuxieme generation",
+     "text": "Polymères résorbables et céramiques des vis biocomposites."
+    },
+    {
+     "to": "ancres",
+     "section": "^les materiaux",
+     "text": "PEEK, biocomposites et résorbables, déjà détaillés pour les ancres."
+    }
+   ]
+  },
+  {
+   "id": "epaule-instabilite-ac",
+   "short": "Instabilité de l'épaule et DAC",
+   "title": "Instabilité de l'épaule et disjonction acromio-claviculaire : ancres tout-suture, labrum et implants à boutons",
+   "track": "arthroscopie",
+   "summary": "Ancres de labrum tout-suture ou à corps rigide pour le Bankart, butée de Latarjet, et implants à boutons avec ou sans nœud pour la disjonction acromio-claviculaire, avec la classification de Rockwood.",
+   "statut": "DMI (implant)",
+   "fabricant": "Arthrex, Stryker, Smith+Nephew, Zimmer Biomet",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "epi1",
+    "epi2"
+   ],
+   "related": [
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Les ancres filetées de coiffe, leurs matériaux et leur statut LPP."
+    },
+    {
+     "to": "sutures",
+     "section": "^le fil",
+     "text": "Fils et rubans en polyéthylène qui équipent les ancres."
+    },
+    {
+     "to": "ligamentoplastie-genou",
+     "section": null,
+     "text": "Implants à boutons et fixations ligamentaires au genou."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "^exemples",
+     "text": "Rappels d'ancres : comment déclarer et suivre un rappel."
+    }
+   ]
+  },
+  {
+   "id": "pied-cheville",
+   "short": "Pied et cheville",
+   "title": "Pied et cheville : agrafes à compression, implant sous-talien, tendon d'Achille et chirurgie percutanée",
+   "track": "pied-instruments",
+   "summary": "Agrafes en nitinol, implants d'arthroérèse sous-talienne de l'enfant, dispositifs de réparation du tendon d'Achille (TENOLIG, PARS) et fraises de chirurgie percutanée de l'avant-pied.",
+   "statut": "DMI (implant) et instruments à usage unique",
+   "fabricant": "Arthrex, Stryker, CONMED, FH Ortho, Newclip Technics",
+   "repere": "MDR, annexe VIII règle 8 : classe IIb ; agrafes dispensées de carte d'implant (article 18.3)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "pdc1",
+    "pdc2"
+   ],
+   "related": [
+    {
+     "to": "osteo-vis-canulees",
+     "section": "^le dm",
+     "text": "Vis compressives : l'autre façon de comprimer un foyer d'arthrodèse."
+    },
+    {
+     "to": "main",
+     "section": "^osteosynthese",
+     "text": "Agrafes et vis en chirurgie de la main."
+    },
+    {
+     "to": "ancres",
+     "section": "^reglementation",
+     "text": "Ancres sans nœud, aussi utilisées au calcanéus."
+    },
+    {
+     "to": "instruments-coupe",
+     "section": null,
+     "text": "Lames, fraises moteur et autres instruments de coupe à usage unique."
+    }
+   ]
+  },
+  {
+   "id": "instruments-coupe",
+   "short": "Instruments de coupe",
+   "title": "Instruments de coupe à usage unique : lames de scie, fraises moteur et couteau de canal carpien",
+   "track": "pied-instruments",
+   "summary": "Lames de scie oscillantes et réciproques, fraises boule, compatibilité avec le moteur, et couteaux endoscopiques ou mini-invasifs de libération du canal carpien.",
+   "statut": "DM à usage unique (instrument chirurgical)",
+   "fabricant": "Stryker, DePuy Synthes, Komet, Arthrex, MicroAire, Newclip Technics, Keri Medical",
+   "repere": "MDR, annexe VIII règle 6 : instrument chirurgical invasif temporaire",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "icp1"
+   ],
+   "related": [
+    {
+     "to": "main",
+     "section": "^ligaments",
+     "text": "La main : nerfs, tendons et ligaments, dont le canal carpien."
+    },
+    {
+     "to": "pied-cheville",
+     "section": "^le dm",
+     "text": "Fraises percutanées Shannon et Wedge de l'avant-pied."
+    },
+    {
+     "to": "materiovigilance",
+     "section": "^exemples",
+     "text": "Déclarer un incident lié à une lame incompatible avec le moteur."
+    }
+   ]
+  },
+  {
+   "id": "reprise-hanche",
+   "short": "Reprise de hanche",
+   "title": "Reprise de prothèse de hanche : anneaux de soutien, tiges de reprise et cotyles cimentés",
+   "track": "protheses-articulaires",
+   "summary": "Classification de Paprosky, anneaux de Müller, croix de Kerboull et cage de Burch-Schneider, cotyles monoblocs cimentés, tiges de reprise monobloc et modulaires, greffe impactée, données de registre.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Zimmer Biomet, Smith+Nephew, Stryker, SMK, Lépine, Amplitude, X-Nov",
+   "repere": "MDR, annexe VIII, règle 8 (prothèse articulaire : classe III)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "rph1",
+    "rph2"
+   ],
+   "related": [
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "protheses de hanche",
+     "text": "Les bases : familles, couples, fixation et règles d'assemblage."
+    },
+    {
+     "to": "substituts-osseux",
+     "section": null,
+     "text": "Allogreffe et substituts pour la greffe impactée."
+    },
+    {
+     "to": "ciments-osseux",
+     "section": null,
+     "text": "Ciment des cotyles monoblocs et des tiges de reprise cimentées."
+    },
+    {
+     "to": "ortho-implants",
+     "section": "materiaux",
+     "text": "Matériaux des implants (titane, cobalt-chrome, polyéthylène)."
+    }
+   ]
+  },
+  {
+   "id": "protheses-genou",
+   "short": "Prothèses de genou",
+   "title": "Prothèses de genou : totale, unicompartimentale et à charnière",
+   "track": "protheses-articulaires",
+   "summary": "PTG à conservation du LCP, postéro-stabilisée ou ultracongruente, plateau fixe ou mobile, prothèse unicompartimentale, prothèses contraintes et à charnière rotatoire, pièces de reprise, registres et rappel Exactech.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Zimmer Biomet, Smith+Nephew, DePuy Synthes, United Orthopedic, Implantcast, Amplitude, X-Nov",
+   "repere": "MDR, annexe VIII, règle 8 (prothèse articulaire : classe III)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "pgn1",
+    "pgn2"
+   ],
+   "related": [
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "genou, epaule, cheville",
+     "text": "Les repères du cours de Lille et les robots orthopédiques."
+    },
+    {
+     "to": "ciments-osseux",
+     "section": null,
+     "text": "Ciment chargé en antibiotique et espaceurs en reprise septique."
+    },
+    {
+     "to": "materiovigilance",
+     "section": null,
+     "text": "Déclarer un incident sur une prothèse."
+    }
+   ]
+  },
+  {
+   "id": "protheses-epaule-coude",
+   "short": "Épaule, coude et doigt",
+   "title": "Prothèses d'épaule, de coude et de doigt",
+   "track": "protheses-articulaires",
+   "summary": "Épaule anatomique ou inversée, glène, tiges courtes, sans tige et convertibles ; coude total lié ou non lié et tête radiale ; implants de doigt en silicone de Swanson et en pyrocarbone.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Stryker (Tornier), Lépine, SMK, Zimmer Biomet, In2Bones, Enovis",
+   "repere": "MDR, annexe VIII, règle 8 (prothèse articulaire : classe III)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "pec1",
+    "pec2"
+   ],
+   "related": [
+    {
+     "to": "main",
+     "section": "protheses articulaires",
+     "text": "Pouce, poignet et implants en pyrocarbone."
+    },
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "genou, epaule, cheville",
+     "text": "Les repères du cours de Lille pour l'épaule."
+    },
+    {
+     "to": "ancres",
+     "section": "rappels",
+     "text": "La coiffe des rotateurs, qui décide entre anatomique et inversée."
+    }
+   ]
+  },
+  {
+   "id": "ciments-osseux",
+   "short": "Ciments osseux et obturateurs",
+   "title": "Ciments osseux et obturateurs : PMMA, viscosité, antibiotiques et bon usage",
+   "track": "ciment-greffe",
+   "summary": "Chimie du PMMA, viscosités et phases de prise, ciments à la gentamicine, à la clindamycine ou à la vancomycine, malaxage sous vide et cimentation de troisième génération, obturateurs diaphysaires résorbables ou non, syndrome d'implantation du ciment, classe III et rupture de 2026.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "Heraeus, Zimmer Biomet, Stryker, DePuy Synthes, Tecres, Groupe Lépine, Teknimed",
+   "repere": "MDR, annexe VIII règle 14 (antibiotique) : classe III ; obturateurs sur la LPP (ASR V)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "cmt1",
+    "cmt2"
+   ],
+   "related": [
+    {
+     "to": "ortho-mise-en-oeuvre",
+     "section": "^les protheses de hanche",
+     "text": "Hanche avec ou sans ciment et règles d'assemblage."
+    },
+    {
+     "to": "substituts-osseux",
+     "section": null,
+     "text": "L'autre matériau de comblement : greffes et substituts."
+    },
+    {
+     "to": "reprise-hanche",
+     "section": null,
+     "text": "Ciments aux deux antibiotiques et espaceurs en reprise septique."
+    },
+    {
+     "to": "financement",
+     "section": "^ou est finance",
+     "text": "GHS ou liste en sus : où passent ciment et obturateur."
+    }
+   ]
+  },
+  {
+   "id": "substituts-osseux",
+   "short": "Substituts osseux et allogreffes",
+   "title": "Substituts osseux : allogreffes, os déminéralisé et substituts synthétiques",
+   "track": "ciment-greffe",
+   "summary": "Ostéogenèse, ostéoinduction et ostéoconduction ; allogreffes viro-inactivées (tissu humain autorisé par l'ANSM), os déminéralisé, hydroxyapatite, phosphate tricalcique, sulfate de calcium, verres bioactifs et ciments phosphocalciques ; classes MDR, LPP et biovigilance.",
+   "statut": "Cours de synthèse (recherche bibliographique)",
+   "fabricant": "TBF Génie Tissulaire, Biobank, OST Développement, Medtronic, SBM, Teknimed, Ceraver",
+   "repere": "Allogreffe : tissu (autorisation ANSM, LPP titre III) ; synthétique résorbable : classe III (règle 8)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "sbo1",
+    "sbo2"
+   ],
+   "related": [
+    {
+     "to": "ciments-osseux",
+     "section": null,
+     "text": "Le PMMA, non résorbable, à ne pas confondre avec les ciments phosphocalciques."
+    },
+    {
+     "to": "biomateriaux",
+     "section": "^deuxieme generation",
+     "text": "Céramiques et polymères : les familles de biomatériaux."
+    },
+    {
+     "to": "osteo-plaques-inf",
+     "section": "^indications",
+     "text": "Plateau tibial tassé : plaque et comblement."
+    },
+    {
+     "to": "reprise-hanche",
+     "section": null,
+     "text": "Têtes fémorales de banque et greffe impactée en reprise."
     }
    ]
   },
@@ -3570,6 +4228,11 @@
      "to": "iud-tracabilite",
      "section": "^la carte",
      "text": "Quelles pièces de la main ont ou non une carte d’implant."
+    },
+    {
+     "to": "osteo-plaques-sup",
+     "section": "^rappels",
+     "text": "Principes des plaques verrouillées et autres sites du membre supérieur."
     }
    ]
   }
@@ -4844,7 +5507,7 @@
    "id": "ortho",
    "name": "Orthopédie et traumatologie",
    "short": "Orthopédie",
-   "desc": "Implants, prothèses, ancres de l’épaule et chirurgie de la main.",
+   "desc": "Ostéosynthèse, prothèses, ciments et greffes, arthroscopie, épaule, main et pied.",
    "part": "spec",
    "icon": "bone",
    "color": "#7c5a3a",

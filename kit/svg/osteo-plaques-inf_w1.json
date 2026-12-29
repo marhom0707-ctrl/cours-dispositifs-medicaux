@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "Seule une tige stable autorise la plaque",
+ "steps": [
+  {
+   "q": "Fracture loin sous la tige ?",
+   "out": "Type C",
+   "out_sub": "plaque ou clou",
+   "side_label": "oui"
+  },
+  {
+   "q": "Autour de la tige : tige bien fixée ?",
+   "out": "Type B1",
+   "out_sub": "plaque, souvent avec greffons",
+   "side_label": "oui",
+   "accent": true
+  }
+ ],
+ "final": {
+  "title": "Tige descellée (B2, B3)",
+  "text": "Reprise par tige longue, avec ou sans ostéosynthèse"
+ },
+ "note": "Classification de Vancouver, d'après Geriatr Orthop Surg Rehabil 2012 ; type A (trochanters) non représenté."
+}
