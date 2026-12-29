@@ -1,0 +1,34 @@
+{
+ "type": "cards",
+ "title": "La pression négative se juge à une semaine",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Vérifier",
+   "text": "Pas de saignement, tumeur, nécrose ni infection non contrôlée"
+  },
+  {
+   "title": "2. Remplir",
+   "text": "Mousse ou compresse au contact, sans tasser"
+  },
+  {
+   "title": "3. Étanchéifier",
+   "text": "Film adhésif, tubulure hors des points d’appui"
+  },
+  {
+   "title": "4. Aspirer",
+   "text": "Pression prescrite ; jamais inactif plus de 2 heures"
+  },
+  {
+   "title": "5. Changer",
+   "text": "Toutes les 48 heures dans le support"
+  },
+  {
+   "title": "6. Juger",
+   "text": "Pas de progrès après 2 changements ou 1 semaine : arrêter",
+   "accent": true
+  }
+ ],
+ "arrows": "h",
+ "note": "Sources : support de cours et fiche HAS de 2011."
+}

@@ -14,7 +14,7 @@ Les textes se mettent en toutes lettres : le générateur coupe les lignes. Larg
 - `table` : `columns: ["", "A", "B"]`, `rows: [["libellé", "cellule", "cellule"]]`, `first_w` (largeur de la 1re colonne), `accent: [ligne, colonne]` (une cellule), `accent_col`.
 - `timeline` : `columns: ["International", "France"]`, `rows: [{label: "2015-2019", cells: [[lignes…], [lignes…]]}]` ; une ligne peut être `{"t": "…", "accent": true}`.
 - `tree` : arbre de gauche à droite. `root: {label, sub|text, accent, children: [...]}`, `widths` (largeur des colonnes sauf la dernière ; garder la colonne des feuilles ≥ 220 px).
-- `ladder` : questions en cascade avec sorties à droite. `steps: [{q, sub, out, out_sub, side_label, accent}]`, `between_label` (ex. « oui »), `left_w`, `final: {title, text}`.
+- `ladder` : questions en cascade avec sorties à droite. `steps: [{q, sub, out, out_sub, side_label, accent}]`, `between_label` (ex. « oui »), `left_w`, `final: {title, text}`, `final_label_text` (défaut « oui »).
 
 ## Règles
 - Un seul élément en accent (la conclusion). Ne dessiner que ce que le cours ou les sources affirment.

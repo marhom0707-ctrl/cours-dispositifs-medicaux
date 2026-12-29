@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" role="img" aria-label="Chasser l’air, tenir 134 °C, puis sécher : les trois phases du cycle" font-family="inherit">
+<text x="24" y="28" font-size="15" fill="var(--cds-text-primary)" text-anchor="start" font-weight="700">Chasser l’air, tenir 134 °C, puis sécher : les trois phases du cycle</text>
+<rect x="290" y="60" width="170" height="210" fill="var(--cds-chart-reference-tint)"/><line x1="80" y1="270" x2="652" y2="270" stroke="var(--cds-chart-grid)" stroke-width="1"/>
+<text x="70" y="274" font-size="11" fill="var(--cds-text-secondary)" text-anchor="end">0</text>
+<line x1="80" y1="208" x2="652" y2="208" stroke="var(--cds-chart-grid)" stroke-width="1"/>
+<text x="70" y="212" font-size="11" fill="var(--cds-text-secondary)" text-anchor="end">1</text>
+<line x1="80" y1="146" x2="652" y2="146" stroke="var(--cds-chart-grid)" stroke-width="1"/>
+<text x="70" y="150" font-size="11" fill="var(--cds-text-secondary)" text-anchor="end">2</text>
+<line x1="80" y1="84" x2="652" y2="84" stroke="var(--cds-chart-grid)" stroke-width="1"/>
+<text x="70" y="88" font-size="11" fill="var(--cds-text-secondary)" text-anchor="end">3</text>
+<text x="24" y="56" font-size="11" fill="var(--cds-text-secondary)" text-anchor="start">Pression absolue (bar)</text>
+<polyline points="80,208.0 102,263.8 130,139.8 152,263.8 180,124.3 202,263.8 230,108.8 252,263.8 290,81.5 460,81.5 478,263.8 488,242.1 500,263.8 510,242.1 522,263.8 532,242.1 544,263.8 554,242.1 566,263.8 576,242.1 588,263.8 598,242.1 610,263.8 620,242.1 632,263.8 652,208.0" fill="none" stroke="var(--cds-text-primary)" stroke-width="2" stroke-linejoin="round"/><line x1="290" y1="81.52000000000001" x2="460" y2="81.52000000000001" stroke="var(--cds-chart-categorical-1)" stroke-width="4"/>
+<line x1="80" y1="282" x2="290" y2="282" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="80" y1="277" x2="80" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="290" y1="277" x2="290" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<text x="185.0" y="304" font-size="13" fill="var(--cds-text-primary)" text-anchor="middle" font-weight="700">Prétraitement</text>
+<text x="185.0" y="321" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">chasser l’air</text>
+<line x1="290" y1="282" x2="460" y2="282" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="290" y1="277" x2="290" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="460" y1="277" x2="460" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<text x="375.0" y="304" font-size="13" fill="var(--cds-text-primary)" text-anchor="middle" font-weight="700">Plateau</text>
+<text x="375.0" y="321" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">134 °C, 18 minutes</text>
+<line x1="460" y1="282" x2="652" y2="282" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="460" y1="277" x2="460" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<line x1="652" y1="277" x2="652" y2="287" stroke="var(--cds-chart-axis)" stroke-width="1.5"/>
+<text x="556.0" y="304" font-size="13" fill="var(--cds-text-primary)" text-anchor="middle" font-weight="700">Séchage</text>
+<text x="556.0" y="321" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="middle">éliminer l’humidité</text>
+<text x="375" y="101.52000000000001" font-size="11.5" fill="var(--cds-text-primary)" text-anchor="middle">environ 3 bar</text>
+<text x="24" y="348" font-size="11.5" fill="var(--cds-text-secondary)" text-anchor="start">Allure schématique : le nombre de vides dépend du cycle qualifié de chaque appareil.</text>
+</svg>

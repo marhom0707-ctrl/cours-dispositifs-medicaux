@@ -1,0 +1,27 @@
+{
+ "type": "table",
+ "title": "Risque prion : le patient et l’acte décident ensemble",
+ "columns": [
+  "",
+  "Acte à risque",
+  "Autre acte"
+ ],
+ "first_w": 190,
+ "rows": [
+  [
+   "Patient ni suspect ni atteint",
+   "Nettoyage, inactivation totale, puis 134 °C 18 min",
+   "Circuit habituel, 134 °C 18 min"
+  ],
+  [
+   "Patient suspect ou atteint",
+   "Nettoyage renforcé, inactivation totale, séquestration",
+   "Procédure renforcée : lire l’instruction de 2011"
+  ]
+ ],
+ "accent": [
+  1,
+  1
+ ],
+ "note": "Dispositifs supportant l’autoclave. Tableau simplifié d’après les commentaires pratiques SF2S de l’instruction 2011/449 : ne remplace pas l’instruction."
+}

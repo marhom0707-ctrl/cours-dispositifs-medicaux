@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Le monopolaire traverse le patient, le bipolaire non",
+ "columns": [
+  "",
+  "Monopolaire",
+  "Bipolaire"
+ ],
+ "first_w": 130,
+ "rows": [
+  [
+   "Trajet du courant",
+   "Électrode, patient, plaque neutre",
+   "D’un mors à l’autre de la pince"
+  ],
+  [
+   "Plaque neutre",
+   "Obligatoire",
+   "Inutile"
+  ],
+  [
+   "Usage",
+   "Couper et coaguler",
+   "Coaguler avec précision"
+  ],
+  [
+   "Stimulateur cardiaque",
+   "À éviter ou à éloigner",
+   "À préférer"
+  ]
+ ],
+ "accent": [
+  0,
+  1
+ ],
+ "note": "Sources : support de cours et points clés HAS 2018."
+}
