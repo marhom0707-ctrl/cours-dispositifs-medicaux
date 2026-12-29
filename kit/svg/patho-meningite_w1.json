@@ -1,0 +1,33 @@
+{
+ "type": "ladder",
+ "title": "Méningite : ponction d’abord, sauf dans trois cas",
+ "steps": [
+  {
+   "q": "Purpura qui s’étend ?",
+   "sub": "avec élément nécrotique ou ecchymotique de plus de 3 mm",
+   "out": "Antibiotique immédiat",
+   "out_sub": "Même avant l’hôpital",
+   "side_label": "oui",
+   "accent": true
+  },
+  {
+   "q": "Ponction contre-indiquée ?",
+   "sub": "focalisation, coma, choc, coagulation",
+   "out": "Hémoculture, dexaméthasone, antibiotique",
+   "out_sub": "Puis scanner",
+   "side_label": "oui"
+  },
+  {
+   "q": "Hôpital à plus de 90 minutes ?",
+   "out": "Antibiotique avant le transfert",
+   "side_label": "oui"
+  }
+ ],
+ "between_label": "non",
+ "final": {
+  "title": "Ponction lombaire",
+  "text": "Puis dexaméthasone et antibiotique dans l’heure"
+ },
+ "final_label_text": "non",
+ "note": "D’après la SPILF, actualisation présentée en 2019."
+}

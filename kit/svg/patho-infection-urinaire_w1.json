@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Infection urinaire : la durée dépend du siège",
+ "columns": [
+  "",
+  "Femme",
+  "Homme"
+ ],
+ "rows": [
+  [
+   "Cystite",
+   "Fosfomycine, une prise ; 7 jours si à risque",
+   "7 jours"
+  ],
+  [
+   "Pyélonéphrite",
+   "7 jours ou 10 selon la molécule",
+   "7 jours ou 10 selon la molécule"
+  ],
+  [
+   "Prostatite",
+   "Sans objet",
+   "14 jours"
+  ]
+ ],
+ "first_w": 150,
+ "accent": [
+  2,
+  2
+ ],
+ "note": "D’après la HAS (2024-2025) et la SPILF (juin 2026)."
+}

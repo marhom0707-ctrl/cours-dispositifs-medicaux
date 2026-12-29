@@ -1,0 +1,34 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "Sepsis : les gestes de la première heure",
+ "cards": [
+  {
+   "title": "1. Repérer",
+   "text": "NEWS, NEWS2, MEWS ou SIRS, plutôt que le qSOFA seul"
+  },
+  {
+   "title": "2. Prélever",
+   "text": "Hémocultures et lactates, sans retarder la suite"
+  },
+  {
+   "title": "3. Traiter",
+   "text": "Antibiotique dans l’heure si choc ou sepsis probable",
+   "accent": true
+  },
+  {
+   "title": "4. Remplir",
+   "text": "30 mL/kg de cristalloïdes en 3 heures si hypoperfusion"
+  },
+  {
+   "title": "5. Soutenir",
+   "text": "Noradrénaline, pression moyenne à 65 mmHg"
+  },
+  {
+   "title": "6. Contrôler la source",
+   "text": "Drainer, opérer, retirer le matériel infecté"
+  }
+ ],
+ "note": "D’après la Surviving Sepsis Campaign 2026."
+}

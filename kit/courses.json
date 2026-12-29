@@ -771,6 +771,22 @@
    ]
   },
   {
+   "id": "pat-snc",
+   "name": "Infections du système nerveux",
+   "sub": "Méningite, encéphalite, purpura",
+   "why": "Des urgences où chaque minute compte.",
+   "group": "pat-neuro",
+   "icon": "microbe"
+  },
+  {
+   "id": "pat-humeur",
+   "name": "Troubles de l’humeur",
+   "sub": "Dépression, trouble bipolaire",
+   "why": "La dépression, puis le trouble bipolaire à ne pas manquer.",
+   "group": "pat-psy",
+   "icon": "brain"
+  },
+  {
    "id": "pat-oeil",
    "name": "Maladies de l’œil",
    "sub": "Cataracte, glaucome, rétine",
@@ -797,7 +813,7 @@
   {
    "id": "pat-orl-face",
    "name": "Maladies ORL et de la face",
-   "sub": "Surdité, épistaxis, traumatismes",
+   "sub": "Surdité, angine, otite, épistaxis",
    "why": "",
    "group": "pat-orl",
    "icon": "ear",
@@ -828,14 +844,10 @@
   {
    "id": "pat-coeur",
    "name": "Valves, coronaires et insuffisance cardiaque",
-   "sub": "Valvulopathies, infarctus",
+   "sub": "Valvulopathies, infarctus, insuffisance cardiaque",
    "why": "",
    "group": "pat-cardio",
    "icon": "heart",
-   "planned": [
-    "Syndrome coronarien et infarctus",
-    "Insuffisance cardiaque"
-   ],
    "links": [
     {
      "to": "assistances-circulatoires",
@@ -859,7 +871,7 @@
   {
    "id": "pat-poumons",
    "name": "Maladies respiratoires",
-   "sub": "BPCO, asthme, insuffisance respiratoire",
+   "sub": "Pneumonie, cancer, BPCO, asthme",
    "why": "",
    "group": "pat-respi",
    "icon": "lungs",
@@ -880,7 +892,7 @@
   {
    "id": "pat-tube",
    "name": "Tube digestif, foie et voies biliaires",
-   "sub": "Sténoses, calculs, cancers",
+   "sub": "Hépatites, diarrhées, sténoses, cancers",
    "why": "",
    "group": "pat-digestif",
    "icon": "intestine",
@@ -905,7 +917,7 @@
   {
    "id": "pat-urinaire",
    "name": "Appareil urinaire",
-   "sub": "Incontinence, obstruction, calculs",
+   "sub": "Incontinence, infections, calculs",
    "why": "",
    "group": "pat-uro",
    "icon": "kidney",
@@ -924,7 +936,7 @@
   {
    "id": "pat-gyneco",
    "name": "Gynécologie et sein",
-   "sub": "Prolapsus, cancer du sein",
+   "sub": "Prolapsus, infections, cancer du sein",
    "why": "",
    "group": "pat-uro",
    "icon": "venus",
@@ -965,6 +977,22 @@
    "icon": "body"
   },
   {
+   "id": "pat-coagulation",
+   "name": "Maladies du saignement",
+   "sub": "Hémophilies, Willebrand",
+   "why": "",
+   "group": "pat-hemato",
+   "icon": "drop"
+  },
+  {
+   "id": "pat-immuno",
+   "name": "Auto-immunité et angiœdème",
+   "sub": "Antiphospholipides, angiœdème héréditaire",
+   "why": "",
+   "group": "pat-hemato",
+   "icon": "shield"
+  },
+  {
    "id": "pat-plaies",
    "name": "Plaies et cicatrisation",
    "sub": "Escarre, ulcère, pied diabétique",
@@ -980,7 +1008,7 @@
   {
    "id": "pat-infections",
    "name": "Infections",
-   "sub": "Infections du site opératoire, prion",
+   "sub": "Sepsis, infections sur matériel, prion",
    "why": "",
    "group": "pat-general",
    "icon": "microbe",
@@ -998,6 +1026,14 @@
    ]
   },
   {
+   "id": "pat-zoonoses",
+   "name": "Zoonoses, tiques et poux",
+   "sub": "Lyme, leptospirose, typhus",
+   "why": "Les infections venues des animaux et de leurs parasites.",
+   "group": "pat-general",
+   "icon": "microbe"
+  },
+  {
    "id": "pat-metabo",
    "name": "Diabète et maladies métaboliques",
    "sub": "Diabète, troubles de la thyroïde",
@@ -1008,6 +1044,38 @@
     "Diabète de type 1 et de type 2",
     "Troubles de la thyroïde"
    ]
+  },
+  {
+   "id": "pat-rares",
+   "name": "Maladies rares enzymatiques",
+   "sub": "Porphyries, mucopolysaccharidoses",
+   "why": "",
+   "group": "pat-general",
+   "icon": "flask"
+  },
+  {
+   "id": "pat-tox-med",
+   "name": "Médicaments",
+   "sub": "Conduite à tenir, antidotes, surdosages",
+   "why": "Commencer par la conduite à tenir, puis chaque famille.",
+   "group": "pat-toxico",
+   "icon": "pill"
+  },
+  {
+   "id": "pat-tox-gaz",
+   "name": "Drogues, alcools et gaz",
+   "sub": "Alcool, monoxyde de carbone, cannabis, cocaïne",
+   "why": "",
+   "group": "pat-toxico",
+   "icon": "flask"
+  },
+  {
+   "id": "pat-tox-indus",
+   "name": "Produits industriels et environnement",
+   "sub": "Solvants, plomb, pesticides, radioactivité",
+   "why": "",
+   "group": "pat-toxico",
+   "icon": "alert"
   }
  ],
  "courses": [
@@ -2438,6 +2506,11 @@
      "to": "abord-chirurgical",
      "section": null,
      "text": "Les trocarts qui laissent passer l’agrafeuse."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "La maladie : Cancer du poumon."
     }
    ]
   },
@@ -2514,6 +2587,11 @@
      "to": "anat-foie",
      "section": null,
      "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
+    },
+    {
+     "to": "patho-hemophilie",
+     "section": null,
+     "text": "La maladie : Hémophilies A et B."
     }
    ]
   },
@@ -2580,6 +2658,11 @@
      "to": "anat-paroi-thorax",
      "section": null,
      "text": "Une cage souple qui protège et qui pompe l’air : côtes, sternum, muscles intercostaux et les trois passages du diaphragme."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "La maladie : Cancer du poumon."
     }
    ]
   },
@@ -2770,6 +2853,11 @@
      "to": "anesthesie-reanimation",
      "section": null,
      "text": "La chambre implantable en coupe."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "La maladie : Sepsis et bactériémie."
     }
    ]
   },
@@ -2863,6 +2951,16 @@
      "to": "sondes-intubation",
      "section": null,
      "text": "Les modèles de sondes et le matériel en détail."
+    },
+    {
+     "to": "patho-angioedeme",
+     "section": null,
+     "text": "La maladie : Angiœdème héréditaire."
+    },
+    {
+     "to": "patho-mps",
+     "section": null,
+     "text": "La maladie : Mucopolysaccharidoses I et VI."
     }
    ]
   },
@@ -2912,6 +3010,16 @@
      "to": "ventilation",
      "section": null,
      "text": "Filtres et circuit."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La maladie : Pneumonie et infections bronchiques."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "La maladie : Benzodiazépines, opioïdes, méprobamate."
     }
    ]
   },
@@ -3017,6 +3125,11 @@
      "to": "financement",
      "section": null,
      "text": "Prestations à domicile."
+    },
+    {
+     "to": "patho-tox-hemoglobine",
+     "section": null,
+     "text": "La maladie : Monoxyde de carbone, méthémoglobine."
     }
    ]
   },
@@ -3072,6 +3185,16 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Rappels de ventilateurs."
+    },
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La maladie : Conduite devant une intoxication."
+    },
+    {
+     "to": "patho-tox-pesticides",
+     "section": null,
+     "text": "La maladie : Organophosphorés et carbamates."
     }
    ]
   },
@@ -3275,6 +3398,11 @@
      "to": "anat-rachis",
      "section": null,
      "text": "Vingt-quatre vertèbres mobiles, un sacrum et des disques : ce qui porte, ce qui protège la moelle, et à quel niveau se trouve chaque organe."
+    },
+    {
+     "to": "patho-depression",
+     "section": null,
+     "text": "La maladie : Dépression."
     }
    ]
   },
@@ -3829,6 +3957,11 @@
      "to": "otologie",
      "section": null,
      "text": "Autre DM de l’ORL."
+    },
+    {
+     "to": "patho-willebrand",
+     "section": null,
+     "text": "La maladie : Maladie de Willebrand."
     }
    ],
    "maj": "16 décembre 2026",
@@ -4000,6 +4133,21 @@
      "to": "epilepsie",
      "section": "^complications",
      "text": "Le stimulateur du nerf vague : alertes et conditions d’IRM."
+    },
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "La maladie : Endocardite infectieuse."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "La maladie : Insuffisance cardiaque."
+    },
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "La maladie : Digoxine et chloroquine."
     }
    ]
   },
@@ -4229,6 +4377,16 @@
      "to": "financement",
      "section": null,
      "text": "TAVI sur la liste en sus."
+    },
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "La maladie : Endocardite infectieuse."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "La maladie : Maladie coronaire et infarctus."
     }
    ]
   },
@@ -4289,6 +4447,16 @@
      "to": "chirurgie-cardiaque",
      "section": null,
      "text": "Valves et circulation extracorporelle : l’autre moitié du cœur chirurgical."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "La maladie : Insuffisance cardiaque."
+    },
+    {
+     "to": "patho-willebrand",
+     "section": null,
+     "text": "La maladie : Maladie de Willebrand."
     }
    ]
   },
@@ -4376,6 +4544,16 @@
      "to": "asahi",
      "section": null,
      "text": "Les guides qui franchissent la lésion avant le stent."
+    },
+    {
+     "to": "patho-infection-prothese-vasculaire",
+     "section": null,
+     "text": "La maladie : Infection de prothèse vasculaire."
+    },
+    {
+     "to": "patho-occlusions-mixtes",
+     "section": null,
+     "text": "La maladie : Occlusions artérielles mixtes."
     }
    ]
   },
@@ -4441,6 +4619,11 @@
      "to": "anat-nerfs-minf",
      "section": null,
      "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
+    },
+    {
+     "to": "patho-occlusions-mixtes",
+     "section": null,
+     "text": "La maladie : Occlusions artérielles mixtes."
     }
    ]
   },
@@ -4496,6 +4679,11 @@
      "to": "anat-cerveau-vaisseaux",
      "section": null,
      "text": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "La maladie : Maladie coronaire et infarctus."
     }
    ]
   },
@@ -4893,6 +5081,11 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Signaler un défaut de sonde ou de ballonnet."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "La maladie : Infections urinaires."
     }
    ],
    "maj": "16 décembre 2026",
@@ -4938,6 +5131,11 @@
      "to": "financement",
      "section": null,
      "text": "Liste intra-GHS et LPPR : où se placent les sondes."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "La maladie : Infections urinaires."
     }
    ],
    "maj": "16 décembre 2026",
@@ -5043,6 +5241,11 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Déclaration des complications de mailles."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "La maladie : Infections génitales hautes."
     }
    ]
   },
@@ -6260,6 +6463,11 @@
      "to": "anat-nerfs-minf",
      "section": null,
      "text": "La cuisse devant, dedans et derrière : un nerf pour chaque loge, les vaisseaux de l’aine et le trajet de la sciatique."
+    },
+    {
+     "to": "patho-mps",
+     "section": null,
+     "text": "La maladie : Mucopolysaccharidoses I et VI."
     }
    ]
   },
@@ -6371,6 +6579,11 @@
      "to": "anat-cerveau-vaisseaux",
      "section": null,
      "text": "Le polygone de Willis, les trois méninges, le circuit du liquide cérébro-spinal et le retour veineux."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "La maladie : Méningite, encéphalite, purpura."
     }
    ]
   },
@@ -6581,6 +6794,16 @@
      "to": "epistaxis",
      "section": null,
      "text": "Tamponnement par ballonnet."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "La maladie : Angine, otite, sinusite."
+    },
+    {
+     "to": "patho-widal",
+     "section": null,
+     "text": "La maladie : Syndrome de Widal."
     }
    ]
   },
@@ -6723,6 +6946,11 @@
      "to": "anat-cou",
      "section": null,
      "text": "Les repères visibles du cou, la thyroïde et ses quatre parathyroïdes, l’axe carotide et jugulaire, et les glandes salivaires."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "La maladie : Angine, otite, sinusite."
     }
    ]
   },
@@ -6842,6 +7070,16 @@
      "to": "anat-mediastin",
      "section": null,
      "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "La maladie : Insuffisance cardiaque."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "La maladie : Maladie coronaire et infarctus."
     }
    ]
   },
@@ -6905,6 +7143,21 @@
      "to": "anat-mediastin",
      "section": null,
      "text": "Cœur, gros vaisseaux, trachée, œsophage, thymus et nerfs : le couloir central du thorax, compartiment par compartiment."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La maladie : Pneumonie et infections bronchiques."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "La maladie : Cancer du poumon."
+    },
+    {
+     "to": "patho-alpha1",
+     "section": null,
+     "text": "La maladie : Déficit en alpha-1 antitrypsine."
     }
    ]
   },
@@ -7018,6 +7271,11 @@
      "to": "anat-foie",
      "section": null,
      "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
+    },
+    {
+     "to": "patho-occlusions-mixtes",
+     "section": null,
+     "text": "La maladie : Occlusions artérielles mixtes."
     }
    ]
   },
@@ -7067,6 +7325,11 @@
      "to": "abord-parenteral",
      "section": null,
      "text": "La pointe du cathéter dans la veine cave supérieure."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "La maladie : Cancer du poumon."
     }
    ]
   },
@@ -7160,6 +7423,11 @@
      "to": "anat-foie",
      "section": null,
      "text": "Le plus gros organe de l’abdomen, ses segments, son pédicule et ce qui se passe quand la veine porte est bloquée."
+    },
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "La maladie : Diarrhée infectieuse."
     }
    ]
   },
@@ -7209,6 +7477,16 @@
      "to": "hemostatiques",
      "section": null,
      "text": "Arrêter un saignement du foie."
+    },
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "La maladie : Hépatites virales."
+    },
+    {
+     "to": "patho-porphyries",
+     "section": null,
+     "text": "La maladie : Porphyries aiguës."
     }
    ]
   },
@@ -7253,6 +7531,16 @@
      "to": "urologie",
      "section": null,
      "text": "Incontinence (bandelettes, sphincter artificiel, ballons, neuromodulation sacrée), rétention (endoprothèses urétrales) et drainage urétéral (sondes JJ), avec les repères HAS, ANSM et FDA sur les mailles."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "La maladie : Infections urinaires."
+    },
+    {
+     "to": "patho-tox-alcools",
+     "section": null,
+     "text": "La maladie : Alcool, méthanol, glycols."
     }
    ]
   },
@@ -7302,6 +7590,11 @@
      "to": "gynecologie",
      "section": null,
      "text": "Incontinence d’effort (bandelettes, injections, ballons, sphincter) et prolapsus (pessaire, promontofixation), complications des mailles, controverse et encadrement français (liste intra-GHS, arrêtés de 2020 à 2025), avec l’état au 27 novembre 2026."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "La maladie : Infections génitales hautes."
     }
    ]
   },
@@ -7857,6 +8150,11 @@
      "to": "neurostimulation",
      "section": null,
      "text": "De la douleur neuropathique à la neurostimulation."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "La maladie : Benzodiazépines, opioïdes, méprobamate."
     }
    ]
   },
@@ -8042,6 +8340,21 @@
      "to": "sphere9",
      "section": null,
      "text": "Le cathéter tout-en-un du système Affera."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Insuffisance cardiaque."
+    },
+    {
+     "to": "patho-tox-neuroleptiques",
+     "section": null,
+     "text": "Antipsychotiques."
+    },
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "Digoxine et chloroquine."
     }
    ]
   },
@@ -8078,6 +8391,21 @@
      "to": "asahi",
      "section": null,
      "text": "Les familles de guides Asahi."
+    },
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "Endocardite infectieuse."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "Maladie coronaire et infarctus."
+    },
+    {
+     "to": "patho-mps",
+     "section": null,
+     "text": "Mucopolysaccharidoses I et VI."
     }
    ]
   },
@@ -8119,6 +8447,16 @@
      "to": "radifocus",
      "section": null,
      "text": "Le guide hydrophile Radifocus Guide Wire M et la famille autour."
+    },
+    {
+     "to": "patho-infection-prothese-vasculaire",
+     "section": null,
+     "text": "Infection de prothèse vasculaire."
+    },
+    {
+     "to": "patho-occlusions-mixtes",
+     "section": null,
+     "text": "Occlusions artérielles mixtes."
     }
    ]
   },
@@ -8165,6 +8503,16 @@
      "to": "drainage",
      "section": null,
      "text": "Gravité, capillarité et aspiration."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Pneumonie et infections bronchiques."
+    },
+    {
+     "to": "patho-alpha1",
+     "section": null,
+     "text": "Déficit en alpha-1 antitrypsine."
     }
    ]
   },
@@ -8201,6 +8549,16 @@
      "to": "oxygenotherapie",
      "section": null,
      "text": "Interfaces et cibles d’oxygène, nébuliseurs, sondes d’aspiration."
+    },
+    {
+     "to": "patho-alpha1",
+     "section": null,
+     "text": "La maladie : Déficit en alpha-1 antitrypsine."
+    },
+    {
+     "to": "patho-tox-hemoglobine",
+     "section": null,
+     "text": "La maladie : Monoxyde de carbone, méthémoglobine."
     }
    ]
   },
@@ -8247,6 +8605,11 @@
      "to": "nutrition-enterale",
      "section": null,
      "text": "Choisir la voie et la sonde, contrôler la position, brancher sans erreur, régler la pompe, donner un médicament, préparer le domicile."
+    },
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Diarrhée infectieuse."
     }
    ]
   },
@@ -8625,6 +8988,11 @@
      "to": "sutures",
      "section": null,
      "text": "Le fil serti qui tient les tissus le temps de la cicatrisation."
+    },
+    {
+     "to": "patho-irradiation",
+     "section": null,
+     "text": "Irradiation et contamination."
     }
    ]
   },
@@ -8661,6 +9029,11 @@
      "to": "electrodes-seeg",
      "section": null,
      "text": "Localiser le foyer d’une épilepsie résistante aux médicaments."
+    },
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "La maladie : Trouble bipolaire."
     }
    ]
   },
@@ -8687,6 +9060,11 @@
      "to": "hemostatiques",
      "section": null,
      "text": "Colles de fibrine, TachoSil, collagène, gélatine, cellulose oxydée, scellants synthétiques."
+    },
+    {
+     "to": "patho-hemophilie",
+     "section": null,
+     "text": "La maladie : Hémophilies A et B."
     }
    ]
   },
@@ -8723,6 +9101,1613 @@
      "to": "sondes-intubation",
      "section": null,
      "text": "Standard, armée, préformée, laser, double lumière ; vidéolaryngoscopes, mandrins et accessoires."
+    }
+   ]
+  },
+  {
+   "id": "patho-sepsis",
+   "short": "Sepsis et bactériémie",
+   "title": "Sepsis et bactériémie : deux mots à ne pas confondre",
+   "track": "pat-infections",
+   "summary": "La bactériémie est un résultat de laboratoire, le sepsis une urgence clinique. Dépister, prélever, traiter dans l’heure, puis raccourcir.",
+   "statut": "Infectiologie, réanimation",
+   "fabricant": "Voir le texte",
+   "repere": "Surviving Sepsis Campaign 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "Quand la bactérie se fixe sur une valve."
+    },
+    {
+     "to": "picc-midline",
+     "section": null,
+     "text": "Le cathéter, porte d’entrée fréquente."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Purpura fébrile : l’urgence dans l’urgence."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "Une source fréquente de bactériémie."
+    },
+    {
+     "to": "patho-infection-prothese-vasculaire",
+     "section": null,
+     "text": "Infection de prothèse vasculaire."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Pneumonie et infections bronchiques."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "Infections génitales hautes."
+    }
+   ]
+  },
+  {
+   "id": "patho-meningite",
+   "short": "Méningite, encéphalite, purpura",
+   "title": "Méningite, encéphalite et purpura fulminans : les urgences infectieuses du cerveau",
+   "track": "pat-snc",
+   "summary": "Reconnaître une méningite, une encéphalite et un purpura fulminans, savoir quand la ponction lombaire attend, et donner antibiotique et dexaméthasone au bon moment.",
+   "statut": "Neurologie, infectiologie",
+   "fabricant": "Rare, urgence vitale",
+   "repere": "SPILF, actualisation 2017-2019",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Le choc septique et la première heure."
+    },
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Méninges, moelle et espaces de ponction."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "Le foyer ORL qui peut diffuser."
+    }
+   ]
+  },
+  {
+   "id": "patho-endocardite",
+   "short": "Endocardite infectieuse",
+   "title": "L’endocardite infectieuse : une infection sur la valve",
+   "track": "pat-coeur",
+   "summary": "Hémocultures et échographie pour le diagnostic, antibiotique long, chirurgie une fois sur deux, et une prévention réservée aux patients à haut risque.",
+   "statut": "Cardiologie, infectiologie",
+   "fabricant": "Rare et grave",
+   "repere": "ESC 2023, HAS octobre 2024",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Les maladies des valves."
+    },
+    {
+     "to": "chirurgie-cardiaque",
+     "section": null,
+     "text": "Les valves et leur chirurgie."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Les sondes et boîtiers qui peuvent s’infecter."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Bactériémie : la porte d’entrée."
+    }
+   ]
+  },
+  {
+   "id": "patho-infection-prothese-vasculaire",
+   "short": "Infection de prothèse vasculaire",
+   "title": "L’infection d’une prothèse vasculaire : prélever, opérer, traiter",
+   "track": "pat-infections",
+   "summary": "Angioscanner, avis chirurgical, hémocultures, prélèvements au bloc : l’ordre des gestes quand un pontage ou une endoprothèse s’infecte.",
+   "statut": "Chirurgie vasculaire, infectiologie",
+   "fabricant": "Rare et grave",
+   "repere": "Protocole local d’antibiothérapie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Pontages, stents et endoprothèses."
+    },
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "Les maladies qui mènent à la prothèse."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Reconnaître le choc septique."
+    }
+   ]
+  },
+  {
+   "id": "patho-lyme",
+   "short": "Maladie de Lyme",
+   "title": "La maladie de Lyme : de la piqûre de tique au traitement",
+   "track": "pat-zoonoses",
+   "summary": "Reconnaître l’érythème migrant sans prise de sang, choisir l’antibiotique et la durée selon la forme, d’après la HAS 2025.",
+   "statut": "Infectiologie",
+   "fabricant": "Fréquente en forêt et en zone rurale",
+   "repere": "HAS, février 2025",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-poux-tiques",
+     "section": null,
+     "text": "Les autres maladies transmises par les tiques et les poux."
+    },
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Brucellose, leptospirose, tularémie."
+    }
+   ]
+  },
+  {
+   "id": "patho-zoonoses",
+   "short": "Brucellose, leptospirose, tularémie",
+   "title": "Brucellose, leptospirose, tularémie : trois infections venues des animaux",
+   "track": "pat-zoonoses",
+   "summary": "Trois maladies à déclaration obligatoire, à évoquer devant une fièvre après un contact avec un animal, son lait ou de l’eau souillée.",
+   "statut": "Infectiologie",
+   "fabricant": "Rares en France",
+   "repere": "Déclaration obligatoire pour les trois",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-lyme",
+     "section": null,
+     "text": "La borréliose transmise par les tiques."
+    },
+    {
+     "to": "patho-poux-tiques",
+     "section": null,
+     "text": "Rickettsioses et fièvres récurrentes."
+    }
+   ]
+  },
+  {
+   "id": "patho-poux-tiques",
+   "short": "Typhus, fièvre boutonneuse, fièvres récurrentes",
+   "title": "Typhus, fièvre boutonneuse et fièvres récurrentes : les fièvres des poux et des tiques",
+   "track": "pat-zoonoses",
+   "summary": "Trois fièvres à vecteur : une tache noire, une éruption qui épargne les paumes, ou une fièvre qui revient. Doxycycline sans attendre la sérologie.",
+   "statut": "Infectiologie",
+   "fabricant": "Rares ; pourtour méditerranéen, précarité, voyage",
+   "repere": "Voir les sources",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-lyme",
+     "section": null,
+     "text": "L’autre maladie des tiques."
+    },
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Brucellose, leptospirose, tularémie."
+    }
+   ]
+  },
+  {
+   "id": "patho-infections-orl",
+   "short": "Angine, otite, sinusite",
+   "title": "Angine, otite, sinusite, rhinopharyngite : quand faut-il un antibiotique ?",
+   "track": "pat-orl-face",
+   "summary": "Le plus souvent, aucun antibiotique. Quand il en faut un, c’est presque toujours l’amoxicilline, pour une durée courte et précise.",
+   "statut": "ORL, médecine générale",
+   "fabricant": "Angine : environ 9 millions de cas par an en France",
+   "repere": "HAS, août 2024",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Oreille moyenne et sinus."
+    },
+    {
+     "to": "anat-gorge",
+     "section": null,
+     "text": "Pharynx et amygdales."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Quand l’infection descend."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "La complication à ne pas manquer."
+    },
+    {
+     "to": "patho-widal",
+     "section": null,
+     "text": "Syndrome de Widal."
+    }
+   ]
+  },
+  {
+   "id": "patho-pneumonie",
+   "short": "Pneumonie et infections bronchiques",
+   "title": "La pneumonie, la bronchite, la bronchiolite : les infections du poumon",
+   "track": "pat-poumons",
+   "summary": "Les règles ont changé en 2025 : amoxicilline 3 à 7 jours selon l’évolution, fluoroquinolone en dernier recours, hydrocortisone en réanimation.",
+   "statut": "Pneumologie, infectiologie",
+   "fabricant": "Pneumocoque : plus de 200 000 pneumonies par an (notes de cours)",
+   "repere": "SPILF et SPLF 2025, HAS 2024 et 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Lobes, bronches et alvéoles."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Quand l’oxygène manque."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "La sonde et la pneumonie acquise sous ventilation."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Les signes de gravité."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "Angine, otite, sinusite."
+    }
+   ]
+  },
+  {
+   "id": "patho-diarrhee",
+   "short": "Diarrhée infectieuse",
+   "title": "La diarrhée infectieuse : réhydrater d’abord",
+   "track": "pat-tube",
+   "summary": "Virus dans 80 % des cas. Reconnaître le syndrome, réhydrater, et savoir quand l’antibiotique aide ou devient dangereux.",
+   "statut": "Gastro-entérologie, infectiologie",
+   "fabricant": "Très fréquente ; 80 % d’origine virale",
+   "repere": "Voir les sources",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-digestif",
+     "section": null,
+     "text": "Le tube digestif."
+    },
+    {
+     "to": "patho-denutrition",
+     "section": null,
+     "text": "Quand les pertes durent."
+    }
+   ]
+  },
+  {
+   "id": "patho-hepatites",
+   "short": "Hépatites virales",
+   "title": "Les hépatites virales : A, B, C, D, E",
+   "track": "pat-tube",
+   "summary": "Cinq virus, deux voies de transmission. L’hépatite C se guérit, la B se contrôle, la D a enfin un traitement.",
+   "statut": "Hépatologie, infectiologie",
+   "fabricant": "287 millions de porteurs chroniques de B ou C dans le monde (OMS, 2024)",
+   "repere": "OMS 2026, AFEF 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le foie et ses vaisseaux."
+    },
+    {
+     "to": "patho-tox-paracetamol",
+     "section": null,
+     "text": "L’autre grande cause d’hépatite fulminante."
+    }
+   ]
+  },
+  {
+   "id": "patho-infection-urinaire",
+   "short": "Infections urinaires",
+   "title": "Les infections urinaires : cystite, pyélonéphrite, infection de l’homme",
+   "track": "pat-urinaire",
+   "summary": "Choisir l’examen, la molécule et la durée. Les règles pour l’homme ont changé en 2026 : la cystite se traite 7 jours, la prostatite 14.",
+   "statut": "Urologie, infectiologie",
+   "fabricant": "Très fréquente chez la femme",
+   "repere": "HAS 2024-2025, SPILF juin 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Reins, uretères et vessie."
+    },
+    {
+     "to": "sondes-urinaires",
+     "section": null,
+     "text": "La sonde, premier facteur de risque à l’hôpital."
+    },
+    {
+     "to": "endoprotheses-ureterales",
+     "section": null,
+     "text": "Drainer un rein infecté et bouché."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Quand l’infection passe dans le sang."
+    }
+   ]
+  },
+  {
+   "id": "patho-infections-genitales",
+   "short": "Infections génitales hautes",
+   "title": "Les infections génitales hautes : de la salpingite à l’abcès tubo-ovarien",
+   "track": "pat-gyneco",
+   "summary": "Endométrite, salpingite, pelvi-péritonite, abcès : une même maladie à des stades différents. Le schéma de référence associe trois antibiotiques.",
+   "statut": "Gynécologie, infectiologie",
+   "fabricant": "Femme jeune surtout",
+   "repere": "HAS décembre 2024, CNGOF et SPILF 2019",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-pelvis",
+     "section": null,
+     "text": "Utérus, trompes et ovaires."
+    },
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Les dispositifs de gynécologie."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Rupture d’abcès et sepsis."
+    }
+   ]
+  },
+  {
+   "id": "patho-insuffisance-cardiaque",
+   "short": "Insuffisance cardiaque",
+   "title": "L’insuffisance cardiaque : ce qui change avec les recommandations 2026",
+   "track": "pat-coeur",
+   "summary": "Un cœur qui se vide mal ou se remplit mal. Quatre médicaments associés dès le début, et des dispositifs quand ils ne suffisent plus.",
+   "statut": "Cardiologie",
+   "fabricant": "1 à 3 % de la population en France (notes de cours)",
+   "repere": "ESC 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Ventricules, valves et cycle cardiaque."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Resynchronisation et défibrillateur."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "Assistance ventriculaire et cœur artificiel."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Fibrillation atriale et troubles ventriculaires."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "L’infarctus, première cause."
+    }
+   ]
+  },
+  {
+   "id": "patho-coronaires",
+   "short": "Maladie coronaire et infarctus",
+   "title": "La maladie coronaire : sténose, infarctus, occlusion chronique",
+   "track": "pat-coeur",
+   "summary": "Une artère rétrécie n’est pas toujours un cœur qui souffre. Quand suffit la coronarographie, quand mesurer, quand poser un stent.",
+   "statut": "Cardiologie interventionnelle",
+   "fabricant": "Occlusion chronique : 15 à 20 % des coronarographies (notes)",
+   "repere": "ESC 2024",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Pourquoi une coronaire se bouche."
+    },
+    {
+     "to": "asahi",
+     "section": null,
+     "text": "Les guides pour franchir une occlusion chronique."
+    },
+    {
+     "to": "anat-coeur",
+     "section": null,
+     "text": "Le trajet des coronaires."
+    },
+    {
+     "to": "chirurgie-cardiaque",
+     "section": null,
+     "text": "Le pontage."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "La suite d’un infarctus."
+    },
+    {
+     "to": "patho-sapl",
+     "section": null,
+     "text": "Syndrome des antiphospholipides."
+    },
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Cannabis, cocaïne, MDMA, LSD."
+    }
+   ]
+  },
+  {
+   "id": "patho-occlusions-mixtes",
+   "short": "Occlusions artérielles mixtes",
+   "title": "Les occlusions mixtes des artères de jambe : plaque et caillot ensemble",
+   "track": "pat-arteres",
+   "summary": "Quand l’athérome et le thrombus bouchent la même artère : reconnaître, choisir entre aspirer et couper, connaître les limites des dispositifs.",
+   "statut": "Chirurgie vasculaire, radiologie interventionnelle",
+   "fabricant": "Voir le texte (chiffres non sourcés)",
+   "repere": "Notes personnelles, données fabricant",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Stents, ballons et pontages."
+    },
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "L’athérome et l’anévrisme."
+    },
+    {
+     "to": "radifocus",
+     "section": null,
+     "text": "Les guides pour franchir la lésion."
+    },
+    {
+     "to": "anat-vaisseaux",
+     "section": null,
+     "text": "Artères fémorale, poplitée et tibiales."
+    }
+   ]
+  },
+  {
+   "id": "patho-cancer-poumon",
+   "short": "Cancer du poumon",
+   "title": "Le cancer du poumon : non à petites cellules et à petites cellules",
+   "track": "pat-poumons",
+   "summary": "La fiche d’origine datait de 2013. Immunothérapie et thérapies ciblées ont changé le traitement à presque tous les stades.",
+   "statut": "Pneumologie, oncologie",
+   "fabricant": "52 777 nouveaux cas en 2023 en France",
+   "repere": "INCa 2024 et 2026, référentiels AURA 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Lobes et segments, base de la chirurgie."
+    },
+    {
+     "to": "anat-mediastin",
+     "section": null,
+     "text": "Les ganglions du bilan d’extension."
+    },
+    {
+     "to": "drainage",
+     "section": null,
+     "text": "Le drain après chirurgie du thorax."
+    },
+    {
+     "to": "agrafage",
+     "section": null,
+     "text": "Les agrafeuses de résection pulmonaire."
+    },
+    {
+     "to": "patho-tox-hap",
+     "section": null,
+     "text": "HAP et dioxines."
+    }
+   ]
+  },
+  {
+   "id": "patho-alpha1",
+   "short": "Déficit en alpha-1 antitrypsine",
+   "title": "Le déficit en alpha-1 antitrypsine : un emphysème d’origine génétique",
+   "track": "pat-poumons",
+   "summary": "Une protéine du foie qui manque au poumon. Qui dépister, à qui proposer les perfusions, et ce qu’elles ne font pas.",
+   "statut": "Pneumologie, hépatologie",
+   "fabricant": "Rare",
+   "repere": "PNDS 2022, HAS",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "Où mène l’emphysème."
+    },
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Alvéoles et tissu élastique."
+    },
+    {
+     "to": "med-oxygene",
+     "section": null,
+     "text": "L’oxygène au long cours."
+    }
+   ]
+  },
+  {
+   "id": "patho-widal",
+   "short": "Syndrome de Widal",
+   "title": "Le syndrome de Widal : asthme, polypes et intolérance à l’aspirine",
+   "track": "pat-poumons",
+   "summary": "Trois signes à relier, des anti-inflammatoires à bannir et des biothérapies désormais autorisées.",
+   "statut": "Pneumologie, ORL",
+   "fabricant": "3 à 20 % des asthmatiques",
+   "repere": "Revue médicale suisse 2020, EMA",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oreille-nez",
+     "section": null,
+     "text": "Cornets et sinus."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "La sinusite aiguë."
+    },
+    {
+     "to": "patho-angioedeme",
+     "section": null,
+     "text": "L’autre gonflement sans allergie."
+    }
+   ]
+  },
+  {
+   "id": "patho-depression",
+   "short": "Dépression",
+   "title": "La dépression : reconnaître, protéger, traiter",
+   "track": "pat-humeur",
+   "summary": "Neuf critères, deux semaines, une question sur le suicide à toujours poser. Et un traitement choisi selon la sévérité.",
+   "statut": "Psychiatrie, médecine générale",
+   "fabricant": "15,6 % des adultes sur 12 mois en 2024",
+   "repere": "HAS 2017, Santé publique France 2024",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "À écarter avant tout antidépresseur."
+    },
+    {
+     "to": "patho-tox-antidepresseurs",
+     "section": null,
+     "text": "Le surdosage."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "La stimulation cérébrale."
+    }
+   ]
+  },
+  {
+   "id": "patho-bipolaire",
+   "short": "Trouble bipolaire",
+   "title": "Le trouble bipolaire : manie, dépression et intervalles libres",
+   "track": "pat-humeur",
+   "summary": "Un diagnostic posé en moyenne 8 à 10 ans trop tard. Reconnaître la manie, choisir le régulateur, connaître les règles du valproate.",
+   "statut": "Psychiatrie",
+   "fabricant": "1 à 4 % de la population",
+   "repere": "HAS, ANSM, fiche VIDAL du valproate",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-depression",
+     "section": null,
+     "text": "L’épisode dépressif."
+    },
+    {
+     "to": "patho-tox-antidepresseurs",
+     "section": null,
+     "text": "Le surdosage en lithium."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Valproate, lamotrigine et carbamazépine."
+    },
+    {
+     "to": "patho-tox-neuroleptiques",
+     "section": null,
+     "text": "Antipsychotiques."
+    },
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Cannabis, cocaïne, MDMA, LSD."
+    }
+   ]
+  },
+  {
+   "id": "patho-hemophilie",
+   "short": "Hémophilies A et B",
+   "title": "L’hémophilie A et B : remplacer le facteur, ou s’en passer",
+   "track": "pat-coagulation",
+   "summary": "Facteur VIII ou IX manquant, saignements dans les articulations. Les traitements sous-cutanés ont changé la prévention ; le paysage bouge chaque année.",
+   "statut": "Hématologie",
+   "fabricant": "A : 1 garçon sur 5 000 ; B : 1 sur 30 000",
+   "repere": "PERMEDES 2025, EHC 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-willebrand",
+     "section": null,
+     "text": "L’autre maladie du saignement."
+    },
+    {
+     "to": "hemostatiques",
+     "section": null,
+     "text": "Les hémostatiques locaux au bloc."
+    },
+    {
+     "to": "med-colles-fibrine",
+     "section": null,
+     "text": "Les colles de fibrine."
+    }
+   ]
+  },
+  {
+   "id": "patho-willebrand",
+   "short": "Maladie de Willebrand",
+   "title": "La maladie de Willebrand : la plus fréquente des maladies du saignement",
+   "track": "pat-coagulation",
+   "summary": "Saignements de nez, règles abondantes, extractions dentaires. La desmopressine d’abord, le facteur ensuite.",
+   "statut": "Hématologie",
+   "fabricant": "0,6 à 1,3 % ; formes symptomatiques environ 1 sur 10 000",
+   "repere": "HAS 2023 (Veyvondi), EMA (Voncento)",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-hemophilie",
+     "section": null,
+     "text": "Les hémophilies A et B."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "Le Willebrand acquis sous assistance."
+    },
+    {
+     "to": "epistaxis",
+     "section": null,
+     "text": "Tamponner un saignement de nez."
+    },
+    {
+     "to": "patho-sapl",
+     "section": null,
+     "text": "Syndrome des antiphospholipides."
+    }
+   ]
+  },
+  {
+   "id": "patho-sapl",
+   "short": "Syndrome des antiphospholipides",
+   "title": "Le syndrome des antiphospholipides et sa forme catastrophique",
+   "track": "pat-immuno",
+   "summary": "Des anticorps qui font des caillots et des fausses couches. AVK plutôt qu’anticoagulant direct, et une forme foudroyante à connaître.",
+   "statut": "Médecine interne",
+   "fabricant": "Environ 40 à 50 pour 100 000 habitants",
+   "repere": "PNDS HAS 2022",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "L’infarctus du sujet jeune."
+    },
+    {
+     "to": "patho-willebrand",
+     "section": null,
+     "text": "Le saignement, l’image inverse."
+    }
+   ]
+  },
+  {
+   "id": "patho-angioedeme",
+   "short": "Angiœdème héréditaire",
+   "title": "L’angiœdème héréditaire : un gonflement que l’adrénaline ne soigne pas",
+   "track": "pat-immuno",
+   "summary": "Crises de gonflement sans urticaire, dues à la bradykinine. Corticoïdes et antihistaminiques n’y font rien ; il faut le bon médicament sous la main.",
+   "statut": "Immunologie, urgences",
+   "fabricant": "Environ 1 sur 50 000",
+   "repere": "PNDS CREAK, EMA 2025-2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-widal",
+     "section": null,
+     "text": "L’intolérance aux AINS."
+    },
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "Quand la gorge gonfle."
+    }
+   ]
+  },
+  {
+   "id": "patho-porphyries",
+   "short": "Porphyries aiguës",
+   "title": "Les porphyries hépatiques aiguës : un ventre douloureux et des urines rouges",
+   "track": "pat-rares",
+   "summary": "Une douleur abdominale intense sans cause, des médicaments interdits et deux traitements : l’hémine et le givosiran.",
+   "statut": "Hépatologie, maladies rares",
+   "fabricant": "Rare",
+   "repere": "EMA, PERMEDES 2025",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-plomb",
+     "section": null,
+     "text": "Le plomb bloque la même voie."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "Le foie, usine de l’hème."
+    },
+    {
+     "to": "patho-mps",
+     "section": null,
+     "text": "Une autre maladie enzymatique."
+    }
+   ]
+  },
+  {
+   "id": "patho-mps",
+   "short": "Mucopolysaccharidoses I et VI",
+   "title": "Les mucopolysaccharidoses I et VI : quand la cellule ne recycle plus",
+   "track": "pat-rares",
+   "summary": "Deux maladies de surcharge. L’une touche le cerveau dans sa forme sévère, l’autre non. Enzyme à vie, greffe pour quelques-uns.",
+   "statut": "Maladies rares, pédiatrie",
+   "fabricant": "MPS I : 8 à 10 nouveaux cas par an en France",
+   "repere": "HAS, EMA",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-rachis",
+     "section": null,
+     "text": "La compression de la moelle."
+    },
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Les valves épaissies."
+    },
+    {
+     "to": "patho-porphyries",
+     "section": null,
+     "text": "Une autre enzyme en défaut."
+    },
+    {
+     "to": "voies-aeriennes",
+     "section": null,
+     "text": "L’intubation difficile."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-conduite",
+   "short": "Conduite devant une intoxication",
+   "title": "Devant une intoxication : reconnaître, protéger, trouver l’antidote",
+   "track": "pat-tox-med",
+   "summary": "Le cours à lire en premier : appeler, reconnaître un toxidrome, décontaminer quand c’est utile, et le tableau des antidotes.",
+   "statut": "Toxicologie, urgences",
+   "fabricant": "Cours de méthode",
+   "repere": "EXTRIP, résumés des caractéristiques",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-paracetamol",
+     "section": null,
+     "text": "Le surdosage le plus courant à connaître."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "Benzodiazépines et opioïdes."
+    },
+    {
+     "to": "patho-tox-antidepresseurs",
+     "section": null,
+     "text": "Tricycliques, ISRS, lithium."
+    },
+    {
+     "to": "patho-tox-hemoglobine",
+     "section": null,
+     "text": "Monoxyde de carbone."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "Assister la respiration."
+    },
+    {
+     "to": "patho-tox-neuroleptiques",
+     "section": null,
+     "text": "Antipsychotiques."
+    },
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "Digoxine et chloroquine."
+    },
+    {
+     "to": "patho-tox-alcools",
+     "section": null,
+     "text": "Alcool, méthanol, glycols."
+    },
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Cannabis, cocaïne, MDMA, LSD."
+    },
+    {
+     "to": "patho-tox-solvants",
+     "section": null,
+     "text": "Benzène et solvants."
+    },
+    {
+     "to": "patho-tox-plomb",
+     "section": null,
+     "text": "Saturnisme."
+    },
+    {
+     "to": "patho-tox-pesticides",
+     "section": null,
+     "text": "Organophosphorés et carbamates."
+    },
+    {
+     "to": "patho-irradiation",
+     "section": null,
+     "text": "Irradiation et contamination."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-paracetamol",
+   "short": "Paracétamol et aspirine",
+   "title": "Intoxication au paracétamol et à l’aspirine",
+   "track": "pat-tox-med",
+   "summary": "L’un détruit le foie en silence, l’autre dérègle la respiration. Quand doser, quand donner la N-acétylcystéine, quand dialyser.",
+   "statut": "Toxicologie, hépatologie",
+   "fabricant": "Médicaments les plus vendus",
+   "repere": "Protocole SPD 2026, EXTRIP 2015",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "Les autres hépatites."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-sedatifs",
+   "short": "Benzodiazépines, opioïdes, méprobamate",
+   "title": "Intoxication aux benzodiazépines, aux opioïdes et au méprobamate",
+   "track": "pat-tox-med",
+   "summary": "Trois comas calmes. Un antidote qui sauve, la naloxone ; un autre à manier avec prudence, le flumazénil.",
+   "statut": "Toxicologie, urgences",
+   "fabricant": "Très fréquentes, surtout en association",
+   "repere": "Résumés des caractéristiques, ANSM",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "Opioïdes et douleur."
+    },
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "Protéger les voies aériennes."
+    },
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Cannabis, cocaïne, MDMA, LSD."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-neuroleptiques",
+   "short": "Antipsychotiques",
+   "title": "Intoxication aux antipsychotiques et syndrome malin",
+   "track": "pat-tox-med",
+   "summary": "Coma, torsades de pointes, mouvements anormaux. Et le syndrome malin, qui survient à dose normale.",
+   "statut": "Toxicologie, psychiatrie",
+   "fabricant": "Syndrome malin : rare",
+   "repere": "Notes de cours, connaissance générale",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "Une de leurs indications."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Les torsades de pointes."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-antidepresseurs",
+   "short": "Antidépresseurs et lithium",
+   "title": "Intoxication aux antidépresseurs et au lithium",
+   "track": "pat-tox-med",
+   "summary": "Le tricyclique tue par le cœur, l’ISRS presque jamais seul, le lithium par le cerveau. Bicarbonate, refroidissement ou dialyse.",
+   "statut": "Toxicologie, psychiatrie",
+   "fabricant": "Fréquente",
+   "repere": "EXTRIP 2015",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-depression",
+     "section": null,
+     "text": "Le contexte à traiter ensuite."
+    },
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "Le lithium au quotidien."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-cardiotropes",
+   "short": "Digoxine et chloroquine",
+   "title": "Intoxication à la digoxine et à la chloroquine",
+   "track": "pat-tox-med",
+   "summary": "Deux toxiques du cœur au potassium opposé. Haut avec la digoxine, bas avec la chloroquine : cela change tout.",
+   "statut": "Toxicologie, cardiologie",
+   "fabricant": "Rare et grave",
+   "repere": "DigiFab, Riou 1988",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Blocs et arythmies."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Le stimulateur."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-alcools",
+   "short": "Alcool, méthanol, glycols",
+   "title": "Intoxication à l’alcool, au méthanol et aux glycols",
+   "track": "pat-tox-gaz",
+   "summary": "Trois ivresses qui se ressemblent. Le méthanol rend aveugle, l’antigel bloque le rein, et le fomépizole change le pronostic s’il est donné tôt.",
+   "statut": "Toxicologie, urgences",
+   "fabricant": "Éthanol très fréquent ; méthanol par épidémies",
+   "repere": "EXTRIP 2015 et 2023, INRS",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-tox-solvants",
+     "section": null,
+     "text": "Les autres solvants."
+    },
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Le rein, cible de l’oxalate."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-hemoglobine",
+   "short": "Monoxyde de carbone, méthémoglobine",
+   "title": "Monoxyde de carbone et méthémoglobine : l’oxymètre ment",
+   "track": "pat-tox-gaz",
+   "summary": "Deux façons de rendre l’hémoglobine inutile. L’oxymètre de doigt rassure à tort, seule la co-oxymétrie répond.",
+   "statut": "Toxicologie, urgences",
+   "fabricant": "Monoxyde de carbone : surtout l’hiver",
+   "repere": "EMA (bleu de méthylène), notes de cours",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "oxygenotherapie",
+     "section": null,
+     "text": "Masques et débits."
+    },
+    {
+     "to": "med-oxygene",
+     "section": null,
+     "text": "L’oxygène est un médicament."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-drogues",
+   "short": "Cannabis, cocaïne, MDMA, LSD",
+   "title": "Intoxication au cannabis, à la cocaïne, aux amphétamines, à la MDMA et au LSD",
+   "track": "pat-tox-gaz",
+   "summary": "Calmer, refroidir, regarder l’ECG. Une benzodiazépine et un lieu calme règlent la plupart des situations.",
+   "statut": "Toxicologie, addictologie",
+   "fabricant": "Voir le texte",
+   "repere": "ANSM 2026",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "Les opioïdes."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "L’infarctus sous cocaïne."
+    },
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "L’excitation sans drogue."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-solvants",
+   "short": "Benzène et solvants",
+   "title": "Intoxication au benzène, au toluène et aux solvants chlorés",
+   "track": "pat-tox-indus",
+   "summary": "Le benzène atteint la moelle et donne des leucémies. Les autres solvants endorment et dérèglent le cœur. Les seuils ont baissé.",
+   "statut": "Toxicologie, santé au travail",
+   "fabricant": "Exposition surtout professionnelle",
+   "repere": "Décret 2024-307, INRS",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-tox-alcools",
+     "section": null,
+     "text": "Les éthers de glycol."
+    },
+    {
+     "to": "patho-tox-hap",
+     "section": null,
+     "text": "Les hydrocarbures polycycliques."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-plomb",
+   "short": "Saturnisme",
+   "title": "Le saturnisme : l’intoxication au plomb",
+   "track": "pat-tox-indus",
+   "summary": "Un métal qui se cache dans les vieilles peintures et dans l’os. Déclaration dès 50 µg/L chez l’enfant.",
+   "statut": "Toxicologie, pédiatrie, santé au travail",
+   "fabricant": "Enfant en logement ancien, travailleurs exposés",
+   "repere": "Santé publique France, INRS",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-porphyries",
+     "section": null,
+     "text": "La même voie de l’hème."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-hap",
+   "short": "HAP et dioxines",
+   "title": "Hydrocarbures polycycliques et dioxines : les polluants de la combustion",
+   "track": "pat-tox-indus",
+   "summary": "Peu d’urgences, beaucoup d’années. L’un abîme l’ADN, l’autre s’accumule dans la graisse. La dose tolérable a encore baissé en 2026.",
+   "statut": "Toxicologie, santé environnementale",
+   "fabricant": "Exposition de toute la population, à faible dose",
+   "repere": "EFSA 2026, CIRC",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-solvants",
+     "section": null,
+     "text": "Le benzène, un seul cycle."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "Le cancer favorisé par la fumée."
+    }
+   ]
+  },
+  {
+   "id": "patho-tox-pesticides",
+   "short": "Organophosphorés et carbamates",
+   "title": "Intoxication aux organophosphorés et aux carbamates",
+   "track": "pat-tox-indus",
+   "summary": "Pupilles serrées, salive, bronches noyées. De l’atropine à doses doublées jusqu’à assécher les poumons, et des soignants protégés.",
+   "statut": "Toxicologie, réanimation",
+   "fabricant": "Rare en France, majeure dans le monde",
+   "repere": "Eddleston 2016, notes de cours",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "Les toxidromes."
+    },
+    {
+     "to": "ventilation",
+     "section": null,
+     "text": "La ventilation prolongée."
+    }
+   ]
+  },
+  {
+   "id": "patho-irradiation",
+   "short": "Irradiation et contamination",
+   "title": "Irradiation et contamination radioactive",
+   "track": "pat-tox-indus",
+   "summary": "Être irradié n’est pas être contaminé. L’urgence vitale passe avant la décontamination, et chaque radioélément a son antidote.",
+   "statut": "Médecine nucléaire, urgences",
+   "fabricant": "Accidents exceptionnels",
+   "repere": "ASNR, notes de cours",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Spécialité",
+    "fabricant": "Fréquence",
+    "repere": "Référence"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "Le tableau des antidotes."
+    },
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "Les plaies longues à guérir."
     }
    ]
   }
@@ -10552,6 +12537,20 @@
    "subject": "pathologies"
   },
   {
+   "id": "pat-psy",
+   "name": "Psychiatrie",
+   "short": "Psychiatrie",
+   "desc": "Dépression et trouble bipolaire.",
+   "part": "pat-spec",
+   "icon": "brain",
+   "color": "#7a3f8f",
+   "color_dark": "#d9a3ea",
+   "pastel": "#efe2f3",
+   "ink": "#7a3f8f",
+   "dark": "#d9a3ea",
+   "subject": "pathologies"
+  },
+  {
    "id": "pat-ophta",
    "name": "Ophtalmologie",
    "short": "Ophtalmologie",
@@ -10650,10 +12649,24 @@
    "subject": "pathologies"
   },
   {
+   "id": "pat-hemato",
+   "name": "Sang et immunité",
+   "short": "Sang, immunité",
+   "desc": "Maladies du saignement, caillots et angiœdème.",
+   "part": "pat-spec",
+   "icon": "drop",
+   "color": "#a3303a",
+   "color_dark": "#f39aa2",
+   "pastel": "#f6e0e2",
+   "ink": "#a3303a",
+   "dark": "#f39aa2",
+   "subject": "pathologies"
+  },
+  {
    "id": "pat-general",
    "name": "Plaies, infections et métabolisme",
    "short": "Transversal",
-   "desc": "Plaies chroniques, infections, diabète, cancer.",
+   "desc": "Plaies chroniques, infections, zoonoses, maladies rares, diabète.",
    "part": "pat-trans",
    "icon": "microbe",
    "color": "#0b7a70",
@@ -10661,6 +12674,20 @@
    "pastel": "#dcedeb",
    "ink": "#0b7a70",
    "dark": "#5fd6ca",
+   "subject": "pathologies"
+  },
+  {
+   "id": "pat-toxico",
+   "name": "Toxicologie",
+   "short": "Toxicologie",
+   "desc": "Médicaments, drogues, gaz, solvants, métaux.",
+   "part": "pat-trans",
+   "icon": "flask",
+   "color": "#5c6b00",
+   "color_dark": "#cbd85f",
+   "pastel": "#ebeed6",
+   "ink": "#5c6b00",
+   "dark": "#cbd85f",
    "subject": "pathologies"
   }
  ],

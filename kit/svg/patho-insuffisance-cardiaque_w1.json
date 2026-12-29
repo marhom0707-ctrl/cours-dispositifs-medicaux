@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "cols": 2,
+ "title": "FEVG réduite : quatre médicaments dès le début",
+ "cards": [
+  {
+   "title": "Bêta-bloquant",
+   "text": "Ralentit et protège le cœur. Surveiller pouls et pression."
+  },
+  {
+   "title": "IEC ou sacubitril-valsartan",
+   "text": "Freine le système rénine-angiotensine. Surveiller potassium et créatinine."
+  },
+  {
+   "title": "Antagoniste minéralocorticoïde",
+   "text": "Bloque l’aldostérone. Surveiller le potassium."
+  },
+  {
+   "title": "Gliflozine",
+   "text": "Utile quelle que soit la FEVG. Surveiller mycose génitale et acidocétose.",
+   "accent": true
+  }
+ ],
+ "note": "D’après l’ESC 2026. Doses augmentées toutes les 1 à 2 semaines."
+}

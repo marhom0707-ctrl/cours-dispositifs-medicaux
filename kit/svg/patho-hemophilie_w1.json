@@ -1,0 +1,48 @@
+{
+ "type": "tree",
+ "title": "Hémophilie : remplacer le facteur ou s’en passer",
+ "root": {
+  "label": "Prévenir les saignements",
+  "children": [
+   {
+    "label": "Remplacer",
+    "sub": "par voie veineuse",
+    "children": [
+     {
+      "label": "Hémophilie A",
+      "sub": "Facteur VIII"
+     },
+     {
+      "label": "Hémophilie B",
+      "sub": "Facteur IX"
+     }
+    ]
+   },
+   {
+    "label": "Sans facteur",
+    "sub": "sous la peau",
+    "children": [
+     {
+      "label": "Hémophilie A",
+      "sub": "Émicizumab",
+      "accent": true
+     },
+     {
+      "label": "Hémophilies A et B",
+      "sub": "Marstacimab, concizumab"
+     }
+    ]
+   },
+   {
+    "label": "Thérapie génique",
+    "children": [
+     {
+      "label": "Hémophilie B",
+      "sub": "Hemgenix, une perfusion"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "D’après PERMEDES 2025 et l’EHC (juillet 2026). Disponibilité en France à vérifier pour les plus récents."
+}

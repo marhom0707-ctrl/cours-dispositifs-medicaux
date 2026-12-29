@@ -1,0 +1,22 @@
+{
+ "type": "cards",
+ "cols": 3,
+ "arrows": "h",
+ "title": "Dépression : le traitement suit la sévérité",
+ "cards": [
+  {
+   "title": "Légère",
+   "text": "Psychothérapie, activité physique, suivi. Pas d’antidépresseur d’emblée."
+  },
+  {
+   "title": "Modérée",
+   "text": "Psychothérapie, et antidépresseur selon les cas."
+  },
+  {
+   "title": "Sévère",
+   "text": "Antidépresseur et psychothérapie. Hôpital si risque suicidaire.",
+   "accent": true
+  }
+ ],
+ "note": "D’après la HAS, 2017. À chaque étape : évaluer le risque suicidaire et chercher un trouble bipolaire."
+}
