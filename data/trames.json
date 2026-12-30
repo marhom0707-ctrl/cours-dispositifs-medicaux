@@ -391,5 +391,81 @@
     "quoi": "Chaque source avec son lien et sa date. Signaler ce qui n’a pas pu être vérifié."
    }
   ]
+ },
+ "microbiologie": {
+  "titre": "La trame d’un cours sur un microbe",
+  "intro": "Un cours par microbe. La maladie, ses signes et sa prise en charge détaillée sont dans les cours de pathologies.",
+  "question": "Où vit-il, comment passe-t-il, comment le trouve-t-on, et à quoi résiste-t-il ?",
+  "fiche": [
+   [
+    "Type",
+    "Bactérie (Gram et forme), virus (ADN ou ARN, nu ou enveloppé) ou prion"
+   ],
+   [
+    "Réservoir",
+    "Homme, animal ou environnement"
+   ],
+   [
+    "Maladies",
+    "Les deux ou trois principales"
+   ]
+  ],
+  "exemple": "micro-meningocoque",
+  "schemas": "Le cycle du réservoir à l’homme ; l’algorithme de diagnostic ; la lecture d’une sérologie.",
+  "sources": [
+   "Santé publique France pour les chiffres",
+   "Centres nationaux de référence",
+   "HAS et SPILF pour les traitements",
+   "INRS (EFICATT) pour les risques au travail",
+   "Institut Pasteur",
+   "OMS"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "5 à 6 puces : ce qu’il est, d’où il vient, le piège, le traitement de base, la prévention."
+   },
+   {
+    "titre": "Réservoir et transmission",
+    "quoi": "Où il vit, comment il passe, qui est exposé, les chiffres français avec l’année."
+   },
+   {
+    "titre": "Pouvoir pathogène",
+    "quoi": "Ce qui le rend dangereux, en trois ou quatre armes."
+   },
+   {
+    "titre": "Maladies provoquées",
+    "quoi": "Un tableau, avec un lien vers les cours de pathologies."
+   },
+   {
+    "titre": "Diagnostic au laboratoire",
+    "quoi": "Quel prélèvement, quel test, comment lire le résultat, ce qui trompe."
+   },
+   {
+    "titre": "Sensibilité et résistances",
+    "quoi": "Résistances naturelles d’abord, puis acquises, avec la date des chiffres."
+   },
+   {
+    "titre": "Traitement en bref",
+    "quoi": "Un tableau : situation, traitement, durée. Le détail reste dans la pathologie."
+   },
+   {
+    "titre": "Prévention",
+    "quoi": "Hygiène, précautions, vaccin, contacts, déclaration obligatoire."
+   },
+   {
+    "titre": "Points corrigés ou nuancés",
+    "quoi": "Si le cours part de notes : ce qui a changé et pourquoi.",
+    "option": true
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "5 à 6 questions avec leur réponse courte, réutilisables en cartes Anki."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
  }
 }

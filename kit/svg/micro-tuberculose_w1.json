@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Tuberculose : quatre résultats, quatre délais",
+ "cols": 2,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Examen direct",
+   "text": "Quelques heures. Positif : patient très contagieux. Négatif : n’élimine rien."
+  },
+  {
+   "title": "2. PCR",
+   "text": "Un jour environ. Confirme le bacille et cherche la résistance à la rifampicine."
+  },
+  {
+   "title": "3. Culture",
+   "text": "1 à 3 semaines, parfois plus. C’est la référence.",
+   "accent": true
+  },
+  {
+   "title": "4. Antibiogramme",
+   "text": "Après la culture. Valide les 4 mois à 2 antibiotiques."
+  }
+ ],
+ "note": "D’après la fiche de cours. Prélever trois fois, avant tout antibiotique."
+}

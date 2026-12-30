@@ -1,0 +1,26 @@
+{
+ "type": "ladder",
+ "title": "CMV et grossesse : dépister tôt pour pouvoir traiter",
+ "steps": [
+  {
+   "q": "IgG positives avant la grossesse ?",
+   "out": "Pas de dépistage",
+   "out_sub": "Hygiène quand même",
+   "side_label": "oui"
+  },
+  {
+   "q": "Sérologies du 1er trimestre toutes négatives ?",
+   "sub": "répétées chaque mois jusqu’à 14 semaines",
+   "out": "Pas d’infection",
+   "out_sub": "Hygiène jusqu’à la fin du trimestre",
+   "side_label": "oui"
+  }
+ ],
+ "between_label": "non",
+ "final": {
+  "title": "Primo-infection récente",
+  "text": "Valaciclovir 8 g par jour, amniocentèse à partir de 18 semaines, suivi spécialisé"
+ },
+ "final_label_text": "non",
+ "note": "D’après la HAS, juin 2025 et juillet 2026. L’avidité des IgG aide à dater l’infection."
+}

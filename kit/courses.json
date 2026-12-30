@@ -1076,6 +1076,248 @@
    "why": "",
    "group": "pat-toxico",
    "icon": "alert"
+  },
+  {
+   "id": "mic-classer",
+   "name": "Repères",
+   "sub": "Gram, virus nus et enveloppés",
+   "why": "Le cours à lire avant les autres.",
+   "group": "mic-bases",
+   "icon": "flask"
+  },
+  {
+   "id": "mic-coques-pos",
+   "name": "Coques à Gram positif",
+   "sub": "Staphylocoque et streptocoques",
+   "why": "",
+   "group": "mic-gpos",
+   "icon": "microbe",
+   "planned": [
+    "Staphylocoques à coagulase négative",
+    "Entérocoques"
+   ],
+   "links": [
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "L’endocardite et ses germes."
+    }
+   ]
+  },
+  {
+   "id": "mic-bacilles-pos",
+   "name": "Bacilles à Gram positif",
+   "sub": "Listeria, C. difficile",
+   "why": "",
+   "group": "mic-gpos",
+   "icon": "microbe",
+   "planned": [
+    "Clostridium tetani et botulinum",
+    "Bacillus cereus"
+   ]
+  },
+  {
+   "id": "mic-neisseria",
+   "name": "Neisseria",
+   "sub": "Méningocoque et gonocoque",
+   "why": "",
+   "group": "mic-gneg",
+   "icon": "microbe"
+  },
+  {
+   "id": "mic-enterobacteries",
+   "name": "Entérobactéries",
+   "sub": "E. coli, salmonelles, shigelles",
+   "why": "",
+   "group": "mic-gneg",
+   "icon": "microbe",
+   "planned": [
+    "Klebsiella pneumoniae et carbapénémases",
+    "Yersinia"
+   ],
+   "links": [
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "Les infections urinaires et leurs traitements."
+    }
+   ]
+  },
+  {
+   "id": "mic-digestif",
+   "name": "Bacilles courbes",
+   "sub": "Campylobacter, Helicobacter",
+   "why": "",
+   "group": "mic-gneg",
+   "icon": "intestine",
+   "planned": [
+    "Vibrio cholerae"
+   ],
+   "links": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Trier les diarrhées infectieuses."
+    }
+   ]
+  },
+  {
+   "id": "mic-respiratoire",
+   "name": "Bacilles du poumon et de l’eau",
+   "sub": "Haemophilus, Legionella, Pseudomonas",
+   "why": "",
+   "group": "mic-gneg",
+   "icon": "lungs",
+   "planned": [
+    "Acinetobacter baumannii",
+    "Bordetella pertussis"
+   ],
+   "links": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La pneumonie et ses antibiotiques."
+    }
+   ]
+  },
+  {
+   "id": "mic-myco",
+   "name": "Mycobactéries",
+   "sub": "Tuberculose",
+   "why": "",
+   "group": "mic-autres",
+   "icon": "lungs",
+   "planned": [
+    "Mycobactéries atypiques"
+   ]
+  },
+  {
+   "id": "mic-ist",
+   "name": "Bactéries des IST",
+   "sub": "Chlamydia, tréponème",
+   "why": "",
+   "group": "mic-autres",
+   "icon": "microbe",
+   "planned": [
+    "Mycoplasma genitalium"
+   ],
+   "links": [
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "Le gonocoque, rangé avec les Neisseria."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "Les infections génitales."
+    }
+   ]
+  },
+  {
+   "id": "mic-zoonoses",
+   "name": "Bactéries venues de l’animal",
+   "sub": "Borrelia, leptospires, rickettsies, Brucella, Francisella",
+   "why": "",
+   "group": "mic-autres",
+   "icon": "microbe",
+   "planned": [
+    "Pasteurella",
+    "Coxiella burnetii",
+    "Bartonella"
+   ],
+   "links": [
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Les zoonoses, côté maladie."
+    }
+   ]
+  },
+  {
+   "id": "mic-virus-resp",
+   "name": "Virus respiratoires",
+   "sub": "Grippe",
+   "why": "",
+   "group": "mic-virus",
+   "icon": "lungs",
+   "planned": [
+    "SARS-CoV-2",
+    "Virus respiratoire syncytial"
+   ]
+  },
+  {
+   "id": "mic-ist-virus",
+   "name": "VIH et papillomavirus",
+   "sub": "Virus des IST",
+   "why": "",
+   "group": "mic-virus",
+   "icon": "shield"
+  },
+  {
+   "id": "mic-herpes",
+   "name": "Herpèsvirus",
+   "sub": "Herpès simplex, cytomégalovirus",
+   "why": "",
+   "group": "mic-virus",
+   "icon": "shield",
+   "planned": [
+    "Virus varicelle-zona",
+    "Virus d’Epstein-Barr"
+   ]
+  },
+  {
+   "id": "mic-hepatites",
+   "name": "Virus des hépatites",
+   "sub": "Hépatites A, B et C",
+   "why": "",
+   "group": "mic-virus",
+   "icon": "shield",
+   "planned": [
+    "Virus de l’hépatite delta",
+    "Virus de l’hépatite E"
+   ],
+   "links": [
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "Les hépatites comparées."
+    }
+   ]
+  },
+  {
+   "id": "mic-virus-enfant",
+   "name": "Virus de l’enfant et de la grossesse",
+   "sub": "Rubéole, entérovirus, rotavirus",
+   "why": "",
+   "group": "mic-virus",
+   "icon": "shield",
+   "planned": [
+    "Rougeole",
+    "Norovirus"
+   ],
+   "links": [
+    {
+     "to": "micro-cmv",
+     "section": null,
+     "text": "Le CMV, rangé avec les herpèsvirus."
+    }
+   ]
+  },
+  {
+   "id": "mic-prion",
+   "name": "Prions",
+   "sub": "Agents transmissibles non conventionnels",
+   "why": "",
+   "group": "mic-prions",
+   "icon": "brain",
+   "links": [
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Le circuit de stérilisation."
+    }
+   ]
   }
  ],
  "courses": [
@@ -2061,6 +2303,11 @@
      "to": "circuit-dm",
      "section": null,
      "text": "Le circuit des dispositifs à usage unique, à comparer."
+    },
+    {
+     "to": "micro-prions",
+     "section": null,
+     "text": "Tissus à risque et calendrier du protocole prion."
     }
    ]
   },
@@ -2095,6 +2342,11 @@
      "to": "lubrification-moteurs",
      "section": null,
      "text": "Ce qu’on fait juste avant d’emballer."
+    },
+    {
+     "to": "micro-prions",
+     "section": null,
+     "text": "Tissus à risque et calendrier du protocole prion."
     }
    ]
   },
@@ -3020,6 +3272,11 @@
      "to": "patho-tox-sedatifs",
      "section": null,
      "text": "La maladie : Benzodiazépines, opioïdes, méprobamate."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "Le germe des ventilateurs et des points d’eau."
     }
    ]
   },
@@ -9159,6 +9416,16 @@
      "to": "patho-infections-genitales",
      "section": null,
      "text": "Infections génitales hautes."
+    },
+    {
+     "to": "micro-staph-aureus",
+     "section": null,
+     "text": "SASM, SARM, toxines et biofilm."
+    },
+    {
+     "to": "micro-reperes",
+     "section": null,
+     "text": "Classer les microbes et connaître leurs résistances naturelles."
     }
    ]
   },
@@ -9197,6 +9464,21 @@
      "to": "patho-infections-orl",
      "section": null,
      "text": "Le foyer ORL qui peut diffuser."
+    },
+    {
+     "to": "micro-meningocoque",
+     "section": null,
+     "text": "Sérogroupes, contacts et vaccins."
+    },
+    {
+     "to": "micro-listeria",
+     "section": null,
+     "text": "La bactérie qui résiste aux céphalosporines."
+    },
+    {
+     "to": "micro-enterovirus",
+     "section": null,
+     "text": "La première cause des méningites virales."
     }
    ]
   },
@@ -9238,6 +9520,11 @@
      "to": "patho-sepsis",
      "section": null,
      "text": "Bactériémie : la porte d’entrée."
+    },
+    {
+     "to": "micro-staph-aureus",
+     "section": null,
+     "text": "SASM, SARM, toxines et biofilm."
     }
    ]
   },
@@ -9274,6 +9561,11 @@
      "to": "patho-sepsis",
      "section": null,
      "text": "Reconnaître le choc septique."
+    },
+    {
+     "to": "micro-staph-aureus",
+     "section": null,
+     "text": "SASM, SARM, toxines et biofilm."
     }
    ]
   },
@@ -9305,6 +9597,11 @@
      "to": "patho-zoonoses",
      "section": null,
      "text": "Brucellose, leptospirose, tularémie."
+    },
+    {
+     "to": "micro-borrelia",
+     "section": null,
+     "text": "Réservoirs, tiques et fièvres récurrentes."
     }
    ]
   },
@@ -9336,6 +9633,16 @@
      "to": "patho-poux-tiques",
      "section": null,
      "text": "Rickettsioses et fièvres récurrentes."
+    },
+    {
+     "to": "micro-leptospira",
+     "section": null,
+     "text": "La bactérie de l’eau et des rats."
+    },
+    {
+     "to": "micro-brucella-francisella",
+     "section": null,
+     "text": "Deux zoonoses à signaler au laboratoire."
     }
    ]
   },
@@ -9367,6 +9674,16 @@
      "to": "patho-zoonoses",
      "section": null,
      "text": "Brucellose, leptospirose, tularémie."
+    },
+    {
+     "to": "micro-rickettsies",
+     "section": null,
+     "text": "Tique, puce ou pou : un vecteur par bactérie."
+    },
+    {
+     "to": "micro-borrelia",
+     "section": null,
+     "text": "Réservoirs, tiques et fièvres récurrentes."
     }
    ]
   },
@@ -9413,6 +9730,16 @@
      "to": "patho-widal",
      "section": null,
      "text": "Syndrome de Widal."
+    },
+    {
+     "to": "micro-strepto-a",
+     "section": null,
+     "text": "De l’angine au choc toxique."
+    },
+    {
+     "to": "micro-haemophilus",
+     "section": null,
+     "text": "Le germe des otites et de la BPCO."
     }
    ]
   },
@@ -9461,6 +9788,16 @@
      "to": "patho-infections-orl",
      "section": null,
      "text": "Angine, otite, sinusite."
+    },
+    {
+     "to": "micro-pneumocoque",
+     "section": null,
+     "text": "Le premier germe, ses résistances et ses vaccins."
+    },
+    {
+     "to": "micro-legionella",
+     "section": null,
+     "text": "La bactérie de l’eau, hors de portée de l’amoxicilline."
     }
    ]
   },
@@ -9492,6 +9829,21 @@
      "to": "patho-denutrition",
      "section": null,
      "text": "Quand les pertes durent."
+    },
+    {
+     "to": "micro-c-difficile",
+     "section": null,
+     "text": "La diarrhée après antibiotique."
+    },
+    {
+     "to": "micro-e-coli",
+     "section": null,
+     "text": "Pathovars, BLSE et résistances en 2025."
+    },
+    {
+     "to": "micro-rotavirus",
+     "section": null,
+     "text": "La gastro-entérite du nourrisson et son vaccin."
     }
    ]
   },
@@ -9523,6 +9875,21 @@
      "to": "patho-tox-paracetamol",
      "section": null,
      "text": "L’autre grande cause d’hépatite fulminante."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "Lire les marqueurs, protéger, contrôler."
+    },
+    {
+     "to": "micro-vhc",
+     "section": null,
+     "text": "Le virus que l’on guérit."
+    },
+    {
+     "to": "micro-vha",
+     "section": null,
+     "text": "La forme des aliments et des voyages."
     }
    ]
   },
@@ -9566,6 +9933,11 @@
      "to": "patho-sepsis",
      "section": null,
      "text": "Quand l’infection passe dans le sang."
+    },
+    {
+     "to": "micro-e-coli",
+     "section": null,
+     "text": "Pathovars, BLSE et résistances en 2025."
     }
    ]
   },
@@ -9602,6 +9974,16 @@
      "to": "patho-sepsis",
      "section": null,
      "text": "Rupture d’abcès et sepsis."
+    },
+    {
+     "to": "micro-chlamydia",
+     "section": null,
+     "text": "Dépister et traiter en 2025."
+    },
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "Ceftriaxone, culture et résistances."
     }
    ]
   },
@@ -10708,6 +11090,1366 @@
      "to": "patho-plaies",
      "section": null,
      "text": "Les plaies longues à guérir."
+    }
+   ]
+  },
+  {
+   "id": "micro-reperes",
+   "short": "Classer les microbes",
+   "title": "Bactéries, virus, prions : comment les classer et s’y retrouver",
+   "track": "mic-classer",
+   "summary": "La coloration de Gram, les bactéries qu’elle ne montre pas, les virus nus et enveloppés, et ce que chaque famille change pour la désinfection et l’antibiotique.",
+   "statut": "Cours de repérage",
+   "fabricant": "Tous",
+   "repere": "Porte d’entrée de la matière",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Détruire les microbes sur un dispositif réutilisable."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Quand l’infection devient une urgence."
+    },
+    {
+     "to": "micro-prions",
+     "section": null,
+     "text": "L’agent qui résiste à la stérilisation habituelle."
+    }
+   ]
+  },
+  {
+   "id": "micro-staph-aureus",
+   "short": "Staphylocoque doré",
+   "title": "Staphylococcus aureus : le staphylocoque doré",
+   "track": "mic-coques-pos",
+   "summary": "Le germe des infections de peau, de matériel et de bactériémie : ses toxines, le SARM, et pourquoi la céfazoline vaut la cloxacilline.",
+   "statut": "Coque à Gram positif, en amas",
+   "fabricant": "Humain : nez, peau",
+   "repere": "Furoncle, bactériémie, endocardite, infection de prothèse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "L’endocardite et ses antibiotiques."
+    },
+    {
+     "to": "patho-infection-prothese-vasculaire",
+     "section": null,
+     "text": "L’infection d’une prothèse vasculaire."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Reconnaître le sepsis."
+    },
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Éviter d’apporter le germe au bloc."
+    }
+   ]
+  },
+  {
+   "id": "micro-strepto-a",
+   "short": "Streptocoque A",
+   "title": "Streptococcus pyogenes : le streptocoque du groupe A",
+   "track": "mic-coques-pos",
+   "summary": "De l’angine au choc toxique : test rapide, amoxicilline 6 jours, et complications à ne pas oublier.",
+   "statut": "Coque à Gram positif, en chaînes",
+   "fabricant": "Humain : gorge",
+   "repere": "Angine, scarlatine, érysipèle, fasciite, choc toxique",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "L’angine et le test rapide en pratique."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Le choc et la première heure."
+    },
+    {
+     "to": "micro-strepto-b",
+     "section": null,
+     "text": "L’autre grand streptocoque bêta-hémolytique."
+    }
+   ]
+  },
+  {
+   "id": "micro-strepto-b",
+   "short": "Streptocoque B",
+   "title": "Streptococcus agalactiae : le streptocoque du groupe B",
+   "track": "mic-coques-pos",
+   "summary": "Porté sans signe par 10 à 30 % des femmes enceintes, dangereux pour le nouveau-né : dépistage en fin de grossesse et pénicilline pendant l’accouchement.",
+   "statut": "Coque à Gram positif, en chaînes",
+   "fabricant": "Humain : intestin, vagin",
+   "repere": "Infection du nouveau-né, méningite, bactériémie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "La méningite du nouveau-né et ses germes."
+    },
+    {
+     "to": "micro-e-coli",
+     "section": null,
+     "text": "L’autre germe du nouveau-né."
+    },
+    {
+     "to": "micro-strepto-a",
+     "section": null,
+     "text": "Le streptocoque de l’angine."
+    }
+   ]
+  },
+  {
+   "id": "micro-pneumocoque",
+   "short": "Pneumocoque",
+   "title": "Streptococcus pneumoniae : le pneumocoque",
+   "track": "mic-coques-pos",
+   "summary": "Première cible de l’antibiotique dans la pneumonie, première bactérie des méningites de l’adulte : capsule, résistance à la pénicilline et vaccins 2026.",
+   "statut": "Coque à Gram positif, par deux",
+   "fabricant": "Humain : nez et gorge",
+   "repere": "Pneumonie, méningite, otite, bactériémie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La pneumonie et ses antibiotiques en 2025."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "La méningite, l’urgence."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "L’otite et la sinusite."
+    }
+   ]
+  },
+  {
+   "id": "micro-listeria",
+   "short": "Listeria",
+   "title": "Listeria monocytogenes : la bactérie du réfrigérateur",
+   "track": "mic-bacilles-pos",
+   "summary": "Rare mais grave chez la femme enceinte, le sujet âgé et l’immunodéprimé : pourquoi la ceftriaxone ne marche pas et pourquoi éviter la dexaméthasone.",
+   "statut": "Bacille à Gram positif",
+   "fabricant": "Sol, animaux, aliments",
+   "repere": "Listériose : bactériémie, méningo-encéphalite, forme de la grossesse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Méningite et rhombencéphalite."
+    },
+    {
+     "to": "micro-strepto-b",
+     "section": null,
+     "text": "L’autre risque pour le nouveau-né."
+    },
+    {
+     "to": "micro-salmonella",
+     "section": null,
+     "text": "L’autre grande bactérie alimentaire."
+    }
+   ]
+  },
+  {
+   "id": "micro-c-difficile",
+   "short": "Clostridioides difficile",
+   "title": "Clostridioides difficile : la diarrhée après antibiotique",
+   "track": "mic-bacilles-pos",
+   "summary": "Fidaxomicine en premier, lavage des mains à l’eau et au savon, et fin du bezlotoxumab : ce qui a changé.",
+   "statut": "Bacille à Gram positif, à spores",
+   "fabricant": "Intestin, environnement de soins",
+   "repere": "Diarrhée, colite pseudomembraneuse",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "La diarrhée infectieuse : quand s’inquiéter."
+    },
+    {
+     "to": "micro-reperes",
+     "section": null,
+     "text": "Spores et désinfection."
+    },
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "Détruire les spores sur un dispositif."
+    }
+   ]
+  },
+  {
+   "id": "micro-meningocoque",
+   "short": "Méningocoque",
+   "title": "Neisseria meningitidis : le méningocoque",
+   "track": "mic-neisseria",
+   "summary": "Purpura fulminans et méningite : traiter en minutes, protéger les contacts, et des sérogroupes qui ont changé.",
+   "statut": "Coque à Gram négatif, par deux",
+   "fabricant": "Humain : gorge",
+   "repere": "Méningite, purpura fulminans",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Méningite et purpura : la conduite d’urgence."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Le choc septique."
+    },
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "Son cousin, le gonocoque."
+    }
+   ]
+  },
+  {
+   "id": "micro-gonocoque",
+   "short": "Gonocoque",
+   "title": "Neisseria gonorrhoeae : le gonocoque",
+   "track": "mic-neisseria",
+   "summary": "Ceftriaxone 1 g en une fois, culture pour l’antibiogramme, et doxycycline seulement si besoin : les règles de 2025.",
+   "statut": "Coque à Gram négatif, par deux",
+   "fabricant": "Humain : muqueuses",
+   "repere": "Urétrite, cervicite, salpingite, arthrite",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-chlamydia",
+     "section": null,
+     "text": "L’IST à chercher en même temps."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "Quand l’infection monte vers les trompes."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "La syphilis, à dépister aussi."
+    }
+   ]
+  },
+  {
+   "id": "micro-e-coli",
+   "short": "Escherichia coli",
+   "title": "Escherichia coli : du microbiote à l’infection urinaire",
+   "track": "mic-enterobacteries",
+   "summary": "Premier germe des infections urinaires et des infections de soins : ses pathovars, les BLSE, et pourquoi ne pas traiter une souche entérohémorragique par antibiotique.",
+   "statut": "Bacille à Gram négatif",
+   "fabricant": "Intestin de l’homme et des animaux",
+   "repere": "Infection urinaire, diarrhée, bactériémie, méningite du nouveau-né",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "Cystite, pyélonéphrite et leurs antibiotiques."
+    },
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Trier les diarrhées infectieuses."
+    },
+    {
+     "to": "micro-shigella",
+     "section": null,
+     "text": "Sa très proche parente."
+    },
+    {
+     "to": "micro-strepto-b",
+     "section": null,
+     "text": "L’autre germe du nouveau-né."
+    }
+   ]
+  },
+  {
+   "id": "micro-salmonella",
+   "short": "Salmonelles",
+   "title": "Salmonella : typhoïde et gastro-entérite, deux maladies",
+   "track": "mic-enterobacteries",
+   "summary": "Une forme généralisée, humaine, à traiter toujours ; une forme digestive, alimentaire, à traiter rarement.",
+   "statut": "Bacille à Gram négatif",
+   "fabricant": "Homme (Typhi), animaux (autres)",
+   "repere": "Fièvre typhoïde, gastro-entérite",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Diarrhée : quand prélever et traiter."
+    },
+    {
+     "to": "micro-shigella",
+     "section": null,
+     "text": "L’autre bactérie des dysenteries."
+    },
+    {
+     "to": "micro-campylobacter",
+     "section": null,
+     "text": "La première bactérie des entérites."
+    }
+   ]
+  },
+  {
+   "id": "micro-shigella",
+   "short": "Shigelles",
+   "title": "Shigella : la dysenterie bactérienne",
+   "track": "mic-enterobacteries",
+   "summary": "Dix bactéries suffisent, et les résistances montent : pourquoi l’antibiogramme est indispensable.",
+   "statut": "Bacille à Gram négatif",
+   "fabricant": "Humain strict",
+   "repere": "Dysenterie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Reconnaître un syndrome dysentérique."
+    },
+    {
+     "to": "micro-e-coli",
+     "section": null,
+     "text": "Sa parente entéro-invasive."
+    },
+    {
+     "to": "micro-salmonella",
+     "section": null,
+     "text": "L’autre bactérie invasive de l’intestin."
+    }
+   ]
+  },
+  {
+   "id": "micro-campylobacter",
+   "short": "Campylobacter",
+   "title": "Campylobacter jejuni : première bactérie des entérites",
+   "track": "mic-digestif",
+   "summary": "Le poulet mal cuit, l’azithromycine si besoin, et le syndrome de Guillain-Barré trois semaines plus tard.",
+   "statut": "Bacille courbe à Gram négatif",
+   "fabricant": "Oiseaux, volailles",
+   "repere": "Entérite, puis parfois Guillain-Barré",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "La conduite devant une diarrhée."
+    },
+    {
+     "to": "micro-salmonella",
+     "section": null,
+     "text": "La deuxième cause bactérienne."
+    },
+    {
+     "to": "micro-h-pylori",
+     "section": null,
+     "text": "Un autre bacille courbe."
+    }
+   ]
+  },
+  {
+   "id": "micro-h-pylori",
+   "short": "Helicobacter pylori",
+   "title": "Helicobacter pylori : la bactérie de l’estomac",
+   "track": "mic-digestif",
+   "summary": "Tester la résistance avant de traiter, 14 jours de trithérapie guidée ou 10 jours de quadrithérapie au bismuth, puis toujours contrôler.",
+   "statut": "Bacille courbe à Gram négatif",
+   "fabricant": "Estomac humain",
+   "repere": "Gastrite, ulcère, cancer gastrique",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-campylobacter",
+     "section": null,
+     "text": "Un autre bacille courbe digestif."
+    },
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Les infections de l’intestin."
+    },
+    {
+     "to": "micro-c-difficile",
+     "section": null,
+     "text": "Le risque après tout antibiotique."
+    }
+   ]
+  },
+  {
+   "id": "micro-haemophilus",
+   "short": "Haemophilus influenzae",
+   "title": "Haemophilus influenzae : du type b aux souches sans capsule",
+   "track": "mic-respiratoire",
+   "summary": "Le vaccin a fait disparaître presque toutes les méningites à Hib, mais les cas remontent ; ailleurs, c’est le germe des otites et de la BPCO.",
+   "statut": "Coccobacille à Gram négatif",
+   "fabricant": "Humain : nez et gorge",
+   "repere": "Otite, bronchite, méningite, épiglottite",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "Otites et sinusites."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Quand ajouter l’acide clavulanique."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Les germes selon l’âge."
+    }
+   ]
+  },
+  {
+   "id": "micro-legionella",
+   "short": "Legionella",
+   "title": "Legionella pneumophila : la bactérie des réseaux d’eau",
+   "track": "mic-respiratoire",
+   "summary": "Une pneumonie qui ne répond pas à l’amoxicilline, un antigène urinaire utile mais incomplet, et des températures d’eau à connaître à l’hôpital.",
+   "statut": "Bacille à Gram négatif, vit dans les cellules",
+   "fabricant": "Eau tiède, amibes",
+   "repere": "Pneumonie grave, fièvre de Pontiac",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Où placer Legionella dans la pneumonie."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "L’autre bactérie des réseaux d’eau."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "La pneumonie qui choque."
+    }
+   ]
+  },
+  {
+   "id": "micro-pseudomonas",
+   "short": "Pseudomonas aeruginosa",
+   "title": "Pseudomonas aeruginosa : l’opportuniste de l’hôpital",
+   "track": "mic-respiratoire",
+   "summary": "Eau, sondes et biofilm : les antibiotiques qui marchent, ceux qui ne marchent jamais, et la place des nouvelles associations.",
+   "statut": "Bacille à Gram négatif, aérobie strict",
+   "fabricant": "Eau, milieux humides",
+   "repere": "Pneumonie sous ventilation, infection de sonde, de brûlure, de cathéter",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "sondes-intubation",
+     "section": null,
+     "text": "La sonde d’intubation et la pneumonie acquise sous ventilation."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "L’infection sur sonde urinaire."
+    },
+    {
+     "to": "patho-infections-orl",
+     "section": null,
+     "text": "L’otite externe, dont la forme maligne."
+    },
+    {
+     "to": "micro-legionella",
+     "section": null,
+     "text": "L’autre germe de l’eau."
+    }
+   ]
+  },
+  {
+   "id": "micro-tuberculose",
+   "short": "Bacille de la tuberculose",
+   "title": "Mycobacterium tuberculosis : la tuberculose",
+   "track": "mic-myco",
+   "summary": "Infection latente ou maladie, isolement AIR, quadrithérapie de 6 mois et effets indésirables à surveiller.",
+   "statut": "Mycobactérie (acido-alcoolo-résistante)",
+   "fabricant": "Humain",
+   "repere": "Tuberculose du poumon et d’autres organes",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Le diagnostic à ne pas oublier."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "La méningite tuberculeuse."
+    },
+    {
+     "to": "micro-vih",
+     "section": null,
+     "text": "Le premier terrain à dépister."
+    },
+    {
+     "to": "micro-reperes",
+     "section": null,
+     "text": "Pourquoi le Gram ne la voit pas."
+    }
+   ]
+  },
+  {
+   "id": "micro-chlamydia",
+   "short": "Chlamydia trachomatis",
+   "title": "Chlamydia trachomatis : l’IST silencieuse",
+   "track": "mic-ist",
+   "summary": "Doxycycline 7 jours en premier, azithromycine en second : ce qui a changé en 2025, et les cas de la grossesse et de la LGV.",
+   "statut": "Bactérie intracellulaire obligatoire",
+   "fabricant": "Humain : muqueuses",
+   "repere": "Cervicite, urétrite, salpingite, LGV, trachome",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "La salpingite et ses suites."
+    },
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "L’IST à chercher en même temps."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "La syphilis."
+    }
+   ]
+  },
+  {
+   "id": "micro-treponeme",
+   "short": "Tréponème pâle",
+   "title": "Treponema pallidum : la syphilis",
+   "track": "mic-ist",
+   "summary": "Un chancre indolore, une éruption sur les paumes, deux tests sanguins à lire ensemble et une pénicilline retard.",
+   "statut": "Spirochète",
+   "fabricant": "Humain strict",
+   "repere": "Syphilis",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "Les autres IST à dépister."
+    },
+    {
+     "to": "micro-chlamydia",
+     "section": null,
+     "text": "L’IST la plus fréquente."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "Les infections génitales."
+    },
+    {
+     "to": "micro-borrelia",
+     "section": null,
+     "text": "Un autre spirochète."
+    }
+   ]
+  },
+  {
+   "id": "micro-borrelia",
+   "short": "Borrelia",
+   "title": "Borrelia : maladie de Lyme et fièvres récurrentes",
+   "track": "mic-zoonoses",
+   "summary": "Quels animaux portent vraiment la bactérie, combien de temps la tique doit rester accrochée, et les fièvres récurrentes transmises par le pou.",
+   "statut": "Spirochète",
+   "fabricant": "Rongeurs et oiseaux (Lyme), homme (fièvre récurrente à poux)",
+   "repere": "Maladie de Lyme, fièvres récurrentes",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-lyme",
+     "section": null,
+     "text": "La maladie de Lyme en détail."
+    },
+    {
+     "to": "patho-poux-tiques",
+     "section": null,
+     "text": "Retirer une tique, traiter les poux."
+    },
+    {
+     "to": "micro-rickettsies",
+     "section": null,
+     "text": "D’autres bactéries transmises par des arthropodes."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "Un autre spirochète."
+    }
+   ]
+  },
+  {
+   "id": "micro-brucella-francisella",
+   "short": "Brucella et Francisella",
+   "title": "Brucella et Francisella : deux zoonoses, un danger au laboratoire",
+   "track": "mic-zoonoses",
+   "summary": "Fièvre qui traîne après un fromage au lait cru, ganglion après un lièvre : deux bactéries à signaler au laboratoire avant l’envoi du prélèvement.",
+   "statut": "Coccobacilles à Gram négatif",
+   "fabricant": "Ruminants, porcs (Brucella) ; lièvre, rongeurs, eau (Francisella)",
+   "repere": "Brucellose, tularémie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Les zoonoses, leurs signes et leurs traitements."
+    },
+    {
+     "to": "micro-leptospira",
+     "section": null,
+     "text": "L’autre zoonose des métiers de plein air."
+    },
+    {
+     "to": "micro-borrelia",
+     "section": null,
+     "text": "Les bactéries transmises par les tiques."
+    }
+   ]
+  },
+  {
+   "id": "micro-leptospira",
+   "short": "Leptospires",
+   "title": "Leptospira interrogans : la maladie de l’eau et des rats",
+   "track": "mic-zoonoses",
+   "summary": "Fièvre, douleurs des mollets, jaunisse après une baignade : PCR la première semaine, et un vaccin réservé à des métiers.",
+   "statut": "Spirochète",
+   "fabricant": "Rats, chiens, bétail (reins)",
+   "repere": "Leptospirose",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "La leptospirose parmi les zoonoses."
+    },
+    {
+     "to": "micro-brucella-francisella",
+     "section": null,
+     "text": "Les autres zoonoses professionnelles."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "Un autre spirochète."
+    }
+   ]
+  },
+  {
+   "id": "micro-rickettsies",
+   "short": "Rickettsies",
+   "title": "Rickettsies : fièvre boutonneuse et typhus",
+   "track": "mic-zoonoses",
+   "summary": "Trois bactéries, trois vecteurs : la tique du chien, la puce du rat et le pou du corps. Toujours la doxycycline, sans attendre.",
+   "statut": "Bactéries intracellulaires obligatoires",
+   "fabricant": "Tique, rat, homme",
+   "repere": "Fièvre boutonneuse méditerranéenne, typhus murin, typhus épidémique",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-poux-tiques",
+     "section": null,
+     "text": "Poux et tiques : les retirer, les traiter."
+    },
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Les zoonoses et leurs signes."
+    },
+    {
+     "to": "micro-borrelia",
+     "section": null,
+     "text": "L’autre bactérie du pou et de la tique."
+    }
+   ]
+  },
+  {
+   "id": "micro-grippe",
+   "short": "Virus de la grippe",
+   "title": "Virus de la grippe : glissements, sauts et vaccins",
+   "track": "mic-virus-resp",
+   "summary": "Pourquoi on revaccine chaque année, pourquoi le vaccin est redevenu trivalent, et à qui donner l’oseltamivir.",
+   "statut": "Virus à ARN, enveloppé",
+   "fabricant": "Homme, oiseaux, porc",
+   "repere": "Grippe saisonnière, grippe aviaire, pandémies",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La pneumonie qui complique la grippe."
+    },
+    {
+     "to": "micro-pneumocoque",
+     "section": null,
+     "text": "La surinfection la plus fréquente."
+    },
+    {
+     "to": "micro-haemophilus",
+     "section": null,
+     "text": "La bactérie qui n’est pas la grippe."
+    }
+   ]
+  },
+  {
+   "id": "micro-vih",
+   "short": "VIH",
+   "title": "Virus de l’immunodéficience humaine : le VIH",
+   "track": "mic-ist-virus",
+   "summary": "Dépister une fois dans la vie, traiter tout le monde, protéger après un accident en moins de 48 heures : les règles 2024-2026.",
+   "statut": "Rétrovirus, à ARN, enveloppé",
+   "fabricant": "Humain",
+   "repere": "Infection à VIH, sida",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-tuberculose",
+     "section": null,
+     "text": "La tuberculose, première infection à chercher."
+    },
+    {
+     "to": "micro-cmv",
+     "section": null,
+     "text": "L’infection opportuniste virale."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "Partage les voies de transmission et des médicaments."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "La syphilis, à dépister ensemble."
+    }
+   ]
+  },
+  {
+   "id": "micro-hpv",
+   "short": "Papillomavirus",
+   "title": "Papillomavirus : des verrues au cancer du col",
+   "track": "mic-ist-virus",
+   "summary": "Vaccin filles et garçons, rattrapage étendu à 26 ans, et dépistage qui change à 30 ans.",
+   "statut": "Virus à ADN, nu",
+   "fabricant": "Humain : peau et muqueuses",
+   "repere": "Verrues, condylomes, cancers du col, de l’anus, de la gorge",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-vih",
+     "section": null,
+     "text": "Un terrain qui augmente le risque de cancer."
+    },
+    {
+     "to": "micro-chlamydia",
+     "section": null,
+     "text": "Une autre IST souvent silencieuse."
+    },
+    {
+     "to": "patho-infections-genitales",
+     "section": null,
+     "text": "Les infections génitales."
+    }
+   ]
+  },
+  {
+   "id": "micro-hsv",
+   "short": "Herpès simplex",
+   "title": "Virus herpès simplex : du bouton de fièvre à l’encéphalite",
+   "track": "mic-herpes",
+   "summary": "Traiter une poussée dès les premières heures, protéger le nouveau-né, et donner l’aciclovir IV sans attendre dans l’encéphalite.",
+   "statut": "Virus à ADN, enveloppé",
+   "fabricant": "Humain : ganglions nerveux",
+   "repere": "Herpès labial, génital, de l’œil, encéphalite, herpès du nouveau-né",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Encéphalite et méningite."
+    },
+    {
+     "to": "micro-cmv",
+     "section": null,
+     "text": "Un autre herpèsvirus."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "L’autre ulcération génitale."
+    }
+   ]
+  },
+  {
+   "id": "micro-cmv",
+   "short": "Cytomégalovirus",
+   "title": "Cytomégalovirus : la grossesse et la greffe",
+   "track": "mic-herpes",
+   "summary": "Le dépistage pendant la grossesse est désormais recommandé en France, avec du valaciclovir si l’infection est récente. Et les antiviraux du greffé.",
+   "statut": "Virus à ADN, enveloppé",
+   "fabricant": "Humain",
+   "repere": "Infection congénitale, maladie du greffé",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-hsv",
+     "section": null,
+     "text": "Un autre herpèsvirus."
+    },
+    {
+     "to": "micro-rubeole",
+     "section": null,
+     "text": "L’autre virus de la grossesse."
+    },
+    {
+     "to": "micro-vih",
+     "section": null,
+     "text": "La rétinite des CD4 très bas."
+    }
+   ]
+  },
+  {
+   "id": "micro-vhb",
+   "short": "Virus de l’hépatite B",
+   "title": "Virus de l’hépatite B : lire les marqueurs, protéger, contrôler",
+   "track": "mic-hepatites",
+   "summary": "Tester chaque adulte une fois, chercher le virus delta, et comprendre pourquoi on n’arrête pas le traitement trop tôt.",
+   "statut": "Virus à ADN, enveloppé",
+   "fabricant": "Humain",
+   "repere": "Hépatite aiguë et chronique, cirrhose, cancer du foie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "Les hépatites virales comparées."
+    },
+    {
+     "to": "micro-vhc",
+     "section": null,
+     "text": "L’hépatite que l’on guérit."
+    },
+    {
+     "to": "micro-vih",
+     "section": null,
+     "text": "Des médicaments en commun."
+    },
+    {
+     "to": "micro-vha",
+     "section": null,
+     "text": "L’hépatite des aliments."
+    }
+   ]
+  },
+  {
+   "id": "micro-vhc",
+   "short": "Virus de l’hépatite C",
+   "title": "Virus de l’hépatite C : le virus que l’on guérit",
+   "track": "mic-hepatites",
+   "summary": "Un comprimé ou plus par jour, 8 à 12 semaines, plus de 95 % de guérison : dépister, vérifier l’hépatite B et les interactions.",
+   "statut": "Virus à ARN, enveloppé",
+   "fabricant": "Humain",
+   "repere": "Hépatite chronique, cirrhose, cancer du foie",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "Les hépatites virales comparées."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "À vérifier avant de traiter."
+    },
+    {
+     "to": "micro-vih",
+     "section": null,
+     "text": "Une co-infection fréquente."
+    }
+   ]
+  },
+  {
+   "id": "micro-vha",
+   "short": "Virus de l’hépatite A",
+   "title": "Virus de l’hépatite A : eau, coquillages et voyages",
+   "track": "mic-hepatites",
+   "summary": "Une hépatite aiguë qui ne devient jamais chronique, en forte hausse en 2025, et un vaccin efficace même juste après un contact.",
+   "statut": "Virus à ARN, nu dans les selles",
+   "fabricant": "Humain",
+   "repere": "Hépatite aiguë",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-hepatites",
+     "section": null,
+     "text": "Les hépatites virales comparées."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "L’hépatite du sang et du sexe."
+    },
+    {
+     "to": "micro-enterovirus",
+     "section": null,
+     "text": "Un parent de la même famille."
+    }
+   ]
+  },
+  {
+   "id": "micro-rubeole",
+   "short": "Virus de la rubéole",
+   "title": "Virus de la rubéole : une maladie bénigne, sauf pour le fœtus",
+   "track": "mic-virus-enfant",
+   "summary": "Presque disparue en France grâce au ROR, dangereuse avant 11 semaines de grossesse : sérologie, conduite après contact et vaccin.",
+   "statut": "Virus à ARN, enveloppé",
+   "fabricant": "Humain",
+   "repere": "Rubéole, rubéole congénitale",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-cmv",
+     "section": null,
+     "text": "L’autre virus de la grossesse."
+    },
+    {
+     "to": "micro-enterovirus",
+     "section": null,
+     "text": "Une autre éruption de l’enfant."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "L’autre dépistage obligatoire de la grossesse."
+    }
+   ]
+  },
+  {
+   "id": "micro-enterovirus",
+   "short": "Entérovirus",
+   "title": "Entérovirus : pieds-mains-bouche, méningites d’été et polio",
+   "track": "mic-virus-enfant",
+   "summary": "Des virus banals et résistants aux désinfectants, avec un membre redouté : le poliovirus, dont les derniers foyers ont changé.",
+   "statut": "Virus à ARN, nus",
+   "fabricant": "Humain : intestin et gorge",
+   "repere": "Syndrome pieds-mains-bouche, méningite, poliomyélite",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Méningite virale ou bactérienne."
+    },
+    {
+     "to": "micro-rotavirus",
+     "section": null,
+     "text": "L’autre virus fécal-oral de l’enfant."
+    },
+    {
+     "to": "micro-vha",
+     "section": null,
+     "text": "Un parent de la même famille."
+    }
+   ]
+  },
+  {
+   "id": "micro-rotavirus",
+   "short": "Rotavirus",
+   "title": "Rotavirus : la gastro-entérite du nourrisson",
+   "track": "mic-virus-enfant",
+   "summary": "Réhydrater, peser, et vacciner à temps : deux vaccins oraux, et une seule complication à expliquer aux parents.",
+   "statut": "Virus à ARN, nu",
+   "fabricant": "Humain",
+   "repere": "Gastro-entérite aiguë",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-diarrhee",
+     "section": null,
+     "text": "Reconnaître et traiter la déshydratation."
+    },
+    {
+     "to": "micro-enterovirus",
+     "section": null,
+     "text": "L’autre virus fécal-oral."
+    },
+    {
+     "to": "micro-reperes",
+     "section": null,
+     "text": "Virus nus et désinfection."
+    }
+   ]
+  },
+  {
+   "id": "micro-prions",
+   "short": "Prions (ATNC)",
+   "title": "Prions : les agents transmissibles non conventionnels",
+   "track": "mic-prion",
+   "summary": "Une protéine qui résiste à 134 °C : quels tissus sont à risque, que faire du matériel, et le calendrier du protocole standard prion repoussé fin 2027.",
+   "statut": "Protéine infectieuse, sans ADN ni ARN",
+   "fabricant": "Humain, bovins, cervidés",
+   "repere": "Maladie de Creutzfeldt-Jakob et variante",
+   "maj": "29 décembre 2026",
+   "doc": null,
+   "figs": [
+    "fig1"
+   ],
+   "labels": {
+    "statut": "Type",
+    "fabricant": "Réservoir",
+    "repere": "Maladies"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "sterilisation",
+     "section": null,
+     "text": "L’inactivation du prion dans le circuit de stérilisation."
+    },
+    {
+     "to": "autoclave-cycles",
+     "section": null,
+     "text": "Le cycle prion à 134 °C, 18 minutes."
+    },
+    {
+     "to": "micro-reperes",
+     "section": null,
+     "text": "Bactérie, virus, prion : la différence."
     }
    ]
   }
@@ -12127,6 +13869,91 @@
    "syndrome des loges",
    "anat-jambe",
    "loges"
+  ],
+  [
+   "pneumocoque",
+   "micro-pneumocoque",
+   null
+  ],
+  [
+   "méningocoque",
+   "micro-meningocoque",
+   null
+  ],
+  [
+   "gonocoque",
+   "micro-gonocoque",
+   null
+  ],
+  [
+   "Listeria",
+   "micro-listeria",
+   null
+  ],
+  [
+   "Legionella",
+   "micro-legionella",
+   null
+  ],
+  [
+   "Pseudomonas aeruginosa",
+   "micro-pseudomonas",
+   null
+  ],
+  [
+   "Clostridioides difficile",
+   "micro-c-difficile",
+   null
+  ],
+  [
+   "Helicobacter pylori",
+   "micro-h-pylori",
+   null
+  ],
+  [
+   "cytomégalovirus",
+   "micro-cmv",
+   null
+  ],
+  [
+   "papillomavirus",
+   "micro-hpv",
+   null
+  ],
+  [
+   "entérovirus",
+   "micro-enterovirus",
+   null
+  ],
+  [
+   "Escherichia coli",
+   "micro-e-coli",
+   null
+  ],
+  [
+   "Staphylococcus aureus",
+   "micro-staph-aureus",
+   null
+  ],
+  [
+   "staphylocoque doré",
+   "micro-staph-aureus",
+   null
+  ],
+  [
+   "tuberculose",
+   "micro-tuberculose",
+   null
+  ],
+  [
+   "syphilis",
+   "micro-treponeme",
+   null
+  ],
+  [
+   "agents transmissibles non conventionnels",
+   "micro-prions",
+   null
   ]
  ],
  "groups": [
@@ -12689,6 +14516,90 @@
    "ink": "#5c6b00",
    "dark": "#cbd85f",
    "subject": "pathologies"
+  },
+  {
+   "id": "mic-bases",
+   "name": "Classer les microbes",
+   "short": "Repères",
+   "desc": "Gram, virus nus et enveloppés, résistances naturelles.",
+   "part": "mic-p-bases",
+   "icon": "flask",
+   "color": "#0b7a70",
+   "color_dark": "#5fd6ca",
+   "pastel": "#dcedeb",
+   "ink": "#0b7a70",
+   "dark": "#5fd6ca",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-gpos",
+   "name": "Bactéries à Gram positif",
+   "short": "Gram positif",
+   "desc": "Staphylocoque, streptocoques, Listeria, C. difficile.",
+   "part": "mic-p-bact",
+   "icon": "microbe",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff",
+   "pastel": "#ece3f4",
+   "ink": "#7a3fb0",
+   "dark": "#c4a0ff",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-gneg",
+   "name": "Bactéries à Gram négatif",
+   "short": "Gram négatif",
+   "desc": "Neisseria, entérobactéries, germes du tube digestif et du poumon.",
+   "part": "mic-p-bact",
+   "icon": "microbe",
+   "color": "#a3303a",
+   "color_dark": "#f39aa2",
+   "pastel": "#f6e0e2",
+   "ink": "#a3303a",
+   "dark": "#f39aa2",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-autres",
+   "name": "Autres bactéries et zoonoses",
+   "short": "Autres bactéries",
+   "desc": "Tuberculose, Chlamydia, spirochètes, rickettsies et bactéries venues de l’animal.",
+   "part": "mic-p-bact",
+   "icon": "drop",
+   "color": "#a8480f",
+   "color_dark": "#ffab75",
+   "pastel": "#f5e6dd",
+   "ink": "#a8480f",
+   "dark": "#ffab75",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-virus",
+   "name": "Virus",
+   "short": "Virus",
+   "desc": "Grippe, VIH, herpès, hépatites, virus de l’enfant et de la grossesse.",
+   "part": "mic-p-virus",
+   "icon": "shield",
+   "color": "#0a7396",
+   "color_dark": "#5cc8ea",
+   "pastel": "#ddebf0",
+   "ink": "#0a7396",
+   "dark": "#5cc8ea",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-prions",
+   "name": "Prions",
+   "short": "Prions",
+   "desc": "Les agents transmissibles non conventionnels et la stérilisation.",
+   "part": "mic-p-virus",
+   "icon": "brain",
+   "color": "#4452c6",
+   "color_dark": "#9ba7ff",
+   "pastel": "#e5e7f7",
+   "ink": "#4452c6",
+   "dark": "#9ba7ff",
+   "subject": "microbiologie"
   }
  ],
  "parts": [
@@ -12745,6 +14656,24 @@
    "name": "Maladies transversales",
    "desc": "Ce qui concerne plusieurs organes à la fois.",
    "subject": "pathologies"
+  },
+  {
+   "id": "mic-p-bases",
+   "name": "Se repérer",
+   "desc": "Classer un microbe avant de le traiter.",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-p-bact",
+   "name": "Bactéries",
+   "desc": "Rangées par coloration de Gram, puis par famille.",
+   "subject": "microbiologie"
+  },
+  {
+   "id": "mic-p-virus",
+   "name": "Virus et prions",
+   "desc": "Rangés par maladie, car aucun antibiotique n’agit.",
+   "subject": "microbiologie"
   }
  ],
  "subjects": [
@@ -12783,6 +14712,15 @@
    "icon": "microbe",
    "color": "#2d7a3e",
    "color_dark": "#7fd694"
+  },
+  {
+   "id": "microbiologie",
+   "name": "Microbiologie",
+   "short": "Microbiologie",
+   "desc": "Un cours par microbe : où il vit, comment il se transmet, comment on le trouve, à quoi il résiste et comment on s’en protège.",
+   "icon": "flask",
+   "color": "#a3303a",
+   "color_dark": "#f39aa2"
   }
  ]
 }

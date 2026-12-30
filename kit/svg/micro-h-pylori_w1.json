@@ -1,0 +1,25 @@
+{
+ "type": "ladder",
+ "title": "H. pylori : la PCR choisit le traitement",
+ "steps": [
+  {
+   "q": "Allergie à la pénicilline ?",
+   "out": "Quadrithérapie au bismuth",
+   "out_sub": "10 jours",
+   "side_label": "oui"
+  },
+  {
+   "q": "Clarithromycine : sensibilité inconnue ou résistance ?",
+   "out": "Quadrithérapie au bismuth",
+   "out_sub": "10 jours",
+   "side_label": "oui"
+  }
+ ],
+ "between_label": "non",
+ "final": {
+  "title": "Souche sensible",
+  "text": "IPP, amoxicilline et clarithromycine, 14 jours. Puis contrôle à 8 semaines dans tous les cas"
+ },
+ "final_label_text": "non",
+ "note": "D’après la FMC-HGE, 2026. Si le bismuth est impossible : lévofloxacine, seulement si la souche y est sensible."
+}

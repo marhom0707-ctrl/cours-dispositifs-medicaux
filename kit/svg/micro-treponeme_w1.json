@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Syphilis : elle se tait, puis revient",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Primaire",
+   "text": "Vers 3 semaines : chancre indolore, qui part seul."
+  },
+  {
+   "title": "Secondaire",
+   "text": "Éruption, paumes et plantes, ganglions."
+  },
+  {
+   "title": "Latente",
+   "text": "Aucun signe. Seule la prise de sang la trouve.",
+   "accent": true
+  },
+  {
+   "title": "Tertiaire",
+   "text": "Après des années : cœur, nerfs, peau."
+  }
+ ],
+ "note": "Précoce : moins d’1 an. Tardive : plus d’1 an ou date inconnue."
+}

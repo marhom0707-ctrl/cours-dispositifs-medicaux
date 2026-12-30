@@ -417,7 +417,7 @@ def footer():
     return f'''<footer class="foot">
   <div class="foot-in">
     <div><a class="brand" href="index.html">{LOGO}<span><b>Cours Santé</b></span></a>
-      <p>Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie et pathologies, avec schémas, tableaux comparatifs et questions de révision.</p></div>
+      <p>Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies et microbiologie, avec schémas, tableaux comparatifs et questions de révision.</p></div>
     <div><h2>Matières</h2><ul>{gl}</ul></div>
     <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><a href="glossaire.html">Glossaire</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
   </div>
@@ -558,7 +558,7 @@ def build_home():
   <div class="hero-in">
     <p class="eyebrow">{esc(SITE_EYEBROW)}</p>
     <h1>Comprendre le soin, <span>des dispositifs aux maladies</span></h1>
-    <p class="lead">Des cours sourcés sur les dispositifs médicaux, les médicaments, l’anatomie et les pathologies. Avec schémas, tableaux comparatifs et questions de révision.</p>
+    <p class="lead">Des cours sourcés sur les dispositifs médicaux, les médicaments, l’anatomie, les pathologies et les microbes. Avec schémas, tableaux comparatifs et questions de révision.</p>
     <button class="hero-search" type="button" data-search>{ico("i-search")}<span>Rechercher un cours, un terme (LPP, IUD, PEEK…)</span><kbd>/</kbd></button>
     <ul class="stats"><li><b>{len(COURSES)}</b><span>cours</span></li><li><b>{len(ACTIVE)}</b><span>{"matière" if len(ACTIVE) < 2 else "matières"} sur {len(SUBJECTS)}</span></li><li><b>{len(USED_GROUPS)}</b><span>domaines</span></li><li><b>{n_fig}</b><span>schémas</span></li><li><b>{n_src}</b><span>sources</span></li></ul>
   </div>
@@ -579,7 +579,7 @@ def build_home():
   <section class="section" aria-labelledby="h-out"><div class="section-head"><h2 id="h-out">Outils</h2></div>{tools}</section>
 </div>
 </main>'''
-    add_page("index", title=SITE_TITLE + " · Médecine et pharmacie", desc="Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie et pathologies, avec schémas, tableaux comparatifs et questions de révision.",
+    add_page("index", title=SITE_TITLE + " · Médecine et pharmacie", desc="Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies et microbiologie, avec schémas, tableaux comparatifs et questions de révision.",
              body={"header": header("home"), "layout": tree(cur_page="index") + layout + FRESH_DATA}, current="home")
 
 
@@ -916,7 +916,9 @@ for c in COURSES:
         auto = sec["id"] == f'{c["id"]}-{slug(sec["data-title"])}'
         core_secs.append([cidx[c["id"]], sec["data-title"]] if auto else [cidx[c["id"]], sec["data-title"], sec["id"]])
         texts[c["group"]].append(text)
-courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "gn": GROUPS[c["group"]]["name"] + matter(c["group"]), "tn": TRACKS[c["track"]]["name"]} for c in COURSES]
+# noms de domaine et de catégorie : non répétés pour chaque cours, site.js les reprend de « groups » et de « cats »
+_kidx = {t["id"]: i for i, t in enumerate(CATS)}
+courses_idx = [{"p": c["id"], "t": c["title"], "s": c["short"], "m": c["summary"], "g": c["group"], "k": _kidx[c["track"]]} for c in COURSES]
 cats_idx = [{"id": t["id"], "name": t["name"], "sub": t.get("sub", ""), "g": t["group"], "gn": GROUPS[t["group"]]["label"], "href": t["page"] + ".html", "n": len(t["courses"])} for t in CATS]
 groups_idx = [{"id": g["id"], "name": g["name"] + matter(g["id"]), "short": g["label"], "n": len(GROUP_COURSES[g["id"]]), "href": GPAGE[g["id"]] + ".html", "len": sum(len(t) for t in texts[g["id"]])} for g in USED_GROUPS]
 
