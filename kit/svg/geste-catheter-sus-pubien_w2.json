@@ -1,0 +1,30 @@
+{
+ "type": "ladder",
+ "title": "Une seule mauvaise réponse suffit à renoncer",
+ "steps": [
+  {
+   "q": "Sang visible ou tumeur de vessie ?",
+   "out": "Ne pas piquer",
+   "side_label": "oui",
+   "out_sub": "avis de l’urologue"
+  },
+  {
+   "q": "Vessie pleine, vue à l’échographie ?",
+   "out": "Attendre ou renoncer",
+   "side_label": "non",
+   "out_sub": "risque de piquer l’intestin"
+  },
+  {
+   "q": "Coagulation anormale ?",
+   "out": "Corriger d’abord",
+   "side_label": "oui",
+   "out_sub": "sauf urgence, au cas par cas"
+  }
+ ],
+ "between_label": "suite",
+ "final_label_text": "non",
+ "final": {
+  "title": "Ponction possible",
+  "text": "Échographie, asepsie, anesthésie locale"
+ }
+}

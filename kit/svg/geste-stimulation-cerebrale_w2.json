@@ -1,0 +1,35 @@
+{
+ "type": "ladder",
+ "title": "Parkinson : toutes les conditions à la fois",
+ "steps": [
+  {
+   "q": "Bonne réponse à la lévodopa ?",
+   "out": "Pas d’indication",
+   "side_label": "non",
+   "out_sub": "la stimulation marcherait mal"
+  },
+  {
+   "q": "Gêne nette malgré le meilleur traitement ?",
+   "out": "Adapter les médicaments",
+   "side_label": "non"
+  },
+  {
+   "q": "Moins de 75 ans, bon état général ?",
+   "out": "À discuter",
+   "side_label": "non",
+   "out_sub": "souvent non retenu"
+  },
+  {
+   "q": "Ni démence, ni dépression non contrôlée ?",
+   "out": "Contre-indiqué",
+   "side_label": "non"
+  }
+ ],
+ "between_label": "oui",
+ "final_label_text": "oui",
+ "final": {
+  "title": "Bilan en équipe",
+  "text": "Neurologue, neurochirurgien, neuropsychologue"
+ },
+ "note": "D’après l’avis HAS Percept RC, mars 2026."
+}

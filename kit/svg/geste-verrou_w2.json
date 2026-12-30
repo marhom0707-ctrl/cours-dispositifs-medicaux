@@ -1,0 +1,34 @@
+{
+ "type": "ladder",
+ "title": "Garder le cathéter se mérite",
+ "steps": [
+  {
+   "q": "Sepsis, choc ou patient instable ?",
+   "out": "Retirer",
+   "side_label": "oui"
+  },
+  {
+   "q": "Tunnel ou loge infectés, thrombose, endocardite ?",
+   "out": "Retirer",
+   "side_label": "oui"
+  },
+  {
+   "q": "S. aureus ou levure ?",
+   "out": "Retirer",
+   "side_label": "oui",
+   "out_sub": "et traiter par voie générale"
+  },
+  {
+   "q": "Cathéter court ou facile à remplacer ?",
+   "out": "Retirer",
+   "side_label": "oui"
+  }
+ ],
+ "between_label": "non",
+ "final_label_text": "non",
+ "final": {
+  "title": "Verrou possible",
+  "text": "Cathéter de longue durée, bactérie compatible, avis d’infectiologue"
+ },
+ "note": "D’après la SPILF 2021 et le référentiel régional 2025."
+}

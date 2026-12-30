@@ -1,0 +1,50 @@
+{
+ "type": "tree",
+ "title": "Au-delà de 20 mm dans le rein : la voie percutanée",
+ "widths": [
+  120,
+  180
+ ],
+ "root": {
+  "label": "Calcul à traiter",
+  "children": [
+   {
+    "label": "Rein",
+    "children": [
+     {
+      "label": "20 mm ou moins",
+      "text": "Ondes de choc ou urétéroscopie"
+     },
+     {
+      "label": "Plus de 20 mm",
+      "text": "Voie percutanée (NLPC)",
+      "accent": true
+     }
+    ]
+   },
+   {
+    "label": "Haut de l’uretère",
+    "children": [
+     {
+      "label": "Moins de 10 mm",
+      "text": "Ondes de choc en premier"
+     },
+     {
+      "label": "Plus de 10 mm",
+      "text": "Urétéroscopie ou ondes de choc"
+     }
+    ]
+   },
+   {
+    "label": "Bas de l’uretère",
+    "children": [
+     {
+      "label": "Toutes tailles",
+      "text": "Urétéroscopie ou ondes de choc"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "D’après la HAS et l’AFU, 2017. Hors urgence et hors grossesse."
+}

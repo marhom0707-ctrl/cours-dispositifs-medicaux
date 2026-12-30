@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "Descendre sans aspirer, remonter en aspirant",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Préparer",
+   "text": "Expliquer, demi-assis, vide entre 80 et 120 mmHg"
+  },
+  {
+   "title": "2. Se protéger",
+   "text": "Friction, masque, lunettes, tablier, gants"
+  },
+  {
+   "title": "3. Oxygéner",
+   "text": "Avant le geste chez le patient ventilé"
+  },
+  {
+   "title": "4. Descendre",
+   "text": "Sans aspirer. Si ça bute : remonter de 1 cm"
+  },
+  {
+   "title": "5. Remonter",
+   "text": "En aspirant et en tournant. 15 secondes au plus",
+   "accent": true
+  },
+  {
+   "title": "6. Surveiller",
+   "text": "Saturation, pouls, aspect des sécrétions. Jeter la sonde"
+  }
+ ],
+ "arrows": "h"
+}

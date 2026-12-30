@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Le 4e jour décide de la suite",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Jour 0",
+   "text": "Hémocultures au cathéter et en périphérie. Premier verrou"
+  },
+  {
+   "title": "Jour 4",
+   "text": "Fièvre tombée ? Hémocultures négatives ? Sinon, retirer",
+   "accent": true
+  },
+  {
+   "title": "Jour 10",
+   "text": "Fin du verrou"
+  },
+  {
+   "title": "Jour 11",
+   "text": "Hémoculture de contrôle avant de réutiliser le cathéter"
+  }
+ ],
+ "arrows": "h"
+}

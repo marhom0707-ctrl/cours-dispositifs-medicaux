@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "On ne recommence que si le laboratoire s’est trompé",
+ "steps": [
+  {
+   "q": "Le milieu est-il resté clair ?",
+   "out": "Conforme",
+   "side_label": "oui",
+   "out_sub": "à ce test"
+  },
+  {
+   "q": "Erreur du laboratoire prouvée ?",
+   "out": "Non conforme",
+   "side_label": "non",
+   "out_sub": "lot refusé, enquête sur le procédé"
+  }
+ ],
+ "between_label": "suite",
+ "final_label_text": "oui",
+ "final": {
+  "title": "Refaire",
+  "text": "Même nombre d’unités. Nouvelle pousse : non conforme"
+ }
+}

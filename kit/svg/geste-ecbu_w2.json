@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Au-delà de 2 heures, il faut du froid ou un conservateur",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Température ambiante",
+   "text": "2 heures au plus",
+   "accent": true
+  },
+  {
+   "title": "Froid, 2 à 8 °C",
+   "text": "24 heures au plus"
+  },
+  {
+   "title": "Tube à acide borique",
+   "text": "24 heures pour les cellules, 24 à 48 heures pour la culture, sans froid"
+  }
+ ],
+ "note": "Source : SPILF, bon usage de l’ECBU. Limite de 2 heures : connaissance générale."
+}

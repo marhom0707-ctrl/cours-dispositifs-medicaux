@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 534" role="img" aria-label="Trois artères à opacifier : deux naissent à gauche, une à droite" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Trois artères à opacifier : deux naissent à gauche, une à droite</text>
+<image href="assets/anatomie/geste-coronarographie_w1.webp" x="165" y="52" width="430" height="430"/>
+<line x1="146.7" y1="132.8" x2="328.5" y2="139.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="328.5" cy="139.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="136.8" font-weight="600" fill="var(--cds-text-primary)">Aorte ascendante</text>
+<text x="24.0" y="151.2" font-size="11.5" fill="var(--cds-text-secondary)">la sonde arrive par ici</text>
+<line x1="138.2" y1="246.0" x2="283.5" y2="259.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="283.5" cy="259.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="250.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Coronaire droite</text>
+<text x="24.0" y="264.5" font-size="11.5" fill="var(--cds-text-secondary)">côté droit, souvent face</text>
+<text x="24.0" y="279.0" font-size="11.5" fill="var(--cds-text-secondary)">inférieure</text>
+<line x1="133.1" y1="325.5" x2="357.0" y2="324.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="357.0" cy="324.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="329.5" font-weight="600" fill="var(--cds-text-primary)">Ventricule droit</text>
+<line x1="603.0" y1="169.8" x2="397.5" y2="184.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="397.5" cy="184.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="173.8" font-weight="600" fill="var(--cds-chart-categorical-1)">Tronc commun</text>
+<text x="609.0" y="189.8" font-weight="600" fill="var(--cds-chart-categorical-1)">gauche</text>
+<text x="609.0" y="204.2" font-size="11.5" fill="var(--cds-text-secondary)">il se divise en deux</text>
+<line x1="603.0" y1="223.2" x2="437.5" y2="213.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="437.5" cy="213.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="227.2" font-weight="600" fill="var(--cds-chart-categorical-1)">IVA</text>
+<text x="609.0" y="241.8" font-size="11.5" fill="var(--cds-text-secondary)">face avant et cloison du</text>
+<text x="609.0" y="256.2" font-size="11.5" fill="var(--cds-text-secondary)">cœur</text>
+<line x1="603.0" y1="275.2" x2="469.0" y2="226.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="469.0" cy="226.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="279.2" font-weight="600" fill="var(--cds-text-primary)">Circonflexe</text>
+<text x="609.0" y="293.8" font-size="11.5" fill="var(--cds-text-secondary)">côté gauche du cœur</text>
+<line x1="603.0" y1="350.0" x2="491.0" y2="349.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="491.0" cy="349.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="354.0" font-weight="600" fill="var(--cds-text-primary)">Ventricule gauche</text>
+<text x="24" y="502" font-size="11.5" fill="var(--cds-text-secondary)">Cœur vu de face, en transparence. La gauche du patient est à droite de l’image.</text>
+<text x="24" y="520" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy, d’après BodyParts3D (DBCLS), adapté. CC BY-SA 4.0.</text></svg>

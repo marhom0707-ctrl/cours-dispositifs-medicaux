@@ -1,0 +1,31 @@
+{
+ "type": "ladder",
+ "title": "Seule la cystite simple de la femme se passe d’ECBU",
+ "steps": [
+  {
+   "q": "Des signes urinaires ?",
+   "out": "Pas d’examen",
+   "side_label": "non",
+   "out_sub": "sauf grossesse, ou avant un geste urologique"
+  },
+  {
+   "q": "Homme, grossesse, fièvre, sonde ou terrain fragile ?",
+   "out": "ECBU",
+   "side_label": "oui",
+   "out_sub": "avant l’antibiotique"
+  },
+  {
+   "q": "Femme : bandelette positive ?",
+   "out": "Autre cause à chercher",
+   "side_label": "non",
+   "out_sub": "cystite très improbable"
+  }
+ ],
+ "between_label": "suite",
+ "final_label_text": "oui",
+ "final": {
+  "title": "Cystite simple",
+  "text": "Traiter sans ECBU. ECBU si échec ou récidive précoce"
+ },
+ "note": "Les flèches vers le bas mènent à la question suivante."
+}

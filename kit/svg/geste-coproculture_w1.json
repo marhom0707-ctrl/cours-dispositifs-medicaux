@@ -1,0 +1,31 @@
+{
+ "type": "ladder",
+ "title": "La plupart des diarrhées aiguës ne se testent pas",
+ "steps": [
+  {
+   "q": "Antibiotique dans les 3 derniers mois ?",
+   "out": "Chercher C. difficile",
+   "side_label": "oui",
+   "out_sub": "test à demander à part"
+  },
+  {
+   "q": "Fièvre, sang, déshydratation ou immunodépression ?",
+   "out": "PCR bactérienne",
+   "side_label": "oui",
+   "out_sub": "puis culture si positive"
+  },
+  {
+   "q": "Plus de 7 jours, ou retour de voyage ?",
+   "out": "PCR bactéries et parasites",
+   "side_label": "oui",
+   "out_sub": "selon le contexte"
+  }
+ ],
+ "between_label": "non",
+ "final_label_text": "non",
+ "final": {
+  "title": "Pas de test",
+  "text": "Boire, surveiller, laver les mains"
+ },
+ "note": "D’après la HAS (2024) et la SPILF (2026), simplifié."
+}

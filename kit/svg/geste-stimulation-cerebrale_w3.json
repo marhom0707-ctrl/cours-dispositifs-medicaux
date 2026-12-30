@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Avec un stimulateur, on prévient toujours",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Permis",
+   "text": "Téléphone, four à micro-ondes, voyage avec la carte d’implant"
+  },
+  {
+   "title": "À préparer",
+   "text": "IRM : modèle vérifié, mode IRM activé. Chirurgie : prévenir, bistouri bipolaire de préférence"
+  },
+  {
+   "title": "Interdit",
+   "text": "Diathermie (chauffage profond en kinésithérapie) : risque de brûler le cerveau",
+   "accent": true
+  }
+ ],
+ "note": "Connaissance générale, à vérifier dans la notice du modèle."
+}

@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "Six étapes, une seule règle : ne pas toucher la sonde",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Mains",
+   "text": "Eau et savon"
+  },
+  {
+   "title": "2. Installation",
+   "text": "Toilettes, fauteuil ou lit. Sonde prête"
+  },
+  {
+   "title": "3. Sans toucher",
+   "text": "Tenir la sonde par sa gaine",
+   "accent": true
+  },
+  {
+   "title": "4. Entrer",
+   "text": "Doucement. 2 cm de plus quand l’urine coule"
+  },
+  {
+   "title": "5. Vider",
+   "text": "Retirer lentement, par paliers"
+  },
+  {
+   "title": "6. Noter",
+   "text": "Jeter, laver les mains, écrire le volume"
+  }
+ ],
+ "arrows": "h"
+}

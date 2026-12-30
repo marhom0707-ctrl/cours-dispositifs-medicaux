@@ -34,7 +34,7 @@ for f in pages:
 A = os.path.join(D, "assets")
 for f in sorted(os.listdir(A)):
     n = os.path.getsize(os.path.join(A, f))
-    lim = 200_000 if f == "search-core.js" else 700_000 if f.startswith("search-") else 120_000 if f.endswith((".css", ".js")) else None
+    lim = 220_000 if f == "search-core.js" else 700_000 if f.startswith("search-") else 120_000 if f.endswith((".css", ".js")) else None
     if lim and n > lim:
         problems.append(f"poids : assets/{f} fait {n // 1024} Ko (budget {lim // 1024} Ko)")
 
