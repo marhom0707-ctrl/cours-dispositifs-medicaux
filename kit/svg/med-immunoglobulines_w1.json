@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Deux usages, deux doses",
+ "columns": [
+  "",
+  "Remplacer",
+  "Calmer"
+ ],
+ "rows": [
+  [
+   "But",
+   "Apporter des anticorps",
+   "Freiner une maladie auto-immune"
+  ],
+  [
+   "Dose",
+   "0,2 à 0,8 g/kg",
+   "1 à 2 g/kg par cure"
+  ],
+  [
+   "Exemple",
+   "Déficit immunitaire",
+   "Purpura, Guillain-Barré, Kawasaki"
+  ],
+  [
+   "Voie",
+   "Veineuse ou sous-cutanée",
+   "Surtout veineuse"
+  ]
+ ],
+ "note": "Notes de cours ; exemples de droite : connaissance générale."
+}

@@ -47,6 +47,13 @@ def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", "".join(ch for ch in t if unicodedata.category(ch) != "Mn")).strip("-")
 
 
+def sec_slug(t):
+    """Même calcul que secId dans assets/site.js : les signes non ASCII, dont l'apostrophe ’, sont supprimés."""
+    import unicodedata
+    t = re.sub(r"[^\x00-\x7f]", "", unicodedata.normalize("NFKD", t)).lower()
+    return re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", t))
+
+
 for e in GL_ENTRIES:
     e["id"] = slug(e["a"][0])
     e.setdefault("tip", True)
@@ -850,7 +857,23 @@ def build_planches():
                 tag = tag.replace(attr, "")
                 cls.append(k)
         return tag.replace("<text", f'<text class="{" ".join(cls)}"', 1) if cls else tag
-    layout = "<style>.thumbs .ts{font-size:11.5px}.thumbs .tw{font-weight:600}</style>" + re.sub(r"<text[^>]*>", short_text, layout)
+    layout = re.sub(r"<text[^>]*>", short_text, layout)
+
+    def short_combo(m):
+        """Réunit les couples d'attributs les plus fréquents dans une classe d'une lettre."""
+        tag = m.group(0)
+        for need, k in COMBOS:
+            if all(a in tag for a in need) and (need[0].startswith(" class=") or " class=" not in tag):
+                for a in need:
+                    tag = tag.replace(a, "", 1)
+                return re.sub(r"^<(\w+)", rf'<\1 class="{k}"', tag, count=1)
+        return tag
+    COMBOS = [((' class="tw"', ' fill="var(--b)"', ' font-size="13"'), "h"), ((' class="ts"', ' fill="var(--a)"'), "t"),
+              ((' stroke="var(--c)"', ' stroke-width="1.25"', ' fill="var(--d)"'), "k"), ((' stroke="var(--c)"', ' stroke-width="1.25"'), "l"),
+              ((' stroke="var(--c)"', ' stroke-width="1.5"', ' fill="none"'), "n")]
+    layout = re.sub(r"<(?:text|rect|path)\b[^>]*>", short_combo, layout)
+    layout = ("<style>.thumbs .ts,.thumbs .t{font-size:11.5px}.thumbs .tw,.thumbs .h{font-weight:600}.thumbs .h{font-size:13px;fill:var(--b)}.thumbs .t{fill:var(--a)}"
+              ".thumbs .k,.thumbs .l{stroke:var(--c);stroke-width:1.25px}.thumbs .k{fill:var(--d)}.thumbs .n{fill:none;stroke:var(--c);stroke-width:1.5px}</style>") + layout
     add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours, classés par domaine.",
              body={"header": header("planches"), "layout": layout}, current="planches")
 
@@ -925,7 +948,7 @@ for c in COURSES:
         text = re.sub(r"\s+", " ", sec.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
         text = re.sub(r"^#\s*", "", text)
         # l'ancre se déduit du titre (site.js, secId) : on ne l'écrit que si elle diffère, pour alléger l'index
-        auto = sec["id"] == f'{c["id"]}-{slug(sec["data-title"])}'
+        auto = sec["id"] == f'{c["id"]}-{sec_slug(sec["data-title"])}'
         core_secs.append([cidx[c["id"]], sec["data-title"]] if auto else [cidx[c["id"]], sec["data-title"], sec["id"]])
         texts[c["group"]].append(text)
 # noms de domaine et de catégorie : non répétés pour chaque cours, site.js les reprend de « groups » et de « cats »

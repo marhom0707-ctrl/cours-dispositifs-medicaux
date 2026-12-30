@@ -1,0 +1,41 @@
+{
+ "type": "table",
+ "title": "Calculer une dose de facteur",
+ "columns": [
+  "",
+  "Facteur VIII",
+  "Facteur IX"
+ ],
+ "rows": [
+  [
+   "Formule",
+   "Poids × hausse voulue ÷ 2",
+   "Poids × hausse voulue × 1 à 1,25"
+  ],
+  [
+   "Exemple : 60 kg, +50 %",
+   "1500 UI",
+   "3000 à 3750 UI"
+  ],
+  [
+   "Demi-vie classique",
+   "8 à 12 heures",
+   "18 à 24 heures"
+  ],
+  [
+   "Saignement mineur",
+   "Viser 20 à 40 %",
+   "Viser 20 à 40 %"
+  ],
+  [
+   "Saignement grave",
+   "Viser 60 à 100 %",
+   "Viser 60 à 100 %"
+  ]
+ ],
+ "accent": [
+  1,
+  1
+ ],
+ "note": "Formules des notes de cours ; demi-vies : connaissance générale. Arrondir au flacon entier."
+}

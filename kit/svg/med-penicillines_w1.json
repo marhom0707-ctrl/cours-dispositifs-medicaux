@@ -1,0 +1,50 @@
+{
+ "type": "tree",
+ "title": "Choisir une pénicilline selon le microbe visé",
+ "root": {
+  "label": "Microbe visé",
+  "children": [
+   {
+    "label": "Streptocoque, pneumocoque",
+    "children": [
+     {
+      "label": "Amoxicilline",
+      "sub": "Orale ou injectable"
+     }
+    ]
+   },
+   {
+    "label": "Staphylocoque doré sensible",
+    "children": [
+     {
+      "label": "Cloxacilline, oxacilline",
+      "sub": "Injectable"
+     }
+    ]
+   },
+   {
+    "label": "Entérobactérie urinaire",
+    "children": [
+     {
+      "label": "Pivmécillinam",
+      "sub": "Cystite, orale"
+     },
+     {
+      "label": "Témocilline",
+      "sub": "Formes graves ou BLSE, injectable"
+     }
+    ]
+   },
+   {
+    "label": "Infection grave de l’hôpital",
+    "children": [
+     {
+      "label": "Pipéracilline-tazobactam",
+      "sub": "Couvre aussi Pseudomonas si sensible"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "Le choix final suit l’antibiogramme et le protocole du service."
+}

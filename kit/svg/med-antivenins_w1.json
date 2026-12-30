@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "Grader pour décider",
+ "steps": [
+  {
+   "q": "Grade 0",
+   "out": "Traces de crochets, rien d’autre : morsure blanche"
+  },
+  {
+   "q": "Grade I",
+   "out": "Œdème autour de la morsure"
+  },
+  {
+   "q": "Grade II",
+   "out": "Œdème qui s’étend, ou signes généraux modérés : antivenin",
+   "accent": true
+  },
+  {
+   "q": "Grade III",
+   "out": "Œdème énorme, choc, saignement : antivenin et réanimation"
+  }
+ ],
+ "note": "Classification clinique française, simplifiée. Le grade peut monter en quelques heures."
+}

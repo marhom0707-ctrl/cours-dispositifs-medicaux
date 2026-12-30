@@ -1,0 +1,29 @@
+{
+ "type": "cards",
+ "title": "Trois façons de priver la tumeur d’estrogènes",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Bloquer le récepteur",
+   "lines": [
+    "Tamoxifène",
+    "Bloque dans le sein, stimule dans l’utérus et l’os"
+   ]
+  },
+  {
+   "title": "Détruire le récepteur",
+   "lines": [
+    "Fulvestrant",
+    "Bloque partout"
+   ]
+  },
+  {
+   "title": "Couper la production",
+   "lines": [
+    "Létrozole, anastrozole, exémestane",
+    "Plus d’estrogènes hors des ovaires"
+   ]
+  }
+ ],
+ "note": "L’aromatase transforme les androgènes en estrogènes dans la graisse et d’autres tissus."
+}

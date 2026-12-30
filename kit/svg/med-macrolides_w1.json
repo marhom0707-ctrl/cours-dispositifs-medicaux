@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Clarithromycine : ce qui rend l’association dangereuse",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Le foie",
+   "text": "Le CYP3A4 détruit beaucoup de médicaments"
+  },
+  {
+   "title": "2. Le blocage",
+   "text": "La clarithromycine bloque cette enzyme"
+  },
+  {
+   "title": "3. L’accumulation",
+   "text": "Colchicine, simvastatine ou ivabradine montent"
+  },
+  {
+   "title": "4. L’accident",
+   "text": "Aplasie, destruction musculaire, trouble du rythme",
+   "accent": true
+  }
+ ]
+}

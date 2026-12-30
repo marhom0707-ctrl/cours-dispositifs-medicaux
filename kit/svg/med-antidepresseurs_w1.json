@@ -1,0 +1,41 @@
+{
+ "type": "table",
+ "title": "Choisir une famille",
+ "columns": [
+  "Famille",
+  "Exemples",
+  "À surveiller"
+ ],
+ "rows": [
+  [
+   "ISRS",
+   "Sertraline, escitalopram, fluoxétine",
+   "Sodium, nausées, sexualité"
+  ],
+  [
+   "IRSN",
+   "Venlafaxine, duloxétine",
+   "Tension"
+  ],
+  [
+   "Autres",
+   "Mirtazapine, miansérine",
+   "Somnolence, poids"
+  ],
+  [
+   "Tricycliques",
+   "Amitriptyline, clomipramine",
+   "Cœur, bouche sèche, confusion"
+  ],
+  [
+   "IMAO",
+   "Moclobémide, iproniazide",
+   "Interactions graves"
+  ]
+ ],
+ "accent": [
+  0,
+  1
+ ],
+ "note": "Notes de cours, complétées pour la mirtazapine et la miansérine."
+}

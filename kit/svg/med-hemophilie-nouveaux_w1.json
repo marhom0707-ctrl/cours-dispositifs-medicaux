@@ -1,0 +1,35 @@
+{
+ "type": "cards",
+ "title": "Quatre façons de se passer du facteur",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Imiter le facteur VIII",
+   "lines": [
+    "Émicizumab",
+    "Relie les facteurs IXa et X"
+   ]
+  },
+  {
+   "title": "Lever un frein",
+   "lines": [
+    "Concizumab",
+    "Bloque l’inhibiteur naturel TFPI"
+   ]
+  },
+  {
+   "title": "Contourner",
+   "lines": [
+    "NovoSeven, FEIBA",
+    "Court-circuitent VIII et IX"
+   ]
+  },
+  {
+   "title": "Donner le gène",
+   "lines": [
+    "Hemgenix (hémophilie B)",
+    "Le foie fabrique le facteur IX"
+   ]
+  }
+ ]
+}

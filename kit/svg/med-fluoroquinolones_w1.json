@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Les signes qui font arrêter tout de suite",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Tendon",
+   "text": "Douleur du talon, gonflement"
+  },
+  {
+   "title": "Nerf",
+   "text": "Fourmillement, brûlure, faiblesse"
+  },
+  {
+   "title": "Aorte",
+   "text": "Douleur brutale du thorax, du dos ou du ventre : appeler le 15",
+   "accent": true
+  },
+  {
+   "title": "Psychisme",
+   "text": "Confusion, angoisse, idées noires"
+  }
+ ],
+ "note": "D’après les rappels de l’ANSM."
+}

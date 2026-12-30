@@ -1,0 +1,36 @@
+{
+ "type": "table",
+ "title": "Plus la chimiothérapie fait vomir, plus on associe",
+ "columns": [
+  "Risque",
+  "Exemples",
+  "Prévention"
+ ],
+ "rows": [
+  [
+   "Élevé",
+   "Cisplatine, dacarbazine, anthracycline avec cyclophosphamide",
+   "Aprépitant, sétron, corticoïde, olanzapine"
+  ],
+  [
+   "Moyen",
+   "Carboplatine, oxaliplatine, irinotécan, doxorubicine",
+   "Sétron et corticoïde, au minimum"
+  ],
+  [
+   "Faible",
+   "Taxanes, gemcitabine, 5-FU, méthotrexate",
+   "Une seule molécule"
+  ],
+  [
+   "Très faible",
+   "Vinca, bévacizumab, trastuzumab, anti-PD-1",
+   "Rien en systématique"
+  ]
+ ],
+ "accent": [
+  0,
+  2
+ ],
+ "note": "D’après le référentiel AFSOS d’août 2024 ; lignes 2 à 4 simplifiées."
+}

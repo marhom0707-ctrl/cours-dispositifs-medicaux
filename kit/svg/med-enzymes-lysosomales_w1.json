@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Deux enzymes, deux maladies",
+ "columns": [
+  "",
+  "Laronidase",
+  "Galsulfase"
+ ],
+ "rows": [
+  [
+   "Maladie",
+   "MPS I (Hurler, Scheie)",
+   "MPS VI (Maroteaux-Lamy)"
+  ],
+  [
+   "Dose par semaine",
+   "100 U/kg",
+   "1 mg/kg"
+  ],
+  [
+   "Durée",
+   "3 à 4 heures",
+   "Au moins 4 heures"
+  ],
+  [
+   "Départ",
+   "2 U/kg/h, puis hausse toutes les 15 min jusqu’à 43",
+   "2,5 % du volume la première heure"
+  ],
+  [
+   "Prémédication",
+   "60 minutes avant",
+   "30 à 60 minutes avant"
+  ]
+ ],
+ "note": "RCP Aldurazyme ; galsulfase : notes de cours."
+}

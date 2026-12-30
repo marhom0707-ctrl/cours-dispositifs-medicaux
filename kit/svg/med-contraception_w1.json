@@ -1,0 +1,31 @@
+{
+ "type": "table",
+ "title": "Phlébites par an pour 10 000 femmes",
+ "columns": [
+  "Situation",
+  "Cas pour 10 000"
+ ],
+ "rows": [
+  [
+   "Sans pilule",
+   "0,5 à 1"
+  ],
+  [
+   "Pilule de 1re ou 2e génération",
+   "2"
+  ],
+  [
+   "Pilule de 3e ou 4e génération",
+   "3 à 4"
+  ],
+  [
+   "Grossesse",
+   "6"
+  ]
+ ],
+ "accent": [
+  1,
+  1
+ ],
+ "note": "ANSM, questions-réponses."
+}

@@ -1,0 +1,40 @@
+{
+ "type": "table",
+ "title": "Le bon antidote selon le signe du cœur",
+ "columns": [
+  "Toxique",
+  "Signe",
+  "Antidote"
+ ],
+ "rows": [
+  [
+   "Digoxine",
+   "Pouls lent, potassium haut",
+   "Anticorps"
+  ],
+  [
+   "Bêta-bloquant",
+   "Pouls lent, tension basse, sucre bas",
+   "Glucagon, insuline"
+  ],
+  [
+   "Vérapamil, diltiazem, amlodipine",
+   "Tension effondrée, sucre haut",
+   "Calcium, insuline"
+  ],
+  [
+   "Tricyclique, flécaïnide",
+   "QRS large",
+   "Bicarbonate"
+  ],
+  [
+   "Lidocaïne, bupivacaïne",
+   "Convulsions puis arrêt",
+   "Émulsion lipidique"
+  ]
+ ],
+ "accent": [
+  1,
+  2
+ ]
+}

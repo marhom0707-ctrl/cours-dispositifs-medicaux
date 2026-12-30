@@ -383,8 +383,7 @@
    "group": "med-anesth",
    "icon": "pulse",
    "planned": [
-    "Antalgiques non opioïdes et AINS",
-    "Opioïdes"
+    "Antalgiques non opioïdes et AINS"
    ]
   },
   {
@@ -396,17 +395,20 @@
    "icon": "brain"
   },
   {
+   "id": "med-neurologie",
+   "name": "Neurologie",
+   "sub": "Parkinson, Alzheimer, migraine, spasticité",
+   "why": "",
+   "group": "med-neuro",
+   "icon": "brain"
+  },
+  {
    "id": "med-psychotropes",
    "name": "Psychotropes",
    "sub": "Antidépresseurs, neuroleptiques, anxiolytiques",
    "why": "",
    "group": "med-neuro",
-   "icon": "brain",
-   "planned": [
-    "Antidépresseurs",
-    "Antipsychotiques",
-    "Benzodiazépines et apparentés"
-   ]
+   "icon": "brain"
   },
   {
    "id": "med-cardiovasc",
@@ -416,21 +418,17 @@
    "group": "med-cardio",
    "icon": "heart",
    "planned": [
-    "Antihypertenseurs",
-    "Antiarythmiques",
-    "Insuffisance cardiaque",
-    "Hypolipémiants"
+    "Insuffisance cardiaque"
    ]
   },
   {
    "id": "med-hemostase",
    "name": "Coagulation et hémostase",
-   "sub": "Anticoagulants, antiagrégants, médicaments dérivés du sang",
+   "sub": "Anticoagulants, antidotes, antiagrégants, colles",
    "why": "",
    "group": "med-cardio",
    "icon": "drop",
    "planned": [
-    "Anticoagulants oraux et héparines",
     "Antiagrégants plaquettaires"
    ],
    "links": [
@@ -442,15 +440,20 @@
    ]
   },
   {
+   "id": "med-sang",
+   "name": "Médicaments dérivés du sang",
+   "sub": "Albumine, plasma, facteurs de coagulation, hémophilie",
+   "why": "",
+   "group": "med-cardio",
+   "icon": "drop"
+  },
+  {
    "id": "med-inhales",
    "name": "Médicaments inhalés et oxygène",
    "sub": "Asthme, BPCO, oxygène médicinal",
    "why": "",
    "group": "med-respi",
-   "icon": "lungs",
-   "planned": [
-    "Bronchodilatateurs et corticoïdes inhalés"
-   ]
+   "icon": "lungs"
   },
   {
    "id": "med-metabolisme",
@@ -461,7 +464,6 @@
    "icon": "drop",
    "planned": [
     "Insulines",
-    "Antidiabétiques non insuliniques",
     "Médicaments de l’obésité"
    ],
    "links": [
@@ -493,6 +495,25 @@
    ]
   },
   {
+   "id": "med-hormones",
+   "name": "Hormones et urologie",
+   "sub": "Contraception, prolactine, prostate, vessie",
+   "why": "",
+   "group": "med-hormo",
+   "icon": "flask"
+  },
+  {
+   "id": "med-peau-articulations",
+   "name": "Peau et articulations",
+   "sub": "Goutte, acné, rétinoïdes",
+   "why": "",
+   "group": "med-hormo",
+   "icon": "flask",
+   "planned": [
+    "Anti-inflammatoires locaux et dermocorticoïdes"
+   ]
+  },
+  {
    "id": "med-antibiotiques",
    "name": "Antibiotiques",
    "sub": "Familles, spectre, antibioprophylaxie",
@@ -500,8 +521,6 @@
    "group": "med-infectio",
    "icon": "microbe",
    "planned": [
-    "Bêta-lactamines",
-    "Aminosides et glycopeptides",
     "Antibioprophylaxie en chirurgie"
    ],
    "links": [
@@ -531,11 +550,7 @@
    "sub": "Chimiothérapie, thérapies ciblées, immunothérapie",
    "why": "",
    "group": "med-onco",
-   "icon": "shield",
-   "planned": [
-    "Chimiothérapies cytotoxiques",
-    "Thérapies ciblées et immunothérapie"
-   ]
+   "icon": "shield"
   },
   {
    "id": "med-immuno",
@@ -545,8 +560,7 @@
    "group": "med-onco",
    "icon": "shield",
    "planned": [
-    "Corticoïdes",
-    "Immunosuppresseurs et biothérapies"
+    "Immunosuppresseurs de la greffe et biothérapies"
    ]
   },
   {
@@ -557,10 +571,24 @@
    "group": "med-ophta",
    "icon": "eye",
    "planned": [
-    "Collyres du glaucome",
-    "Anti-VEGF intravitréens",
     "Collyres anti-infectieux et anti-inflammatoires"
    ]
+  },
+  {
+   "id": "med-rares",
+   "name": "Maladies rares",
+   "sub": "Angiœdème, mucopolysaccharidoses, porphyries",
+   "why": "",
+   "group": "med-orphelins",
+   "icon": "drop"
+  },
+  {
+   "id": "med-antidotes",
+   "name": "Antidotes",
+   "sub": "Règles communes, puis un cours par famille de toxiques",
+   "why": "",
+   "group": "med-toxico",
+   "icon": "shield"
   },
   {
    "id": "ana-squelette",
@@ -3342,6 +3370,31 @@
      "to": "geste-bris-flacon",
      "section": null,
      "text": "Flacon cytotoxique cassé : les bons gestes."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "Le médicament : Anti-SARM."
+    },
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "Le médicament : Antimétabolites."
+    },
+    {
+     "to": "med-anthracyclines",
+     "section": null,
+     "text": "Le médicament : Anthracyclines et topo-isomérases."
+    },
+    {
+     "to": "med-enzymes-lysosomales",
+     "section": null,
+     "text": "Le médicament : Enzymes des mucopolysaccharidoses."
+    },
+    {
+     "to": "med-vasopresseurs",
+     "section": null,
+     "text": "Le médicament : Vasopresseurs et inotropes."
     }
    ]
   },
@@ -3439,6 +3492,11 @@
      "to": "geste-bris-flacon",
      "section": null,
      "text": "Flacon cytotoxique cassé : les bons gestes."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "Le médicament : Poisons du fuseau."
     }
    ]
   },
@@ -4011,6 +4069,21 @@
      "to": "geste-stimulation-cerebrale",
      "section": null,
      "text": "Stimuler un noyau du cerveau : Parkinson, tremblement, dystonie."
+    },
+    {
+     "to": "med-parkinson",
+     "section": null,
+     "text": "Le médicament : Parkinson et Alzheimer."
+    },
+    {
+     "to": "med-opioides",
+     "section": null,
+     "text": "Le médicament : Opioïdes et ziconotide."
+    },
+    {
+     "to": "med-baclofene",
+     "section": null,
+     "text": "Le médicament : Baclofène."
     }
    ]
   },
@@ -4083,6 +4156,11 @@
      "to": "implants-intraoculaires",
      "section": null,
      "text": "Choisir et comparer les implants de cataracte."
+    },
+    {
+     "to": "med-glaucome",
+     "section": null,
+     "text": "Le médicament : Collyres du glaucome."
     }
    ]
   },
@@ -4343,6 +4421,11 @@
      "to": "injection-intravitreenne",
      "section": null,
      "text": "L’injection dans le vitré : aiguille et seringue."
+    },
+    {
+     "to": "med-anti-vegf-oeil",
+     "section": null,
+     "text": "Le médicament : Anti-VEGF dans l’œil."
     }
    ]
   },
@@ -4393,6 +4476,11 @@
      "to": "materiovigilance",
      "section": null,
      "text": "Signaler un défaut de seringue ou d’aiguille."
+    },
+    {
+     "to": "med-anti-vegf-oeil",
+     "section": null,
+     "text": "Le médicament : Anti-VEGF dans l’œil."
     }
    ],
    "maj": "16 décembre 2026",
@@ -4756,6 +4844,11 @@
      "to": "patho-tox-cardiotropes",
      "section": null,
      "text": "La maladie : Digoxine et chloroquine."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le médicament : Antiarythmiques et digoxine."
     }
    ]
   },
@@ -5070,6 +5163,16 @@
      "to": "patho-willebrand",
      "section": null,
      "text": "La maladie : Maladie de Willebrand."
+    },
+    {
+     "to": "med-vasopresseurs",
+     "section": null,
+     "text": "Le médicament : Vasopresseurs et inotropes."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Le médicament : Antidotes du cœur."
     }
    ]
   },
@@ -5172,6 +5275,11 @@
      "to": "geste-neuroradiologie",
      "section": null,
      "text": "Thrombectomie et anévrisme, pas à pas."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Le médicament : Anticoagulants."
     }
    ]
   },
@@ -5459,6 +5567,11 @@
      "to": "agrafage",
      "section": null,
      "text": "Chargeurs, gammes et vigilance des agrafeuses."
+    },
+    {
+     "to": "med-antidiabetiques",
+     "section": null,
+     "text": "Le médicament : Antidiabétiques hors insuline."
     }
    ]
   },
@@ -5707,6 +5820,11 @@
      "to": "geste-catheter-sus-pubien",
      "section": null,
      "text": "Drainer la vessie par le ventre."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Le médicament : Prostate et vessie."
     }
    ]
   },
@@ -5779,6 +5897,11 @@
      "to": "geste-catheter-sus-pubien",
      "section": null,
      "text": "Drainer la vessie par le ventre."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Le médicament : Prostate et vessie."
     }
    ],
    "maj": "30 décembre 2026",
@@ -5949,6 +6072,11 @@
      "to": "patho-infections-genitales",
      "section": null,
      "text": "La maladie : Infections génitales hautes."
+    },
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "Le médicament : Contraception et estrogènes."
     }
    ]
   },
@@ -6010,6 +6138,11 @@
      "to": "gynecologie",
      "section": null,
      "text": "Autres implants de classe III : mailles et retraits."
+    },
+    {
+     "to": "med-hormono-sein",
+     "section": null,
+     "text": "Le médicament : Hormonothérapie du sein."
     }
    ]
   },
@@ -7219,6 +7352,11 @@
      "to": "abord-chirurgical",
      "section": null,
      "text": "Lames, bistouri électrique et plaque neutre, trocarts, pneumopéritoine, écarteurs et sacs d’extraction."
+    },
+    {
+     "to": "med-retinoides",
+     "section": null,
+     "text": "Le médicament : Rétinoïdes."
     }
    ]
   },
@@ -7297,6 +7435,16 @@
      "to": "geste-stimulation-cerebrale",
      "section": null,
      "text": "Stimuler un noyau du cerveau : Parkinson, tremblement, dystonie."
+    },
+    {
+     "to": "med-enzymes-lysosomales",
+     "section": null,
+     "text": "Le médicament : Enzymes des mucopolysaccharidoses."
+    },
+    {
+     "to": "med-parkinson",
+     "section": null,
+     "text": "Le médicament : Parkinson et Alzheimer."
     }
    ]
   },
@@ -7469,6 +7617,16 @@
      "to": "anat-nerfs-craniens",
      "section": null,
      "text": "Un tableau pour les douze paires, le trijumeau en détail, et ce que montre chaque nerf quand il est atteint."
+    },
+    {
+     "to": "med-anti-vegf-oeil",
+     "section": null,
+     "text": "Le médicament : Anti-VEGF dans l’œil."
+    },
+    {
+     "to": "med-glaucome",
+     "section": null,
+     "text": "Le médicament : Collyres du glaucome."
     }
    ]
   },
@@ -7891,6 +8049,11 @@
      "to": "geste-nebulisation",
      "section": null,
      "text": "La séance de nébulisation pas à pas."
+    },
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "Le médicament : Bronchodilatateurs et corticoïdes inhalés."
     }
    ]
   },
@@ -8230,6 +8393,16 @@
      "to": "patho-porphyries",
      "section": null,
      "text": "La maladie : Porphyries aiguës."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Le médicament : Plasma, albumine et inhibiteurs."
+    },
+    {
+     "to": "med-hypolipemiants",
+     "section": null,
+     "text": "Le médicament : Statines et fibrates."
     }
    ]
   },
@@ -8289,6 +8462,21 @@
      "to": "geste-calculs-urinaires",
      "section": null,
      "text": "Ondes de choc, urétéroscopie ou voie percutanée."
+    },
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "Le médicament : IEC et sartans."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Le médicament : Diurétiques."
+    },
+    {
+     "to": "med-lithium-thymoregulateurs",
+     "section": null,
+     "text": "Le médicament : Lithium et thymorégulateurs."
     }
    ]
   },
@@ -8908,6 +9096,16 @@
      "to": "patho-tox-sedatifs",
      "section": null,
      "text": "La maladie : Benzodiazépines, opioïdes, méprobamate."
+    },
+    {
+     "to": "med-opioides",
+     "section": null,
+     "text": "Voir aussi : Opioïdes et ziconotide."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Voir aussi : Antidépresseurs."
     }
    ]
   },
@@ -8944,6 +9142,11 @@
      "to": "implants-intraoculaires",
      "section": null,
      "text": "Matériau, forme, optique (monofocal, EDOF, multifocal, torique) et implant de secours sans sac capsulaire."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Le traitement : Prostate et vessie."
     }
    ]
   },
@@ -9021,6 +9224,11 @@
      "to": "injection-intravitreenne",
      "section": null,
      "text": "Calibre d’aiguille, seringue vide ou préremplie, silicone, antisepsie et risque d’endophtalmie."
+    },
+    {
+     "to": "med-anti-vegf-oeil",
+     "section": null,
+     "text": "Voir aussi : Anti-VEGF dans l’œil."
     }
    ]
   },
@@ -9052,6 +9260,16 @@
      "to": "otologie",
      "section": null,
      "text": "Du bilan audiométrique au DMI."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "Le traitement : Aminosides."
+    },
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "Le traitement : Alkylants et platines."
     }
    ]
   },
@@ -9108,6 +9326,16 @@
      "to": "patho-tox-cardiotropes",
      "section": null,
      "text": "Digoxine et chloroquine."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Le traitement : Anticoagulants."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le traitement : Antiarythmiques et digoxine."
     }
    ]
   },
@@ -9159,6 +9387,11 @@
      "to": "patho-mps",
      "section": null,
      "text": "Mucopolysaccharidoses I et VI."
+    },
+    {
+     "to": "med-cabergoline",
+     "section": null,
+     "text": "Le traitement : Cabergoline."
     }
    ]
   },
@@ -9210,6 +9443,11 @@
      "to": "patho-occlusions-mixtes",
      "section": null,
      "text": "Occlusions artérielles mixtes."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Le traitement : Fluoroquinolones."
     }
    ]
   },
@@ -9266,6 +9504,16 @@
      "to": "patho-alpha1",
      "section": null,
      "text": "Déficit en alpha-1 antitrypsine."
+    },
+    {
+     "to": "med-rares-divers",
+     "section": null,
+     "text": "Le traitement : Hémine, alpha-1, CFTR."
+    },
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "Le traitement : Bronchodilatateurs et corticoïdes inhalés."
     }
    ]
   },
@@ -9465,6 +9713,11 @@
      "to": "geste-sondage-intermittent",
      "section": null,
      "text": "Vider la vessie sans laisser de sonde."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Le traitement : Prostate et vessie."
     }
    ]
   },
@@ -9720,6 +9973,11 @@
      "to": "protheses-genou",
      "section": null,
      "text": "PTG à conservation du LCP, postéro-stabilisée ou ultracongruente, plateau fixe ou mobile, prothèse unicompartimentale, prothèses contraintes et à charnière rotatoire, pièces de reprise, registres et rappel Exactech."
+    },
+    {
+     "to": "med-goutte",
+     "section": null,
+     "text": "Le traitement : Goutte."
     }
    ]
   },
@@ -9766,6 +10024,11 @@
      "to": "patho-irradiation",
      "section": null,
      "text": "Irradiation et contamination."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Le traitement : Immunoglobulines."
     }
    ]
   },
@@ -9778,7 +10041,7 @@
    "statut": "Antiépileptiques (anticrises)",
    "fabricant": "Lévétiracétam, lamotrigine, valproate",
    "repere": "Attestation annuelle pour trois molécules",
-   "maj": "29 décembre 2026",
+   "maj": "30 décembre 2026",
    "doc": null,
    "figs": [],
    "labels": {
@@ -9807,6 +10070,21 @@
      "to": "patho-bipolaire",
      "section": null,
      "text": "La maladie : Trouble bipolaire."
+    },
+    {
+     "to": "med-lithium-thymoregulateurs",
+     "section": null,
+     "text": "Voir aussi : Lithium et thymorégulateurs."
+    },
+    {
+     "to": "med-benzodiazepines",
+     "section": null,
+     "text": "Voir aussi : Benzodiazépines et sédatifs."
+    },
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "Voir aussi : Contraception et estrogènes."
     }
    ]
   },
@@ -9819,7 +10097,7 @@
    "statut": "Médicaments dérivés du sang",
    "fabricant": "Fibrinogène et thrombine humains",
    "repere": "Traçabilité obligatoire",
-   "maj": "29 décembre 2026",
+   "maj": "30 décembre 2026",
    "doc": null,
    "figs": [],
    "labels": {
@@ -9838,6 +10116,16 @@
      "to": "patho-hemophilie",
      "section": null,
      "text": "La maladie : Hémophilies A et B."
+    },
+    {
+     "to": "med-facteurs-coagulation",
+     "section": null,
+     "text": "Voir aussi : Facteurs de coagulation."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Voir aussi : Plasma, albumine et inhibiteurs."
     }
    ]
   },
@@ -9874,6 +10162,21 @@
      "to": "sondes-intubation",
      "section": null,
      "text": "Standard, armée, préformée, laser, double lumière ; vidéolaryngoscopes, mandrins et accessoires."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le médicament : Antiarythmiques et digoxine."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Le médicament : Antidotes du cœur."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le médicament : Antidotes du système nerveux."
     }
    ]
   },
@@ -9952,6 +10255,26 @@
      "to": "geste-verrou",
      "section": null,
      "text": "Sauver un cathéter infecté : à quelles conditions."
+    },
+    {
+     "to": "med-carbapenemes",
+     "section": null,
+     "text": "Le traitement : Carbapénèmes et aztréonam."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "Le traitement : Aminosides."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Le traitement : Plasma, albumine et inhibiteurs."
+    },
+    {
+     "to": "med-vasopresseurs",
+     "section": null,
+     "text": "Le traitement : Vasopresseurs et inotropes."
     }
    ]
   },
@@ -10010,6 +10333,11 @@
      "to": "geste-ponction-lombaire",
      "section": null,
      "text": "Le geste, l’aiguille et la lecture du liquide."
+    },
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "Le traitement : Céphalosporines."
     }
    ]
   },
@@ -10061,6 +10389,16 @@
      "to": "geste-hemoculture",
      "section": null,
      "text": "Prélever le sang : volume, ordre des flacons, délai différentiel."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "Le traitement : Aminosides."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "Le traitement : Anti-SARM."
     }
    ]
   },
@@ -10138,6 +10476,16 @@
      "to": "micro-borrelia",
      "section": null,
      "text": "Réservoirs, tiques et fièvres récurrentes."
+    },
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "Le traitement : Céphalosporines."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le traitement : Cyclines, cotrimoxazole et autres."
     }
    ]
   },
@@ -10179,6 +10527,16 @@
      "to": "micro-brucella-francisella",
      "section": null,
      "text": "Deux zoonoses à signaler au laboratoire."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Le traitement : Immunoglobulines."
+    },
+    {
+     "to": "med-antivenins",
+     "section": null,
+     "text": "Le traitement : Antivenins et antitoxines."
     }
    ]
   },
@@ -10334,6 +10692,16 @@
      "to": "micro-legionella",
      "section": null,
      "text": "La bactérie de l’eau, hors de portée de l’amoxicilline."
+    },
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "Le traitement : Pénicillines."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Le traitement : Macrolides et apparentés."
     }
    ]
   },
@@ -10489,6 +10857,21 @@
      "to": "geste-calculs-urinaires",
      "section": null,
      "text": "Ondes de choc, urétéroscopie ou voie percutanée."
+    },
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "Le traitement : Pénicillines."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Le traitement : Fluoroquinolones."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le traitement : Cyclines, cotrimoxazole et autres."
     }
    ]
   },
@@ -10583,6 +10966,46 @@
      "to": "patho-coronaires",
      "section": null,
      "text": "L’infarctus, première cause."
+    },
+    {
+     "to": "med-anthracyclines",
+     "section": null,
+     "text": "Le traitement : Anthracyclines et topo-isomérases."
+    },
+    {
+     "to": "med-myelome",
+     "section": null,
+     "text": "Le traitement : Médicaments du myélome."
+    },
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "Le traitement : IEC et sartans."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Le traitement : Bêta-bloquants."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Le traitement : Diurétiques."
+    },
+    {
+     "to": "med-nitres",
+     "section": null,
+     "text": "Le traitement : Dérivés nitrés, sildénafil, nicorandil."
+    },
+    {
+     "to": "med-vasopresseurs",
+     "section": null,
+     "text": "Le traitement : Vasopresseurs et inotropes."
+    },
+    {
+     "to": "med-antidiabetiques",
+     "section": null,
+     "text": "Le traitement : Antidiabétiques hors insuline."
     }
    ]
   },
@@ -10644,6 +11067,21 @@
      "to": "geste-coronarographie",
      "section": null,
      "text": "L’examen des coronaires et la pose du stent, pas à pas."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Le traitement : Bêta-bloquants."
+    },
+    {
+     "to": "med-nitres",
+     "section": null,
+     "text": "Le traitement : Dérivés nitrés, sildénafil, nicorandil."
+    },
+    {
+     "to": "med-hypolipemiants",
+     "section": null,
+     "text": "Le traitement : Statines et fibrates."
     }
    ]
   },
@@ -10731,6 +11169,31 @@
      "to": "patho-tox-hap",
      "section": null,
      "text": "HAP et dioxines."
+    },
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "Le traitement : Antimétabolites."
+    },
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "Le traitement : Alkylants et platines."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "Le traitement : Poisons du fuseau."
+    },
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Le traitement : Anticorps anticancéreux."
+    },
+    {
+     "to": "med-tki",
+     "section": null,
+     "text": "Le traitement : Inhibiteurs de tyrosine kinase."
     }
    ]
   },
@@ -10772,6 +11235,11 @@
      "to": "geste-nebulisation",
      "section": null,
      "text": "La séance de nébulisation pas à pas."
+    },
+    {
+     "to": "med-rares-divers",
+     "section": null,
+     "text": "Le traitement : Hémine, alpha-1, CFTR."
     }
    ]
   },
@@ -10808,6 +11276,11 @@
      "to": "patho-angioedeme",
      "section": null,
      "text": "L’autre gonflement sans allergie."
+    },
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "Le traitement : Bronchodilatateurs et corticoïdes inhalés."
     }
    ]
   },
@@ -10846,6 +11319,16 @@
      "to": "neurostimulation",
      "section": null,
      "text": "La stimulation cérébrale."
+    },
+    {
+     "to": "med-retinoides",
+     "section": null,
+     "text": "Le traitement : Rétinoïdes."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Le traitement : Antidépresseurs."
     }
    ]
   },
@@ -10892,6 +11375,16 @@
      "to": "patho-tox-drogues",
      "section": null,
      "text": "Cannabis, cocaïne, MDMA, LSD."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Le traitement : Antipsychotiques."
+    },
+    {
+     "to": "med-lithium-thymoregulateurs",
+     "section": null,
+     "text": "Le traitement : Lithium et thymorégulateurs."
     }
    ]
   },
@@ -10930,6 +11423,16 @@
      "to": "med-colles-fibrine",
      "section": null,
      "text": "Les colles de fibrine."
+    },
+    {
+     "to": "med-facteurs-coagulation",
+     "section": null,
+     "text": "Le traitement : Facteurs de coagulation."
+    },
+    {
+     "to": "med-hemophilie-nouveaux",
+     "section": null,
+     "text": "Le traitement : Hémophilie : au-delà du facteur."
     }
    ]
   },
@@ -10971,6 +11474,11 @@
      "to": "patho-sapl",
      "section": null,
      "text": "Syndrome des antiphospholipides."
+    },
+    {
+     "to": "med-facteurs-coagulation",
+     "section": null,
+     "text": "Le traitement : Facteurs de coagulation."
     }
    ]
   },
@@ -11002,6 +11510,21 @@
      "to": "patho-willebrand",
      "section": null,
      "text": "Le saignement, l’image inverse."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "Le traitement : Corticoïdes par voie générale."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Le traitement : Anticoagulants."
+    },
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "Le traitement : Contraception et estrogènes."
     }
    ]
   },
@@ -11033,6 +11556,11 @@
      "to": "voies-aeriennes",
      "section": null,
      "text": "Quand la gorge gonfle."
+    },
+    {
+     "to": "med-angioedeme",
+     "section": null,
+     "text": "Le traitement : Traitements de l’angiœdème."
     }
    ]
   },
@@ -11069,6 +11597,11 @@
      "to": "patho-mps",
      "section": null,
      "text": "Une autre maladie enzymatique."
+    },
+    {
+     "to": "med-rares-divers",
+     "section": null,
+     "text": "Le traitement : Hémine, alpha-1, CFTR."
     }
    ]
   },
@@ -11110,6 +11643,11 @@
      "to": "voies-aeriennes",
      "section": null,
      "text": "L’intubation difficile."
+    },
+    {
+     "to": "med-enzymes-lysosomales",
+     "section": null,
+     "text": "Le traitement : Enzymes des mucopolysaccharidoses."
     }
    ]
   },
@@ -11203,6 +11741,21 @@
      "to": "geste-aspiration-gastrique",
      "section": null,
      "text": "Vider l’estomac : Levin, Salem ou Faucher."
+    },
+    {
+     "to": "med-antidotes-anticoagulants",
+     "section": null,
+     "text": "Le traitement : Antidotes des anticoagulants."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Le traitement : Antidotes : règles communes."
+    },
+    {
+     "to": "med-antivenins",
+     "section": null,
+     "text": "Le traitement : Antivenins et antitoxines."
     }
    ]
   },
@@ -11234,6 +11787,11 @@
      "to": "patho-hepatites",
      "section": null,
      "text": "Les autres hépatites."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Le traitement : Antidotes : règles communes."
     }
    ]
   },
@@ -11275,6 +11833,21 @@
      "to": "patho-tox-drogues",
      "section": null,
      "text": "Cannabis, cocaïne, MDMA, LSD."
+    },
+    {
+     "to": "med-benzodiazepines",
+     "section": null,
+     "text": "Le traitement : Benzodiazépines et sédatifs."
+    },
+    {
+     "to": "med-baclofene",
+     "section": null,
+     "text": "Le traitement : Baclofène."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le traitement : Antidotes du système nerveux."
     }
    ]
   },
@@ -11311,6 +11884,16 @@
      "to": "patho-rythme",
      "section": null,
      "text": "Les torsades de pointes."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Le traitement : Antipsychotiques."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le traitement : Antidotes du système nerveux."
     }
    ]
   },
@@ -11347,6 +11930,11 @@
      "to": "patho-bipolaire",
      "section": null,
      "text": "Le lithium au quotidien."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Le traitement : Antidépresseurs."
     }
    ]
   },
@@ -11383,6 +11971,21 @@
      "to": "rythmologie-implantable",
      "section": null,
      "text": "Le stimulateur."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Le traitement : Bêta-bloquants."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le traitement : Antiarythmiques et digoxine."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Le traitement : Antidotes du cœur."
     }
    ]
   },
@@ -11419,6 +12022,16 @@
      "to": "anat-rein",
      "section": null,
      "text": "Le rein, cible de l’oxalate."
+    },
+    {
+     "to": "med-baclofene",
+     "section": null,
+     "text": "Le traitement : Baclofène."
+    },
+    {
+     "to": "med-antidotes-metaux-alcools",
+     "section": null,
+     "text": "Le traitement : Antidotes des métaux, alcools et gaz."
     }
    ]
   },
@@ -11455,6 +12068,11 @@
      "to": "med-oxygene",
      "section": null,
      "text": "L’oxygène est un médicament."
+    },
+    {
+     "to": "med-antidotes-metaux-alcools",
+     "section": null,
+     "text": "Le traitement : Antidotes des métaux, alcools et gaz."
     }
    ]
   },
@@ -11496,6 +12114,16 @@
      "to": "patho-bipolaire",
      "section": null,
      "text": "L’excitation sans drogue."
+    },
+    {
+     "to": "med-opioides",
+     "section": null,
+     "text": "Le traitement : Opioïdes et ziconotide."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le traitement : Antidotes du système nerveux."
     }
    ]
   },
@@ -11563,6 +12191,11 @@
      "to": "patho-porphyries",
      "section": null,
      "text": "La même voie de l’hème."
+    },
+    {
+     "to": "med-antidotes-metaux-alcools",
+     "section": null,
+     "text": "Le traitement : Antidotes des métaux, alcools et gaz."
     }
    ]
   },
@@ -11625,6 +12258,16 @@
      "to": "ventilation",
      "section": null,
      "text": "La ventilation prolongée."
+    },
+    {
+     "to": "med-antidotes-anticoagulants",
+     "section": null,
+     "text": "Le traitement : Antidotes des anticoagulants."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le traitement : Antidotes du système nerveux."
     }
    ]
   },
@@ -11755,6 +12398,16 @@
      "to": "geste-verrou",
      "section": null,
      "text": "Sauver un cathéter infecté : à quelles conditions."
+    },
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "Le médicament : Pénicillines."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "Le médicament : Anti-SARM."
     }
    ]
   },
@@ -11868,6 +12521,11 @@
      "to": "geste-antibiogramme",
      "section": null,
      "text": "Lire S, SFP et R."
+    },
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "Le médicament : Pénicillines."
     }
    ]
   },
@@ -11947,6 +12605,11 @@
      "to": "geste-coproculture",
      "section": null,
      "text": "Quand tester les selles, et par quelle méthode."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "Le médicament : Anti-SARM."
     }
    ]
   },
@@ -11988,6 +12651,16 @@
      "to": "geste-ponction-lombaire",
      "section": null,
      "text": "Le geste, l’aiguille et la lecture du liquide."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le médicament : Cyclines, cotrimoxazole et autres."
+    },
+    {
+     "to": "med-anticomplement-anticd20",
+     "section": null,
+     "text": "Le médicament : Anti-C5 et anti-CD20."
     }
    ]
   },
@@ -12024,6 +12697,11 @@
      "to": "micro-treponeme",
      "section": null,
      "text": "La syphilis, à dépister aussi."
+    },
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "Le médicament : Céphalosporines."
     }
    ]
   },
@@ -12070,6 +12748,11 @@
      "to": "geste-ecbu",
      "section": null,
      "text": "Recueillir et lire les urines : bandelette ou ECBU."
+    },
+    {
+     "to": "med-carbapenemes",
+     "section": null,
+     "text": "Le médicament : Carbapénèmes et aztréonam."
     }
    ]
   },
@@ -12228,6 +12911,11 @@
      "to": "micro-c-difficile",
      "section": null,
      "text": "Le risque après tout antibiotique."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Le médicament : Macrolides et apparentés."
     }
    ]
   },
@@ -12300,6 +12988,11 @@
      "to": "patho-sepsis",
      "section": null,
      "text": "La pneumonie qui choque."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Le médicament : Macrolides et apparentés."
     }
    ]
   },
@@ -12346,6 +13039,31 @@
      "to": "geste-antibiogramme",
      "section": null,
      "text": "Lire S, SFP et R."
+    },
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "Le médicament : Céphalosporines."
+    },
+    {
+     "to": "med-carbapenemes",
+     "section": null,
+     "text": "Le médicament : Carbapénèmes et aztréonam."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "Le médicament : Aminosides."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Le médicament : Fluoroquinolones."
+    },
+    {
+     "to": "med-rares-divers",
+     "section": null,
+     "text": "Le médicament : Hémine, alpha-1, CFTR."
     }
    ]
   },
@@ -12389,6 +13107,11 @@
      "to": "micro-reperes",
      "section": null,
      "text": "Pourquoi le Gram ne la voit pas."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le médicament : Cyclines, cotrimoxazole et autres."
     }
    ]
   },
@@ -12425,6 +13148,11 @@
      "to": "micro-treponeme",
      "section": null,
      "text": "La syphilis."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Le médicament : Macrolides et apparentés."
     }
    ]
   },
@@ -12468,6 +13196,11 @@
      "to": "micro-borrelia",
      "section": null,
      "text": "Un autre spirochète."
+    },
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "Le médicament : Pénicillines."
     }
    ]
   },
@@ -12621,6 +13354,11 @@
      "to": "micro-borrelia",
      "section": null,
      "text": "L’autre bactérie du pou et de la tique."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le médicament : Cyclines, cotrimoxazole et autres."
     }
    ]
   },
@@ -12772,6 +13510,11 @@
      "to": "micro-treponeme",
      "section": null,
      "text": "L’autre ulcération génitale."
+    },
+    {
+     "to": "med-myelome",
+     "section": null,
+     "text": "Le médicament : Médicaments du myélome."
     }
    ]
   },
@@ -12810,6 +13553,11 @@
      "to": "micro-vih",
      "section": null,
      "text": "La rétinite des CD4 très bas."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Le médicament : Immunoglobulines."
     }
    ]
   },
@@ -12853,6 +13601,16 @@
      "to": "micro-vha",
      "section": null,
      "text": "L’hépatite des aliments."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Le médicament : Immunoglobulines."
+    },
+    {
+     "to": "med-anticomplement-anticd20",
+     "section": null,
+     "text": "Le médicament : Anti-C5 et anti-CD20."
     }
    ]
   },
@@ -13260,6 +14018,11 @@
      "to": "micro-meningocoque",
      "section": null,
      "text": "La bactérie la plus redoutée."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "Le médicament : Poisons du fuseau."
     }
    ]
   },
@@ -13308,6 +14071,11 @@
      "to": "micro-pseudomonas",
      "section": null,
      "text": "La bactérie où SFP est la règle."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Le médicament : Fluoroquinolones."
     }
    ]
   },
@@ -13453,6 +14221,11 @@
      "to": "ventilation",
      "section": null,
      "text": "Le patient ventilé."
+    },
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "Le médicament : Bronchodilatateurs et corticoïdes inhalés."
     }
    ]
   },
@@ -13545,6 +14318,11 @@
      "to": "anat-digestif",
      "section": null,
      "text": "De l’œsophage au rectum."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Le médicament : Antidotes : règles communes."
     }
    ]
   },
@@ -13946,6 +14724,11 @@
      "to": "micro-staph-aureus",
      "section": null,
      "text": "La bactérie qui fait retirer le cathéter."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "Le médicament : Anti-SARM."
     }
    ]
   },
@@ -14039,6 +14822,3005 @@
      "to": "micro-reperes",
      "section": null,
      "text": "Les microbes témoins."
+    }
+   ]
+  },
+  {
+   "id": "med-penicillines",
+   "short": "Pénicillines",
+   "title": "Les pénicillines : de la pénicilline G à la pipéracilline-tazobactam",
+   "track": "med-antibiotiques",
+   "summary": "Quelle pénicilline pour quel microbe, à quelle dose, et comment préparer la perfusion sans perdre le produit.",
+   "statut": "Bêta-lactamines, pénicillines",
+   "fabricant": "Amoxicilline, cloxacilline, pipéracilline, témocilline",
+   "repere": "Liste I ; plusieurs réservées à l’hôpital",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "L’autre grande famille de bêta-lactamines."
+    },
+    {
+     "to": "med-carbapenemes",
+     "section": null,
+     "text": "Quand les pénicillines ne suffisent plus."
+    },
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "Où l’amoxicilline est le premier choix."
+    },
+    {
+     "to": "micro-staph-aureus",
+     "section": null,
+     "text": "La cible de la cloxacilline."
+    },
+    {
+     "to": "micro-pneumocoque",
+     "section": null,
+     "text": "La cible de l’amoxicilline."
+    },
+    {
+     "to": "micro-treponeme",
+     "section": null,
+     "text": "La syphilis, traitée par la pénicilline retard."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "Où se place le pivmécillinam."
+    }
+   ]
+  },
+  {
+   "id": "med-cephalosporines",
+   "short": "Céphalosporines",
+   "title": "Les céphalosporines : de la céfazoline au céfépime",
+   "track": "med-antibiotiques",
+   "summary": "Cinq injectables et une orale à ne pas confondre, avec leurs doses, leurs solvants et leurs pièges.",
+   "statut": "Bêta-lactamines, céphalosporines",
+   "fabricant": "Céfazoline, ceftriaxone, ceftazidime, céfépime",
+   "repere": "Liste I ; la plupart à l’hôpital",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "La famille voisine."
+    },
+    {
+     "to": "med-carbapenemes",
+     "section": null,
+     "text": "L’étape suivante si la bactérie résiste."
+    },
+    {
+     "to": "patho-meningite",
+     "section": null,
+     "text": "Où la céphalosporine de 3e génération est l’urgence."
+    },
+    {
+     "to": "patho-lyme",
+     "section": null,
+     "text": "La ceftriaxone dans les formes neurologiques."
+    },
+    {
+     "to": "micro-gonocoque",
+     "section": null,
+     "text": "La ceftriaxone en dose unique."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "La ceftazidime et le céfépime."
+    }
+   ]
+  },
+  {
+   "id": "med-carbapenemes",
+   "short": "Carbapénèmes et aztréonam",
+   "title": "Carbapénèmes et aztréonam : les bêta-lactamines de réserve",
+   "track": "med-antibiotiques",
+   "summary": "Quand sortir un carbapénème, lequel choisir, et pourquoi l’aztréonam aide le patient très allergique.",
+   "statut": "Bêta-lactamines",
+   "fabricant": "Imipénème, méropénème, ertapénem, aztréonam",
+   "repere": "Liste I ; surtout réserve hospitalière",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-penicillines",
+     "section": null,
+     "text": "À essayer d’abord quand c’est possible."
+    },
+    {
+     "to": "med-cephalosporines",
+     "section": null,
+     "text": "L’étape précédente."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "Une cible, sauf pour l’ertapénem."
+    },
+    {
+     "to": "micro-e-coli",
+     "section": null,
+     "text": "Les souches BLSE."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "La situation qui justifie le large spectre."
+    }
+   ]
+  },
+  {
+   "id": "med-aminosides",
+   "short": "Aminosides",
+   "title": "Les aminosides : une seule forte dose, puis on surveille le rein et l’oreille",
+   "track": "med-antibiotiques",
+   "summary": "Pourquoi une dose unique élevée, quand doser, et comment protéger le rein et l’audition.",
+   "statut": "Aminosides",
+   "fabricant": "Gentamicine, amikacine, tobramycine, streptomycine",
+   "repere": "Liste I ; surtout à l’hôpital",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "La situation où l’on ajoute un aminoside."
+    },
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "La gentamicine à dose de synergie."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "Amikacine et tobramycine."
+    },
+    {
+     "to": "patho-surdites",
+     "section": null,
+     "text": "L’oreille abîmée par les médicaments."
+    },
+    {
+     "to": "med-glycopeptides",
+     "section": null,
+     "text": "L’autre famille qui se dose et abîme le rein."
+    },
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "Voir aussi : Alkylants et platines."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Voir aussi : Diurétiques."
+    }
+   ]
+  },
+  {
+   "id": "med-glycopeptides",
+   "short": "Anti-SARM",
+   "title": "Vancomycine, daptomycine, linézolide : les antibiotiques du staphylocoque résistant",
+   "track": "med-antibiotiques",
+   "summary": "Six molécules actives sur les bactéries à Gram positif résistantes : laquelle, à quel taux, avec quel danger.",
+   "statut": "Glycopeptides, lipopeptide, oxazolidinones",
+   "fabricant": "Vancomycine, téicoplanine, dalbavancine, daptomycine, linézolide, tédizolide",
+   "repere": "Prescription hospitalière",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-staph-aureus",
+     "section": null,
+     "text": "La bactérie visée."
+    },
+    {
+     "to": "micro-c-difficile",
+     "section": null,
+     "text": "La vancomycine par la bouche."
+    },
+    {
+     "to": "patho-endocardite",
+     "section": null,
+     "text": "Une indication majeure."
+    },
+    {
+     "to": "geste-verrou",
+     "section": null,
+     "text": "La vancomycine dans le cathéter."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Le choix entre veine périphérique et voie centrale."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "L’autre famille toxique pour le rein."
+    }
+   ]
+  },
+  {
+   "id": "med-macrolides",
+   "short": "Macrolides et apparentés",
+   "title": "Macrolides, clindamycine, pristinamycine : gare aux interactions",
+   "track": "med-antibiotiques",
+   "summary": "Les antibiotiques des bactéries cachées dans les cellules, et la liste des associations interdites.",
+   "statut": "Macrolides, lincosamides, streptogramines",
+   "fabricant": "Azithromycine, clarithromycine, spiramycine, clindamycine, pristinamycine",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-pneumonie",
+     "section": null,
+     "text": "La pneumonie atypique."
+    },
+    {
+     "to": "micro-legionella",
+     "section": null,
+     "text": "Une cible des macrolides."
+    },
+    {
+     "to": "micro-h-pylori",
+     "section": null,
+     "text": "La clarithromycine dans l’éradication."
+    },
+    {
+     "to": "micro-chlamydia",
+     "section": null,
+     "text": "Où se place l’azithromycine."
+    },
+    {
+     "to": "med-goutte",
+     "section": null,
+     "text": "La colchicine, interaction mortelle."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Voir aussi : Fluoroquinolones."
+    },
+    {
+     "to": "med-tki",
+     "section": null,
+     "text": "Voir aussi : Inhibiteurs de tyrosine kinase."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Voir aussi : Anticoagulants."
+    },
+    {
+     "to": "med-hypolipemiants",
+     "section": null,
+     "text": "Voir aussi : Statines et fibrates."
+    }
+   ]
+  },
+  {
+   "id": "med-fluoroquinolones",
+   "short": "Fluoroquinolones",
+   "title": "Les fluoroquinolones : efficaces, mais à garder pour les cas justifiés",
+   "track": "med-antibiotiques",
+   "summary": "Ciprofloxacine, lévofloxacine, ofloxacine : les bonnes indications et les signes qui font tout arrêter.",
+   "statut": "Fluoroquinolones",
+   "fabricant": "Ciprofloxacine, lévofloxacine, ofloxacine, norfloxacine",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "L’infection urinaire de l’homme et la pyélonéphrite."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "La cible de la ciprofloxacine."
+    },
+    {
+     "to": "patho-aorte-arteres",
+     "section": null,
+     "text": "L’aorte, fragilisée par ces antibiotiques."
+    },
+    {
+     "to": "geste-antibiogramme",
+     "section": null,
+     "text": "Vérifier la sensibilité."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "L’autre famille qui allonge le QT."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "Voir aussi : Corticoïdes par voie générale."
+    }
+   ]
+  },
+  {
+   "id": "med-autres-antibiotiques",
+   "short": "Cyclines, cotrimoxazole et autres",
+   "title": "Doxycycline, cotrimoxazole, fosfomycine, métronidazole, rifampicine, tigécycline",
+   "track": "med-antibiotiques",
+   "summary": "Six antibiotiques à part, chacun avec sa cible, son meilleur usage et son piège.",
+   "statut": "Familles diverses",
+   "fabricant": "Doxycycline, cotrimoxazole, métronidazole, rifampicine",
+   "repere": "Liste I ; rifampicine en initiation hospitalière selon l’usage",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-rickettsies",
+     "section": null,
+     "text": "La cible de la doxycycline."
+    },
+    {
+     "to": "patho-lyme",
+     "section": null,
+     "text": "Où la doxycycline est le premier choix."
+    },
+    {
+     "to": "micro-tuberculose",
+     "section": null,
+     "text": "La rifampicine, toujours associée."
+    },
+    {
+     "to": "patho-infection-urinaire",
+     "section": null,
+     "text": "La fosfomycine dans la cystite."
+    },
+    {
+     "to": "micro-meningocoque",
+     "section": null,
+     "text": "La rifampicine en prévention."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Les anticoagulants, sensibles à la rifampicine."
+    },
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "Voir aussi : Antimétabolites."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Voir aussi : Antidépresseurs."
+    }
+   ]
+  },
+  {
+   "id": "med-antimetabolites",
+   "short": "Antimétabolites",
+   "title": "5-FU, méthotrexate et autres antimétabolites, avec leurs antidotes",
+   "track": "med-anticancereux",
+   "summary": "Les faux matériaux de l’ADN : dépister le déficit en DPD, prévenir les accidents du méthotrexate, utiliser le folinate.",
+   "statut": "Cytotoxiques, antimétabolites",
+   "fabricant": "5-fluorouracile, capécitabine, méthotrexate, gemcitabine, cytarabine",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "L’autre grande famille de chimiothérapie."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Prévenir les vomissements."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le cotrimoxazole, à ne pas associer au méthotrexate."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "La chambre implantable et les diffuseurs."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "Pémétrexed et gemcitabine dans le poumon."
+    },
+    {
+     "to": "med-goutte",
+     "section": null,
+     "text": "Voir aussi : Goutte."
+    }
+   ]
+  },
+  {
+   "id": "med-alkylants-platines",
+   "short": "Alkylants et platines",
+   "title": "Alkylants et sels de platine : protéger la vessie, le rein et les nerfs",
+   "track": "med-anticancereux",
+   "summary": "Cyclophosphamide, ifosfamide, cisplatine, carboplatine, oxaliplatine : trois platines, trois toxicités.",
+   "statut": "Cytotoxiques, alkylants et apparentés",
+   "fabricant": "Cyclophosphamide, cisplatine, carboplatine, oxaliplatine",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "Souvent associés dans les protocoles."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Le cisplatine fait beaucoup vomir."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "L’autre famille qui abîme les nerfs."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "Les platines y sont la base."
+    },
+    {
+     "to": "patho-surdites",
+     "section": null,
+     "text": "L’ototoxicité du cisplatine."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "Rein et oreille : à ne pas cumuler."
+    }
+   ]
+  },
+  {
+   "id": "med-anthracyclines",
+   "short": "Anthracyclines et topo-isomérases",
+   "title": "Anthracyclines, irinotécan et bléomycine : cœur, intestin, poumon",
+   "track": "med-anticancereux",
+   "summary": "Dose cumulée à vie, extravasation, diarrhée retardée, poumon fragile : les règles à connaître.",
+   "statut": "Cytotoxiques, inhibiteurs des topo-isomérases et antibiotiques",
+   "fabricant": "Doxorubicine, épirubicine, irinotécan, bléomycine, dexrazoxane",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Le trastuzumab, l’autre toxique du cœur."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "La complication redoutée."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "Les autres produits qui brûlent la peau."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "La voie centrale, première prévention."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Prévenir les vomissements."
+    }
+   ]
+  },
+  {
+   "id": "med-poisons-fuseau",
+   "short": "Poisons du fuseau",
+   "title": "Vinca-alcaloïdes et taxanes : ne jamais se tromper de voie",
+   "track": "med-anticancereux",
+   "summary": "Vincristine, vinorelbine, paclitaxel, docétaxel : l’erreur mortelle de voie, les nerfs et les allergies.",
+   "statut": "Cytotoxiques, antimitotiques",
+   "fabricant": "Vincristine, vinblastine, vinorelbine, paclitaxel, docétaxel",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-anthracyclines",
+     "section": null,
+     "text": "L’autre famille à risque d’extravasation."
+    },
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "Souvent associés, et toxiques pour les nerfs."
+    },
+    {
+     "to": "geste-ponction-lombaire",
+     "section": null,
+     "text": "La voie intrathécale, interdite aux vinca."
+    },
+    {
+     "to": "tubulures",
+     "section": null,
+     "text": "Tubulures sans PVC et filtres."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "Une indication fréquente."
+    },
+    {
+     "to": "med-myelome",
+     "section": null,
+     "text": "Voir aussi : Médicaments du myélome."
+    }
+   ]
+  },
+  {
+   "id": "med-antiemetiques",
+   "short": "Sétrons et antiémétiques",
+   "title": "Prévenir les vomissements de la chimiothérapie : sétrons et associations",
+   "track": "med-anticancereux",
+   "summary": "Classer le risque, choisir l’association, éviter la torsade de pointes.",
+   "statut": "Antagonistes des récepteurs 5-HT3 et associés",
+   "fabricant": "Ondansétron, granisétron, palonosétron, aprépitant",
+   "repere": "Liste I ; certains en prescription initiale hospitalière",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-alkylants-platines",
+     "section": null,
+     "text": "Le cisplatine, le plus émétisant."
+    },
+    {
+     "to": "med-anthracyclines",
+     "section": null,
+     "text": "Doxorubicine et cyclophosphamide : risque élevé."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "La dexaméthasone, partenaire habituel."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le QT, le danger commun."
+    },
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "Voir aussi : Antimétabolites."
+    },
+    {
+     "to": "med-migraine",
+     "section": null,
+     "text": "Voir aussi : Migraine et sérotonine."
+    }
+   ]
+  },
+  {
+   "id": "med-anticorps-cancer",
+   "short": "Anticorps anticancéreux",
+   "title": "Trastuzumab, cetuximab, bévacizumab, anti-PD-1 : les anticorps contre le cancer",
+   "track": "med-anticancereux",
+   "summary": "Quatre cibles, quatre surveillances : cœur, peau, cicatrisation, immunité.",
+   "statut": "Anticorps monoclonaux",
+   "fabricant": "Trastuzumab, cetuximab, panitumumab, bévacizumab, nivolumab, pembrolizumab",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-tki",
+     "section": null,
+     "text": "Les mêmes cibles, en comprimé."
+    },
+    {
+     "to": "med-anthracyclines",
+     "section": null,
+     "text": "À ne pas donner en même temps que le trastuzumab."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "Le traitement des effets immunitaires."
+    },
+    {
+     "to": "med-anti-vegf-oeil",
+     "section": null,
+     "text": "Les anti-VEGF dans l’œil."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "L’immunothérapie dans le poumon."
+    },
+    {
+     "to": "med-hormono-sein",
+     "section": null,
+     "text": "Voir aussi : Hormonothérapie du sein."
+    },
+    {
+     "to": "med-anticomplement-anticd20",
+     "section": null,
+     "text": "Voir aussi : Anti-C5 et anti-CD20."
+    }
+   ]
+  },
+  {
+   "id": "med-myelome",
+   "short": "Médicaments du myélome",
+   "title": "Bortézomib, carfilzomib, daratumumab, isatuximab : traiter le myélome",
+   "track": "med-anticancereux",
+   "summary": "Les inhibiteurs du protéasome et les anti-CD38 : voies autorisées, nerfs, cœur et groupe sanguin.",
+   "statut": "Inhibiteurs du protéasome, anti-CD38",
+   "fabricant": "Bortézomib, carfilzomib, daratumumab, isatuximab",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "La dexaméthasone, toujours associée."
+    },
+    {
+     "to": "med-poisons-fuseau",
+     "section": null,
+     "text": "La même erreur mortelle de voie."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Le risque sous carfilzomib."
+    },
+    {
+     "to": "micro-hsv",
+     "section": null,
+     "text": "La famille des virus herpès, dont le zona."
+    },
+    {
+     "to": "med-anticomplement-anticd20",
+     "section": null,
+     "text": "Voir aussi : Anti-C5 et anti-CD20."
+    }
+   ]
+  },
+  {
+   "id": "med-tki",
+   "short": "Inhibiteurs de tyrosine kinase",
+   "title": "Imatinib, gefitinib et autres : les thérapies ciblées en comprimé",
+   "track": "med-anticancereux",
+   "summary": "Le « -tinib » du patient à domicile : observance, interactions, peau, poumon et cœur.",
+   "statut": "Inhibiteurs de protéines kinases",
+   "fabricant": "Imatinib, dasatinib, nilotinib, gefitinib, erlotinib, osimertinib, sunitinib, ruxolitinib",
+   "repere": "Prescription hospitalière ; dispensés en ville pour la plupart",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Les mêmes cibles, en perfusion."
+    },
+    {
+     "to": "patho-cancer-poumon",
+     "section": null,
+     "text": "Les mutations de l’EGFR."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Des inhibiteurs du CYP3A4."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le QT."
+    },
+    {
+     "to": "med-retinoides",
+     "section": null,
+     "text": "Voir aussi : Rétinoïdes."
+    }
+   ]
+  },
+  {
+   "id": "med-hormono-sein",
+   "short": "Hormonothérapie du sein",
+   "title": "Tamoxifène, fulvestrant, inhibiteurs d’aromatase : l’hormonothérapie du sein",
+   "track": "med-anticancereux",
+   "summary": "Bloquer le récepteur ou couper la production d’estrogènes : qui, combien de temps, quels risques.",
+   "statut": "Antiestrogènes, inhibiteurs de l’aromatase",
+   "fabricant": "Tamoxifène, létrozole, anastrozole, exémestane, fulvestrant, raloxifène",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "L’effet inverse : apporter des estrogènes."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Ceux à éviter avec le tamoxifène."
+    },
+    {
+     "to": "mammaires",
+     "section": null,
+     "text": "La chirurgie et la reconstruction du sein."
+    },
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Le trastuzumab."
+    }
+   ]
+  },
+  {
+   "id": "med-corticoides",
+   "short": "Corticoïdes par voie générale",
+   "title": "Prednisone et corticoïdes par voie générale : bien donner, bien arrêter",
+   "track": "med-immuno",
+   "summary": "Effets, précautions, idées reçues et arrêt : reconnaître l’insuffisance surrénale.",
+   "statut": "Glucocorticoïdes systémiques",
+   "fabricant": "Prednisone, prednisolone, méthylprednisolone, dexaméthasone, hydrocortisone",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "Les corticoïdes inhalés, à bien plus faible dose."
+    },
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Le traitement des effets immunitaires."
+    },
+    {
+     "to": "med-fluoroquinolones",
+     "section": null,
+     "text": "Le tendon, danger partagé."
+    },
+    {
+     "to": "med-antidiabetiques",
+     "section": null,
+     "text": "La glycémie qui monte."
+    },
+    {
+     "to": "patho-sapl",
+     "section": null,
+     "text": "Une maladie auto-immune."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Voir aussi : Sétrons et antiémétiques."
+    },
+    {
+     "to": "med-myelome",
+     "section": null,
+     "text": "Voir aussi : Médicaments du myélome."
+    }
+   ]
+  },
+  {
+   "id": "med-immunoglobulines",
+   "short": "Immunoglobulines",
+   "title": "Immunoglobulines normales et spécifiques : anticorps de donneurs",
+   "track": "med-immuno",
+   "summary": "Remplacer ou calmer l’immunité, gérer la tension, perfuser lentement, protéger après une exposition.",
+   "statut": "Immunoglobulines humaines, médicaments dérivés du sang",
+   "fabricant": "Ig IV et SC, anti-D, anti-tétanique, anti-HBs, anti-rabique",
+   "repere": "Prescription hospitalière, traçabilité des dérivés du sang",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Les règles communes et la traçabilité."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "Le bébé d’une mère porteuse."
+    },
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "La rage."
+    },
+    {
+     "to": "micro-cmv",
+     "section": null,
+     "text": "Le virus de la greffe."
+    },
+    {
+     "to": "patho-plaies",
+     "section": null,
+     "text": "La plaie et le tétanos."
+    },
+    {
+     "to": "med-antivenins",
+     "section": null,
+     "text": "Voir aussi : Antivenins et antitoxines."
+    }
+   ]
+  },
+  {
+   "id": "med-anticomplement-anticd20",
+   "short": "Anti-C5 et anti-CD20",
+   "title": "Éculizumab, ravulizumab, ocrélizumab : bloquer le complément ou les lymphocytes B",
+   "track": "med-immuno",
+   "summary": "Vacciner avant l’anti-C5, ne pas confondre Soliris et Ultomiris, suivre la sclérose en plaques.",
+   "statut": "Anticorps monoclonaux immunosuppresseurs",
+   "fabricant": "Éculizumab, ravulizumab, ocrélizumab",
+   "repere": "Prescription hospitalière par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "micro-meningocoque",
+     "section": null,
+     "text": "Le danger principal des anti-C5."
+    },
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Les anticorps contre les tumeurs."
+    },
+    {
+     "to": "med-myelome",
+     "section": null,
+     "text": "Un autre anticorps contre une cellule du sang."
+    },
+    {
+     "to": "micro-vhb",
+     "section": null,
+     "text": "À dépister avant un anti-CD20."
+    }
+   ]
+  },
+  {
+   "id": "med-anticoagulants",
+   "short": "Anticoagulants",
+   "title": "Héparines, AVK et anticoagulants directs : choisir, surveiller, relayer",
+   "track": "med-hemostase",
+   "summary": "AOD, héparines, AVK et traitements de la thrombopénie à l’héparine, avec leurs pièges.",
+   "statut": "Anticoagulants",
+   "fabricant": "Apixaban, rivaroxaban, dabigatran, énoxaparine, héparine, warfarine, danaparoïde, argatroban",
+   "repere": "Liste I ; certains produits réservés à l’hôpital",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-antidotes-anticoagulants",
+     "section": null,
+     "text": "Que faire en cas de saignement."
+    },
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "La fibrillation auriculaire."
+    },
+    {
+     "to": "patho-sapl",
+     "section": null,
+     "text": "La maladie où les AOD sont déconseillés."
+    },
+    {
+     "to": "vasculaire",
+     "section": null,
+     "text": "Les pontages et les prothèses vasculaires."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Des interactions fréquentes."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Voir aussi : Cyclines, cotrimoxazole et autres."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Voir aussi : Plasma, albumine et inhibiteurs."
+    }
+   ]
+  },
+  {
+   "id": "med-antidotes-anticoagulants",
+   "short": "Antidotes des anticoagulants",
+   "title": "Protamine, vitamine K, PPSB, idarucizumab : arrêter un saignement sous anticoagulant",
+   "track": "med-hemostase",
+   "summary": "Quel antidote, quelle dose, dans quel délai, pour chaque anticoagulant.",
+   "statut": "Antidotes de l’hémostase",
+   "fabricant": "Protamine, phytoménadione, complexe prothrombique, idarucizumab",
+   "repere": "Usage hospitalier pour la plupart",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "Les médicaments à neutraliser."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Le complexe prothrombique vient du plasma."
+    },
+    {
+     "to": "patho-tox-pesticides",
+     "section": null,
+     "text": "Les raticides anticoagulants."
+    },
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale d’une intoxication."
+    },
+    {
+     "to": "med-hemophilie-nouveaux",
+     "section": null,
+     "text": "Voir aussi : Hémophilie : au-delà du facteur."
+    }
+   ]
+  },
+  {
+   "id": "med-derives-sang",
+   "short": "Plasma, albumine et inhibiteurs",
+   "title": "Médicaments dérivés du sang : règles communes, albumine, plasma, antithrombine, protéine C",
+   "track": "med-sang",
+   "summary": "La traçabilité obligatoire, puis l’albumine, le plasma et les freins naturels de la coagulation.",
+   "statut": "Médicaments dérivés du sang",
+   "fabricant": "Albumine, Octaplas, antithrombine, protéine C",
+   "repere": "Ordonnance de médicaments dérivés du sang",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-facteurs-coagulation",
+     "section": null,
+     "text": "Les facteurs de coagulation."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Les anticorps de donneurs."
+    },
+    {
+     "to": "med-colles-fibrine",
+     "section": null,
+     "text": "Les colles biologiques, aussi issues du plasma."
+    },
+    {
+     "to": "med-anticoagulants",
+     "section": null,
+     "text": "L’héparine a besoin d’antithrombine."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "L’organe qui fabrique ces protéines."
+    },
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Le remplissage vasculaire."
+    },
+    {
+     "to": "med-antidotes-anticoagulants",
+     "section": null,
+     "text": "Voir aussi : Antidotes des anticoagulants."
+    },
+    {
+     "to": "med-angioedeme",
+     "section": null,
+     "text": "Voir aussi : Traitements de l’angiœdème."
+    },
+    {
+     "to": "med-rares-divers",
+     "section": null,
+     "text": "Voir aussi : Hémine, alpha-1, CFTR."
+    }
+   ]
+  },
+  {
+   "id": "med-facteurs-coagulation",
+   "short": "Facteurs de coagulation",
+   "title": "Facteurs VIII, IX, Willebrand, fibrinogène et facteurs rares : remplacer ce qui manque",
+   "track": "med-sang",
+   "summary": "Calculer une dose, choisir plasmatique ou recombinant, connaître les facteurs rares et le fibrinogène.",
+   "statut": "Facteurs de coagulation substitutifs",
+   "fabricant": "Facteurs VIII, IX, VII, X, XI, XIII, Willebrand, fibrinogène",
+   "repere": "Prescription hospitalière, centres spécialisés",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-hemophilie",
+     "section": null,
+     "text": "La maladie et l’urgence."
+    },
+    {
+     "to": "patho-willebrand",
+     "section": null,
+     "text": "Les types et la desmopressine."
+    },
+    {
+     "to": "med-hemophilie-nouveaux",
+     "section": null,
+     "text": "Émicizumab, by-passants et thérapie génique."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "La traçabilité."
+    },
+    {
+     "to": "med-colles-fibrine",
+     "section": null,
+     "text": "Voir aussi : Colles de fibrine."
+    }
+   ]
+  },
+  {
+   "id": "med-hemophilie-nouveaux",
+   "short": "Hémophilie : au-delà du facteur",
+   "title": "Émicizumab, by-passants, concizumab et thérapie génique : traiter sans le facteur manquant",
+   "track": "med-sang",
+   "summary": "Contourner un inhibiteur, prévenir en sous-cutané, éviter la microangiopathie, comprendre la thérapie génique.",
+   "statut": "Agents by-passants, anticorps, thérapie génique",
+   "fabricant": "Émicizumab, concizumab, eptacog alfa, FEIBA, susoctocog alfa, étranacogène",
+   "repere": "Prescription hospitalière, centres spécialisés",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-facteurs-coagulation",
+     "section": null,
+     "text": "Les traitements classiques."
+    },
+    {
+     "to": "patho-hemophilie",
+     "section": null,
+     "text": "La maladie."
+    },
+    {
+     "to": "med-antidotes-anticoagulants",
+     "section": null,
+     "text": "Le complexe prothrombique non activé, à ne pas confondre."
+    }
+   ]
+  },
+  {
+   "id": "med-angioedeme",
+   "short": "Traitements de l’angiœdème",
+   "title": "Icatibant, C1-inhibiteur et prévention : traiter l’angiœdème à bradykinine",
+   "track": "med-rares",
+   "summary": "Crise, prévention avant un geste, traitement de fond : le bon produit au bon moment.",
+   "statut": "Médicaments de l’angiœdème héréditaire",
+   "fabricant": "Icatibant, C1-inhibiteur, lanadélumab, bérotralstat",
+   "repere": "Prescription hospitalière, centres de référence",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-angioedeme",
+     "section": null,
+     "text": "La maladie et ses pièges."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Le C1-inhibiteur vient du plasma."
+    },
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "Les médicaments qui provoquent le même œdème."
+    }
+   ]
+  },
+  {
+   "id": "med-enzymes-lysosomales",
+   "short": "Enzymes des mucopolysaccharidoses",
+   "title": "Laronidase et galsulfase : apporter l’enzyme qui manque",
+   "track": "med-rares",
+   "summary": "Perfusion hebdomadaire, réactions à la perfusion, limites du traitement.",
+   "statut": "Enzymothérapies substitutives",
+   "fabricant": "Laronidase, galsulfase",
+   "repere": "Prescription hospitalière, centres de référence",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-mps",
+     "section": null,
+     "text": "Les mucopolysaccharidoses."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Un accès veineux pour des années."
+    },
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Pourquoi le cerveau n’est pas atteint par l’enzyme."
+    }
+   ]
+  },
+  {
+   "id": "med-rares-divers",
+   "short": "Hémine, alpha-1, CFTR",
+   "title": "Hémine humaine, alpha-1 antitrypsine et modulateurs du CFTR",
+   "track": "med-rares",
+   "summary": "Trois maladies génétiques, trois traitements : porphyrie aiguë, emphysème, mucoviscidose.",
+   "statut": "Médicaments de maladies rares",
+   "fabricant": "Hémine humaine, alpha-1 antitrypsine, ivacaftor, élexacaftor",
+   "repere": "Prescription hospitalière, centres de référence",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-porphyries",
+     "section": null,
+     "text": "La crise de porphyrie."
+    },
+    {
+     "to": "patho-alpha1",
+     "section": null,
+     "text": "Le déficit en alpha-1 antitrypsine."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "L’emphysème et ses conséquences."
+    },
+    {
+     "to": "med-derives-sang",
+     "section": null,
+     "text": "Deux produits issus du sang humain."
+    },
+    {
+     "to": "micro-pseudomonas",
+     "section": null,
+     "text": "Le microbe de la mucoviscidose."
+    }
+   ]
+  },
+  {
+   "id": "med-ieca-sartans",
+   "short": "IEC et sartans",
+   "title": "IEC, sartans et sacubitril : bloquer le système rénine-angiotensine",
+   "track": "med-cardiovasc",
+   "summary": "La toux, le potassium, le rein, la grossesse, l’angiœdème : ce qu’il faut surveiller.",
+   "statut": "Bloqueurs du système rénine-angiotensine",
+   "fabricant": "Ramipril, périndopril, énalapril, losartan, valsartan, candésartan, sacubitril",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Les anti-aldostérones, l’étage suivant."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Les autres traitements de la tension."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Un des piliers du traitement."
+    },
+    {
+     "to": "med-angioedeme",
+     "section": null,
+     "text": "L’œdème à bradykinine."
+    },
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Le rein et sa filtration."
+    },
+    {
+     "to": "med-lithium-thymoregulateurs",
+     "section": null,
+     "text": "Voir aussi : Lithium et thymorégulateurs."
+    }
+   ]
+  },
+  {
+   "id": "med-betabloquants",
+   "short": "Bêta-bloquants",
+   "title": "Bêta-bloquants : ralentir et protéger le cœur",
+   "track": "med-cardiovasc",
+   "summary": "Choisir selon l’asthme, le cœur ou la grossesse, et ne jamais arrêter d’un coup.",
+   "statut": "Bêta-bloquants",
+   "fabricant": "Bisoprolol, métoprolol, nébivolol, carvédilol, propranolol, labétalol, aténolol",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Les autres médicaments du rythme."
+    },
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "L’angor."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Les quatre molécules validées."
+    },
+    {
+     "to": "med-glaucome",
+     "section": null,
+     "text": "Les collyres passent aussi dans le sang."
+    },
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "L’intoxication."
+    },
+    {
+     "to": "med-bronchodilatateurs",
+     "section": null,
+     "text": "L’effet inverse sur les bronches."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Voir aussi : Inhibiteurs calciques et autres."
+    },
+    {
+     "to": "med-vasopresseurs",
+     "section": null,
+     "text": "Voir aussi : Vasopresseurs et inotropes."
+    },
+    {
+     "to": "med-migraine",
+     "section": null,
+     "text": "Voir aussi : Migraine et sérotonine."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Voir aussi : Antidotes du cœur."
+    }
+   ]
+  },
+  {
+   "id": "med-antiarythmiques",
+   "short": "Antiarythmiques et digoxine",
+   "title": "Amiodarone, dronédarone, digoxine, lidocaïne : régler le rythme",
+   "track": "med-cardiovasc",
+   "summary": "Les quatre classes, la surveillance de l’amiodarone, la dose juste de digoxine, le QT.",
+   "statut": "Antiarythmiques, glycosides cardiotoniques",
+   "fabricant": "Amiodarone, dronédarone, sotalol, digoxine, lidocaïne, flécaïnide",
+   "repere": "Liste I ; dronédarone en prescription restreinte",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-rythme",
+     "section": null,
+     "text": "Les troubles du rythme."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "La classe II."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Les anticorps antidigoxine."
+    },
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "Le surdosage en digoxine."
+    },
+    {
+     "to": "rythmologie-implantable",
+     "section": null,
+     "text": "Les stimulateurs et défibrillateurs."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "La lidocaïne en anesthésie locale."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Voir aussi : Sétrons et antiémétiques."
+    },
+    {
+     "to": "med-tki",
+     "section": null,
+     "text": "Voir aussi : Inhibiteurs de tyrosine kinase."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Voir aussi : Antipsychotiques."
+    }
+   ]
+  },
+  {
+   "id": "med-antihypertenseurs",
+   "short": "Inhibiteurs calciques et autres",
+   "title": "Inhibiteurs calciques, alpha-bloquants et antihypertenseurs centraux",
+   "track": "med-cardiovasc",
+   "summary": "Amlodipine, vérapamil, urapidil, clonidine, minoxidil : la place de chacun dans l’hypertension.",
+   "statut": "Antihypertenseurs vasodilatateurs et centraux",
+   "fabricant": "Amlodipine, lercanidipine, nicardipine, vérapamil, diltiazem, prazosine, urapidil, rilménidine, clonidine, minoxidil",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "Souvent associés en premier."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "La troisième famille de base."
+    },
+    {
+     "to": "med-nitres",
+     "section": null,
+     "text": "Le nicorandil et l’angor."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Ne pas associer au vérapamil."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Les alpha-bloquants de la prostate."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Voir aussi : Antidotes du cœur."
+    }
+   ]
+  },
+  {
+   "id": "med-diuretiques",
+   "short": "Diurétiques",
+   "title": "Diurétiques : chaque segment du rein a le sien",
+   "track": "med-cardiovasc",
+   "summary": "Furosémide, thiazidiques, spironolactone, gliflozines : sodium, potassium et déshydratation.",
+   "statut": "Diurétiques",
+   "fabricant": "Furosémide, bumétanide, hydrochlorothiazide, indapamide, spironolactone, éplérénone, amiloride",
+   "repere": "Liste II ou I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "Le trajet de l’urine."
+    },
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "L’étage au-dessus de l’aldostérone."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Les œdèmes et l’essoufflement."
+    },
+    {
+     "to": "med-aminosides",
+     "section": null,
+     "text": "L’oreille, avec le furosémide."
+    },
+    {
+     "to": "med-lithium-thymoregulateurs",
+     "section": null,
+     "text": "Le lithium monte sous diurétique."
+    },
+    {
+     "to": "med-goutte",
+     "section": null,
+     "text": "L’acide urique monte."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Voir aussi : Inhibiteurs calciques et autres."
+    },
+    {
+     "to": "med-antidiabetiques",
+     "section": null,
+     "text": "Voir aussi : Antidiabétiques hors insuline."
+    }
+   ]
+  },
+  {
+   "id": "med-nitres",
+   "short": "Dérivés nitrés, sildénafil, nicorandil",
+   "title": "Dérivés nitrés, nicorandil et inhibiteurs de la PDE5 : la voie du monoxyde d’azote",
+   "track": "med-cardiovasc",
+   "summary": "Soulager l’angor, traiter l’érection, et ne jamais mélanger les deux.",
+   "statut": "Vasodilatateurs de la voie du NO",
+   "fabricant": "Trinitrine, isosorbide, molsidomine, nicorandil, sildénafil, tadalafil",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "L’angor et l’infarctus."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Le BNP, un marqueur."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Les autres vasodilatateurs."
+    },
+    {
+     "to": "med-antidotes-metaux-alcools",
+     "section": null,
+     "text": "Voir aussi : Antidotes des métaux, alcools et gaz."
+    }
+   ]
+  },
+  {
+   "id": "med-vasopresseurs",
+   "short": "Vasopresseurs et inotropes",
+   "title": "Noradrénaline, dobutamine, midodrine et décongestionnants : remonter la tension, renforcer le cœur",
+   "track": "med-cardiovasc",
+   "summary": "Du choc en réanimation au nez bouché : une même famille, l’adrénaline et ses cousins.",
+   "statut": "Sympathomimétiques, inhibiteurs de la PDE3",
+   "fabricant": "Noradrénaline, dobutamine, isoprénaline, milrinone, phényléphrine, midodrine, pseudoéphédrine",
+   "repere": "Injectables réservés à l’hôpital",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-sepsis",
+     "section": null,
+     "text": "Le choc septique."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Le choc cardiogénique."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "Quand les médicaments ne suffisent plus."
+    },
+    {
+     "to": "abord-parenteral",
+     "section": null,
+     "text": "Voie centrale ou périphérique."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Les bloqueurs des mêmes récepteurs."
+    }
+   ]
+  },
+  {
+   "id": "med-hypolipemiants",
+   "short": "Statines et fibrates",
+   "title": "Statines, fibrates et nouveaux hypolipémiants : baisser le LDL",
+   "track": "med-cardiovasc",
+   "summary": "Pour qui, à quelle dose, que faire devant une douleur musculaire, quelles associations éviter.",
+   "statut": "Hypolipémiants",
+   "fabricant": "Atorvastatine, rosuvastatine, simvastatine, pravastatine, ézétimibe, fénofibrate",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-coronaires",
+     "section": null,
+     "text": "Les artères du cœur bouchées."
+    },
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Une association à risque pour le muscle."
+    },
+    {
+     "to": "med-antidiabetiques",
+     "section": null,
+     "text": "L’autre facteur de risque."
+    },
+    {
+     "to": "anat-foie",
+     "section": null,
+     "text": "L’usine à cholestérol."
+    }
+   ]
+  },
+  {
+   "id": "med-antidiabetiques",
+   "short": "Antidiabétiques hors insuline",
+   "title": "Metformine, gliflozines, GLP-1, gliptines, sulfamides : traiter le diabète de type 2",
+   "track": "med-metabolisme",
+   "summary": "Choisir selon le cœur, le rein et le poids ; prévenir l’hypoglycémie et l’acidose.",
+   "statut": "Antidiabétiques non insuliniques",
+   "fabricant": "Metformine, dapagliflozine, empagliflozine, sémaglutide, dulaglutide, liraglutide, tirzépatide, sitagliptine, gliclazide, répaglinide",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Les gliflozines font aussi uriner."
+    },
+    {
+     "to": "patho-insuffisance-cardiaque",
+     "section": null,
+     "text": "Les gliflozines y sont un pilier."
+    },
+    {
+     "to": "med-hypolipemiants",
+     "section": null,
+     "text": "L’autre moitié du risque."
+    },
+    {
+     "to": "obesite",
+     "section": null,
+     "text": "Le traitement chirurgical de l’obésité."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "Ils font monter la glycémie."
+    }
+   ]
+  },
+  {
+   "id": "med-contraception",
+   "short": "Contraception et estrogènes",
+   "title": "Pilule, contraception d’urgence et traitement hormonal de la ménopause",
+   "track": "med-hormones",
+   "summary": "Choisir une génération, repérer le risque de phlébite, réagir à un oubli.",
+   "statut": "Estrogènes et progestatifs",
+   "fabricant": "Lévonorgestrel, éthinylestradiol, désogestrel, drospirénone, ulipristal, estradiol",
+   "repere": "Liste I ; urgence sans ordonnance",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "gynecologie",
+     "section": null,
+     "text": "Le stérilet et l’implant côté dispositif."
+    },
+    {
+     "to": "med-hormono-sein",
+     "section": null,
+     "text": "Bloquer les estrogènes."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Les inducteurs qui rendent la pilule inefficace."
+    },
+    {
+     "to": "patho-sapl",
+     "section": null,
+     "text": "Une contre-indication aux estrogènes."
+    },
+    {
+     "to": "med-migraine",
+     "section": null,
+     "text": "La migraine avec aura."
+    },
+    {
+     "to": "med-retinoides",
+     "section": null,
+     "text": "Voir aussi : Rétinoïdes."
+    }
+   ]
+  },
+  {
+   "id": "med-cabergoline",
+   "short": "Cabergoline",
+   "title": "Cabergoline : freiner la prolactine",
+   "track": "med-hormones",
+   "summary": "Dose par semaine, échographie du cœur, comportements à surveiller.",
+   "statut": "Agoniste dopaminergique dérivé de l’ergot",
+   "fabricant": "Cabergoline, bromocriptine, quinagolide",
+   "repere": "Liste I, début par un spécialiste",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-parkinson",
+     "section": null,
+     "text": "Les autres agonistes de la dopamine."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Ils font monter la prolactine et annulent l’effet."
+    },
+    {
+     "to": "patho-valves-coronaires",
+     "section": null,
+     "text": "Les valves du cœur."
+    }
+   ]
+  },
+  {
+   "id": "med-prostate-vessie",
+   "short": "Prostate et vessie",
+   "title": "Alpha-bloquants, finastéride, oxybutynine : prostate gênante et vessie pressée",
+   "track": "med-hormones",
+   "summary": "Uriner trop peu ou trop souvent : deux problèmes, des traitements opposés.",
+   "statut": "Alpha-bloquants, inhibiteurs de la 5-alpha-réductase, anticholinergiques",
+   "fabricant": "Tamsulosine, alfuzosine, silodosine, finastéride, dutastéride, oxybutynine",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-incontinence-prolapsus",
+     "section": null,
+     "text": "Les fuites urinaires."
+    },
+    {
+     "to": "sondes-urinaires",
+     "section": null,
+     "text": "La rétention et la sonde."
+    },
+    {
+     "to": "patho-cataracte",
+     "section": null,
+     "text": "L’iris flasque pendant l’opération."
+    },
+    {
+     "to": "urologie",
+     "section": null,
+     "text": "L’opération de la prostate."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le surdosage en anticholinergique."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Voir aussi : Inhibiteurs calciques et autres."
+    },
+    {
+     "to": "med-parkinson",
+     "section": null,
+     "text": "Voir aussi : Parkinson et Alzheimer."
+    }
+   ]
+  },
+  {
+   "id": "med-goutte",
+   "short": "Goutte",
+   "title": "Colchicine et allopurinol : traiter la crise, prévenir la suivante",
+   "track": "med-peau-articulations",
+   "summary": "La nouvelle dose de colchicine, l’allopurinol qui se commence bas, les interactions qui tuent.",
+   "statut": "Antigoutteux",
+   "fabricant": "Colchicine, allopurinol, fébuxostat",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-macrolides",
+     "section": null,
+     "text": "Une association mortelle avec la colchicine."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Ils font monter l’acide urique."
+    },
+    {
+     "to": "med-antimetabolites",
+     "section": null,
+     "text": "La lyse tumorale et l’acide urique."
+    },
+    {
+     "to": "patho-arthrose",
+     "section": null,
+     "text": "L’autre douleur d’articulation."
+    }
+   ]
+  },
+  {
+   "id": "med-retinoides",
+   "short": "Rétinoïdes",
+   "title": "Rétinoïdes : trétinoïne, isotrétinoïne, bexarotène",
+   "track": "med-peau-articulations",
+   "summary": "Le programme de prévention des grossesses, et les autres dérivés de la vitamine A.",
+   "statut": "Rétinoïdes",
+   "fabricant": "Trétinoïne, isotrétinoïne, acitrétine, bexarotène, vitamine A",
+   "repere": "Liste I, dermatologue pour l’isotrétinoïne orale",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-peau",
+     "section": null,
+     "text": "La peau et ses glandes."
+    },
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "Indispensable avant l’isotrétinoïne."
+    },
+    {
+     "to": "med-tki",
+     "section": null,
+     "text": "Les inhibiteurs d’enzymes qui ont réussi."
+    },
+    {
+     "to": "patho-depression",
+     "section": null,
+     "text": "Surveiller l’humeur."
+    }
+   ]
+  },
+  {
+   "id": "med-anti-vegf-oeil",
+   "short": "Anti-VEGF dans l’œil",
+   "title": "Ranibizumab, aflibercept, faricimab : injecter dans l’œil contre la DMLA",
+   "track": "med-oeil",
+   "summary": "Une cible, plusieurs molécules, une asepsie parfaite et des signes d’alerte à connaître.",
+   "statut": "Anti-VEGF par voie intravitréenne",
+   "fabricant": "Ranibizumab, aflibercept, faricimab, bévacizumab, brolucizumab",
+   "repere": "Réservé aux ophtalmologistes",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "injection-intravitreenne",
+     "section": null,
+     "text": "Le matériel et le geste."
+    },
+    {
+     "to": "macula",
+     "section": null,
+     "text": "La rétine et ses dispositifs."
+    },
+    {
+     "to": "med-anticorps-cancer",
+     "section": null,
+     "text": "Le bévacizumab contre les tumeurs."
+    },
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "Le trajet de la lumière."
+    },
+    {
+     "to": "med-ocriplasmine",
+     "section": null,
+     "text": "Un autre médicament injecté dans l’œil."
+    }
+   ]
+  },
+  {
+   "id": "med-glaucome",
+   "short": "Collyres du glaucome",
+   "title": "Pilocarpine, prostaglandines, bêta-bloquants : les collyres du glaucome",
+   "track": "med-oeil",
+   "summary": "Faire baisser la pression de l’œil, réussir l’instillation, éviter les effets dans le reste du corps.",
+   "statut": "Antiglaucomateux",
+   "fabricant": "Latanoprost, timolol, dorzolamide, brimonidine, pilocarpine",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "anat-oeil",
+     "section": null,
+     "text": "L’humeur aqueuse."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Les mêmes risques qu’en comprimé."
+    },
+    {
+     "to": "ophtalmo-dmi",
+     "section": null,
+     "text": "Les dispositifs contre le glaucome."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le système cholinergique et l’atropine."
+    }
+   ]
+  },
+  {
+   "id": "med-bronchodilatateurs",
+   "short": "Bronchodilatateurs et corticoïdes inhalés",
+   "title": "Salbutamol, formotérol, corticoïdes inhalés et théophylline : ouvrir les bronches",
+   "track": "med-inhales",
+   "summary": "Le corticoïde inhalé avant tout, le flacon bleu qui alerte, et la théophylline à marge étroite.",
+   "statut": "Bronchodilatateurs, corticoïdes inhalés",
+   "fabricant": "Salbutamol, terbutaline, formotérol, salmétérol, budésonide, béclométasone, tiotropium, théophylline",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "geste-nebulisation",
+     "section": null,
+     "text": "Nébuliser sans erreur."
+    },
+    {
+     "to": "patho-insuffisance-respiratoire",
+     "section": null,
+     "text": "La bronchite chronique."
+    },
+    {
+     "to": "med-corticoides",
+     "section": null,
+     "text": "Les corticoïdes par la bouche."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Interdits dans l’asthme."
+    },
+    {
+     "to": "patho-widal",
+     "section": null,
+     "text": "L’asthme aggravé par l’aspirine."
+    },
+    {
+     "to": "anat-poumons",
+     "section": null,
+     "text": "Le trajet de l’air."
+    }
+   ]
+  },
+  {
+   "id": "med-antidepresseurs",
+   "short": "Antidépresseurs",
+   "title": "Antidépresseurs : ISRS, IRSN, tricycliques et IMAO",
+   "track": "med-psychotropes",
+   "summary": "Le délai d’action, le risque suicidaire au début, le syndrome sérotoninergique, l’arrêt progressif.",
+   "statut": "Antidépresseurs",
+   "fabricant": "Sertraline, escitalopram, fluoxétine, paroxétine, venlafaxine, duloxétine, miansérine, mirtazapine, amitriptyline, clomipramine, moclobémide",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-depression",
+     "section": null,
+     "text": "La maladie et la stratégie."
+    },
+    {
+     "to": "patho-tox-antidepresseurs",
+     "section": null,
+     "text": "Le surdosage."
+    },
+    {
+     "to": "med-hormono-sein",
+     "section": null,
+     "text": "L’interaction avec le tamoxifène."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Les associations."
+    },
+    {
+     "to": "med-migraine",
+     "section": null,
+     "text": "Les triptans et la sérotonine."
+    },
+    {
+     "to": "med-autres-antibiotiques",
+     "section": null,
+     "text": "Le linézolide, un IMAO caché."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "Voir aussi : Médicaments de la douleur neuropathique."
+    }
+   ]
+  },
+  {
+   "id": "med-antipsychotiques",
+   "short": "Antipsychotiques",
+   "title": "Antipsychotiques : calmer la dopamine, surveiller le métabolisme",
+   "track": "med-psychotropes",
+   "summary": "Première et deuxième générations, suivi du poids et du sucre, clozapine et ses globules, syndrome malin.",
+   "statut": "Antipsychotiques",
+   "fabricant": "Halopéridol, rispéridone, olanzapine, quétiapine, aripiprazole, clozapine, amisulpride",
+   "repere": "Liste I ; clozapine en prescription restreinte",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "Une grande indication."
+    },
+    {
+     "to": "patho-tox-neuroleptiques",
+     "section": null,
+     "text": "Le surdosage."
+    },
+    {
+     "to": "med-parkinson",
+     "section": null,
+     "text": "L’effet inverse, et les correcteurs."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le dantrolène du syndrome malin."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "Le QT."
+    },
+    {
+     "to": "med-cabergoline",
+     "section": null,
+     "text": "Voir aussi : Cabergoline."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "Voir aussi : Antidépresseurs."
+    }
+   ]
+  },
+  {
+   "id": "med-lithium-thymoregulateurs",
+   "short": "Lithium et thymorégulateurs",
+   "title": "Lithium, carbamazépine, valproate : stabiliser l’humeur",
+   "track": "med-psychotropes",
+   "summary": "Doser le lithium, reconnaître l’intoxication, appliquer les règles de grossesse.",
+   "statut": "Thymorégulateurs",
+   "fabricant": "Lithium, valproate, carbamazépine, lamotrigine",
+   "repere": "Liste I ; valproate et carbamazépine sous conditions",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-bipolaire",
+     "section": null,
+     "text": "La maladie."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "Les mêmes molécules dans l’épilepsie."
+    },
+    {
+     "to": "med-diuretiques",
+     "section": null,
+     "text": "Ils font monter le lithium."
+    },
+    {
+     "to": "med-ieca-sartans",
+     "section": null,
+     "text": "Eux aussi."
+    },
+    {
+     "to": "anat-rein",
+     "section": null,
+     "text": "L’organe qui élimine le lithium."
+    }
+   ]
+  },
+  {
+   "id": "med-benzodiazepines",
+   "short": "Benzodiazépines et sédatifs",
+   "title": "Benzodiazépines, zolpidem et antihistaminiques sédatifs : dormir et se calmer sans s’attacher",
+   "track": "med-psychotropes",
+   "summary": "Durées maximales, demi-vies, sevrage, chutes, et l’erreur des antihistaminiques pour dormir.",
+   "statut": "Anxiolytiques et hypnotiques",
+   "fabricant": "Oxazépam, alprazolam, lorazépam, bromazépam, diazépam, clonazépam, zolpidem, zopiclone, doxylamine, mélatonine",
+   "repere": "Liste I, assimilés stupéfiants pour certains",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "Le surdosage."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Le flumazénil."
+    },
+    {
+     "to": "med-antiepileptiques",
+     "section": null,
+     "text": "La crise qui dure."
+    },
+    {
+     "to": "med-opioides",
+     "section": null,
+     "text": "Une association qui tue."
+    },
+    {
+     "to": "med-baclofene",
+     "section": null,
+     "text": "Voir aussi : Baclofène."
+    }
+   ]
+  },
+  {
+   "id": "med-parkinson",
+   "short": "Parkinson et Alzheimer",
+   "title": "Lévodopa, agonistes, correcteurs, donépézil : dopamine et acétylcholine en équilibre",
+   "track": "med-neurologie",
+   "summary": "Remplacer la dopamine, ne pas décaler les prises, connaître la vraie place des médicaments de l’Alzheimer.",
+   "statut": "Antiparkinsoniens, médicaments de l’Alzheimer",
+   "fabricant": "Lévodopa, ropinirole, pramipexole, rasagiline, amantadine, trihexyphénidyle, tropatépine, donépézil, rivastigmine, mémantine",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Ils provoquent un syndrome parkinsonien."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "La stimulation cérébrale profonde."
+    },
+    {
+     "to": "med-cabergoline",
+     "section": null,
+     "text": "Un agoniste pour la prolactine."
+    },
+    {
+     "to": "anat-nerveux",
+     "section": null,
+     "text": "Le cerveau et ses circuits."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Les anticholinergiques, effets opposés."
+    }
+   ]
+  },
+  {
+   "id": "med-migraine",
+   "short": "Migraine et sérotonine",
+   "title": "Triptans, traitements de fond et autres modulateurs de la sérotonine",
+   "track": "med-neurologie",
+   "summary": "Traiter la crise tôt, prévenir l’abus d’antidouleurs, choisir un traitement de fond.",
+   "statut": "Antimigraineux, modulateurs de la sérotonine",
+   "fabricant": "Sumatriptan, élétriptan, propranolol, topiramate, flunarizine, pizotifène, érénumab",
+   "repere": "Liste I ou II",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Le premier traitement de fond."
+    },
+    {
+     "to": "med-antidepresseurs",
+     "section": null,
+     "text": "L’autre famille de la sérotonine."
+    },
+    {
+     "to": "med-antiemetiques",
+     "section": null,
+     "text": "Les sétrons, bloqueurs du 5-HT3."
+    },
+    {
+     "to": "med-contraception",
+     "section": null,
+     "text": "La migraine avec aura."
+    }
+   ]
+  },
+  {
+   "id": "med-opioides",
+   "short": "Opioïdes et ziconotide",
+   "title": "Morphine, oxycodone, fentanyl, buprénorphine : soulager sans mettre en danger",
+   "track": "med-antalgiques",
+   "summary": "Titrer, prévenir la constipation, reconnaître la dépression respiratoire, sécuriser l’ordonnance.",
+   "statut": "Antalgiques opioïdes",
+   "fabricant": "Morphine, oxycodone, fentanyl, tramadol, codéine, buprénorphine, méthadone, ziconotide",
+   "repere": "Stupéfiants ou assimilés, ordonnance sécurisée",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Le surdosage et la conduite."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "La naloxone."
+    },
+    {
+     "to": "med-douleur-neuropathique",
+     "section": null,
+     "text": "La douleur que les opioïdes soulagent mal."
+    },
+    {
+     "to": "med-benzodiazepines",
+     "section": null,
+     "text": "L’association dangereuse."
+    },
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Les pompes intrathécales."
+    }
+   ]
+  },
+  {
+   "id": "med-baclofene",
+   "short": "Baclofène",
+   "title": "Baclofène : spasticité et alcool",
+   "track": "med-neurologie",
+   "summary": "Oral, pompe intrathécale, alcool : trois usages, un même danger, l’arrêt brutal.",
+   "statut": "Myorelaxant, agoniste GABA-B",
+   "fabricant": "Baclofène",
+   "repere": "Liste I",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "neurostimulation",
+     "section": null,
+     "text": "Les pompes implantées."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "Le surdosage."
+    },
+    {
+     "to": "med-benzodiazepines",
+     "section": null,
+     "text": "L’autre voie du GABA."
+    },
+    {
+     "to": "patho-tox-alcools",
+     "section": null,
+     "text": "L’alcool."
+    }
+   ]
+  },
+  {
+   "id": "med-antidotes-regles",
+   "short": "Antidotes : règles communes",
+   "title": "Charbon, acétylcystéine et organisation : les bases du traitement d’une intoxication",
+   "track": "med-antidotes",
+   "summary": "Appeler, soutenir, décontaminer, choisir l’antidote : l’ordre à respecter et le stock à prévoir.",
+   "statut": "Antidotes et adsorbants",
+   "fabricant": "Charbon activé, N-acétylcystéine, silibinine",
+   "repere": "Usage hospitalier",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite devant une intoxication."
+    },
+    {
+     "to": "patho-tox-paracetamol",
+     "section": null,
+     "text": "L’intoxication au paracétamol."
+    },
+    {
+     "to": "med-antidotes-coeur",
+     "section": null,
+     "text": "Les antidotes du cœur."
+    },
+    {
+     "to": "med-antidotes-nerveux",
+     "section": null,
+     "text": "Les antidotes du système nerveux."
+    },
+    {
+     "to": "med-antidotes-metaux-alcools",
+     "section": null,
+     "text": "Métaux, alcools, cyanure."
+    },
+    {
+     "to": "geste-aspiration-gastrique",
+     "section": null,
+     "text": "La sonde gastrique."
+    },
+    {
+     "to": "med-antivenins",
+     "section": null,
+     "text": "Voir aussi : Antivenins et antitoxines."
+    }
+   ]
+  },
+  {
+   "id": "med-antidotes-coeur",
+   "short": "Antidotes du cœur",
+   "title": "Anticorps antidigoxine, glucagon, insuline, bicarbonate, émulsion lipidique",
+   "track": "med-antidotes",
+   "summary": "Digoxine, bêta-bloquants, inhibiteurs calciques, tricycliques, anesthésiques locaux : l’antidote de chacun.",
+   "statut": "Antidotes des cardiotropes",
+   "fabricant": "DigiFab, glucagon, insuline rapide, bicarbonate de sodium, émulsion lipidique",
+   "repere": "Usage en réanimation",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-cardiotropes",
+     "section": null,
+     "text": "Les tableaux d’intoxication."
+    },
+    {
+     "to": "med-antiarythmiques",
+     "section": null,
+     "text": "La digoxine."
+    },
+    {
+     "to": "med-betabloquants",
+     "section": null,
+     "text": "Les bêta-bloquants."
+    },
+    {
+     "to": "med-antihypertenseurs",
+     "section": null,
+     "text": "Les inhibiteurs calciques."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "Les anesthésiques locaux."
+    },
+    {
+     "to": "assistances-circulatoires",
+     "section": null,
+     "text": "L’ECMO, dernier recours."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Voir aussi : Antidotes : règles communes."
+    }
+   ]
+  },
+  {
+   "id": "med-antidotes-nerveux",
+   "short": "Antidotes du système nerveux",
+   "title": "Naloxone, flumazénil, atropine, pralidoxime, physostigmine, pyridoxine, dantrolène",
+   "track": "med-antidotes",
+   "summary": "Du coma aux opioïdes à l’hyperthermie maligne : reconnaître le tableau, choisir l’antidote.",
+   "statut": "Antidotes neurologiques",
+   "fabricant": "Naloxone, flumazénil, atropine, pralidoxime, physostigmine, pyridoxine, lévocarnitine, dantrolène",
+   "repere": "Usage hospitalier ; naloxone aussi en ville",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-drogues",
+     "section": null,
+     "text": "Le surdosage en opioïde."
+    },
+    {
+     "to": "patho-tox-sedatifs",
+     "section": null,
+     "text": "Les somnifères et sédatifs."
+    },
+    {
+     "to": "patho-tox-pesticides",
+     "section": null,
+     "text": "Les organophosphorés."
+    },
+    {
+     "to": "patho-tox-neuroleptiques",
+     "section": null,
+     "text": "Le syndrome malin."
+    },
+    {
+     "to": "med-opioides",
+     "section": null,
+     "text": "Les opioïdes."
+    },
+    {
+     "to": "med-benzodiazepines",
+     "section": null,
+     "text": "Les benzodiazépines."
+    },
+    {
+     "to": "anesthesie-types",
+     "section": null,
+     "text": "L’hyperthermie maligne au bloc."
+    },
+    {
+     "to": "med-prostate-vessie",
+     "section": null,
+     "text": "Voir aussi : Prostate et vessie."
+    },
+    {
+     "to": "med-glaucome",
+     "section": null,
+     "text": "Voir aussi : Collyres du glaucome."
+    },
+    {
+     "to": "med-antipsychotiques",
+     "section": null,
+     "text": "Voir aussi : Antipsychotiques."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Voir aussi : Antidotes : règles communes."
+    }
+   ]
+  },
+  {
+   "id": "med-antidotes-metaux-alcools",
+   "short": "Antidotes des métaux, alcools et gaz",
+   "title": "Chélateurs, fomépizole, hydroxocobalamine, bleu de méthylène",
+   "track": "med-antidotes",
+   "summary": "Plomb, mercure, fer, antigel, fumées d’incendie, sang chocolat : la bonne molécule.",
+   "statut": "Chélateurs et antidotes métaboliques",
+   "fabricant": "Succimer, EDTA calcique, dimercaprol, déféroxamine, fomépizole, éthanol, hydroxocobalamine, bleu de méthylène",
+   "repere": "Usage hospitalier",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "patho-tox-plomb",
+     "section": null,
+     "text": "Le saturnisme."
+    },
+    {
+     "to": "patho-tox-alcools",
+     "section": null,
+     "text": "Méthanol et éthylène glycol."
+    },
+    {
+     "to": "patho-tox-hemoglobine",
+     "section": null,
+     "text": "Le sang qui ne transporte plus l’oxygène."
+    },
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Les règles communes."
+    },
+    {
+     "to": "med-nitres",
+     "section": null,
+     "text": "Le nitroprussiate libère du cyanure."
+    }
+   ]
+  },
+  {
+   "id": "med-antivenins",
+   "short": "Antivenins et antitoxines",
+   "title": "Vipère et botulisme : les anticorps contre les poisons vivants",
+   "track": "med-antidotes",
+   "summary": "Grader une morsure de vipère, perfuser l’antivenin, obtenir l’antitoxine botulique.",
+   "statut": "Immunoglobulines animales antitoxiques",
+   "fabricant": "Viperfav, antitoxine botulique heptavalente",
+   "repere": "Usage hospitalier ; accès compassionnel pour l’antitoxine",
+   "maj": "30 décembre 2026",
+   "doc": null,
+   "figs": [
+    "e1"
+   ],
+   "labels": {
+    "statut": "Classe",
+    "fabricant": "Molécules",
+    "repere": "Prescription"
+   },
+   "grille": false,
+   "related": [
+    {
+     "to": "med-antidotes-regles",
+     "section": null,
+     "text": "Les règles communes."
+    },
+    {
+     "to": "med-immunoglobulines",
+     "section": null,
+     "text": "Les anticorps d’origine humaine."
+    },
+    {
+     "to": "patho-tox-conduite",
+     "section": null,
+     "text": "La conduite générale."
+    },
+    {
+     "to": "patho-zoonoses",
+     "section": null,
+     "text": "Les autres dangers des animaux."
     }
    ]
   }
@@ -15543,6 +19325,2086 @@
    "agents transmissibles non conventionnels",
    "micro-prions",
    null
+  ],
+  [
+   "amoxicilline",
+   "med-penicillines",
+   null
+  ],
+  [
+   "cloxacilline",
+   "med-penicillines",
+   null
+  ],
+  [
+   "témocilline",
+   "med-penicillines",
+   null
+  ],
+  [
+   "pivmécillinam",
+   "med-penicillines",
+   null
+  ],
+  [
+   "pipéracilline",
+   "med-penicillines",
+   null
+  ],
+  [
+   "céfazoline",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "ceftriaxone",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "céfotaxime",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "ceftazidime",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "céfépime",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "céfixime",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "céfoxitine",
+   "med-cephalosporines",
+   null
+  ],
+  [
+   "imipénème",
+   "med-carbapenemes",
+   null
+  ],
+  [
+   "méropénème",
+   "med-carbapenemes",
+   null
+  ],
+  [
+   "ertapénem",
+   "med-carbapenemes",
+   null
+  ],
+  [
+   "aztréonam",
+   "med-carbapenemes",
+   null
+  ],
+  [
+   "gentamicine",
+   "med-aminosides",
+   null
+  ],
+  [
+   "amikacine",
+   "med-aminosides",
+   null
+  ],
+  [
+   "tobramycine",
+   "med-aminosides",
+   null
+  ],
+  [
+   "streptomycine",
+   "med-aminosides",
+   null
+  ],
+  [
+   "aminosides",
+   "med-aminosides",
+   null
+  ],
+  [
+   "vancomycine",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "téicoplanine",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "daptomycine",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "linézolide",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "dalbavancine",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "tédizolide",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "SARM",
+   "med-glycopeptides",
+   null
+  ],
+  [
+   "azithromycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "clarithromycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "érythromycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "roxithromycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "spiramycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "clindamycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "pristinamycine",
+   "med-macrolides",
+   null
+  ],
+  [
+   "ciprofloxacine",
+   "med-fluoroquinolones",
+   null
+  ],
+  [
+   "lévofloxacine",
+   "med-fluoroquinolones",
+   null
+  ],
+  [
+   "ofloxacine",
+   "med-fluoroquinolones",
+   null
+  ],
+  [
+   "norfloxacine",
+   "med-fluoroquinolones",
+   null
+  ],
+  [
+   "fluoroquinolone",
+   "med-fluoroquinolones",
+   null
+  ],
+  [
+   "doxycycline",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "cotrimoxazole",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "fosfomycine",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "métronidazole",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "rifampicine",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "tigécycline",
+   "med-autres-antibiotiques",
+   null
+  ],
+  [
+   "5-fluorouracile",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "capécitabine",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "méthotrexate",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "gemcitabine",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "cytarabine",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "pémétrexed",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "raltitrexed",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "azacitidine",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "folinate",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "lévofolinate",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "glucarpidase",
+   "med-antimetabolites",
+   null
+  ],
+  [
+   "cisplatine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "carboplatine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "oxaliplatine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "cyclophosphamide",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "ifosfamide",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "bendamustine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "dacarbazine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "mitomycine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "mesna",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "amifostine",
+   "med-alkylants-platines",
+   null
+  ],
+  [
+   "doxorubicine",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "épirubicine",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "anthracycline",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "irinotécan",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "bléomycine",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "dexrazoxane",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "Savene",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "Cardioxane",
+   "med-anthracyclines",
+   null
+  ],
+  [
+   "vincristine",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "vinblastine",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "vinorelbine",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "paclitaxel",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "docétaxel",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "taxanes",
+   "med-poisons-fuseau",
+   null
+  ],
+  [
+   "sétrons",
+   "med-antiemetiques",
+   null
+  ],
+  [
+   "ondansétron",
+   "med-antiemetiques",
+   null
+  ],
+  [
+   "aprépitant",
+   "med-antiemetiques",
+   null
+  ],
+  [
+   "vomissements chimio-induits",
+   "med-antiemetiques",
+   null
+  ],
+  [
+   "trastuzumab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "cetuximab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "panitumumab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "bévacizumab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "nivolumab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "pembrolizumab",
+   "med-anticorps-cancer",
+   null
+  ],
+  [
+   "bortézomib",
+   "med-myelome",
+   null
+  ],
+  [
+   "carfilzomib",
+   "med-myelome",
+   null
+  ],
+  [
+   "daratumumab",
+   "med-myelome",
+   null
+  ],
+  [
+   "isatuximab",
+   "med-myelome",
+   null
+  ],
+  [
+   "myélome",
+   "med-myelome",
+   null
+  ],
+  [
+   "imatinib",
+   "med-tki",
+   null
+  ],
+  [
+   "gefitinib",
+   "med-tki",
+   null
+  ],
+  [
+   "erlotinib",
+   "med-tki",
+   null
+  ],
+  [
+   "osimertinib",
+   "med-tki",
+   null
+  ],
+  [
+   "sunitinib",
+   "med-tki",
+   null
+  ],
+  [
+   "sorafénib",
+   "med-tki",
+   null
+  ],
+  [
+   "dasatinib",
+   "med-tki",
+   null
+  ],
+  [
+   "nilotinib",
+   "med-tki",
+   null
+  ],
+  [
+   "vémurafénib",
+   "med-tki",
+   null
+  ],
+  [
+   "ruxolitinib",
+   "med-tki",
+   null
+  ],
+  [
+   "tyrosine kinase",
+   "med-tki",
+   null
+  ],
+  [
+   "tamoxifène",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "létrozole",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "anastrozole",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "exémestane",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "fulvestrant",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "raloxifène",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "aromatase",
+   "med-hormono-sein",
+   null
+  ],
+  [
+   "corticoïdes",
+   "med-corticoides",
+   null
+  ],
+  [
+   "prednisone",
+   "med-corticoides",
+   null
+  ],
+  [
+   "prednisolone",
+   "med-corticoides",
+   null
+  ],
+  [
+   "méthylprednisolone",
+   "med-corticoides",
+   null
+  ],
+  [
+   "dexaméthasone",
+   "med-corticoides",
+   null
+  ],
+  [
+   "insuffisance surrénale",
+   "med-corticoides",
+   null
+  ],
+  [
+   "immunoglobulines",
+   "med-immunoglobulines",
+   null
+  ],
+  [
+   "IgIV",
+   "med-immunoglobulines",
+   null
+  ],
+  [
+   "anti-D",
+   "med-immunoglobulines",
+   null
+  ],
+  [
+   "gammaglobulines",
+   "med-immunoglobulines",
+   null
+  ],
+  [
+   "éculizumab",
+   "med-anticomplement-anticd20",
+   null
+  ],
+  [
+   "ravulizumab",
+   "med-anticomplement-anticd20",
+   null
+  ],
+  [
+   "ocrélizumab",
+   "med-anticomplement-anticd20",
+   null
+  ],
+  [
+   "anti-CD20",
+   "med-anticomplement-anticd20",
+   null
+  ],
+  [
+   "anticoagulant",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "anticoagulants",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "héparine",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "HBPM",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "AVK",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "AOD",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "INR",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "apixaban",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "rivaroxaban",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "dabigatran",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "warfarine",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "énoxaparine",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "danaparoïde",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "argatroban",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "TIH",
+   "med-anticoagulants",
+   null
+  ],
+  [
+   "PPSB",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "complexe prothrombique",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "idarucizumab",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "protamine",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "vitamine K",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "phytoménadione",
+   "med-antidotes-anticoagulants",
+   null
+  ],
+  [
+   "antithrombine",
+   "med-derives-sang",
+   null
+  ],
+  [
+   "Octaplas",
+   "med-derives-sang",
+   null
+  ],
+  [
+   "facteur VIII",
+   "med-facteurs-coagulation",
+   null
+  ],
+  [
+   "facteur IX",
+   "med-facteurs-coagulation",
+   null
+  ],
+  [
+   "facteur Willebrand",
+   "med-facteurs-coagulation",
+   null
+  ],
+  [
+   "fibrinogène",
+   "med-facteurs-coagulation",
+   null
+  ],
+  [
+   "concentré de facteur",
+   "med-facteurs-coagulation",
+   null
+  ],
+  [
+   "émicizumab",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "Hemlibra",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "concizumab",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "by-passant",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "FEIBA",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "NovoSeven",
+   "med-hemophilie-nouveaux",
+   null
+  ],
+  [
+   "icatibant",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "C1-inhibiteur",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "Berinert",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "Cinryze",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "lanadélumab",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "bérotralstat",
+   "med-angioedeme",
+   null
+  ],
+  [
+   "laronidase",
+   "med-enzymes-lysosomales",
+   null
+  ],
+  [
+   "galsulfase",
+   "med-enzymes-lysosomales",
+   null
+  ],
+  [
+   "enzymothérapie",
+   "med-enzymes-lysosomales",
+   null
+  ],
+  [
+   "Aldurazyme",
+   "med-enzymes-lysosomales",
+   null
+  ],
+  [
+   "Naglazyme",
+   "med-enzymes-lysosomales",
+   null
+  ],
+  [
+   "Normosang",
+   "med-rares-divers",
+   null
+  ],
+  [
+   "alpha-1 antitrypsine",
+   "med-rares-divers",
+   null
+  ],
+  [
+   "ivacaftor",
+   "med-rares-divers",
+   null
+  ],
+  [
+   "Kaftrio",
+   "med-rares-divers",
+   null
+  ],
+  [
+   "CFTR",
+   "med-rares-divers",
+   null
+  ],
+  [
+   "sartans",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "ramipril",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "périndopril",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "losartan",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "valsartan",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "sacubitril",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "aliskirène",
+   "med-ieca-sartans",
+   null
+  ],
+  [
+   "bêta-bloquant",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "bêtabloquant",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "bisoprolol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "métoprolol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "propranolol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "carvédilol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "labétalol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "nébivolol",
+   "med-betabloquants",
+   null
+  ],
+  [
+   "amiodarone",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "dronédarone",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "sotalol",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "digoxine",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "vernakalant",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "antiarythmique",
+   "med-antiarythmiques",
+   null
+  ],
+  [
+   "amlodipine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "lercanidipine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "nicardipine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "vérapamil",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "diltiazem",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "urapidil",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "prazosine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "clonidine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "rilménidine",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "minoxidil",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "diazoxide",
+   "med-antihypertenseurs",
+   null
+  ],
+  [
+   "diurétiques",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "furosémide",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "hydrochlorothiazide",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "indapamide",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "spironolactone",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "éplérénone",
+   "med-diuretiques",
+   null
+  ],
+  [
+   "trinitrine",
+   "med-nitres",
+   null
+  ],
+  [
+   "dérivés nitrés",
+   "med-nitres",
+   null
+  ],
+  [
+   "isosorbide",
+   "med-nitres",
+   null
+  ],
+  [
+   "molsidomine",
+   "med-nitres",
+   null
+  ],
+  [
+   "nicorandil",
+   "med-nitres",
+   null
+  ],
+  [
+   "sildénafil",
+   "med-nitres",
+   null
+  ],
+  [
+   "tadalafil",
+   "med-nitres",
+   null
+  ],
+  [
+   "vardénafil",
+   "med-nitres",
+   null
+  ],
+  [
+   "noradrénaline",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "norépinéphrine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "dobutamine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "isoprénaline",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "milrinone",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "phényléphrine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "midodrine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "étiléfrine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "pseudoéphédrine",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "inotrope",
+   "med-vasopresseurs",
+   null
+  ],
+  [
+   "statine",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "statines",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "atorvastatine",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "rosuvastatine",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "simvastatine",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "pravastatine",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "fénofibrate",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "gemfibrozil",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "ézétimibe",
+   "med-hypolipemiants",
+   null
+  ],
+  [
+   "metformine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "gliptine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "sitagliptine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "sulfamide hypoglycémiant",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "gliclazide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "répaglinide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "GLP-1",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "sémaglutide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "liraglutide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "dulaglutide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "tirzépatide",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "gliflozine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "dapagliflozine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "empagliflozine",
+   "med-antidiabetiques",
+   null
+  ],
+  [
+   "contraception",
+   "med-contraception",
+   null
+  ],
+  [
+   "lévonorgestrel",
+   "med-contraception",
+   null
+  ],
+  [
+   "ulipristal",
+   "med-contraception",
+   null
+  ],
+  [
+   "éthinylestradiol",
+   "med-contraception",
+   null
+  ],
+  [
+   "drospirénone",
+   "med-contraception",
+   null
+  ],
+  [
+   "contraception d’urgence",
+   "med-contraception",
+   null
+  ],
+  [
+   "traitement hormonal de la ménopause",
+   "med-contraception",
+   null
+  ],
+  [
+   "cabergoline",
+   "med-cabergoline",
+   null
+  ],
+  [
+   "bromocriptine",
+   "med-cabergoline",
+   null
+  ],
+  [
+   "Dostinex",
+   "med-cabergoline",
+   null
+  ],
+  [
+   "tamsulosine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "alfuzosine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "silodosine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "doxazosine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "térazosine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "finastéride",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "dutastéride",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "oxybutynine",
+   "med-prostate-vessie",
+   null
+  ],
+  [
+   "colchicine",
+   "med-goutte",
+   null
+  ],
+  [
+   "allopurinol",
+   "med-goutte",
+   null
+  ],
+  [
+   "fébuxostat",
+   "med-goutte",
+   null
+  ],
+  [
+   "rétinoïdes",
+   "med-retinoides",
+   null
+  ],
+  [
+   "isotrétinoïne",
+   "med-retinoides",
+   null
+  ],
+  [
+   "trétinoïne",
+   "med-retinoides",
+   null
+  ],
+  [
+   "bexarotène",
+   "med-retinoides",
+   null
+  ],
+  [
+   "acitrétine",
+   "med-retinoides",
+   null
+  ],
+  [
+   "ranibizumab",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "aflibercept",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "faricimab",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "brolucizumab",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "anti-VEGF",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "DMLA",
+   "med-anti-vegf-oeil",
+   null
+  ],
+  [
+   "pilocarpine",
+   "med-glaucome",
+   null
+  ],
+  [
+   "latanoprost",
+   "med-glaucome",
+   null
+  ],
+  [
+   "timolol",
+   "med-glaucome",
+   null
+  ],
+  [
+   "dorzolamide",
+   "med-glaucome",
+   null
+  ],
+  [
+   "brimonidine",
+   "med-glaucome",
+   null
+  ],
+  [
+   "salbutamol",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "terbutaline",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "formotérol",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "salmétérol",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "corticoïde inhalé",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "budésonide",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "théophylline",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "bronchodilatateur",
+   "med-bronchodilatateurs",
+   null
+  ],
+  [
+   "antidépresseur",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "antidépresseurs",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "ISRS",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "IRSN",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "sertraline",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "escitalopram",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "fluoxétine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "paroxétine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "venlafaxine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "duloxétine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "amitriptyline",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "clomipramine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "mirtazapine",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "IMAO",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "syndrome sérotoninergique",
+   "med-antidepresseurs",
+   null
+  ],
+  [
+   "antipsychotique",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "antipsychotiques",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "neuroleptique",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "neuroleptiques",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "halopéridol",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "rispéridone",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "olanzapine",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "quétiapine",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "aripiprazole",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "clozapine",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "syndrome malin",
+   "med-antipsychotiques",
+   null
+  ],
+  [
+   "lithémie",
+   "med-lithium-thymoregulateurs",
+   null
+  ],
+  [
+   "Téralithe",
+   "med-lithium-thymoregulateurs",
+   null
+  ],
+  [
+   "carbamazépine",
+   "med-lithium-thymoregulateurs",
+   null
+  ],
+  [
+   "thymorégulateur",
+   "med-lithium-thymoregulateurs",
+   null
+  ],
+  [
+   "lamotrigine",
+   "med-lithium-thymoregulateurs",
+   null
+  ],
+  [
+   "benzodiazépine",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "benzodiazépines",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "oxazépam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "alprazolam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "lorazépam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "bromazépam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "diazépam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "clonazépam",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "zolpidem",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "zopiclone",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "doxylamine",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "alimémazine",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "mélatonine",
+   "med-benzodiazepines",
+   null
+  ],
+  [
+   "lévodopa",
+   "med-parkinson",
+   null
+  ],
+  [
+   "ropinirole",
+   "med-parkinson",
+   null
+  ],
+  [
+   "pramipexole",
+   "med-parkinson",
+   null
+  ],
+  [
+   "rasagiline",
+   "med-parkinson",
+   null
+  ],
+  [
+   "sélégiline",
+   "med-parkinson",
+   null
+  ],
+  [
+   "amantadine",
+   "med-parkinson",
+   null
+  ],
+  [
+   "trihexyphénidyle",
+   "med-parkinson",
+   null
+  ],
+  [
+   "tropatépine",
+   "med-parkinson",
+   null
+  ],
+  [
+   "donépézil",
+   "med-parkinson",
+   null
+  ],
+  [
+   "rivastigmine",
+   "med-parkinson",
+   null
+  ],
+  [
+   "galantamine",
+   "med-parkinson",
+   null
+  ],
+  [
+   "mémantine",
+   "med-parkinson",
+   null
+  ],
+  [
+   "triptan",
+   "med-migraine",
+   null
+  ],
+  [
+   "triptans",
+   "med-migraine",
+   null
+  ],
+  [
+   "sumatriptan",
+   "med-migraine",
+   null
+  ],
+  [
+   "flunarizine",
+   "med-migraine",
+   null
+  ],
+  [
+   "pizotifène",
+   "med-migraine",
+   null
+  ],
+  [
+   "buspirone",
+   "med-migraine",
+   null
+  ],
+  [
+   "anti-CGRP",
+   "med-migraine",
+   null
+  ],
+  [
+   "naftidrofuryl",
+   "med-migraine",
+   null
+  ],
+  [
+   "morphine",
+   "med-opioides",
+   null
+  ],
+  [
+   "opioïde",
+   "med-opioides",
+   null
+  ],
+  [
+   "opioïdes",
+   "med-opioides",
+   null
+  ],
+  [
+   "oxycodone",
+   "med-opioides",
+   null
+  ],
+  [
+   "fentanyl",
+   "med-opioides",
+   null
+  ],
+  [
+   "tramadol",
+   "med-opioides",
+   null
+  ],
+  [
+   "codéine",
+   "med-opioides",
+   null
+  ],
+  [
+   "buprénorphine",
+   "med-opioides",
+   null
+  ],
+  [
+   "méthadone",
+   "med-opioides",
+   null
+  ],
+  [
+   "ziconotide",
+   "med-opioides",
+   null
+  ],
+  [
+   "Prialt",
+   "med-opioides",
+   null
+  ],
+  [
+   "baclofène",
+   "med-baclofene",
+   null
+  ],
+  [
+   "Baclocur",
+   "med-baclofene",
+   null
+  ],
+  [
+   "charbon activé",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "N-acétylcystéine",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "acétylcystéine",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "antidotes",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "silibinine",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "silymarine",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "amanite phalloïde",
+   "med-antidotes-regles",
+   null
+  ],
+  [
+   "DigiFab",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "Digidot",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "anticorps antidigoxine",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "glucagon",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "insuline euglycémique",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "émulsion lipidique",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "Intralipide",
+   "med-antidotes-coeur",
+   null
+  ],
+  [
+   "naloxone",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "flumazénil",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "physostigmine",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "atropine",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "pralidoxime",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "Contrathion",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "pyridoxine",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "lévocarnitine",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "dantrolène",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "hyperthermie maligne",
+   "med-antidotes-nerveux",
+   null
+  ],
+  [
+   "fomépizole",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "succimer",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "DMSA",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "dimercaprol",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "déféroxamine",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "hydroxocobalamine",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "Cyanokit",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "bleu de méthylène",
+   "med-antidotes-metaux-alcools",
+   null
+  ],
+  [
+   "antivenin",
+   "med-antivenins",
+   null
+  ],
+  [
+   "Viperfav",
+   "med-antivenins",
+   null
+  ],
+  [
+   "vipère",
+   "med-antivenins",
+   null
+  ],
+  [
+   "botulisme",
+   "med-antivenins",
+   null
+  ],
+  [
+   "antitoxine botulique",
+   "med-antivenins",
+   null
   ]
  ],
  "groups": [
@@ -15799,6 +21661,20 @@
    "subject": "medicaments"
   },
   {
+   "id": "med-hormo",
+   "name": "Hormones, urologie, peau et articulations",
+   "short": "Hormones, peau, goutte",
+   "desc": "Contraception, prostate, goutte, acné.",
+   "part": "med-classes",
+   "icon": "flask",
+   "color": "#0a7396",
+   "color_dark": "#5cc8ea",
+   "pastel": "#ddebf0",
+   "ink": "#0a7396",
+   "dark": "#5cc8ea",
+   "subject": "medicaments"
+  },
+  {
    "id": "med-infectio",
    "name": "Anti-infectieux",
    "short": "Anti-infectieux",
@@ -15838,6 +21714,34 @@
    "pastel": "#dcedeb",
    "ink": "#0b7a70",
    "dark": "#5fd6ca",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-orphelins",
+   "name": "Maladies rares",
+   "short": "Maladies rares",
+   "desc": "Enzymes, protéines et traitements ciblés de maladies génétiques.",
+   "part": "med-classes",
+   "icon": "drop",
+   "color": "#7a3fb0",
+   "color_dark": "#c4a0ff",
+   "pastel": "#ece3f4",
+   "ink": "#7a3fb0",
+   "dark": "#c4a0ff",
+   "subject": "medicaments"
+  },
+  {
+   "id": "med-toxico",
+   "name": "Antidotes",
+   "short": "Antidotes",
+   "desc": "Le bon antidote, à la bonne dose, dans le bon délai.",
+   "part": "med-classes",
+   "icon": "shield",
+   "color": "#b0304f",
+   "color_dark": "#ff93ac",
+   "pastel": "#f6e1e6",
+   "ink": "#b0304f",
+   "dark": "#ff93ac",
    "subject": "medicaments"
   },
   {

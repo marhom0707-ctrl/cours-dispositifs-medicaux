@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "Pourquoi le mélange est dangereux",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "NO",
+   "lines": [
+    "Apporté par les nitrés"
+   ]
+  },
+  {
+   "title": "GMPc",
+   "lines": [
+    "Se forme dans le muscle du vaisseau",
+    "Le détend"
+   ]
+  },
+  {
+   "title": "PDE5",
+   "lines": [
+    "Détruit le GMPc",
+    "Bloquée par le sildénafil"
+   ]
+  },
+  {
+   "title": "Les deux ensemble",
+   "text": "GMPc très haut, tension effondrée",
+   "accent": true
+  }
+ ]
+}

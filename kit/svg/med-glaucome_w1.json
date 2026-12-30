@@ -1,0 +1,19 @@
+{
+ "type": "cards",
+ "title": "Baisser la pression : deux leviers",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Fabriquer moins de liquide",
+   "lines": [
+    "Timolol, dorzolamide, brimonidine"
+   ]
+  },
+  {
+   "title": "Évacuer plus de liquide",
+   "lines": [
+    "Latanoprost, pilocarpine"
+   ]
+  }
+ ]
+}

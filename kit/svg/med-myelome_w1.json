@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Deux façons d’attaquer le plasmocyte",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Inhibiteurs du protéasome",
+   "lines": [
+    "Bortézomib, carfilzomib",
+    "Bloquent le broyeur : les déchets s’accumulent"
+   ]
+  },
+  {
+   "title": "Anti-CD38",
+   "lines": [
+    "Daratumumab, isatuximab",
+    "Désignent la cellule à l’immunité"
+   ]
+  }
+ ]
+}

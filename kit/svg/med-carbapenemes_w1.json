@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "Faut-il un carbapénème ?",
+ "steps": [
+  {
+   "q": "L’infection est-elle grave ?",
+   "sub": "Choc septique ou défaillance d’organe",
+   "out": "Non : autre antibiotique",
+   "out_sub": "Attendre l’antibiogramme si possible"
+  },
+  {
+   "q": "Y a-t-il un risque de BLSE ou de Pseudomonas résistant ?",
+   "sub": "Portage récent, antibiotiques récents, séjour à l’étranger",
+   "out": "Non : autre antibiotique",
+   "out_sub": "Par exemple pipéracilline-tazobactam"
+  }
+ ],
+ "between_label": "oui",
+ "final": {
+  "title": "Imipénème ou méropénème",
+  "text": "Relire à 48-72 h et réduire le spectre"
+ },
+ "note": "Repères tirés des notes de cours. Le protocole du service prime."
+}

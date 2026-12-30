@@ -1,0 +1,30 @@
+{
+ "type": "cards",
+ "title": "Deux façons opposées de bloquer la division",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Vinca-alcaloïdes",
+   "lines": [
+    "Empêchent les fils du fuseau de se former",
+    "Vincristine, vinblastine, vinorelbine"
+   ]
+  },
+  {
+   "title": "Taxanes",
+   "lines": [
+    "Empêchent les fils de se défaire",
+    "Paclitaxel, docétaxel"
+   ]
+  },
+  {
+   "title": "Résultat commun",
+   "text": "La cellule s’arrête en mitose et meurt",
+   "accent": true
+  },
+  {
+   "title": "Prix à payer",
+   "text": "Les nerfs utilisent les mêmes fils : fourmillements"
+  }
+ ]
+}

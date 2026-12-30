@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Choisir un bêta-bloquant",
+ "columns": [
+  "Type",
+  "Molécules",
+  "Intérêt"
+ ],
+ "rows": [
+  [
+   "Cardiosélectif",
+   "Bisoprolol, métoprolol, aténolol, nébivolol",
+   "Cœur, tension"
+  ],
+  [
+   "Non sélectif",
+   "Propranolol, nadolol",
+   "Tremblement, migraine, varices de l’œsophage"
+  ],
+  [
+   "Avec effet alpha-bloquant",
+   "Labétalol, carvédilol",
+   "Grossesse ; insuffisance cardiaque"
+  ],
+  [
+   "Avec activité stimulante",
+   "Pindolol, acébutolol",
+   "Ralentit moins le cœur"
+  ]
+ ],
+ "note": "Notes de cours, usages complétés par des connaissances générales."
+}

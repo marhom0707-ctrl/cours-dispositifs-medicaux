@@ -1,0 +1,28 @@
+{
+ "type": "cards",
+ "title": "Trois maladies, trois idées de traitement",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Porphyrie aiguë",
+   "lines": [
+    "L’hème manque, le foie s’emballe",
+    "L’hémine dit au foie de s’arrêter"
+   ]
+  },
+  {
+   "title": "Déficit en alpha-1",
+   "lines": [
+    "Le poumon n’est plus protégé",
+    "On perfuse la protéine manquante"
+   ]
+  },
+  {
+   "title": "Mucoviscidose",
+   "lines": [
+    "Le canal du chlore est absent ou fermé",
+    "On le ramène en surface et on l’ouvre"
+   ]
+  }
+ ]
+}

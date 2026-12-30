@@ -1,0 +1,47 @@
+{
+ "type": "table",
+ "title": "Trois platines, trois dangers différents",
+ "columns": [
+  "",
+  "Cisplatine",
+  "Carboplatine",
+  "Oxaliplatine"
+ ],
+ "rows": [
+  [
+   "Danger principal",
+   "Rein, oreille, nerfs",
+   "Plaquettes, globules",
+   "Nerfs, aggravés par le froid"
+  ],
+  [
+   "Vomissements",
+   "Très forts",
+   "Moyens",
+   "Moyens"
+  ],
+  [
+   "Solvant",
+   "Chlorure de sodium",
+   "Glucose 5 %",
+   "Glucose 5 % seulement"
+  ],
+  [
+   "Calcul de dose",
+   "mg/m²",
+   "Aire sous la courbe",
+   "85 mg/m²"
+  ],
+  [
+   "Hydratation",
+   "Obligatoire",
+   "Non",
+   "Non"
+  ]
+ ],
+ "accent": [
+  1,
+  3
+ ],
+ "note": "RCP oxaliplatine ; AFSOS 2024 pour les vomissements ; le reste vient des notes de cours."
+}

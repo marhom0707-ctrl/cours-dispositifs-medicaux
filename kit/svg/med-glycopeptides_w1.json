@@ -1,0 +1,27 @@
+{
+ "type": "table",
+ "title": "Trois cibles différentes pour contourner la résistance",
+ "columns": [
+  "",
+  "Cible",
+  "Effet"
+ ],
+ "rows": [
+  [
+   "Vancomycine, téicoplanine, dalbavancine",
+   "Brique de la paroi (D-Ala-D-Ala)",
+   "La paroi ne se construit plus"
+  ],
+  [
+   "Daptomycine",
+   "Membrane de la bactérie",
+   "La membrane se perce, mort rapide"
+  ],
+  [
+   "Linézolide, tédizolide",
+   "Ribosome, partie 50S",
+   "La fabrication des protéines s’arrête"
+  ]
+ ],
+ "note": "Connaissance générale."
+}

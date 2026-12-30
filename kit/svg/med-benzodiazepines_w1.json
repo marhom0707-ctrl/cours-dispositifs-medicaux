@@ -1,0 +1,27 @@
+{
+ "type": "table",
+ "title": "La durée d’action guide le choix",
+ "columns": [
+  "Durée",
+  "Exemples",
+  "Pour qui"
+ ],
+ "rows": [
+  [
+   "Courte à moyenne",
+   "Oxazépam, loprazolam, lorazépam, alprazolam",
+   "Personne âgée : oxazépam"
+  ],
+  [
+   "Longue",
+   "Diazépam, clobazam, éthyle loflazépate, prazépam",
+   "Sevrage ; à éviter après 65 ans"
+  ],
+  [
+   "Très courte",
+   "Zolpidem, zopiclone",
+   "Endormissement"
+  ]
+ ],
+ "note": "D’après l’ANSM ; lorazépam et alprazolam : durée intermédiaire."
+}

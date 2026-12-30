@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Six antibiotiques, six points d’attaque",
+ "columns": [
+  "",
+  "Cible",
+  "Usage type"
+ ],
+ "rows": [
+  [
+   "Doxycycline, tigécycline",
+   "Ribosome, partie 30S",
+   "Bactéries intracellulaires"
+  ],
+  [
+   "Cotrimoxazole",
+   "Deux étapes des folates",
+   "Pneumocystis"
+  ],
+  [
+   "Fosfomycine",
+   "Première étape de la paroi",
+   "Cystite"
+  ],
+  [
+   "Métronidazole",
+   "ADN, si peu d’oxygène",
+   "Anaérobies"
+  ],
+  [
+   "Rifampicine",
+   "ARN polymérase",
+   "Tuberculose, prothèse infectée"
+  ]
+ ],
+ "note": "Connaissance générale."
+}

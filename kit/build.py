@@ -105,10 +105,17 @@ def sec_hash(course, s):
 
 
 # ---------- transformation du contenu ----------
+# motifs préparés une fois : mot entier, pluriel admis (« fibula » mais pas « fibulaire »)
+XREF_RX = {term: re.compile(r"(?<![^\W\d_])" + re.escape(term) + r"(?![^\W\d_](?<![sx])|[sx][^\W\d_])") for term, _, _ in XREF}
+
+
 def crosslink(course, sec_soup):
     """Premier passage de chaque terme d'un autre cours -> lien interne."""
-    done = set()
+    done, full = set(), sec_soup.get_text()
     for term, target, pat in XREF:
+        if term not in full:   # tri rapide : la plupart des termes sont absents de la section
+            continue
+        rx = XREF_RX[term]
         if target == course["id"] or term.lower() in done:
             continue
         tc = by_id[target]
@@ -117,7 +124,6 @@ def crosslink(course, sec_soup):
             continue
         ts = find_section(tc, pat) if pat else None
         href = "#" + (sec_hash(tc, ts) if ts else tc["id"])
-        rx = re.compile(r"(?<![^\W\d_])" + re.escape(term) + r"(?![^\W\d_](?<![sx])|[sx][^\W\d_])")   # mot entier, pluriel admis (« fibula » mais pas « fibulaire »)
         for t in sec_soup.find_all(string=rx):
             if t.find_parent(["a", "h3", "figure", "th"]):
                 continue

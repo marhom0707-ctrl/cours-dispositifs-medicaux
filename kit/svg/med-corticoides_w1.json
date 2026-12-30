@@ -1,0 +1,37 @@
+{
+ "type": "tree",
+ "title": "Peut-on arrêter le corticoïde ?",
+ "root": {
+  "label": "Durée du traitement et dose",
+  "children": [
+   {
+    "label": "Moins de 3 à 4 semaines",
+    "children": [
+     {
+      "label": "Arrêt sans décroissance",
+      "text": "Quelle que soit la dose"
+     }
+    ]
+   },
+   {
+    "label": "Plus longtemps",
+    "children": [
+     {
+      "label": "Baisse progressive",
+      "text": "Jusqu’à 4 à 6 mg par jour de prednisone"
+     }
+    ]
+   },
+   {
+    "label": "À la dose physiologique",
+    "children": [
+     {
+      "label": "Doser le cortisol du matin",
+      "text": "Ou continuer à baisser lentement"
+     }
+    ]
+   }
+  ]
+ },
+ "note": "Recommandation européenne et américaine de 2024."
+}

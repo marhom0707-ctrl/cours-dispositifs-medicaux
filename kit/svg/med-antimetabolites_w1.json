@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Où chaque antimétabolite bloque la fabrication de l’ADN",
+ "columns": [
+  "",
+  "Étape bloquée",
+  "Particularité"
+ ],
+ "rows": [
+  [
+   "Méthotrexate",
+   "Dihydrofolate réductase : plus de folate actif",
+   "Antidote : folinate"
+  ],
+  [
+   "Pémétrexed",
+   "Plusieurs enzymes des folates",
+   "Vitamines B9 et B12 obligatoires"
+  ],
+  [
+   "5-FU, raltitrexed",
+   "Thymidylate synthase : plus de base T",
+   "Le folinate renforce le 5-FU"
+  ],
+  [
+   "Cytarabine, gemcitabine",
+   "Fausse base C dans l’ADN",
+   "Arrêt de la copie"
+  ],
+  [
+   "Azacitidine",
+   "Méthylation de l’ADN",
+   "Réveille des gènes éteints"
+  ]
+ ],
+ "note": "D’après les notes de cours, complétées."
+}

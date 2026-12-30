@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Bloquer l’enzyme avant qu’elle fabrique le poison",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Méthanol, antigel",
+   "text": "Peu toxiques au départ"
+  },
+  {
+   "title": "Alcool déshydrogénase",
+   "text": "Bloquée par le fomépizole, ou occupée par l’éthanol",
+   "accent": true
+  },
+  {
+   "title": "Acides toxiques",
+   "text": "Œil, rein, acidose : évités si on agit tôt"
+  }
+ ]
+}

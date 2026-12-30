@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "Signes d’un surdosage, du plus précoce au plus grave",
+ "steps": [
+  {
+   "q": "Somnolence inhabituelle",
+   "out": "Premier signe : stopper la prochaine dose"
+  },
+  {
+   "q": "Moins de 10 respirations par minute",
+   "out": "Réduire ou arrêter, surveiller"
+  },
+  {
+   "q": "Moins de 8, et patient difficile à réveiller",
+   "out": "Naloxone, 15 ou équipe d’urgence",
+   "accent": true
+  },
+  {
+   "q": "Arrêt respiratoire",
+   "out": "Ventiler, masser si besoin"
+  }
+ ],
+ "note": "Seuils de la HAS, 2022. Une pupille serrée seule n’est pas un surdosage."
+}

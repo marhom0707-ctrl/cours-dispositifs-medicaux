@@ -1,0 +1,25 @@
+{
+ "type": "cards",
+ "title": "Une dose, un pic, puis un creux bas",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Dose forte",
+   "text": "En 30 minutes, une fois par jour"
+  },
+  {
+   "title": "2. Pic",
+   "text": "30 minutes après la fin : au moins 8 fois la CMI",
+   "accent": true
+  },
+  {
+   "title": "3. Effet qui dure",
+   "text": "La bactérie reste bloquée même si le taux baisse"
+  },
+  {
+   "title": "4. Creux",
+   "text": "Le taux doit redescendre avant la dose suivante"
+  }
+ ]
+}

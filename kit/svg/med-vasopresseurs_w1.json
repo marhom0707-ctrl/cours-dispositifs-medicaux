@@ -1,0 +1,47 @@
+{
+ "type": "table",
+ "title": "Quel récepteur, quel effet",
+ "columns": [
+  "",
+  "Alpha-1 (vaisseaux)",
+  "Bêta-1 (cœur)",
+  "Bêta-2 (bronches)"
+ ],
+ "rows": [
+  [
+   "Noradrénaline",
+   "Fort",
+   "Moyen",
+   "Faible"
+  ],
+  [
+   "Adrénaline",
+   "Fort",
+   "Fort",
+   "Fort"
+  ],
+  [
+   "Dobutamine",
+   "Faible",
+   "Fort",
+   "Moyen"
+  ],
+  [
+   "Isoprénaline",
+   "Nul",
+   "Fort",
+   "Fort"
+  ],
+  [
+   "Phényléphrine, midodrine",
+   "Fort",
+   "Nul",
+   "Nul"
+  ]
+ ],
+ "accent": [
+  0,
+  1
+ ],
+ "note": "Simplifié, connaissance générale."
+}

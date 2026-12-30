@@ -1,0 +1,30 @@
+{
+ "type": "cards",
+ "title": "Le parcours obligatoire d’une patiente",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Dermatologue",
+   "text": "Première prescription réservée"
+  },
+  {
+   "title": "1 mois avant",
+   "text": "Contraception efficace, accord signé"
+  },
+  {
+   "title": "Chaque mois",
+   "text": "Test de grossesse, ordonnance d’un mois"
+  },
+  {
+   "title": "Pharmacie",
+   "text": "Délivrance dans les 7 jours"
+  },
+  {
+   "title": "1 mois après",
+   "text": "Contraception et dernier test",
+   "accent": true
+  }
+ ],
+ "note": "D’après l’ANSM."
+}
