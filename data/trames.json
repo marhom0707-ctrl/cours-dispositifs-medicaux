@@ -467,5 +467,76 @@
     "quoi": "Chaque source avec son lien. Signaler ce qui n’a pas pu être vérifié."
    }
   ]
+ },
+ "gestes": {
+  "titre": "La trame d’un cours sur un geste ou un examen",
+  "intro": "Un cours par geste. Le matériel détaillé reste dans les cours de dispositifs, la maladie dans les pathologies.",
+  "question": "Quand le faire, comment, avec quoi, et quand s’arrêter ?",
+  "fiche": [
+   [
+    "Type",
+    "Prélèvement, soin, abord ou intervention"
+   ],
+   [
+    "Qui le fait",
+    "Patient, infirmier, médecin…"
+   ],
+   [
+    "Repère",
+    "La recommandation ou le chiffre à retenir"
+   ]
+  ],
+  "exemple": "geste-sondage-intermittent",
+  "schemas": "La décision (faire ou ne pas faire) ; le geste en étapes ; la coupe anatomique qui montre où passe le matériel.",
+  "sources": [
+   "HAS et sociétés savantes (SPILF, AFU, SFAR, SPLF…)",
+   "CPias et OMéDIT pour les pratiques de soin",
+   "Notices des fabricants pour le matériel",
+   "INRS pour la protection du soignant",
+   "Protocole du service, qui passe toujours avant"
+  ],
+  "sections": [
+   {
+    "titre": "L’essentiel en bref",
+    "quoi": "4 à 6 puces : quand, comment, le piège, le signe d’alerte."
+   },
+   {
+    "titre": "Rappels",
+    "quoi": "L’anatomie utile, avec un lien vers le cours d’anatomie."
+   },
+   {
+    "titre": "Indications",
+    "quoi": "Pour qui, et pour qui surtout pas."
+   },
+   {
+    "titre": "Le matériel",
+    "quoi": "Tailles, variantes, ce qui se choisit."
+   },
+   {
+    "titre": "Le geste pas à pas",
+    "quoi": "Liste numérotée, un verbe par étape."
+   },
+   {
+    "titre": "Lire le résultat ou surveiller",
+    "quoi": "Seuils, délais, tableaux."
+   },
+   {
+    "titre": "Complications et vigilance",
+    "quoi": "Un tableau : le signe, puis la conduite."
+   },
+   {
+    "titre": "Points corrigés ou nuancés",
+    "quoi": "Si le cours part de notes : la fiche, la correction, la source.",
+    "option": true
+   },
+   {
+    "titre": "Points à retenir et questions types",
+    "quoi": "5 à 6 questions avec leur réponse courte."
+   },
+   {
+    "titre": "Sources et liens",
+    "quoi": "Chaque source avec son lien. Signaler ce qui n’a pas pu être vérifié."
+   }
+  ]
  }
 }

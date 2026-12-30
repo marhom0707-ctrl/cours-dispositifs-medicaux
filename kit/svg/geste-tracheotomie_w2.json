@@ -1,0 +1,37 @@
+{
+ "type": "ladder",
+ "title": "Canule bouchée ou sortie : appeler, puis avancer par étapes",
+ "steps": [
+  {
+   "q": "Le patient respire-t-il mal ?",
+   "out": "Appeler à l’aide",
+   "side_label": "oui",
+   "out_sub": "oxygène sur le cou, et sur le visage si le larynx est en place"
+  },
+  {
+   "q": "Canule en place : la chemise interne est-elle bouchée ?",
+   "out": "La retirer",
+   "side_label": "oui",
+   "out_sub": "puis aspirer dans la canule"
+  },
+  {
+   "q": "La sonde d’aspiration ne passe pas ?",
+   "out": "Dégonfler le ballonnet",
+   "side_label": "oui",
+   "out_sub": "puis retirer la canule si rien ne s’améliore"
+  },
+  {
+   "q": "Orifice de moins de 10 jours ?",
+   "out": "Ne rien remettre à l’aveugle",
+   "side_label": "oui",
+   "out_sub": "équipe experte, intubation par la bouche si le larynx est en place"
+  }
+ ],
+ "between_label": "suite",
+ "final_label_text": "non",
+ "final": {
+  "title": "Trajet ancien",
+  "text": "Remettre une canule de même taille, ou plus petite"
+ },
+ "note": "Schéma simplifié (connaissance générale et flash HAS 2024). Le protocole du service passe avant."
+}

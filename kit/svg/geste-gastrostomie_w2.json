@@ -1,0 +1,25 @@
+{
+ "type": "ladder",
+ "title": "Avant 4 semaines, on ne remet rien à l’aveugle",
+ "steps": [
+  {
+   "q": "Trajet de moins de 4 semaines ?",
+   "out": "Hôpital, tout de suite",
+   "side_label": "oui",
+   "out_sub": "l’estomac peut s’être décollé de la paroi : risque de péritonite"
+  },
+  {
+   "q": "Personne formée et sonde de rechange ?",
+   "out": "Couvrir, aller à l’hôpital",
+   "side_label": "non",
+   "out_sub": "le trou se referme en quelques heures"
+  }
+ ],
+ "between_label": "suite",
+ "final_label_text": "oui",
+ "final": {
+  "title": "Remettre une sonde",
+  "text": "Même taille, gonfler à l’eau, vérifier avant de nourrir. Douleur ou doute : contrôle par imagerie"
+ },
+ "note": "D’après l’ESGE 2021."
+}

@@ -1,0 +1,54 @@
+{
+ "type": "table",
+ "title": "Le sucre bas et les polynucléaires accusent une bactérie",
+ "columns": [
+  "",
+  "Aspect",
+  "Cellules par mm³",
+  "Protéines",
+  "Sucre (rapport)"
+ ],
+ "rows": [
+  [
+   "Normal",
+   "Clair, eau de roche",
+   "0 à 5",
+   "0,20 à 0,45 g/L",
+   "0,6 du sang"
+  ],
+  [
+   "Bactérie",
+   "Trouble",
+   "Souvent plus de 1 000, polynucléaires",
+   "Hautes",
+   "Bas"
+  ],
+  [
+   "Virus",
+   "Clair",
+   "Dizaines à centaines, lymphocytes",
+   "Normales ou un peu hautes",
+   "Normal"
+  ],
+  [
+   "Tuberculose",
+   "Clair",
+   "Centaines, lymphocytes",
+   "Très hautes",
+   "Bas"
+  ],
+  [
+   "Champignon",
+   "Clair ou trouble",
+   "Lymphocytes",
+   "Hautes",
+   "Bas"
+  ]
+ ],
+ "first_w": 95,
+ "accent": [
+  1,
+  4
+ ],
+ "note": "Repères du manuel MSD, simplifiés. Sucre : celui du liquide comparé à celui du sang. Listeria peut donner un liquide mixte."
+}

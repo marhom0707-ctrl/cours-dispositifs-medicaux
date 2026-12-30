@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "La durée dépend du risque de saigner",
+ "columns": [
+  "",
+  "Deux antiagrégants",
+  "Ensuite"
+ ],
+ "rows": [
+  [
+   "Maladie chronique",
+   "6 mois",
+   "Un seul"
+  ],
+  [
+   "Chronique, risque de saignement élevé",
+   "1 à 3 mois",
+   "Un seul"
+  ],
+  [
+   "Après un infarctus",
+   "12 mois en règle générale",
+   "Un seul"
+  ]
+ ],
+ "first_w": 230,
+ "accent": [
+  1,
+  1
+ ],
+ "note": "ESC 2024 pour la maladie chronique ; après un infarctus : connaissance générale. L’ordonnance du cardiologue fait foi."
+}

@@ -1,0 +1,41 @@
+{
+ "type": "table",
+ "title": "Une seule technique évite la bouche : l’introducer",
+ "columns": [
+  "",
+  "Pull",
+  "Introducer"
+ ],
+ "rows": [
+  [
+   "1",
+   "Gonfler l’estomac, repérer le point",
+   "Gonfler l’estomac, repérer le point"
+  ],
+  [
+   "2",
+   "Piquer la peau, passer un fil jusqu’à la bouche",
+   "Fixer l’estomac à la paroi par des points"
+  ],
+  [
+   "3",
+   "Attacher la sonde au fil",
+   "Piquer, passer un guide, dilater"
+  ],
+  [
+   "4",
+   "Tirer : la sonde traverse la bouche et l’œsophage",
+   "Entrer la sonde directement par la peau"
+  ],
+  [
+   "5",
+   "La collerette interne bloque",
+   "Gonfler le ballonnet à l’eau"
+  ]
+ ],
+ "first_w": 50,
+ "accent": [
+  3,
+  2
+ ]
+}

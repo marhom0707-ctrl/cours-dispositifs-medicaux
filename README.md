@@ -1,8 +1,8 @@
 # Cours de santé
 
-Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies, microbiologie). 225 cours et 395 schémas : 92 cours en « Dispositifs médicaux », 31 en « Anatomie », 59 en « Pathologies », 36 en « Microbiologie », 7 en « Médicaments ». Les rappels d'anatomie, de maladies et de médicaments des cours de DM ont leur propre cours ; le cours de DM garde ce qui sert au dispositif et commence par un renvoi « À revoir d'abord ». Les catégories sans cours montrent des renvois et la liste des cours à écrire.
+Site de cours de médecine et de pharmacie, organisé en **matières** (dispositifs médicaux, médicaments, anatomie, pathologies, microbiologie, gestes et examens). 245 cours et 433 schémas : 92 cours en « Dispositifs médicaux », 31 en « Anatomie », 59 en « Pathologies », 36 en « Microbiologie », 20 en « Gestes et examens », 7 en « Médicaments ». Les rappels d'anatomie, de maladies et de médicaments des cours de DM ont leur propre cours ; le cours de DM garde ce qui sert au dispositif et commence par un renvoi « À revoir d'abord ». Les catégories sans cours montrent des renvois et la liste des cours à écrire.
 
-**Où ranger un cours ?** Son sujet principal décide : un produit va en Dispositifs médicaux ou en Médicaments, une maladie en Pathologies, un microbe en Microbiologie, une partie du corps en Anatomie. Un cours n'est rangé qu'à un endroit ; les autres matières y renvoient (`links`).
+**Où ranger un cours ?** Son sujet principal décide : un produit va en Dispositifs médicaux ou en Médicaments, une maladie en Pathologies, un microbe en Microbiologie, un geste ou un examen en Gestes et examens, une partie du corps en Anatomie. Un cours n'est rangé qu'à un endroit ; les autres matières y renvoient (`links`).
 
 **Trames :** une par matière (`trame-<id>.html`, contenu dans `data/trames.json`), avec les sections à remplir et un bouton pour copier le modèle.
 

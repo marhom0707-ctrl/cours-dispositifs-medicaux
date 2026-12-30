@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "Du plus large au plus fin, l’un dans l’autre",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Introducteur",
+   "text": "Dans l’artère fémorale ou radiale. Porte d’entrée"
+  },
+  {
+   "title": "Cathéter guide",
+   "text": "Monte dans la carotide. Avec ou sans ballonnet"
+  },
+  {
+   "title": "Cathéter intermédiaire",
+   "text": "Souple. Peut aspirer le caillot"
+  },
+  {
+   "title": "Microcathéter",
+   "text": "Traverse la lésion. Transporte le stent ou les coils"
+  },
+  {
+   "title": "Microguide",
+   "text": "0,014 pouce. Montre le chemin"
+  },
+  {
+   "title": "Le traitement",
+   "text": "Stent retriever, coils, WEB ou stent à flux dévié",
+   "accent": true
+  }
+ ],
+ "arrows": "h"
+}

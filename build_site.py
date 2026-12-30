@@ -417,7 +417,7 @@ def footer():
     return f'''<footer class="foot">
   <div class="foot-in">
     <div><a class="brand" href="index.html">{LOGO}<span><b>Cours Santé</b></span></a>
-      <p>Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies et microbiologie, avec schémas, tableaux comparatifs et questions de révision.</p></div>
+      <p>Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies, microbiologie et gestes de soin, avec schémas, tableaux comparatifs et questions de révision.</p></div>
     <div><h2>Matières</h2><ul>{gl}</ul></div>
     <div><h2>Outils</h2><ul><li><a href="comparer.html">Comparer les cours</a></li><li><a href="planches.html">Galerie de schémas</a></li><li><a href="glossaire.html">Glossaire</a></li><li><button class="linklike" type="button" data-search>Rechercher (touche /)</button></li></ul></div>
   </div>
@@ -558,7 +558,7 @@ def build_home():
   <div class="hero-in">
     <p class="eyebrow">{esc(SITE_EYEBROW)}</p>
     <h1>Comprendre le soin, <span>des dispositifs aux maladies</span></h1>
-    <p class="lead">Des cours sourcés sur les dispositifs médicaux, les médicaments, l’anatomie, les pathologies et les microbes. Avec schémas, tableaux comparatifs et questions de révision.</p>
+    <p class="lead">Des cours sourcés sur les dispositifs médicaux, les médicaments, l’anatomie, les pathologies, les microbes et les gestes de soin. Avec schémas, tableaux comparatifs et questions de révision.</p>
     <button class="hero-search" type="button" data-search>{ico("i-search")}<span>Rechercher un cours, un terme (LPP, IUD, PEEK…)</span><kbd>/</kbd></button>
     <ul class="stats"><li><b>{len(COURSES)}</b><span>cours</span></li><li><b>{len(ACTIVE)}</b><span>{"matière" if len(ACTIVE) < 2 else "matières"} sur {len(SUBJECTS)}</span></li><li><b>{len(USED_GROUPS)}</b><span>domaines</span></li><li><b>{n_fig}</b><span>schémas</span></li><li><b>{n_src}</b><span>sources</span></li></ul>
   </div>
@@ -579,7 +579,7 @@ def build_home():
   <section class="section" aria-labelledby="h-out"><div class="section-head"><h2 id="h-out">Outils</h2></div>{tools}</section>
 </div>
 </main>'''
-    add_page("index", title=SITE_TITLE + " · Médecine et pharmacie", desc="Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies et microbiologie, avec schémas, tableaux comparatifs et questions de révision.",
+    add_page("index", title=SITE_TITLE + " · Médecine et pharmacie", desc="Cours de médecine et de pharmacie : dispositifs médicaux, médicaments, anatomie, pathologies, microbiologie et gestes de soin, avec schémas, tableaux comparatifs et questions de révision.",
              body={"header": header("home"), "layout": tree(cur_page="index") + layout + FRESH_DATA}, current="home")
 
 
@@ -839,6 +839,18 @@ def build_planches():
     for full, short in alias.items():
         layout = layout.replace(f"var({full})", f"var({short})")
     layout = layout.replace('<ul class="thumbs">', f'<ul class="thumbs" style="{";".join(f"{s}:var({f})" for f, s in alias.items())}">')
+    layout = re.sub(r'(<svg[^>]*?) xmlns="http://www.w3.org/2000/svg"', r"\1", layout)
+
+    def short_text(m):
+        tag, cls = m.group(0), []
+        if "class=" in tag:
+            return tag
+        for attr, k in ((' font-size="11.5"', "ts"), (' font-weight="600"', "tw")):
+            if attr in tag:
+                tag = tag.replace(attr, "")
+                cls.append(k)
+        return tag.replace("<text", f'<text class="{" ".join(cls)}"', 1) if cls else tag
+    layout = "<style>.thumbs .ts{font-size:11.5px}.thumbs .tw{font-weight:600}</style>" + re.sub(r"<text[^>]*>", short_text, layout)
     add_page("planches", title=f"Galerie de schémas · {SITE_TITLE}", desc="Galerie de tous les schémas des cours, classés par domaine.",
              body={"header": header("planches"), "layout": layout}, current="planches")
 

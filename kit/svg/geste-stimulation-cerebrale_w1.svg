@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 504" role="img" aria-label="Les noyaux profonds : c’est là, au centre du cerveau, que se posent les électrodes" font-size="13" xmlns="http://www.w3.org/2000/svg"><text x="24" y="34" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Les noyaux profonds : c’est là, au centre du cerveau, que se posent les électrodes</text>
+<image href="assets/anatomie/geste-stimulation-cerebrale_w1.webp" x="165" y="52" width="430" height="400"/>
+<line x1="115.2" y1="213.0" x2="328.0" y2="212.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="328.0" cy="212.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="217.0" font-weight="600" fill="var(--cds-text-primary)">Noyau caudé</text>
+<line x1="131.4" y1="236.0" x2="349.0" y2="237.5" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="349.0" cy="237.5" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="240.0" font-weight="600" fill="var(--cds-chart-categorical-1)">Globus pallidus</text>
+<text x="24.0" y="254.5" font-size="11.5" fill="var(--cds-text-secondary)">sa partie interne : cible</text>
+<text x="24.0" y="269.0" font-size="11.5" fill="var(--cds-text-secondary)">de la dystonie</text>
+<line x1="88.8" y1="288.0" x2="324.0" y2="248.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="324.0" cy="248.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="292.0" font-weight="600" fill="var(--cds-text-primary)">Putamen</text>
+<text x="24.0" y="306.5" font-size="11.5" fill="var(--cds-text-secondary)">en transparence</text>
+<line x1="124.2" y1="325.5" x2="371.0" y2="275.5" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="371.0" cy="275.5" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="24.0" y="329.5" font-weight="600" fill="var(--cds-text-primary)">Mésencéphale</text>
+<text x="24.0" y="344.0" font-size="11.5" fill="var(--cds-text-secondary)">le noyau</text>
+<text x="24.0" y="358.5" font-size="11.5" fill="var(--cds-text-secondary)">sous-thalamique est</text>
+<text x="24.0" y="373.0" font-size="11.5" fill="var(--cds-text-secondary)">juste au-dessus</text>
+<line x1="603.0" y1="220.5" x2="388.5" y2="234.0" stroke="var(--cds-chart-categorical-1)" stroke-width="1"/>
+<circle cx="388.5" cy="234.0" r="2.6" fill="var(--cds-chart-categorical-1)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="224.5" font-weight="600" fill="var(--cds-chart-categorical-1)">Thalamus</text>
+<text x="609.0" y="239.0" font-size="11.5" fill="var(--cds-text-secondary)">son noyau VIM : cible du</text>
+<text x="609.0" y="253.5" font-size="11.5" fill="var(--cds-text-secondary)">tremblement</text>
+<line x1="603.0" y1="324.0" x2="483.5" y2="323.0" stroke="var(--cds-text-secondary)" stroke-width="1"/>
+<circle cx="483.5" cy="323.0" r="2.6" fill="var(--cds-text-secondary)" stroke="var(--surface)" stroke-width="1"/>
+<text x="609.0" y="328.0" font-weight="600" fill="var(--cds-text-primary)">Cervelet</text>
+<text x="24" y="472" font-size="11.5" fill="var(--cds-text-secondary)">Hémisphère gauche en transparence. L’avant est à gauche. Le noyau sous-thalamique n’existe pas dans ce modèle.</text>
+<text x="24" y="490" font-size="10.5" fill="var(--cds-text-secondary)">Modèle 3D : Z-Anatomy et Brain for Blender (A. M. Winkler, CC BY-SA 3.0), adaptés. CC BY-SA 4.0.</text></svg>

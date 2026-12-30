@@ -1,0 +1,29 @@
+{
+ "type": "cards",
+ "title": "Sans validation, un résultat clair ne veut rien dire",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Milieux",
+   "text": "Stériles et capables de faire pousser les témoins"
+  },
+  {
+   "title": "2. Produit",
+   "text": "Il ne doit pas empêcher la pousse",
+   "accent": true
+  },
+  {
+   "title": "3. Essai",
+   "text": "Filtration ou ensemencement, avec témoins négatifs"
+  },
+  {
+   "title": "4. Incubation",
+   "text": "14 jours, deux milieux, deux températures"
+  },
+  {
+   "title": "5. Lecture",
+   "text": "Clair : conforme. Trouble : enquête"
+  }
+ ],
+ "arrows": "h"
+}

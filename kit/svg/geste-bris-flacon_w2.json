@@ -1,0 +1,33 @@
+{
+ "type": "cards",
+ "title": "On s’équipe avant de toucher",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "1. Éloigner",
+   "text": "Fermer, baliser"
+  },
+  {
+   "title": "2. S’équiper",
+   "text": "FFP2, lunettes, surblouse, deux paires de gants",
+   "accent": true
+  },
+  {
+   "title": "3. Verre",
+   "text": "À la pince, dans un collecteur rigide"
+  },
+  {
+   "title": "4. Absorber",
+   "text": "Liquide : du bord vers le centre. Poudre : absorbant humide"
+  },
+  {
+   "title": "5. Laver",
+   "text": "Eau et détergent, plusieurs fois"
+  },
+  {
+   "title": "6. Jeter et déclarer",
+   "text": "Fût cytotoxique, mains au savon, déclaration"
+  }
+ ],
+ "arrows": "h"
+}

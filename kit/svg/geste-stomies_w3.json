@@ -1,0 +1,22 @@
+{
+ "type": "cards",
+ "title": "Plus l’iléostomie coule, moins l’eau pure aide",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "600 mL à 1,2 L par jour",
+   "text": "Débit habituel. Boire 1,5 à 2 L, manger salé"
+  },
+  {
+   "title": "Plus de 1 L plusieurs jours",
+   "text": "Appeler l’équipe. Peser, compter les poches"
+  },
+  {
+   "title": "1,5 à 2 L ou plus",
+   "text": "Haut débit : eau pure limitée à 1 L par jour, solution sucrée et salée, avis le jour même",
+   "accent": true
+  }
+ ],
+ "arrows": "h",
+ "note": "Seuils : SNFCP et HUG. L’eau sans sel fait sortir encore plus de sel dans le grêle."
+}

@@ -1,0 +1,24 @@
+{
+ "type": "ladder",
+ "title": "Ce qui sort choisit la poche",
+ "steps": [
+  {
+   "q": "Est-ce de l’urine ?",
+   "out": "Vidable à robinet",
+   "side_label": "oui",
+   "out_sub": "avec anti-retour"
+  },
+  {
+   "q": "Selles liquides ou pâteuses ?",
+   "out": "Poche vidable",
+   "side_label": "oui",
+   "out_sub": "iléostomie, colostomie droite"
+  }
+ ],
+ "between_label": "non",
+ "final_label_text": "non",
+ "final": {
+  "title": "Selles moulées",
+  "text": "Poche fermée avec filtre, changée 1 à 2 fois par jour"
+ }
+}

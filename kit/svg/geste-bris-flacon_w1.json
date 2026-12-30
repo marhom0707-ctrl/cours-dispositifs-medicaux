@@ -1,0 +1,24 @@
+{
+ "type": "cards",
+ "title": "La personne d’abord, le sol ensuite",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Peau",
+   "text": "Ôter le vêtement. Eau et savon, sans frotter"
+  },
+  {
+   "title": "Œil",
+   "text": "Ôter les lentilles. Rincer 15 minutes, paupière ouverte. Ophtalmologiste",
+   "accent": true
+  },
+  {
+   "title": "Piqûre",
+   "text": "Ne pas faire saigner. Eau et savon. Avis médical"
+  },
+  {
+   "title": "Sol",
+   "text": "Baliser, s’équiper, absorber, laver"
+  }
+ ]
+}
