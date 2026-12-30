@@ -1,0 +1,30 @@
+{
+ "type": "cards",
+ "title": "Où agit chaque traitement",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Kallicréine",
+   "lines": [
+    "Trop active sans C1-inhibiteur",
+    "Lanadélumab, bérotralstat"
+   ]
+  },
+  {
+   "title": "Bradykinine",
+   "lines": [
+    "Ouvre les vaisseaux",
+    "Le C1-inhibiteur freine sa production"
+   ]
+  },
+  {
+   "title": "Récepteur B2",
+   "lines": [
+    "Fait gonfler les tissus",
+    "Bloqué par l’icatibant"
+   ],
+   "accent": true
+  }
+ ]
+}

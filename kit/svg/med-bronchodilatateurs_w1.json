@@ -1,0 +1,22 @@
+{
+ "type": "cards",
+ "title": "L’asthme : deux problèmes, deux traitements",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Les muscles serrent la bronche",
+   "lines": [
+    "Bêta-2 : les détend en quelques minutes",
+    "Ne soigne pas la cause"
+   ]
+  },
+  {
+   "title": "La paroi est enflammée",
+   "lines": [
+    "Corticoïde inhalé : la calme en jours et semaines",
+    "Évite les crises et les décès"
+   ],
+   "accent": true
+  }
+ ]
+}

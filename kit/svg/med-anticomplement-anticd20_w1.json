@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Deux cibles de l’immunité",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Anti-C5",
+   "lines": [
+    "Bloquent la perforation des cellules par le complément",
+    "Le méningocoque n’est plus détruit"
+   ]
+  },
+  {
+   "title": "Anti-CD20",
+   "lines": [
+    "Font disparaître les lymphocytes B",
+    "Moins d’attaques contre la myéline"
+   ]
+  }
+ ]
+}

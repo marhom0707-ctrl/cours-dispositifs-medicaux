@@ -1,0 +1,37 @@
+{
+ "type": "cards",
+ "title": "La chaîne et ses points de blocage",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Rénine",
+   "lines": [
+    "Libérée par le rein",
+    "Bloquée par l’aliskirène"
+   ]
+  },
+  {
+   "title": "Enzyme de conversion",
+   "lines": [
+    "Fabrique l’angiotensine II",
+    "Bloquée par les IEC"
+   ]
+  },
+  {
+   "title": "Récepteur AT1",
+   "lines": [
+    "Serre les artères",
+    "Bloqué par les sartans"
+   ]
+  },
+  {
+   "title": "Aldostérone",
+   "lines": [
+    "Retient sel et eau",
+    "Bloquée par la spironolactone"
+   ]
+  }
+ ],
+ "note": "L’enzyme de conversion détruit aussi la bradykinine : sous IEC, elle s’accumule et fait tousser."
+}

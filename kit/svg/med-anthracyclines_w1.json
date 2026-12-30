@@ -1,0 +1,34 @@
+{
+ "type": "cards",
+ "title": "Anthracycline hors de la veine : les premiers gestes",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Arrêter",
+   "text": "Stopper la perfusion, laisser le cathéter en place"
+  },
+  {
+   "title": "2. Aspirer",
+   "text": "Retirer ce qu’on peut, sans appuyer"
+  },
+  {
+   "title": "3. Délimiter",
+   "text": "Dessiner la zone, appeler le médecin, froid sec"
+  },
+  {
+   "title": "4. Préparer Savene",
+   "text": "Retirer le froid au moins 15 minutes avant"
+  },
+  {
+   "title": "5. Perfuser en moins de 6 heures",
+   "text": "Dans une veine éloignée, autre bras si possible, en 1 à 2 heures",
+   "accent": true
+  },
+  {
+   "title": "6. Recommencer",
+   "text": "1000 mg/m² à J1 et J2, 500 mg/m² à J3"
+  }
+ ],
+ "note": "RCP Savene. Dose maximale par jour : 2000 mg, puis 1000 mg à J3."
+}

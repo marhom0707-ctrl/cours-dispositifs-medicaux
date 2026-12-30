@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Cabergoline : monter doucement",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Début",
+   "text": "0,5 mg par semaine"
+  },
+  {
+   "title": "Chaque mois",
+   "text": "Ajouter 0,5 mg par semaine"
+  },
+  {
+   "title": "Habituel",
+   "text": "1 mg par semaine, de 0,25 à 2 mg"
+  },
+  {
+   "title": "Maximum",
+   "text": "4,5 mg par semaine",
+   "accent": true
+  }
+ ],
+ "note": "RCP Dostinex."
+}

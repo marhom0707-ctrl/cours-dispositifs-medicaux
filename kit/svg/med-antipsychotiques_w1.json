@@ -1,0 +1,35 @@
+{
+ "type": "cards",
+ "title": "Une cible, plusieurs effets",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Émotions, délire",
+   "lines": [
+    "Dopamine bloquée",
+    "Effet recherché"
+   ],
+   "accent": true
+  },
+  {
+   "title": "Mouvement",
+   "lines": [
+    "Raideur, tremblement, besoin de bouger"
+   ]
+  },
+  {
+   "title": "Hypophyse",
+   "lines": [
+    "Prolactine haute",
+    "Règles absentes, seins"
+   ]
+  },
+  {
+   "title": "Faim et sucre",
+   "lines": [
+    "Histamine et sérotonine",
+    "Prise de poids"
+   ]
+  }
+ ]
+}

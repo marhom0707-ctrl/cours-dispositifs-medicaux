@@ -1,0 +1,46 @@
+{
+ "type": "table",
+ "title": "La pupille et la peau orientent",
+ "columns": [
+  "Tableau",
+  "Pupille",
+  "Signes",
+  "Antidote"
+ ],
+ "rows": [
+  [
+   "Opioïde",
+   "Très serrée",
+   "Respire peu, coma calme",
+   "Naloxone"
+  ],
+  [
+   "Organophosphoré",
+   "Serrée",
+   "Salive, sueur, bronches pleines",
+   "Atropine, pralidoxime"
+  ],
+  [
+   "Anticholinergique",
+   "Large",
+   "Peau sèche et chaude, délire",
+   "Physostigmine, cas choisis"
+  ],
+  [
+   "Benzodiazépine",
+   "Normale",
+   "Coma calme",
+   "Flumazénil, cas choisis"
+  ],
+  [
+   "Hyperthermie maligne",
+   "Variable",
+   "Raideur, fièvre, CO2 en hausse",
+   "Dantrolène"
+  ]
+ ],
+ "accent": [
+  0,
+  3
+ ]
+}

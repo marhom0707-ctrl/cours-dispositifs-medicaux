@@ -1,0 +1,37 @@
+{
+ "type": "cards",
+ "title": "Le long du tube rénal",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Début du tube",
+   "lines": [
+    "Récupère le glucose",
+    "Bloqué par les gliflozines"
+   ]
+  },
+  {
+   "title": "2. Anse",
+   "lines": [
+    "Récupère 25 % du sel",
+    "Bloquée par le furosémide"
+   ]
+  },
+  {
+   "title": "3. Tube distal",
+   "lines": [
+    "Récupère 5 % du sel",
+    "Bloqué par les thiazidiques"
+   ]
+  },
+  {
+   "title": "4. Canal collecteur",
+   "lines": [
+    "Échange sel contre potassium",
+    "Bloqué par la spironolactone"
+   ]
+  }
+ ],
+ "note": "Pourcentages arrondis, connaissance générale."
+}

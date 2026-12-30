@@ -1,0 +1,53 @@
+{
+ "type": "table",
+ "title": "Six familles, six leviers",
+ "columns": [
+  "Famille",
+  "Levier",
+  "Hypoglycémie",
+  "Poids"
+ ],
+ "rows": [
+  [
+   "Metformine",
+   "Le foie libère moins de sucre",
+   "Non",
+   "Neutre"
+  ],
+  [
+   "Gliflozines",
+   "Le rein élimine du sucre",
+   "Non",
+   "Baisse"
+  ],
+  [
+   "Analogues du GLP-1",
+   "Insuline à la demande, faim coupée",
+   "Non",
+   "Baisse"
+  ],
+  [
+   "Gliptines",
+   "Prolongent le GLP-1 naturel",
+   "Non",
+   "Neutre"
+  ],
+  [
+   "Sulfamides",
+   "Forcent le pancréas",
+   "Oui",
+   "Hausse"
+  ],
+  [
+   "Glinides",
+   "Idem, plus court",
+   "Oui",
+   "Hausse"
+  ]
+ ],
+ "accent": [
+  1,
+  2
+ ],
+ "note": "Hypoglycémie : le risque réapparaît avec un sulfamide ou l’insuline. HAS 2024."
+}

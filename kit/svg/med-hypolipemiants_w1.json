@@ -1,0 +1,23 @@
+{
+ "type": "ladder",
+ "title": "Baisser le LDL par étapes",
+ "steps": [
+  {
+   "q": "Hygiène de vie",
+   "out": "Tabac, alimentation, activité physique"
+  },
+  {
+   "q": "Statine",
+   "out": "Dose selon le niveau de risque"
+  },
+  {
+   "q": "Ajouter l’ézétimibe",
+   "out": "10 mg par jour, si l’objectif n’est pas atteint"
+  },
+  {
+   "q": "Avis spécialisé",
+   "out": "Acide bempédoïque, anticorps anti-PCSK9"
+  }
+ ],
+ "note": "D’après la recommandation HAS de 2026, simplifiée."
+}

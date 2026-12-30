@@ -1,0 +1,47 @@
+{
+ "type": "table",
+ "title": "Quel microbe pour quelle céphalosporine",
+ "columns": [
+  "",
+  "Staphylocoque sensible",
+  "Entérobactéries",
+  "Pseudomonas"
+ ],
+ "rows": [
+  [
+   "Céfazoline",
+   "Oui",
+   "Peu",
+   "Non"
+  ],
+  [
+   "Céfoxitine",
+   "Un peu",
+   "Oui, et anaérobies",
+   "Non"
+  ],
+  [
+   "Céfotaxime, ceftriaxone",
+   "Moyen",
+   "Oui",
+   "Non"
+  ],
+  [
+   "Ceftazidime",
+   "Faible",
+   "Oui",
+   "Oui"
+  ],
+  [
+   "Céfépime",
+   "Oui",
+   "Oui, même avec céphalosporinase",
+   "Oui"
+  ]
+ ],
+ "accent": [
+  4,
+  3
+ ],
+ "note": "Connaissance générale. L’antibiogramme décide."
+}

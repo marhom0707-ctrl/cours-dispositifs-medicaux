@@ -1,0 +1,31 @@
+{
+ "type": "table",
+ "title": "Trois usages du baclofène",
+ "columns": [
+  "",
+  "Spasticité, oral",
+  "Spasticité, pompe",
+  "Alcool (Baclocur)"
+ ],
+ "rows": [
+  [
+   "Voie",
+   "Bouche",
+   "Dans le liquide de la moelle",
+   "Bouche"
+  ],
+  [
+   "Ordre de grandeur",
+   "30 à 75 mg par jour",
+   "Microgrammes par jour",
+   "80 mg par jour au plus"
+  ],
+  [
+   "Danger",
+   "Somnolence, chute",
+   "Panne de pompe : sevrage",
+   "Mélange avec alcool"
+  ]
+ ],
+ "note": "Doses de spasticité : connaissance générale. Alcool : ANSM."
+}

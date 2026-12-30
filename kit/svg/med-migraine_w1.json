@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "La sérotonine : une molécule, beaucoup de serrures",
+ "columns": [
+  "Récepteur",
+  "Médicament",
+  "Usage"
+ ],
+ "rows": [
+  [
+   "5-HT1A",
+   "Buspirone (stimule)",
+   "Anxiété"
+  ],
+  [
+   "5-HT1B et 1D",
+   "Triptans (stimulent)",
+   "Crise de migraine"
+  ],
+  [
+   "5-HT2",
+   "Pizotifène, flunarizine, cyproheptadine (bloquent)",
+   "Migraine, appétit"
+  ],
+  [
+   "5-HT3",
+   "Sétrons (bloquent)",
+   "Vomissements"
+  ],
+  [
+   "Recapture",
+   "Antidépresseurs",
+   "Dépression"
+  ]
+ ],
+ "note": "Notes de cours."
+}

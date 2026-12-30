@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Les anti-VEGF de l’œil",
+ "columns": [
+  "Molécule",
+  "Nature",
+  "Rythme possible"
+ ],
+ "rows": [
+  [
+   "Ranibizumab (Lucentis et biosimilaires)",
+   "Fragment d’anticorps",
+   "Mensuel puis espacé"
+  ],
+  [
+   "Aflibercept (Eylea et biosimilaires)",
+   "Récepteur leurre",
+   "Toutes les 8 semaines ou plus"
+  ],
+  [
+   "Faricimab (Vabysmo)",
+   "Anticorps à 2 cibles",
+   "Jusqu’à 16 semaines"
+  ],
+  [
+   "Bévacizumab",
+   "Anticorps entier",
+   "Selon cadre particulier"
+  ]
+ ],
+ "note": "Rythmes : connaissance générale."
+}

@@ -1,0 +1,47 @@
+{
+ "type": "table",
+ "title": "À chaque mutation son inhibiteur",
+ "columns": [
+  "Cible",
+  "Molécules",
+  "Maladie"
+ ],
+ "rows": [
+  [
+   "BCR-ABL",
+   "Imatinib, dasatinib, nilotinib",
+   "Leucémie myéloïde chronique"
+  ],
+  [
+   "KIT",
+   "Imatinib",
+   "Tumeur stromale digestive"
+  ],
+  [
+   "EGFR",
+   "Gefitinib, erlotinib, osimertinib",
+   "Cancer du poumon avec mutation"
+  ],
+  [
+   "VEGF et autres",
+   "Sunitinib, sorafénib",
+   "Rein, foie"
+  ],
+  [
+   "HER2",
+   "Lapatinib",
+   "Sein"
+  ],
+  [
+   "BRAF",
+   "Vémurafénib",
+   "Mélanome muté"
+  ],
+  [
+   "JAK",
+   "Ruxolitinib",
+   "Myélofibrose, polyglobulie"
+  ]
+ ],
+ "note": "Notes de cours, complétées pour l’osimertinib (connaissance générale)."
+}

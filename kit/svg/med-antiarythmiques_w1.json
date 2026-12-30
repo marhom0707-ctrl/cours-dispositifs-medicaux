@@ -1,0 +1,37 @@
+{
+ "type": "table",
+ "title": "Les quatre classes d’antiarythmiques",
+ "columns": [
+  "Classe",
+  "Ce qui est bloqué",
+  "Exemples"
+ ],
+ "rows": [
+  [
+   "I",
+   "Canaux sodium",
+   "Lidocaïne, flécaïnide"
+  ],
+  [
+   "II",
+   "Récepteurs bêta",
+   "Bisoprolol"
+  ],
+  [
+   "III",
+   "Canaux potassium",
+   "Amiodarone, sotalol, dronédarone"
+  ],
+  [
+   "IV",
+   "Canaux calcium",
+   "Vérapamil, diltiazem"
+  ],
+  [
+   "Hors classe",
+   "Pompe sodium-potassium",
+   "Digoxine"
+  ]
+ ],
+ "note": "Classification de Vaughan-Williams, notes de cours complétées."
+}

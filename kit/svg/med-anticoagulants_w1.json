@@ -1,0 +1,35 @@
+{
+ "type": "cards",
+ "title": "Où agissent les anticoagulants",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Foie",
+   "lines": [
+    "Fabrique II, VII, IX, X",
+    "Bloqué par les AVK"
+   ]
+  },
+  {
+   "title": "Facteur Xa",
+   "lines": [
+    "Apixaban, rivaroxaban",
+    "HBPM, fondaparinux, danaparoïde"
+   ]
+  },
+  {
+   "title": "Thrombine (IIa)",
+   "lines": [
+    "Dabigatran, argatroban",
+    "Héparine non fractionnée"
+   ]
+  },
+  {
+   "title": "Fibrine",
+   "text": "Le caillot",
+   "accent": true
+  }
+ ],
+ "note": "L’héparine agit à travers l’antithrombine : sans elle, pas d’effet."
+}

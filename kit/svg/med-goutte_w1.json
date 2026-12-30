@@ -1,0 +1,21 @@
+{
+ "type": "cards",
+ "title": "Deux médicaments, deux moments",
+ "cols": 2,
+ "cards": [
+  {
+   "title": "Colchicine : la crise",
+   "lines": [
+    "Paralyse les globules blancs",
+    "Ne change pas l’acide urique"
+   ]
+  },
+  {
+   "title": "Allopurinol : le fond",
+   "lines": [
+    "Bloque la xanthine oxydase",
+    "Moins d’acide urique fabriqué"
+   ]
+  }
+ ]
+}

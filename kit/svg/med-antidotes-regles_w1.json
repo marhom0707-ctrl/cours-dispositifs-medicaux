@@ -1,0 +1,29 @@
+{
+ "type": "cards",
+ "title": "Les cinq étapes",
+ "cols": 3,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "1. Soutenir",
+   "text": "Air, pouls, tension, glycémie, température"
+  },
+  {
+   "title": "2. Identifier",
+   "text": "Produit, dose, heure, poids"
+  },
+  {
+   "title": "3. Appeler",
+   "text": "Centre antipoison, 15"
+  },
+  {
+   "title": "4. Décontaminer",
+   "text": "Charbon si utile et sans danger"
+  },
+  {
+   "title": "5. Antidote",
+   "text": "Le bon, à la bonne dose, sans retard",
+   "accent": true
+  }
+ ]
+}

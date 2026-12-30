@@ -1,0 +1,26 @@
+{
+ "type": "cards",
+ "title": "Suivre le flacon du laboratoire au patient",
+ "cols": 4,
+ "arrows": "h",
+ "cards": [
+  {
+   "title": "Prescrire",
+   "text": "Ordonnance des dérivés du sang, 3 volets"
+  },
+  {
+   "title": "Délivrer",
+   "text": "La pharmacie colle les étiquettes de lot"
+  },
+  {
+   "title": "Administrer",
+   "text": "Le soignant note date, heure, dose, lot"
+  },
+  {
+   "title": "Archiver",
+   "text": "Le bordereau revient à la pharmacie",
+   "accent": true
+  }
+ ],
+ "note": "Principe fixé par un décret de 1995."
+}

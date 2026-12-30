@@ -1,0 +1,32 @@
+{
+ "type": "table",
+ "title": "Quatre cibles, quatre surveillances",
+ "columns": [
+  "Cible",
+  "Ce que l’anticorps fait",
+  "À surveiller"
+ ],
+ "rows": [
+  [
+   "HER2",
+   "Bloque un moteur de croissance",
+   "Échographie du cœur"
+  ],
+  [
+   "EGFR",
+   "Bloque un autre moteur",
+   "Peau, magnésium"
+  ],
+  [
+   "VEGF",
+   "Coupe la fabrication de vaisseaux",
+   "Tension, urine, cicatrices"
+  ],
+  [
+   "PD-1",
+   "Enlève le frein des lymphocytes",
+   "Tous les organes, thyroïde en tête"
+  ]
+ ],
+ "note": "D’après les RCP et le référentiel de l’INCa."
+}

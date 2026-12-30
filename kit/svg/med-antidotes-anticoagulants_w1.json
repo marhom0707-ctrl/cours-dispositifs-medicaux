@@ -1,0 +1,46 @@
+{
+ "type": "table",
+ "title": "À chaque anticoagulant son antidote",
+ "columns": [
+  "Anticoagulant",
+  "Antidote",
+  "Dose"
+ ],
+ "rows": [
+  [
+   "Héparine non fractionnée",
+   "Protamine",
+   "1 mg pour 100 UI encore actives"
+  ],
+  [
+   "HBPM",
+   "Protamine, effet partiel",
+   "Selon l’heure de l’injection"
+  ],
+  [
+   "AVK",
+   "PPSB et vitamine K",
+   "25 UI/kg et 10 mg"
+  ],
+  [
+   "Dabigatran",
+   "Idarucizumab",
+   "5 g"
+  ],
+  [
+   "Apixaban, rivaroxaban",
+   "PPSB",
+   "25 à 50 UI/kg"
+  ],
+  [
+   "Fondaparinux",
+   "Aucun",
+   "Avis spécialisé"
+  ]
+ ],
+ "accent": [
+  2,
+  2
+ ],
+ "note": "Recommandations françaises de 2024."
+}

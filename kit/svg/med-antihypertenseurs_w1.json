@@ -1,0 +1,27 @@
+{
+ "type": "ladder",
+ "title": "Traiter l’hypertension par étapes",
+ "steps": [
+  {
+   "q": "Hygiène de vie",
+   "out": "Sel, poids, alcool, activité, pour tous"
+  },
+  {
+   "q": "Deux médicaments à faible dose",
+   "out": "IEC ou sartan, avec inhibiteur calcique ou thiazidique"
+  },
+  {
+   "q": "Trois médicaments",
+   "out": "Les trois familles ensemble"
+  },
+  {
+   "q": "Hypertension résistante",
+   "out": "Vérifier la prise, avis spécialisé, souvent spironolactone"
+  },
+  {
+   "q": "Derniers recours",
+   "out": "Bêta-bloquant, alpha-bloquant, central, minoxidil"
+  }
+ ],
+ "note": "D’après la fiche mémo HAS et SFHTA ; la première marche admet aussi un seul médicament."
+}

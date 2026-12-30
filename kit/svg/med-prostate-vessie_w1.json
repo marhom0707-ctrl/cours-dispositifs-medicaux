@@ -1,0 +1,28 @@
+{
+ "type": "cards",
+ "title": "Trois cibles sur le trajet de l’urine",
+ "cols": 3,
+ "cards": [
+  {
+   "title": "Le muscle de la vessie",
+   "lines": [
+    "Se contracte trop",
+    "Oxybutynine : le détend"
+   ]
+  },
+  {
+   "title": "Le col et la prostate",
+   "lines": [
+    "Trop serrés",
+    "Alpha-bloquant : les ouvre"
+   ]
+  },
+  {
+   "title": "Le volume de la prostate",
+   "lines": [
+    "Grossit sous l’effet de la DHT",
+    "Finastéride : bloque sa fabrication"
+   ]
+  }
+ ]
+}

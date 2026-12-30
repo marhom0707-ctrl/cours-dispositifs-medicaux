@@ -1,0 +1,35 @@
+{
+ "type": "cards",
+ "title": "Remonter la dopamine : quatre moyens",
+ "cols": 4,
+ "cards": [
+  {
+   "title": "Donner la matière",
+   "lines": [
+    "Lévodopa",
+    "Avec un inhibiteur pour qu’elle arrive au cerveau"
+   ]
+  },
+  {
+   "title": "Imiter",
+   "lines": [
+    "Ropinirole, pramipexole, rotigotine, apomorphine"
+   ]
+  },
+  {
+   "title": "Freiner la destruction",
+   "lines": [
+    "Rasagiline, sélégiline (MAO-B)",
+    "Entacapone, opicapone (COMT)"
+   ]
+  },
+  {
+   "title": "Libérer et équilibrer",
+   "lines": [
+    "Amantadine",
+    "Calme aussi les mouvements involontaires"
+   ]
+  }
+ ],
+ "note": "Notes de cours, complétées par la synthèse de 2024."
+}
