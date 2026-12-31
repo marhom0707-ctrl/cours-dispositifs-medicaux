@@ -48,6 +48,7 @@ recherche (synonymes, fautes de frappe, filtre par domaine), bandeau « à revé
 | `build_site.py` | Fabrique le site multi-pages : appelle `kit/build.py` puis découpe en une page par cours. |
 | `assets/site.css`, `assets/site.js` | Charte graphique (thème clair/sombre, couleurs par domaine) et script (navigation, menu des domaines, recherche ⌘K, sommaire de page). |
 | `assets/anatomie/`, `outils/anatomie/` | Images des planches d’anatomie (CC BY-SA 4.0) et scripts qui les fabriquent : voir `outils/anatomie/LISEZMOI.md`. |
+| `assets/photos/`, `kit/photos.json` | Photos et radios de dispositifs, sous licence libre : titre, légende, auteur, source et licence de chacune (voir `kit/LISEZMOI.md`). |
 | `assets/fonts/` | Polices IBM Plex Sans et Mono, hébergées localement (licence SIL OFL, voir `OFL.txt`) : aucune requête vers un service tiers. |
 | `data/glossaire.json` | Glossaire (voir ci-dessus). |
 | `data/trames.json` | Trame d'un cours pour chaque matière : fiche, sections, schémas, sources. |

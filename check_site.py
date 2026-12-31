@@ -19,6 +19,8 @@ for f, h in pages.items():
             continue
         file, _, anchor = href.partition("#")
         file = file or f
+        if file.startswith("assets/photos/") and os.path.exists(os.path.join(D, file)):   # photo en grand
+            continue
         if file not in pages:
             problems.append(f"{f} -> {href} : page absente"); continue
         if anchor and anchor not in ids[file]:
@@ -67,6 +69,18 @@ for f in subj_pages:
     if tr not in pages or f'href="{tr}"' not in pages[f]:
         problems.append(f"trames : {f} n'est pas reliée à sa trame")
 print(f"{len(subj_pages)} matières, {len(dom_pages)} domaines, {len(cat_pages)} catégories, {len(course_pages)} cours")
+
+# photos de DM : fichier présent, crédit et licence affichés
+n_photos = 0
+for f, h in pages.items():
+    for fig in re.findall(r'<figure class="photo".*?</figure>', h, re.S):
+        n_photos += 1
+        src = re.search(r'<img\b[^>]*?\ssrc="([^"]+)"', fig).group(1)
+        if not os.path.exists(os.path.join(D, src)):
+            problems.append(f"photos : {f} -> {src} introuvable")
+        if not re.search(r"<small>Photo : [^<]+<a href=.*(CC0|CC BY|domaine public)", fig, re.S):
+            problems.append(f"photos : {f} -> {src} sans crédit ou licence")
+print(f"{n_photos} photos de dispositifs")
 
 # glossaire : les sigles annotés dans les cours existent dans le glossaire
 gl_ids = set(re.findall(r'<li class="gl-item" id="(g-[^"]+)"', pages.get("glossaire.html", "")))

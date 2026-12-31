@@ -7,6 +7,7 @@ KIT, OUT = sys.argv[1], sys.argv[2]
 SRC, SVG = f"{KIT}/src", f"{KIT}/svg"
 
 CFG = json.load(open(f"{KIT}/courses.json", encoding="utf-8"))
+PHOTOS = json.load(open(f"{KIT}/photos.json", encoding="utf-8")) if os.path.exists(f"{KIT}/photos.json") else {}
 GROUPS = {g["id"]: g for g in CFG["groups"]}
 for _tr in CFG["tracks"]:
     if _tr.get("group") not in GROUPS:  # parcours sans domaine : rangé dans « Autres »
@@ -167,14 +168,32 @@ def render_section(course, s, fig_counter):
             f'<figcaption><span class="fig-no">Schéma {fig_counter[0]}</span> {esc(cap)}</figcaption></figure>', "html.parser")
         f.replace_with(new)
     crosslink(course, wrap)
+    for f in wrap.find_all("figure", attrs={"data-photos": True}):   # photos de DM, décrites dans photos.json
+        ids = f["data-photos"].split()
+        for i in ids:
+            if i not in PHOTOS:
+                raise SystemExit(f"photo inconnue : {course['id']} -> {i}")
+        f.replace_with(BeautifulSoup(f'<div class="photos">{"".join(photo_card(i) for i in ids)}</div>', "html.parser"))
     return wrap.decode_contents()
+
+
+def photo_card(i):
+    """Une photo : image (cliquable, en grand), légende et crédit obligatoire (auteur, source, licence)."""
+    p = PHOTOS[i]
+    src = f"assets/photos/{i}.webp"
+    lic = f'<a href="{p["licence_url"]}" rel="noopener license">{esc(p["licence"])}</a>' if p["licence_url"] else esc(p["licence"])
+    mod = f", {esc(p['modif'])}" if p.get("modif") else ""
+    return (f'<figure class="photo" id="photo-{i}"><a class="photo-img" href="{src}" target="_blank" rel="noopener" aria-label="Agrandir : {esc(p["titre"])}">'
+            f'<img src="{src}" alt="{esc(p["alt"])}" width="{p["w"]}" height="{p["h"]}" loading="lazy" decoding="async"></a>'
+            f'<figcaption><b>{esc(p["titre"])}</b><span>{esc(p["texte"])}</span>'
+            f'<small>Photo : {esc(p["auteur"])}, <a href="{esc(p["source"])}" rel="noopener">{esc(p["via"])}</a>, {lic}{mod}</small></figcaption></figure>')
 
 
 for c in COURSES:
     counter = [0]
     for s in c["sections"]:
         s["html"] = render_section(c, s, counter)
-    all_html = "".join(s["html"] for s in c["sections"])
+    all_html = re.sub(r'<figure class="photo".*?</figure>', "", "".join(s["html"] for s in c["sections"]), flags=re.S)   # un crédit photo n'est pas une source du cours
     c["n_sources"] = len(set(re.findall(r'href="(https?://[^"]+)"', all_html)))
 
 # ---------- rubriques transversales ----------

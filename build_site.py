@@ -223,7 +223,7 @@ for c in COURSES:
     c["secs"] = v.find_all("section", class_="sec")
     c["figs"] = len(v.select("figure.schema"))
     c["own"] = c["figs"] - len(v.select("figure.shared"))   # sans les schémas empruntés à un autre cours
-    c["srcs"] = len(set(re.findall(r'href="(https?://[^"]+)"', str(v))))
+    c["srcs"] = len(set(re.findall(r'href="(https?://[^"]+)"', re.sub(r'<figure class="photo".*?</figure>', "", str(v), flags=re.S))))   # sans les crédits photo
     c["words"] = len(re.sub(r"\s+", " ", v.get_text(" ")).split())
     c["minutes"] = max(1, math.ceil(c["words"] / 230))
     c["rel"] = [(a["href"], a.find("b").get_text(), a.find("span").get_text()) for a in v.select("aside.related li a")]
@@ -1003,6 +1003,7 @@ os.makedirs(os.path.join(OUT, "assets"))
 open(os.path.join(OUT, "assets", "site.css"), "w", encoding="utf-8").write(css)
 shutil.copy(os.path.join(ASSETS, "site.js"), os.path.join(OUT, "assets", "site.js"))
 shutil.copytree(os.path.join(ASSETS, "anatomie"), os.path.join(OUT, "assets", "anatomie"))   # images des planches d'anatomie
+shutil.copytree(os.path.join(ASSETS, "photos"), os.path.join(OUT, "assets", "photos"))         # photos de DM (kit/photos.json)
 shutil.copytree(os.path.join(ASSETS, "fonts"), os.path.join(OUT, "assets", "fonts"), ignore=shutil.ignore_patterns("fonts.css"))
 open(os.path.join(OUT, "assets", "search-core.js"), "w", encoding="utf-8").write(core_js)
 open(os.path.join(OUT, "assets", "glossaire.js"), "w", encoding="utf-8").write(
