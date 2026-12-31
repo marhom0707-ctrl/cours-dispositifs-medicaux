@@ -1,0 +1,27 @@
+{
+ "type": "table",
+ "title": "Risque prion : le patient et l’acte décident ensemble",
+ "columns": [
+  "",
+  "Acte à risque",
+  "Autre acte"
+ ],
+ "first_w": 190,
+ "rows": [
+  [
+   "Patient ni suspect ni atteint",
+   "Nettoyage inactivant, en machine ou à la main, puis 134 °C 18 min",
+   "Circuit habituel, 134 °C 18 min"
+  ],
+  [
+   "Patient suspect ou atteint",
+   "Deux nettoyages inactivants à la main, 134 °C 18 min, puis séquestration",
+   "Nettoyage inactivant à la main, 134 °C 18 min, remise en service"
+  ]
+ ],
+ "accent": [
+  1,
+  1
+ ],
+ "note": "Dispositifs supportant 134 °C ; les autres demandent un double nettoyage. Simplifié d’après le guide SF2S 2021 (p. 73) : ne remplace pas l’instruction 2011/449."
+}

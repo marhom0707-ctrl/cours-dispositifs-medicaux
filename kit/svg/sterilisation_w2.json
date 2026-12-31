@@ -1,27 +1,28 @@
 {
- "type": "table",
- "title": "Risque prion : le patient et l’acte décident ensemble",
- "columns": [
-  "",
-  "Acte à risque",
-  "Autre acte"
+ "type": "ladder",
+ "title": "La vapeur à 134 °C d’abord, la désinfection en dernier recours",
+ "between_label": "non",
+ "steps": [
+  {
+   "q": "Supporte 134 °C pendant 18 minutes ?",
+   "out": "Vapeur, 134 °C, 18 min",
+   "side_label": "oui"
+  },
+  {
+   "q": "Supporte 121 ou 125 °C ?",
+   "out": "Vapeur, 121 ou 125 °C, 20 min",
+   "side_label": "oui"
+  },
+  {
+   "q": "Compatible avec le peroxyde d’hydrogène ?",
+   "out": "Basse température",
+   "side_label": "oui"
+  }
  ],
- "first_w": 190,
- "rows": [
-  [
-   "Patient ni suspect ni atteint",
-   "Nettoyage, inactivation totale, puis 134 °C 18 min",
-   "Circuit habituel, 134 °C 18 min"
-  ],
-  [
-   "Patient suspect ou atteint",
-   "Nettoyage renforcé, inactivation totale, séquestration",
-   "Procédure renforcée : lire l’instruction de 2011"
-  ]
- ],
- "accent": [
-  1,
-  1
- ],
- "note": "Dispositifs supportant l’autoclave. Tableau simplifié d’après les commentaires pratiques SF2S de l’instruction 2011/449 : ne remplace pas l’instruction."
+ "final": {
+  "title": "Désinfection de haut niveau",
+  "text": "Par défaut. Penser aussi à l’usage unique"
+ },
+ "final_label_text": "non",
+ "note": "Dispositif critique, hors risque prion particulier. Source : guide SF2S 2021, p. 25 et 114."
 }
