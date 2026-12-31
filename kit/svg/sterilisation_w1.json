@@ -4,19 +4,19 @@
  "cols": 3,
  "cards": [
   {
-   "title": "1. Prédésinfecter",
-   "text": "Au bloc ou en service, tout de suite après usage"
+   "title": "1. Prétraiter",
+   "text": "Sur place, sans délai : ne pas laisser sécher"
   },
   {
-   "title": "2. Réceptionner",
-   "text": "Contrôle, fiche de liaison, risque prion"
+   "title": "2. Transporter",
+   "text": "Bac fermé, fiche de liaison"
   },
   {
-   "title": "3. Trier, prélaver",
-   "text": "Retirer le coupant, brosser, rincer"
+   "title": "3. Réceptionner, trier",
+   "text": "Traçabilité et risque prion, sinon on isole"
   },
   {
-   "title": "4. Laver et sécher",
+   "title": "4. Nettoyer, sécher",
    "text": "Zone de lavage. Machine en priorité",
    "accent": true
   },
@@ -29,8 +29,8 @@
    "text": "Barrière stérile, indicateur, étiquette"
   },
   {
-   "title": "7. Stériliser",
-   "text": "Vapeur, 134 °C, 18 minutes"
+   "title": "7. Stériliser, libérer",
+   "text": "Vapeur, 134 °C, 18 minutes au moins"
   },
   {
    "title": "8. Stocker, livrer",
@@ -38,9 +38,9 @@
   },
   {
    "title": "9. Utiliser",
-   "text": "Vérifier intégrité et date, puis retour à l’étape 1"
+   "text": "Vérifier emballage et date, puis retour à l’étape 1"
   }
  ],
  "arrows": "h",
- "note": "Source : support de cours. En accent : l’étape qui conditionne toutes les suivantes."
+ "note": "Source : guide SF2S 2021. En accent : l’étape qui conditionne toutes les suivantes."
 }

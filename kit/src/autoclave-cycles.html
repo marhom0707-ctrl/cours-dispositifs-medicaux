@@ -9,7 +9,7 @@
 </ul>
 <figure data-embed="node/ac1"><figcaption>Un cycle à 134 °C : trois phases, trois rôles</figcaption></figure>
 <p>Lecture : les pics du début chassent l’air ; le plateau stérilise ; les vides de la fin sèchent. L’allure est schématique, pas à l’échelle.</p>
-<p>État au 29 décembre 2026.</p>
+<p>État au 31 décembre 2026. « Guide » renvoie au <a href="https://www.sf2s-sterilisation.fr/wp-content/uploads/2023/02/Guide-bonnes-pratiques-07-2021-VD.pdf">guide de bonnes pratiques de la SF2S (2021)</a>, avec la page.</p>
 <h2>Rappels : l’autoclave et la vapeur saturée</h2>
 <p>L’autoclave est une enceinte sous pression qui utilise la vapeur d’eau saturée ; sous pression, l’eau bout à plus de 100 °C, d’où une vapeur assez chaude pour tuer les spores.</p>
 <ul>
@@ -38,7 +38,7 @@
 <tbody>
 <tr><td>134 °C, 18 min au moins</td><td>Référence, dont le risque prion</td></tr>
 <tr><td>121 °C, 20 min (souvent 125 °C, 20 min)</td><td>Dispositifs qui ne supportent pas 134 °C</td></tr>
-<tr><td>Basse température</td><td>Dispositifs thermosensibles, si la notice le prévoit</td></tr>
+<tr><td>Basse température</td><td>Dispositifs thermosensibles, si la notice le prévoit : autre appareil, autres règles (<a href="#sterilisation">voir le circuit</a>)</td></tr>
 <tr><td>Bowie-Dick : 134 °C, 3 min 30</td><td>Test seulement, jamais une charge de soins</td></tr>
 </tbody></table></div>
 <h2>Les tests du matin pas à pas</h2>
@@ -47,21 +47,29 @@
 <p>Lecture : le test de vide cherche une fuite ; le Bowie-Dick vérifie que la vapeur atteint le cœur de la charge.</p>
 <ol>
 <li><strong>Vérifier</strong> l’absence d’alarme et lire les transmissions.</li>
-<li><strong>Test de vide</strong>, chaque semaine et après une maintenance : dans le support, vide sous 80 mbar tenu 10 minutes, avec une remontée de 1,3 mbar par minute au plus, soit 13 mbar au total.</li>
-<li><strong>Test de Bowie-Dick</strong>, au moins une fois par 24 heures, à la mise en service et après maintenance : cycle de 3 min 30 (± 5 s) à 134 °C.</li>
+<li><strong>Test de vide</strong>, chaque semaine et après une maintenance : chambre vide, à 70 mbar au plus, tenue 10 minutes. La pression ne doit pas remonter de plus de <strong>1,3 mbar par minute, soit 13 mbar en 10 minutes</strong> (guide, p. 169). S’il échoue, inutile de lancer le Bowie-Dick.</li>
+<li><strong>Test de Bowie-Dick</strong>, au moins une fois par 24 heures, à la mise en service et après maintenance : cycle de 3 min 30 (± 5 s) à 134 °C. Après une coupure de courant, le refaire seulement si l’appareil a complètement refroidi (guide, p. 115).</li>
 <li><strong>Lire</strong> la feuille : le virage doit être uniforme. Un centre plus clair signale une poche d’air.</li>
 <li><strong>Enregistrer</strong> et signer. En cas d’échec : appareil arrêté, maintenance prévenue.</li>
 </ol>
 <p>Le test peut être une feuille colorée, un appareil électronique ou un dispositif d’épreuve équivalent : les bonnes pratiques imposent un essai de pénétration de vapeur, pas la marque du test (<a href="https://www.sf2s-sterilisation.fr/wp-content/uploads/2024/11/30.-FAQ-SF2S.pdf">FAQ SF2S</a>).</p>
+<h3>Préparer la charge</h3>
+<p>Une charge mal rangée ressort humide, donc refusée (guide, p. 115-116).</p>
+<ul>
+<li>Le <strong>lourd en bas</strong>, pour que l’eau condensée ne goutte pas sur le reste ; le papier en haut.</li>
+<li>Sachets debout et espacés ; creux tournés vers le bas ou sur la tranche ; flacons ouverts.</li>
+<li>Aucun emballage contre la paroi.</li>
+<li>Enregistrer le contenu <strong>avant</strong> de charger, et suivre le plan de charge qualifié.</li>
+</ul>
 <h2>Lire le cycle : trois phases</h2>
 <p>Le graphique se compare toujours au graphique de référence de la dernière qualification.</p>
 <ol>
 <li><strong>Prétraitement</strong> : alternance de vides et d’injections de vapeur (trois pics dans le support). L’air s’en va, la vapeur se répartit.</li>
-<li><strong>Plateau</strong> : la température ne descend jamais sous 134 °C pendant 18 minutes, à environ 3 bar.</li>
+<li><strong>Plateau</strong> : la température ne descend jamais sous 134 °C pendant 18 minutes, à environ 3 bar. La tolérance est de 0 à + 3 °C, et la température mesurée s’écarte de 2 °C au plus de celle qui correspond à la pression (guide, p. 171).</li>
 <li><strong>Séchage</strong> : vides répétés (dix pics dans le support), pour ne laisser aucune humidité.</li>
 </ol>
 <h3>La valeur stérilisatrice F0</h3>
-<p>F0 traduit un cycle en « minutes équivalentes à 121 °C » : F0 = Δt × Σ 10^((T − 121) / 10). Un degré gagné compte beaucoup : à 134 °C, chaque minute vaut environ 20 minutes à 121 °C (calcul). La SF2S rappelle un minimum de 20 minutes, que les cycles réels dépassent largement ; F0 sert surtout dans l’industrie.</p>
+<p>F0 traduit un cycle en « minutes équivalentes à 121 °C » : F0 = Δt × Σ 10^((T − 121,11) / 10). Un degré gagné compte beaucoup : à 134 °C, chaque minute vaut environ 19 minutes à 121 °C ; un plateau de 18 minutes donne donc une F0 proche de 350 minutes (calcul). La SF2S rappelle un minimum de 20 minutes, que les cycles réels dépassent largement ; F0 sert surtout dans l’industrie.</p>
 <h2>Le DM de contrôle : indicateurs et dispositifs d’épreuve</h2>
 <p>Chaque indicateur répond à une question ; aucun ne prouve seul la stérilité.</p>
 <div><table>
@@ -69,7 +77,7 @@
 <tbody>
 <tr><td>Indicateur de passage (classe 1) : ruban, témoin de sachet</td><td>Sur chaque emballage, obligatoire</td><td>L’objet est passé dans l’autoclave</td></tr>
 <tr><td>Intégrateur (classe 6)</td><td>Au cœur de la charge, facultatif</td><td>Température, durée et vapeur ont été atteintes à cet endroit</td></tr>
-<tr><td>Dispositif d’épreuve de procédé (PCD) avec bandelette</td><td>Dans la charge, le plus difficile à atteindre</td><td>La vapeur pénètre un tube creux</td></tr>
+<tr><td>Dispositif d’épreuve de procédé (PCD) avec bandelette</td><td>Dans la charge, le plus difficile à atteindre</td><td>La vapeur pénètre un tube creux (modèle décrit : 1,5 m de long, 2 mm de diamètre)</td></tr>
 <tr><td>Sondes électroniques</td><td>Dans les emballages</td><td>Mesure réelle, calcul de F0</td></tr>
 </tbody></table></div>
 <p>La SF2S juge les intégrateurs de classe 6 inutiles à chaque cycle si les qualifications sont à jour, les tests quotidiens faits et la charge libérée sur un cycle de référence. L’organisation locale peut être plus exigeante : c’est elle qui s’applique.</p>
@@ -81,14 +89,30 @@
 <li>Comparer température, pression et durée au graphique de référence.</li>
 <li>Vérifier le virage des indicateurs et du dispositif d’épreuve.</li>
 <li>Examiner chaque emballage : sec, fermé, non percé, non taché.</li>
-<li>Vérifier l’étiquette : contenu, date de stérilisation, date limite, numéro d’appareil et de cycle.</li>
+<li>Vérifier l’étiquette : au minimum le nom de l’article, la date limite d’utilisation et de quoi retrouver le cycle. Vérifier aussi les scellés et les filtres des conteneurs.</li>
 <li>Signer la libération, puis transmettre à la relève les cycles en attente.</li>
 </ol>
+<h2>Valider l’appareil : qualifications et requalification</h2>
+<p>Le graphique de référence n’a de valeur que si l’appareil a été qualifié ; c’est ce qui permet de libérer une charge sans ouvrir un seul emballage.</p>
+<div><table>
+<thead><tr><th>Étape</th><th>Question posée</th><th>Quand</th></tr></thead>
+<tbody>
+<tr><td>Qualification d’installation (QI)</td><td>Bien installé et documenté ?</td><td>À la mise en place, ou après un déplacement</td></tr>
+<tr><td>Qualification opérationnelle (QO)</td><td>Fonctionne-t-il dans ses limites, à vide ou en charge d’essai ?</td><td>Après la QI</td></tr>
+<tr><td>Qualification de performance (QP)</td><td>Stérilise-t-il <strong>nos</strong> charges les plus difficiles ?</td><td>Trois cycles de suite, avec sondes dans la charge</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Revalidation</strong> : chaque année, et après un événement (paramètre modifié, nouvel emballage, nouveau type de charge, pièce critique changée).</li>
+<li><strong>Charge de référence</strong> : la plus pénalisante de l’établissement, avec la boîte la plus lourde et les creux les plus longs.</li>
+<li><strong>Les laveurs et les soudeuses</strong> suivent la même logique, avec une revalidation annuelle.</li>
+<li><strong>Après une maintenance</strong>, le pharmacien autorise ou refuse la remise en service.</li>
+</ul>
+<p>Source : guide, p. 140-172 et 176.</p>
 <h2>Réglementation, traçabilité et achats</h2>
 <p>La libération est signée par une personne habilitée par le pharmacien responsable.</p>
 <ul>
-<li>Les repères techniques viennent des normes NF EN 285 (grands stérilisateurs) et NF EN ISO 17665 (validation du procédé).</li>
-<li>Le dossier de lot garde les tests, le graphique, la composition de la charge et la signature.</li>
+<li>Les repères techniques viennent des normes NF EN 285 (grands stérilisateurs), NF EN 13060 (petits stérilisateurs) et NF EN ISO 17665 (validation du procédé). Cette dernière a une <a href="https://www.boutique.afnor.org/en-gb/standard/nf-en-iso-17665/sterilization-of-health-care-products-moist-heat-requirements-for-the-devel/fa199728/419419">nouvelle version depuis mai 2024</a>, qui remplace les parties 1 et 2 citées par le guide.</li>
+<li>Le dossier de lot garde les tests, le graphique, la composition de la charge et la signature. Il se conserve au moins 5 ans (guide, p. 133).</li>
 <li>À l’achat d’un autoclave ou d’un test : cycles qualifiés, coût des consommables, logiciel de traçabilité, contrat de maintenance et de requalification.</li>
 </ul>
 <h2>Complications et vigilance</h2>
@@ -110,12 +134,15 @@
 <tr><td>À quoi sert le Bowie-Dick ?</td><td>Vérifier la pénétration homogène et rapide de la vapeur</td></tr>
 <tr><td>À quelle fréquence ?</td><td>Au moins une fois par 24 heures, avant la première charge</td></tr>
 <tr><td>À quoi sert le test de vide ?</td><td>Vérifier l’étanchéité de la cuve et des joints</td></tr>
-<tr><td>Quelle remontée maximale (support) ?</td><td>13 mbar en 10 minutes</td></tr>
+<tr><td>Quelle remontée maximale au test de vide ?</td><td>13 mbar en 10 minutes</td></tr>
 <tr><td>Quelle pression absolue à 134 °C ?</td><td>Environ 3,04 bar</td></tr>
 <tr><td>Le ruban a viré : la charge est-elle stérile ?</td><td>Non, il prouve seulement le passage</td></tr>
+<tr><td>À quelle fréquence revalider l’autoclave ?</td><td>Chaque année et après une modification importante</td></tr>
+<tr><td>Où placer les boîtes lourdes ?</td><td>En bas de la charge</td></tr>
 <tr><td>Graphique non conforme, emballages parfaits ?</td><td>Toute la charge est refusée</td></tr>
 </tbody></table></div>
 <h2>Sources et liens</h2>
 <p><strong>Support de cours</strong> : formation « Validation de cycles », janvier 2023.</p>
+<p><strong>Guide</strong> : <a href="https://www.sf2s-sterilisation.fr/wp-content/uploads/2023/02/Guide-bonnes-pratiques-07-2021-VD.pdf">SF2S, bonnes pratiques de stérilisation des DMR, V1, 2021</a>.</p>
 <p><strong>En ligne</strong> : SF2S (stérilisation à la vapeur, FAQ 2024), INRS ED 6452, arrêté du 20 novembre 2017.</p>
-<p><strong>Limites</strong> : normes NF EN 285 et ISO 17665 non lues (payantes) ; les seuils du test de vide viennent du support ; les durées de péremption propres à l’établissement d’origine ne sont pas reprises.</p>
+<p><strong>Limites</strong> : normes NF EN 285 et ISO 17665 non lues (payantes) ; les seuils sont ceux que cite le guide de 2021, à recontrôler dans la version 2024 de l’ISO 17665 ; les durées de péremption propres à l’établissement d’origine ne sont pas reprises.</p>
